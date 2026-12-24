@@ -1,0 +1,149 @@
+{
+  "cell_helpers": {
+    "source": "787b6ad2b0caa360398566eaf29689a678810e5fdce2fc3531a3927f803072b1",
+    "version": "rsi-cell-helpers/1"
+  },
+  "schema_version": 2,
+  "stages": [
+    {
+      "cells": [
+        {
+          "code": "def pick(robo, obs, plan):\n    if (plan.get(\"approve\") != \"first_ready_then_vertical_lift\"\n            or obs.get(\"time_s\") is None or plan.get(\"approved_at_s\") != obs[\"time_s\"]):\n        return {\"ok\": False, \"reason\": \"decision_required\"}\n    methods = robo.helper_info()\n    if not methods.get(\"signatures\") or any(\n        robo.helper_info(method).get(\"available\") is False\n        for method in (\"hand_facts\", \"grasp_facts\", \"validate_call\")\n    ):\n        return {\"ok\": False, \"reason\": \"helpers_unavailable\"}\n    query = plan.get(\"prepare\") or {}\n    lift = plan.get(\"lift\") or {}\n    side = query.get(\"side\")\n    obj = query.get(\"object_id\")\n    oid = query.get(\"observation_id\")\n    if not obj or side not in (\"left\", \"right\") or not oid:\n        return {\"ok\": False, \"reason\": \"missing_pick_request\"}\n    reg = obs.get(\"registered_grasp_object\") or {}\n    state = robo.hand_facts(obs, side, obj)\n    if (not oid or reg.get(\"object_id\") != obj or reg.get(\"observation_id\") != oid\n            or state.get(\"occupied\") is not False or state.get(\"conflict\") is not False\n            or side != lift.get(\"side\") or query.get(\"auto_raise\")\n            or query.get(\"precheck_start\") is not True or query.get(\"preview_scope\") != \"first_ready\"\n            or lift.get(\"lift_profile\") != \"vertical\" or not lift.get(\"height_m\")\n            or lift[\"height_m\"] != (query.get(\"continuation\") or {}).get(\"lift_m\")):\n        return {\"ok\": False, \"reason\": \"pick_precondition\"}\n    for name, args in ((\"prepare_grasp\", query), (\"lift_grasp\", lift)):\n        if \"handle_errors\" in args or robo.validate_call(name, args).get(\"valid\") is not True:\n            return {\"ok\": False, \"reason\": \"invalid_arguments\", \"skill\": name}\n    prep = robo.call(\"prepare_grasp\", **query)\n    facts = robo.grasp_facts(prep, side=side, object_id=obj, observation_id=oid)\n    check = prep.get(\"start_check\") or {}\n    if (prep.get(\"completed\") is not True or prep.get(\"physics_advanced\") is not False\n            or check.get(\"status\") != \"proceed_to_preview\" or check.get(\"side\") != side\n            or check.get(\"observation_id\") != oid or facts.get(\"ready\") is not True\n            or facts.get(\"has_candidate\") is not True\n            or any(facts.get(\"matches\", {}).get(k) is not True for k in (\"side\", \"object_id\", \"observation_id\"))):\n        return {\"ok\": False, \"reason\": prep.get(\"reason\") or \"preparation_not_confirmed\",\n                \"status\": prep.get(\"status\"), \"start_check\": check,\n                \"proposal_only\": prep.get(\"hand_correction\")}\n    cmd = prep[\"grasp_arguments\"]\n    candidate = prep.get(\"candidate_id\")\n    rows = [r for r in prep.get(\"grip_options\", []) if r.get(\"id\") == candidate]\n    if (not candidate or len(rows) != 1 or rows[0].get(\"continuation_possible\") is not True\n            or rows[0].get(\"predicted_capture_margin_m\") is None\n            or rows[0][\"predicted_capture_margin_m\"] <= 0\n            or rows[0].get(\"grasp_arguments\") != cmd\n            or cmd.get(\"side\") != side or cmd.get(\"candidate_id\") != candidate\n            or cmd.get(\"observation_id\") != oid or cmd.get(\"action\", \"grasp\") != \"grasp\"\n            or \"handle_errors\" in cmd or robo.validate_call(\"grasp_object\", cmd).get(\"valid\") is not True):\n        return {\"ok\": False, \"reason\": \"candidate_or_lift_not_confirmed\"}\n    grasp = robo.call(\"grasp_object\", **cmd)\n    hand = robo.hand_facts(grasp.get(\"observation\") or {}, side, obj)\n    if (grasp.get(\"completed\") is not True or grasp.get(\"physics_advanced\") is not True\n            or grasp.get(\"object_id\") != obj or grasp.get(\"registered_observation_id\") != oid\n            or grasp.get(\"candidate_id\") != candidate or grasp.get(\"contact_established\") is not True\n            or hand.get(\"bound\") is not True or hand.get(\"conflict\") is not False\n            or hand.get(\"opposed_touch\") is not True\n            or ((grasp.get(\"observation\") or {}).get(\"hand_resources\", {})\n                .get(side, {}).get(\"candidate_contact_at_squeeze\") is not True)):\n        return {\"ok\": False, \"reason\": \"grasp_unconfirmed\", \"candidate_id\": candidate}\n    receipt = robo.call(\"lift_grasp\", **lift)\n    hand = robo.hand_facts(receipt.get(\"observation\") or {}, side, obj)\n    held = (receipt.get(\"completed\") is True and receipt.get(\"physics_advanced\") is True\n            and receipt.get(\"object_id\") == obj and receipt.get(\"registered_observation_id\") == oid\n            and receipt.get(\"opposed_contact\") is True and receipt.get(\"stable_hold\") is True\n            and receipt.get(\"stable_off_surface\") is True and receipt.get(\"final_pose_passed\") is True\n            and hand.get(\"stable_hold\") is True and hand.get(\"bound\") is True\n            and hand.get(\"conflict\") is False)\n    return {\"ok\": held, \"candidate_id\": candidate, \"side\": side, \"object_id\": obj,\n            \"reason\": \"stable_hold\" if held else \"lift_unconfirmed\"}\n\nctx['agent_hand_pick_result'] = pick(robo, obs, ctx['agent_hand_pick'])",
+          "id": "pick",
+          "post": {
+            "eq": [
+              {
+                "path": "ctx.agent_hand_pick_result.ok"
+              },
+              true
+            ]
+          },
+          "pre": {
+            "all": [
+              {
+                "eq": [
+                  {
+                    "path": "ctx.agent_hand_pick.approve"
+                  },
+                  "first_ready_then_vertical_lift"
+                ]
+              },
+              {
+                "eq": [
+                  {
+                    "path": "ctx.agent_hand_pick.approved_at_s"
+                  },
+                  {
+                    "path": "obs.time_s"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "code": "stage.run_cell('pick')",
+      "id": "agent_hand_pick",
+      "post": {
+        "eq": [
+          {
+            "path": "ctx.agent_hand_pick_result.ok"
+          },
+          true
+        ]
+      },
+      "pre": {
+        "all": [
+          {
+            "eq": [
+              {
+                "path": "ctx.agent_hand_pick.approve"
+              },
+              "first_ready_then_vertical_lift"
+            ]
+          },
+          {
+            "eq": [
+              {
+                "path": "ctx.agent_hand_pick.approved_at_s"
+              },
+              {
+                "path": "obs.time_s"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cells": [
+        {
+          "code": "def place(robo, obs, plan):\n    if (plan.get(\"approve\") != \"first_reviewed_placement\"\n            or obs.get(\"time_s\") is None or plan.get(\"approved_at_s\") != obs[\"time_s\"]):\n        return {\"ok\": False, \"reason\": \"decision_required\"}\n    methods = robo.helper_info()\n    if not methods.get(\"signatures\") or any(\n        robo.helper_info(method).get(\"available\") is False\n        for method in (\"hand_facts\", \"validate_call\", \"placement_facts\")\n    ):\n        return {\"ok\": False, \"reason\": \"helpers_unavailable\"}\n    p = plan.get(\"preview\") or {}\n    side, obj, cid = p.get(\"side\"), plan.get(\"object_id\"), plan.get(\"candidate_id\")\n    if not obj or not cid or side not in (\"left\", \"right\"):\n        return {\"ok\": False, \"reason\": \"missing_placement_request\"}\n    review = p.get(\"support_review\") or {}\n    hand = robo.hand_facts(obs, side, obj)\n    if (hand.get(\"bound\") is not True or hand.get(\"stable_hold\") is not True\n            or hand.get(\"opposed_touch\") is not True\n            or hand.get(\"conflict\") is not False or not review.get(\"support_id\")\n            or not review.get(\"support_observation_id\") or p.get(\"placement_scope\") != \"first_ready\"\n            or p.get(\"require_neighbor_clearance\") is not True or \"handle_errors\" in p\n            or robo.validate_call(\"preview_held_placement\", p).get(\"valid\") is not True):\n        return {\"ok\": False, \"reason\": \"placement_precondition\"}\n    reply = robo.call(\"preview_held_placement\", **p)\n    offers = [r for r in reply.get(\"assessments\", []) if r.get(\"place_arguments\")]\n    registered = (reply.get(\"binding\") or {}).get(\"registered\") or {}\n    if (reply.get(\"completed\") is not True or reply.get(\"physics_advanced\") is not False\n            or reply.get(\"candidate_id\") != cid or len(offers) != 1\n            or registered.get(review[\"support_id\"]) != review[\"support_observation_id\"]):\n        return {\"ok\": False, \"reason\": \"no_bound_offer\"}\n    row = offers[0]\n    index = row[\"index\"]\n    cmd = row[\"place_arguments\"]\n    target = cmd.get(\"placement\") or {}\n    if (row.get(\"kinematic\") is not True or (row.get(\"support_review\") or {}).get(\"status\") != \"observed\"\n            or index < 0 or index >= len(p[\"world_T_objects\"]) or cmd.get(\"side\") != side\n            or target.get(\"world_T_object\") != p[\"world_T_objects\"][index]\n            or target.get(\"acceptance\") != p.get(\"acceptance\", \"pose\")\n            or cmd.get(\"approach_clearance_m\") != p.get(\"approach_clearance_m\", .06)\n            or cmd.get(\"action\") != \"place\" or not cmd.get(\"placement_preview_id\")\n            or \"handle_errors\" in cmd or robo.validate_call(\"grasp_object\", cmd).get(\"valid\") is not True):\n        return {\"ok\": False, \"reason\": \"offer_mismatch\"}\n    result = robo.call(\"grasp_object\", **cmd)\n    flags = robo.placement_facts(result)\n    if flags.get(\"withdrawn\") is None:\n        flags[\"withdrawn\"] = (result.get(\"withdrawal\") or {}).get(\"completed\")\n    done = (result.get(\"object_id\") == obj and all(\n        flags.get(field) is True for field in (\"completed\", \"released\", \"detached\", \"fully_opened\", \"supported\", \"stable\", \"withdrawn\")\n    ) and (target[\"acceptance\"] != \"pose\" or flags.get(\"exact_pose_matched\") is True))\n    return {\"ok\": done, \"candidate_id\": cid, \"index\": index,\n            \"reason\": \"placement_confirmed\" if done else \"placement_requires_review\",\n            \"facts\": flags}\n\nctx['agent_hand_place_result'] = place(robo, obs, ctx['agent_hand_place'])",
+          "id": "place",
+          "post": {
+            "eq": [
+              {
+                "path": "ctx.agent_hand_place_result.ok"
+              },
+              true
+            ]
+          },
+          "pre": {
+            "all": [
+              {
+                "eq": [
+                  {
+                    "path": "ctx.agent_hand_place.approve"
+                  },
+                  "first_reviewed_placement"
+                ]
+              },
+              {
+                "eq": [
+                  {
+                    "path": "ctx.agent_hand_place.approved_at_s"
+                  },
+                  {
+                    "path": "obs.time_s"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "code": "stage.run_cell('place')",
+      "id": "agent_hand_place",
+      "post": {
+        "eq": [
+          {
+            "path": "ctx.agent_hand_place_result.ok"
+          },
+          true
+        ]
+      },
+      "pre": {
+        "all": [
+          {
+            "eq": [
+              {
+                "path": "ctx.agent_hand_place.approve"
+              },
+              "first_reviewed_placement"
+            ]
+          },
+          {
+            "eq": [
+              {
+                "path": "ctx.agent_hand_place.approved_at_s"
+              },
+              {
+                "path": "obs.time_s"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

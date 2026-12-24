@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="reclosed_cola_30mm">
+  <!-- Independent inspection scene. For release use CapMechanics.before_step(data) before each mj_step. -->
+  <compiler angle="radian" autolimits="true" balanceinertia="true" fusestatic="false" />
+  <option cone="elliptic" impratio="10" timestep="0.001" integrator="implicitfast" iterations="80" tolerance="1e-11" />
+  <worldbody>
+    <geom type="plane" name="desk" size=".35 .35 .05" friction="0.62 .0005 .0001" solref=".005 1" rgba=".86 .85 .82 1" />
+    <body name="bottle" pos="0 0 0">
+      <freejoint name="bottle_pose" />
+      <inertial pos="0 0 .038" mass="0.16" diaginertia="0.000384 0.000384 8e-05" />
+      <geom name="foot0" type="sphere" size=".004" pos="0.023 0 0.00402" priority="1" friction="0.62 .0005 .0001" solref=".005 1" solimp=".96 .99 .001" rgba=".69 .83 .88 .64" />
+      <geom name="foot1" type="sphere" size=".004" pos="0.00710739087062 0.0218742998748 0.00402" priority="1" friction="0.62 .0005 .0001" solref=".005 1" solimp=".96 .99 .001" rgba=".69 .83 .88 .64" />
+      <geom name="foot2" type="sphere" size=".004" pos="-0.0186073908706 0.0135190608027 0.00402" priority="1" friction="0.62 .0005 .0001" solref=".005 1" solimp=".96 .99 .001" rgba=".69 .83 .88 .64" />
+      <geom name="foot3" type="sphere" size=".004" pos="-0.0186073908706 -0.0135190608027 0.00402" priority="1" friction="0.62 .0005 .0001" solref=".005 1" solimp=".96 .99 .001" rgba=".69 .83 .88 .64" />
+      <geom name="foot4" type="sphere" size=".004" pos="0.00710739087062 -0.0218742998748 0.00402" priority="1" friction="0.62 .0005 .0001" solref=".005 1" solimp=".96 .99 .001" rgba=".69 .83 .88 .64" />
+      <geom name="body_lower" type="cylinder" pos="0 0 0.0335" size="0.027 0.0295" friction=".58 .0005 .0001" solref=".004 1" rgba=".69 .83 .88 .64" />
+      <geom name="label" type="cylinder" pos="0 0 0.1" size="0.03 0.037" friction=".58 .0005 .0001" solref=".004 1" rgba=".80 .048 .087 1" />
+      <geom name="shoulder0" type="cylinder" pos="0 0 0.143" size="0.029 0.006" friction=".58 .0005 .0001" solref=".004 1" rgba=".69 .83 .88 .64" />
+      <geom name="shoulder1" type="cylinder" pos="0 0 0.154" size="0.026 0.005" friction=".58 .0005 .0001" solref=".004 1" rgba=".69 .83 .88 .64" />
+      <geom name="shoulder2" type="cylinder" pos="0 0 0.164" size="0.021 0.005" friction=".58 .0005 .0001" solref=".004 1" rgba=".69 .83 .88 .64" />
+      <geom name="shoulder3" type="cylinder" pos="0 0 0.1735" size="0.016 0.0045" friction=".58 .0005 .0001" solref=".004 1" rgba=".69 .83 .88 .64" />
+      <geom name="neck" type="cylinder" pos="0 0 0.19735" size="0.012 0.01935" friction=".58 .0005 .0001" solref=".004 1" rgba=".69 .83 .88 .64" />
+      <geom name="flange" type="cylinder" pos="0 0 0.1965" size="0.0168 0.0007" friction=".58 .0005 .0001" solref=".004 1" rgba=".69 .83 .88 .64" />
+      <geom name="band" type="cylinder" pos="0 0 0.1998" size="0.0142 0.0026" friction=".58 .0005 .0001" solref=".004 1" rgba=".08 .10 .14 1" />
+      <body name="cap" pos="0 0 0.211">
+        <inertial mass="0.0026" pos="0 0 .0014" diaginertia="2.7495e-07 2.7495e-07 4.446e-07" />
+        <joint name="cap_x" type="slide" axis="1 0 0" />
+        <joint name="cap_y" type="slide" axis="0 1 0" />
+        <joint name="cap_z" type="slide" axis="0 0 1" />
+        <joint name="cap_spin" type="hinge" axis="0 0 1" frictionloss="0.12" solreffriction=".0025 1" solimpfriction=".9999 .9999 .001" />
+        <joint name="cap_tilt_x" type="hinge" axis="1 0 0" />
+        <joint name="cap_tilt_y" type="hinge" axis="0 1 0" />
+        <geom name="skirt0" type="box" pos="0.01425 0 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="1 0 0 0" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt1" type="box" pos="0.0139761902457 0.00278003708873 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.995184726672 0 0 0.0980171403296" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt2" type="box" pos="0.0131652833383 0.0054532389112 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.980785280403 0 0 0.195090322016" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt3" type="box" pos="0.0118484419753 0.00791687582053 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.956940335732 0 0 0.290284677254" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt4" type="box" pos="0.0100762716319 0.0100762716319 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.923879532511 0 0 0.382683432365" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt5" type="box" pos="0.00791687582053 0.0118484419753 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.881921264348 0 0 0.471396736826" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt6" type="box" pos="0.0054532389112 0.0131652833383 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.831469612303 0 0 0.55557023302" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt7" type="box" pos="0.00278003708873 0.0139761902457 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.773010453363 0 0 0.634393284164" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt8" type="box" pos="8.72560844392e-19 0.01425 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.707106781187 0 0 0.707106781187" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt9" type="box" pos="-0.00278003708873 0.0139761902457 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.634393284164 0 0 0.773010453363" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt10" type="box" pos="-0.0054532389112 0.0131652833383 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.55557023302 0 0 0.831469612303" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt11" type="box" pos="-0.00791687582053 0.0118484419753 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.471396736826 0 0 0.881921264348" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt12" type="box" pos="-0.0100762716319 0.0100762716319 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.382683432365 0 0 0.923879532511" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt13" type="box" pos="-0.0118484419753 0.00791687582053 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.290284677254 0 0 0.956940335732" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt14" type="box" pos="-0.0131652833383 0.0054532389112 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.195090322016 0 0 0.980785280403" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt15" type="box" pos="-0.0139761902457 0.00278003708873 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.0980171403296 0 0 0.995184726672" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt16" type="box" pos="-0.01425 1.74512168878e-18 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="6.12323399574e-17 0 0 1" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt17" type="box" pos="-0.0139761902457 -0.00278003708873 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="-0.0980171403296 0 0 0.995184726672" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt18" type="box" pos="-0.0131652833383 -0.0054532389112 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="-0.195090322016 0 0 0.980785280403" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt19" type="box" pos="-0.0118484419753 -0.00791687582053 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="-0.290284677254 0 0 0.956940335732" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt20" type="box" pos="-0.0100762716319 -0.0100762716319 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="-0.382683432365 0 0 0.923879532511" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt21" type="box" pos="-0.00791687582053 -0.0118484419753 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="-0.471396736826 0 0 0.881921264348" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt22" type="box" pos="-0.0054532389112 -0.0131652833383 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="-0.55557023302 0 0 0.831469612303" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt23" type="box" pos="-0.00278003708873 -0.0139761902457 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="-0.634393284164 0 0 0.773010453363" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt24" type="box" pos="-2.61768253318e-18 -0.01425 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="-0.707106781187 0 0 0.707106781187" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt25" type="box" pos="0.00278003708873 -0.0139761902457 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.773010453363 0 0 -0.634393284164" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt26" type="box" pos="0.0054532389112 -0.0131652833383 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.831469612303 0 0 -0.55557023302" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt27" type="box" pos="0.00791687582053 -0.0118484419753 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.881921264348 0 0 -0.471396736826" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt28" type="box" pos="0.0100762716319 -0.0100762716319 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.923879532511 0 0 -0.382683432365" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt29" type="box" pos="0.0118484419753 -0.00791687582053 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.956940335732 0 0 -0.290284677254" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt30" type="box" pos="0.0131652833383 -0.0054532389112 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.980785280403 0 0 -0.195090322016" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="skirt31" type="box" pos="0.0139761902457 -0.00278003708873 -0.00065" size="0.00075 0.00147737105036 0.00685" quat="0.995184726672 0 0 -0.0980171403296" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+        <geom name="lid" type="cylinder" pos="0 0 .00685" size="0.015 0.00065" priority="2" condim="3" friction="0.9 .00005 .00001" solref=".0035 1" solimp=".95 .99 .0008" rgba=".08 .10 .14 1" />
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <joint joint1="cap_x" name="thread_x" solref=".0025 1" solimp=".99995 .99995 .001" />
+    <joint joint1="cap_y" name="thread_y" solref=".0025 1" solimp=".99995 .99995 .001" />
+    <joint joint1="cap_tilt_x" name="thread_tilt_x" solref=".0025 1" solimp=".99995 .99995 .001" />
+    <joint joint1="cap_tilt_y" name="thread_tilt_y" solref=".0025 1" solimp=".99995 .99995 .001" />
+    <joint joint1="cap_z" name="thread_z" solref=".0025 1" solimp=".99995 .99995 .001" joint2="cap_spin" polycoef="0 0.00114591559026 0 0 0" />
+  </equality>
+  <contact>
+    <pair geom1="neck" geom2="skirt0" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt1" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt2" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt3" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt4" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt5" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt6" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt7" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt8" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt9" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt10" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt11" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt12" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt13" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt14" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt15" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt16" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt17" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt18" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt19" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt20" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt21" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt22" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt23" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt24" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt25" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt26" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt27" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt28" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt29" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt30" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="skirt31" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+    <pair geom1="neck" geom2="lid" condim="3" friction=".32 .32 .00005 .00001 .00001" solref=".0035 1" />
+  </contact>
+</mujoco>
