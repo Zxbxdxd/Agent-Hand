@@ -1,0 +1,2843 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "c133d45372a1806854648802",
+      "depth_points": 15591,
+      "shutter_ns": 30800000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 272887,
+        "native_points": 348160,
+        "additional_measurements": 75273,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "results": [
+      {
+        "offer": 0,
+        "request": {
+          "side": "right",
+          "object_region": "upper",
+          "grasp_type": "tripod",
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ],
+            "required": [
+              {
+                "digit": "thumb",
+                "surface": "pad"
+              },
+              {
+                "digit": "index",
+                "surface": "pad"
+              },
+              {
+                "digit": "middle",
+                "surface": "pad"
+              }
+            ]
+          },
+          "object_id": "cup",
+          "observation_id": "c133d45372a1806854648802",
+          "grip_reference": {
+            "frame": "world",
+            "palm_normal": [
+              0.98532704163185,
+              -0.1693830600415115,
+              0.0
+            ],
+            "wrist_to_knuckles": [
+              0.1693830600415115,
+              0.98532704163185,
+              -0.055
+            ]
+          }
+        },
+        "kind": "lathe",
+        "history": {
+          "out_of_range": 20,
+          "new": 2,
+          "finished_before_deadline": 1
+        },
+        "generated_ms": 282.01801097020507,
+        "initial": 2,
+        "tests": [
+          {
+            "id": "agent_hand-7bfdb96b90a828cbaeec23a4db9ff9e8b2b001fec52cdf14b99282ed1d2b9bb6",
+            "parent": "agent_hand-c987638be95f43ddb704c524b12f42706f8fe968ed29842aad03f12b4c43a303",
+            "angle": -10.0,
+            "geometry": {
+              "wrist_turn_deg": 32.156428665687486,
+              "margins_m": [
+                0.0014496068051047528,
+                0.02346579277711197
+              ],
+              "minimum_m": 0.0014496068051047528,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 74,
+              "other": 6,
+              "behind": 37,
+              "visible_contact": 37,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  11,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  28,
+                  2,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  6,
+                  6,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  10,
+                  10,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  11,
+                  8,
+                  3
+                ],
+                [
+                  "right_middle_touch_link",
+                  14,
+                  11,
+                  3
+                ]
+              ]
+            },
+            "approved": false,
+            "issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "hits": [
+              {
+                "segment": 2,
+                "tick": 22,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "cup"
+              }
+            ]
+          },
+          {
+            "id": "agent_hand-8e4d13a34666f1e359bc10c3f7174dd969e704df9cf44e9a1c447b75ec662c9f",
+            "parent": "agent_hand-c987638be95f43ddb704c524b12f42706f8fe968ed29842aad03f12b4c43a303",
+            "angle": -5.0,
+            "geometry": {
+              "wrist_turn_deg": 29.178810515914186,
+              "margins_m": [
+                0.002693401698534048,
+                0.02480173818861614
+              ],
+              "minimum_m": 0.002693401698534048,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 96,
+              "other": 4,
+              "behind": 55,
+              "visible_contact": 41,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  12,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  33,
+                  4,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  9,
+                  9,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  12,
+                  12,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  15,
+                  13,
+                  2
+                ],
+                [
+                  "right_middle_touch_link",
+                  19,
+                  17,
+                  2
+                ]
+              ]
+            },
+            "approved": false,
+            "issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "hits": [
+              {
+                "segment": 2,
+                "tick": 22,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "cup"
+              }
+            ]
+          },
+          {
+            "id": "agent_hand-c987638be95f43ddb704c524b12f42706f8fe968ed29842aad03f12b4c43a303",
+            "parent": null,
+            "angle": 0,
+            "geometry": {
+              "wrist_turn_deg": 26.79557667416553,
+              "margins_m": [
+                0.0023369168784066474,
+                0.02444394145833828
+              ],
+              "minimum_m": 0.0023369168784066474,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 125,
+              "other": 5,
+              "behind": 75,
+              "visible_contact": 50,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  14,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  39,
+                  3,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  15,
+                  14,
+                  1
+                ],
+                [
+                  "right_index_touch_link",
+                  16,
+                  16,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  23,
+                  21,
+                  2
+                ],
+                [
+                  "right_middle_touch_link",
+                  23,
+                  21,
+                  2
+                ]
+              ]
+            },
+            "approved": false
+          }
+        ]
+      },
+      {
+        "offer": 1,
+        "request": {
+          "side": "right",
+          "object_region": "upper",
+          "grasp_type": "tripod",
+          "object_id": "cup",
+          "observation_id": "c133d45372a1806854648802",
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ],
+            "required": [
+              {
+                "digit": "thumb",
+                "surface": "pad"
+              },
+              {
+                "digit": "index",
+                "surface": "pad"
+              },
+              {
+                "digit": "middle",
+                "surface": "pad"
+              }
+            ]
+          }
+        },
+        "kind": "lathe",
+        "history": {
+          "out_of_range": 31,
+          "new": 2,
+          "finished_before_deadline": 1
+        },
+        "generated_ms": 130.11573196854442,
+        "initial": 3,
+        "tests": [
+          {
+            "id": "agent_hand-cea06fb8d37674532bd242c0eabca7475140009384c5229dc372f582ade4d8a0",
+            "parent": "agent_hand-9f437830d67b86656556c06adaa94b50feb86a8838a42ad73f569c762ce7b994",
+            "angle": -10.0,
+            "geometry": {
+              "wrist_turn_deg": 32.156428665687486,
+              "margins_m": [
+                0.0014496068051047528,
+                0.02346579277711197
+              ],
+              "minimum_m": 0.0014496068051047528,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 74,
+              "other": 6,
+              "behind": 37,
+              "visible_contact": 37,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  11,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  28,
+                  2,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  6,
+                  6,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  10,
+                  10,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  11,
+                  8,
+                  3
+                ],
+                [
+                  "right_middle_touch_link",
+                  14,
+                  11,
+                  3
+                ]
+              ]
+            },
+            "approved": false,
+            "issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "hits": [
+              {
+                "segment": 2,
+                "tick": 22,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "cup"
+              }
+            ]
+          },
+          {
+            "id": "agent_hand-0e5b91fb39d8ba8b9cb6d72e43aa4de32150ab0f1cb22dddd89af1bf9e2a2b4b",
+            "parent": "agent_hand-9f437830d67b86656556c06adaa94b50feb86a8838a42ad73f569c762ce7b994",
+            "angle": -5.0,
+            "geometry": {
+              "wrist_turn_deg": 29.178810515914186,
+              "margins_m": [
+                0.002693401698534048,
+                0.02480173818861614
+              ],
+              "minimum_m": 0.002693401698534048,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 96,
+              "other": 4,
+              "behind": 55,
+              "visible_contact": 41,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  12,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  33,
+                  4,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  9,
+                  9,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  12,
+                  12,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  15,
+                  13,
+                  2
+                ],
+                [
+                  "right_middle_touch_link",
+                  19,
+                  17,
+                  2
+                ]
+              ]
+            },
+            "approved": false,
+            "issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "hits": [
+              {
+                "segment": 2,
+                "tick": 22,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "cup"
+              }
+            ]
+          },
+          {
+            "id": "agent_hand-f444a7afb026edd0825fdce15b95d9087756526146b016ed5d9097a216fc6f8d",
+            "parent": null,
+            "angle": 0,
+            "geometry": {
+              "wrist_turn_deg": 28.39609592433991,
+              "margins_m": [
+                0.0024134573800587145,
+                0.026772316374059024
+              ],
+              "minimum_m": 0.0024134573800587145,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 66,
+              "other": 6,
+              "behind": 31,
+              "visible_contact": 35,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  7,
+                  1,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  34,
+                  5,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  4,
+                  4,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  6,
+                  6,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  9,
+                  6,
+                  3
+                ],
+                [
+                  "right_middle_touch_link",
+                  12,
+                  9,
+                  3
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-9f437830d67b86656556c06adaa94b50feb86a8838a42ad73f569c762ce7b994",
+            "parent": null,
+            "angle": 0,
+            "geometry": {
+              "wrist_turn_deg": 26.79557667416553,
+              "margins_m": [
+                0.0023369168784066474,
+                0.02444394145833828
+              ],
+              "minimum_m": 0.0023369168784066474,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 125,
+              "other": 5,
+              "behind": 75,
+              "visible_contact": 50,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  14,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  39,
+                  3,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  15,
+                  14,
+                  1
+                ],
+                [
+                  "right_index_touch_link",
+                  16,
+                  16,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  23,
+                  21,
+                  2
+                ],
+                [
+                  "right_middle_touch_link",
+                  23,
+                  21,
+                  2
+                ]
+              ]
+            },
+            "approved": false
+          }
+        ]
+      },
+      {
+        "offer": 3,
+        "request": {
+          "side": "right",
+          "object_region": "upper",
+          "grasp_type": "tripod",
+          "object_id": "cup",
+          "observation_id": "c133d45372a1806854648802",
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ],
+            "required": [
+              {
+                "digit": "thumb",
+                "surface": "pad"
+              },
+              {
+                "digit": "index",
+                "surface": "pad"
+              },
+              {
+                "digit": "middle",
+                "surface": "pad"
+              }
+            ]
+          },
+          "grip_reference": {
+            "frame": "pelvis",
+            "palm_normal": [
+              0.2570805518921551,
+              0.9663899781345132,
+              -0.57
+            ],
+            "wrist_to_knuckles": [
+              0.9663899781345132,
+              -0.2570805518921551,
+              -0.35
+            ]
+          }
+        },
+        "kind": "lathe",
+        "history": {
+          "out_of_range": 20,
+          "new": 2,
+          "finished_before_deadline": 1
+        },
+        "generated_ms": 113.36701596155763,
+        "initial": 2,
+        "tests": [
+          {
+            "id": "agent_hand-fa0e2bab79f91d3c9cc7c8f34a039eaf197a95b3f8728d4e15646a24e9dc4fc3",
+            "parent": "agent_hand-c244b2df38837608ab22f04b05a871254c6e36914f76ffaf3ca5aff05062c062",
+            "angle": -10.0,
+            "geometry": {
+              "wrist_turn_deg": 32.156428665687486,
+              "margins_m": [
+                0.0014496068051047528,
+                0.02346579277711197
+              ],
+              "minimum_m": 0.0014496068051047528,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 74,
+              "other": 6,
+              "behind": 37,
+              "visible_contact": 37,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  11,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  28,
+                  2,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  6,
+                  6,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  10,
+                  10,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  11,
+                  8,
+                  3
+                ],
+                [
+                  "right_middle_touch_link",
+                  14,
+                  11,
+                  3
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-ab5c090c6c39a73976ddac32edb56f01f293f88db330735284a488a1418a7f68",
+            "parent": "agent_hand-c244b2df38837608ab22f04b05a871254c6e36914f76ffaf3ca5aff05062c062",
+            "angle": -5.0,
+            "geometry": {
+              "wrist_turn_deg": 29.178810515914186,
+              "margins_m": [
+                0.002693401698534048,
+                0.02480173818861614
+              ],
+              "minimum_m": 0.002693401698534048,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 96,
+              "other": 4,
+              "behind": 55,
+              "visible_contact": 41,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  12,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  33,
+                  4,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  9,
+                  9,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  12,
+                  12,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  15,
+                  13,
+                  2
+                ],
+                [
+                  "right_middle_touch_link",
+                  19,
+                  17,
+                  2
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-c244b2df38837608ab22f04b05a871254c6e36914f76ffaf3ca5aff05062c062",
+            "parent": null,
+            "angle": 0,
+            "geometry": {
+              "wrist_turn_deg": 26.79557667416553,
+              "margins_m": [
+                0.0023369168784066474,
+                0.02444394145833828
+              ],
+              "minimum_m": 0.0023369168784066474,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 125,
+              "other": 5,
+              "behind": 75,
+              "visible_contact": 50,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  14,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  39,
+                  3,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  15,
+                  14,
+                  1
+                ],
+                [
+                  "right_index_touch_link",
+                  16,
+                  16,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  23,
+                  21,
+                  2
+                ],
+                [
+                  "right_middle_touch_link",
+                  23,
+                  21,
+                  2
+                ]
+              ]
+            },
+            "approved": false
+          }
+        ]
+      },
+      {
+        "offer": 5,
+        "request": {
+          "side": "right",
+          "object_region": "upper",
+          "grasp_type": "tripod",
+          "object_id": "cup",
+          "observation_id": "c133d45372a1806854648802",
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ],
+            "required": [
+              {
+                "digit": "thumb",
+                "surface": "pad"
+              },
+              {
+                "digit": "middle",
+                "surface": "pad"
+              },
+              {
+                "digit": "ring",
+                "surface": "pad"
+              }
+            ]
+          },
+          "grip_reference": {
+            "frame": "pelvis",
+            "palm_normal": [
+              0.0799146939691727,
+              0.9968017063026194,
+              -0.53
+            ],
+            "wrist_to_knuckles": [
+              0.9968017063026194,
+              -0.0799146939691727,
+              -0.24
+            ]
+          }
+        },
+        "kind": "lathe",
+        "history": {
+          "no_parent": 1
+        },
+        "generated_ms": 0.2417030045762658,
+        "initial": 0,
+        "tests": []
+      },
+      {
+        "offer": 8,
+        "request": {
+          "side": "right",
+          "object_region": "upper",
+          "grasp_type": "tripod",
+          "object_id": "cup",
+          "observation_id": "c133d45372a1806854648802",
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ],
+            "required": [
+              {
+                "digit": "thumb",
+                "surface": "pad"
+              },
+              {
+                "digit": "index",
+                "surface": "pad"
+              },
+              {
+                "digit": "middle",
+                "surface": "pad"
+              }
+            ]
+          },
+          "grip_reference": {
+            "frame": "pelvis",
+            "palm_normal": [
+              0.059964006479444595,
+              0.9982005399352042,
+              0.15
+            ],
+            "wrist_to_knuckles": [
+              0.9982005399352042,
+              -0.059964006479444595,
+              -0.18
+            ]
+          }
+        },
+        "kind": "lathe",
+        "history": {
+          "out_of_range": 20,
+          "new": 2,
+          "finished_before_deadline": 1
+        },
+        "generated_ms": 166.58146504778415,
+        "initial": 2,
+        "tests": [
+          {
+            "id": "agent_hand-a28e89c3c241c3ab80116a73c7d8e2768ad93c267e0771411fdb113d6a850171",
+            "parent": "agent_hand-5292610a19bc4fa8ed9d08ded105a2561e11ed890b52e6c916d19ca8702a53b1",
+            "angle": -10.0,
+            "geometry": {
+              "wrist_turn_deg": 32.156428665687486,
+              "margins_m": [
+                0.0014496068051047528,
+                0.02346579277711197
+              ],
+              "minimum_m": 0.0014496068051047528,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 74,
+              "other": 6,
+              "behind": 37,
+              "visible_contact": 37,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  11,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  28,
+                  2,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  6,
+                  6,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  10,
+                  10,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  11,
+                  8,
+                  3
+                ],
+                [
+                  "right_middle_touch_link",
+                  14,
+                  11,
+                  3
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-f0c71d944e61b1aae1d95947f1158b446ed6cc43aef749545be4d6d0d059b018",
+            "parent": "agent_hand-5292610a19bc4fa8ed9d08ded105a2561e11ed890b52e6c916d19ca8702a53b1",
+            "angle": -5.0,
+            "geometry": {
+              "wrist_turn_deg": 29.178810515914186,
+              "margins_m": [
+                0.002693401698534048,
+                0.02480173818861614
+              ],
+              "minimum_m": 0.002693401698534048,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 96,
+              "other": 4,
+              "behind": 55,
+              "visible_contact": 41,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  12,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  33,
+                  4,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  9,
+                  9,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  12,
+                  12,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  15,
+                  13,
+                  2
+                ],
+                [
+                  "right_middle_touch_link",
+                  19,
+                  17,
+                  2
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-5292610a19bc4fa8ed9d08ded105a2561e11ed890b52e6c916d19ca8702a53b1",
+            "parent": null,
+            "angle": 0,
+            "geometry": {
+              "wrist_turn_deg": 26.79557667416553,
+              "margins_m": [
+                0.0023369168784066474,
+                0.02444394145833828
+              ],
+              "minimum_m": 0.0023369168784066474,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 125,
+              "other": 5,
+              "behind": 75,
+              "visible_contact": 50,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  14,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  39,
+                  3,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  15,
+                  14,
+                  1
+                ],
+                [
+                  "right_index_touch_link",
+                  16,
+                  16,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  23,
+                  21,
+                  2
+                ],
+                [
+                  "right_middle_touch_link",
+                  23,
+                  21,
+                  2
+                ]
+              ]
+            },
+            "approved": false
+          }
+        ]
+      },
+      {
+        "offer": 11,
+        "request": {
+          "side": "right",
+          "object_region": "upper",
+          "grasp_type": "tip_pinch",
+          "object_id": "cup",
+          "observation_id": "c133d45372a1806854648802",
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ],
+            "required": [
+              {
+                "digit": "thumb",
+                "surface": "pad"
+              },
+              {
+                "digit": "index",
+                "surface": "pad"
+              }
+            ]
+          },
+          "grip_reference": {
+            "frame": "pelvis",
+            "palm_normal": [
+              0.0799146939691727,
+              0.9968017063026194,
+              -0.53
+            ],
+            "wrist_to_knuckles": [
+              0.9968017063026194,
+              -0.0799146939691727,
+              -0.24
+            ]
+          }
+        },
+        "kind": "lathe",
+        "history": {
+          "out_of_range": 14,
+          "new": 6,
+          "finished_before_deadline": 1
+        },
+        "generated_ms": 445.51874801982194,
+        "initial": 4,
+        "tests": [
+          {
+            "id": "agent_hand-2000566bdf52202cdc45861f0ba9bbbc2f88ac63f025a3b13f3bb2b7982b7132",
+            "parent": "agent_hand-431a285f5c9bf1a7277a97ec8876dea47d6344897ae11b6e418f09958acf4597",
+            "angle": -30.0,
+            "geometry": {
+              "wrist_turn_deg": 39.292916932791954,
+              "margins_m": [
+                0.0036106106951683814,
+                0.023685324669123875
+              ],
+              "minimum_m": 0.0036106106951683814,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 27,
+              "other": 0,
+              "behind": 5,
+              "visible_contact": 22,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  5,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  19,
+                  2,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  2,
+                  2,
+                  0
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-837dc5d1ea41a6256d24275c8a2308f09459f04cc39ff0ac43591ba665069d4d",
+            "parent": "agent_hand-431a285f5c9bf1a7277a97ec8876dea47d6344897ae11b6e418f09958acf4597",
+            "angle": -20.0,
+            "geometry": {
+              "wrist_turn_deg": 33.015596209939794,
+              "margins_m": [
+                0.00965264082376932,
+                0.03009429475599784
+              ],
+              "minimum_m": 0.00965264082376932,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 51,
+              "other": 0,
+              "behind": 19,
+              "visible_contact": 32,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  8,
+                  1,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  27,
+                  2,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  6,
+                  6,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  10,
+                  10,
+                  0
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-27680202e4410e44e977c3c15c85146fd48f49172c23cfd521c94072cd12499e",
+            "parent": "agent_hand-8edef8a68f65f52865d4092e1a2d044c86a2da75c07f0093e60147f2ede566a0",
+            "angle": -10.0,
+            "geometry": {
+              "wrist_turn_deg": 40.73132822984278,
+              "margins_m": [
+                0.0027854814527127347,
+                0.0204406445472618
+              ],
+              "minimum_m": 0.0027854814527127347,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 79,
+              "other": 6,
+              "behind": 37,
+              "visible_contact": 42,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_proximal_link",
+                  3,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_distal_link",
+                  17,
+                  3,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  35,
+                  10,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  13,
+                  12,
+                  1
+                ],
+                [
+                  "right_index_touch_link",
+                  12,
+                  12,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  4,
+                  0,
+                  4
+                ],
+                [
+                  "right_middle_touch_link",
+                  1,
+                  0,
+                  1
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-6fb7ce29df2abe5f0ba0616775ac3ae39a06c26cdd56d4d18258a81ec7f839d8",
+            "parent": "agent_hand-8484c6005391dad8e354f811c68bcd2902f5307f287b40f4d75e89e5ea8471eb",
+            "angle": -10.0,
+            "geometry": {
+              "wrist_turn_deg": 31.550225521254607,
+              "margins_m": [
+                0.0020013923000525846,
+                0.024176955792608312
+              ],
+              "minimum_m": 0.0020013923000525846,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 57,
+              "other": 0,
+              "behind": 21,
+              "visible_contact": 36,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  10,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  29,
+                  3,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  8,
+                  8,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  10,
+                  10,
+                  0
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-0ee75eda01d000091db1d5267a3dc4fb37ae900d74b88d29584f7350454aaaee",
+            "parent": "agent_hand-431a285f5c9bf1a7277a97ec8876dea47d6344897ae11b6e418f09958acf4597",
+            "angle": -10.0,
+            "geometry": {
+              "wrist_turn_deg": 28.847451493167004,
+              "margins_m": [
+                0.009048989981116251,
+                0.02949830141757598
+              ],
+              "minimum_m": 0.009048989981116251,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 78,
+              "other": 0,
+              "behind": 32,
+              "visible_contact": 46,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  11,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  38,
+                  3,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  14,
+                  14,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  15,
+                  15,
+                  0
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-c226ab95b8e28ad89dfd036960318b974e28ec36602288f830880cf0560752df",
+            "parent": "agent_hand-431a285f5c9bf1a7277a97ec8876dea47d6344897ae11b6e418f09958acf4597",
+            "angle": -15.0,
+            "geometry": {
+              "wrist_turn_deg": 30.603820354690313,
+              "margins_m": [
+                0.010191052214121754,
+                0.030682869382467726
+              ],
+              "minimum_m": 0.010191052214121754,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 61,
+              "other": 0,
+              "behind": 23,
+              "visible_contact": 38,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  9,
+                  1,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  32,
+                  2,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  9,
+                  9,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  11,
+                  11,
+                  0
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-8edef8a68f65f52865d4092e1a2d044c86a2da75c07f0093e60147f2ede566a0",
+            "parent": null,
+            "angle": 0,
+            "geometry": {
+              "wrist_turn_deg": 36.467288940978726,
+              "margins_m": [
+                0.0025040926057167123,
+                0.02018344103679731
+              ],
+              "minimum_m": 0.0025040926057167123,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 109,
+              "other": 45,
+              "behind": 46,
+              "visible_contact": 63,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_proximal_link",
+                  4,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_distal_link",
+                  23,
+                  1,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  46,
+                  9,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  23,
+                  21,
+                  2
+                ],
+                [
+                  "right_index_touch_link",
+                  15,
+                  15,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  27,
+                  0,
+                  27
+                ],
+                [
+                  "right_middle_touch_link",
+                  9,
+                  0,
+                  9
+                ],
+                [
+                  "right_ring_distal_link",
+                  6,
+                  0,
+                  6
+                ],
+                [
+                  "right_ring_touch_link",
+                  1,
+                  0,
+                  1
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-8484c6005391dad8e354f811c68bcd2902f5307f287b40f4d75e89e5ea8471eb",
+            "parent": null,
+            "angle": 0,
+            "geometry": {
+              "wrist_turn_deg": 26.336266732876968,
+              "margins_m": [
+                0.0023230559857434496,
+                0.024556734291557247
+              ],
+              "minimum_m": 0.0023230559857434496,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 85,
+              "other": 18,
+              "behind": 38,
+              "visible_contact": 47,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  12,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  39,
+                  4,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  19,
+                  18,
+                  1
+                ],
+                [
+                  "right_index_touch_link",
+                  16,
+                  16,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  14,
+                  0,
+                  14
+                ],
+                [
+                  "right_middle_touch_link",
+                  3,
+                  0,
+                  3
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-431a285f5c9bf1a7277a97ec8876dea47d6344897ae11b6e418f09958acf4597",
+            "parent": null,
+            "angle": 0,
+            "geometry": {
+              "wrist_turn_deg": 27.756117074657165,
+              "margins_m": [
+                0.00184711823930106,
+                0.02194732759304152
+              ],
+              "minimum_m": 0.00184711823930106,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 101,
+              "other": 34,
+              "behind": 49,
+              "visible_contact": 52,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  15,
+                  2,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  43,
+                  4,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  24,
+                  23,
+                  1
+                ],
+                [
+                  "right_index_touch_link",
+                  20,
+                  20,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  25,
+                  0,
+                  25
+                ],
+                [
+                  "right_middle_touch_link",
+                  8,
+                  0,
+                  8
+                ]
+              ]
+            },
+            "approved": false
+          }
+        ]
+      },
+      {
+        "offer": 13,
+        "request": {
+          "side": "right",
+          "object_region": "upper",
+          "grasp_type": "power_wrap",
+          "object_id": "cup",
+          "observation_id": "c133d45372a1806854648802",
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ]
+          }
+        },
+        "kind": "lathe",
+        "history": {
+          "no_parent": 1
+        },
+        "generated_ms": 0.434042070992291,
+        "initial": 0,
+        "tests": []
+      },
+      {
+        "offer": 14,
+        "request": {
+          "side": "right",
+          "object_region": "body",
+          "grasp_type": "tripod",
+          "object_id": "cup",
+          "observation_id": "c133d45372a1806854648802",
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ],
+            "required": [
+              {
+                "digit": "thumb",
+                "surface": "pad"
+              },
+              {
+                "digit": "index",
+                "surface": "pad"
+              },
+              {
+                "digit": "middle",
+                "surface": "pad"
+              }
+            ]
+          }
+        },
+        "kind": "lathe",
+        "history": {
+          "out_of_range": 9,
+          "new": 2,
+          "finished_before_deadline": 1
+        },
+        "generated_ms": 118.95762989297509,
+        "initial": 1,
+        "tests": [
+          {
+            "id": "agent_hand-5d84fbdce2c4bdc122afd7996e3ea90ce3fdd19c899cc9ad4d6e6106939e4b15",
+            "parent": "agent_hand-f7f65036764c1e814d8369124ed86a4aa7142049e3be3b8b4817a5bf887ab244",
+            "angle": -10.0,
+            "geometry": {
+              "wrist_turn_deg": 33.5425659804942,
+              "margins_m": [
+                0.0013589834173191595,
+                0.026092852073294648
+              ],
+              "minimum_m": 0.0013589834173191595,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 62,
+              "other": 5,
+              "behind": 15,
+              "visible_contact": 47,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  13,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  35,
+                  1,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  4,
+                  1,
+                  3
+                ],
+                [
+                  "right_middle_distal_link",
+                  6,
+                  5,
+                  1
+                ],
+                [
+                  "right_middle_touch_link",
+                  9,
+                  8,
+                  1
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-84d40a2571ebcea730fe704b9bf5c9de42dc6b476b369bd12e1478f700dc66cd",
+            "parent": "agent_hand-f7f65036764c1e814d8369124ed86a4aa7142049e3be3b8b4817a5bf887ab244",
+            "angle": -5.0,
+            "geometry": {
+              "wrist_turn_deg": 30.624832131143858,
+              "margins_m": [
+                0.0025298557308926495,
+                0.02736104177480636
+              ],
+              "minimum_m": 0.0025298557308926495,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 79,
+              "other": 5,
+              "behind": 25,
+              "visible_contact": 54,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  15,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  43,
+                  4,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  2,
+                  1,
+                  1
+                ],
+                [
+                  "right_index_touch_link",
+                  4,
+                  2,
+                  2
+                ],
+                [
+                  "right_middle_distal_link",
+                  9,
+                  8,
+                  1
+                ],
+                [
+                  "right_middle_touch_link",
+                  11,
+                  10,
+                  1
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-f7f65036764c1e814d8369124ed86a4aa7142049e3be3b8b4817a5bf887ab244",
+            "parent": null,
+            "angle": 0,
+            "geometry": {
+              "wrist_turn_deg": 28.280702679699385,
+              "margins_m": [
+                0.002058213560794886,
+                0.02687846399150612
+              ],
+              "minimum_m": 0.002058213560794886,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 100,
+              "other": 4,
+              "behind": 44,
+              "visible_contact": 56,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  19,
+                  2,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  44,
+                  5,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  3,
+                  2,
+                  1
+                ],
+                [
+                  "right_index_touch_link",
+                  9,
+                  7,
+                  2
+                ],
+                [
+                  "right_middle_distal_link",
+                  14,
+                  14,
+                  0
+                ],
+                [
+                  "right_middle_touch_link",
+                  15,
+                  14,
+                  1
+                ]
+              ]
+            },
+            "approved": false
+          }
+        ]
+      },
+      {
+        "offer": 18,
+        "request": {
+          "side": "right",
+          "object_region": "body",
+          "grasp_type": "tripod",
+          "object_id": "cup",
+          "observation_id": "c133d45372a1806854648802",
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ],
+            "required": [
+              {
+                "digit": "thumb",
+                "surface": "pad"
+              },
+              {
+                "digit": "middle",
+                "surface": "pad"
+              },
+              {
+                "digit": "ring",
+                "surface": "pad"
+              }
+            ]
+          },
+          "grip_reference": {
+            "frame": "pelvis",
+            "palm_normal": [
+              0.0799146939691727,
+              0.9968017063026194,
+              -0.53
+            ],
+            "wrist_to_knuckles": [
+              0.9968017063026194,
+              -0.0799146939691727,
+              -0.24
+            ]
+          }
+        },
+        "kind": "lathe",
+        "history": {
+          "out_of_range": 28,
+          "new": 3,
+          "same_palm": 2,
+          "finished_before_deadline": 1
+        },
+        "generated_ms": 386.73049106728286,
+        "initial": 3,
+        "tests": [
+          {
+            "id": "agent_hand-9a9e172f08145e1559b05975e7239f6054664cdde1867dc696adb1abb5e8f424",
+            "parent": "agent_hand-d88383755c9e6b2a4456dc7c66f57f92e14a3f490e1f308710ff44f725d1e4ec",
+            "angle": -10.0,
+            "geometry": {
+              "wrist_turn_deg": 40.99693261771239,
+              "margins_m": [
+                0.002385865498183648,
+                0.021992421013868668
+              ],
+              "minimum_m": 0.002385865498183648,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 65,
+              "other": 6,
+              "behind": 20,
+              "visible_contact": 45,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  14,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  32,
+                  1,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  9,
+                  8,
+                  1
+                ],
+                [
+                  "right_middle_touch_link",
+                  12,
+                  11,
+                  1
+                ],
+                [
+                  "right_ring_distal_link",
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  "right_ring_touch_link",
+                  2,
+                  0,
+                  2
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-9bfd84aaf7d8d23178c74a50e7f08600919cdba72487311b2cdd3042fecd13f6",
+            "parent": "agent_hand-3cac31f939ce859d970e4469c95f6b8212e26a422d510a8a8fe2b514b628a340",
+            "angle": -10.0,
+            "geometry": {
+              "wrist_turn_deg": 33.62186115923247,
+              "margins_m": [
+                0.0011027294886150063,
+                0.02571202018644142
+              ],
+              "minimum_m": 0.0011027294886150063,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 64,
+              "other": 6,
+              "behind": 20,
+              "visible_contact": 44,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  11,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  37,
+                  4,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  6,
+                  5,
+                  1
+                ],
+                [
+                  "right_middle_touch_link",
+                  10,
+                  9,
+                  1
+                ],
+                [
+                  "right_ring_distal_link",
+                  3,
+                  1,
+                  2
+                ],
+                [
+                  "right_ring_touch_link",
+                  3,
+                  1,
+                  2
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-c2de85c1e489d0a43c024ed4b47fa66d6ef911dfef71ad794fe23836fb4b4b12",
+            "parent": "agent_hand-3cac31f939ce859d970e4469c95f6b8212e26a422d510a8a8fe2b514b628a340",
+            "angle": -5.0,
+            "geometry": {
+              "wrist_turn_deg": 30.735079935881583,
+              "margins_m": [
+                0.002401426368959847,
+                0.027115919056502902
+              ],
+              "minimum_m": 0.002401426368959847,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 83,
+              "other": 6,
+              "behind": 31,
+              "visible_contact": 52,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  17,
+                  1,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  39,
+                  3,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  10,
+                  9,
+                  1
+                ],
+                [
+                  "right_middle_touch_link",
+                  13,
+                  12,
+                  1
+                ],
+                [
+                  "right_ring_distal_link",
+                  4,
+                  2,
+                  2
+                ],
+                [
+                  "right_ring_touch_link",
+                  6,
+                  4,
+                  2
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-c8335e55d94dda299f332444a202b9a40b8608c16d3f3d25b7c97fa5faa870c3",
+            "parent": null,
+            "angle": 0,
+            "geometry": {
+              "wrist_turn_deg": 38.610058621624006,
+              "margins_m": [
+                0.0023128433019652395,
+                0.02206997578797748
+              ],
+              "minimum_m": 0.0023128433019652395,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 85,
+              "other": 6,
+              "behind": 27,
+              "visible_contact": 58,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  18,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  41,
+                  1,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  14,
+                  13,
+                  1
+                ],
+                [
+                  "right_middle_touch_link",
+                  14,
+                  13,
+                  1
+                ],
+                [
+                  "right_ring_distal_link",
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  "right_ring_touch_link",
+                  2,
+                  0,
+                  2
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-d88383755c9e6b2a4456dc7c66f57f92e14a3f490e1f308710ff44f725d1e4ec",
+            "parent": null,
+            "angle": 0,
+            "geometry": {
+              "wrist_turn_deg": 37.35945458299285,
+              "margins_m": [
+                0.002275153235365479,
+                0.021914014604899834
+              ],
+              "minimum_m": 0.002275153235365479,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 110,
+              "other": 5,
+              "behind": 46,
+              "visible_contact": 64,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  23,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  42,
+                  1,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  3,
+                  3,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  21,
+                  20,
+                  1
+                ],
+                [
+                  "right_middle_touch_link",
+                  18,
+                  18,
+                  0
+                ],
+                [
+                  "right_ring_distal_link",
+                  4,
+                  2,
+                  2
+                ],
+                [
+                  "right_ring_touch_link",
+                  4,
+                  2,
+                  2
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-3cac31f939ce859d970e4469c95f6b8212e26a422d510a8a8fe2b514b628a340",
+            "parent": null,
+            "angle": 0,
+            "geometry": {
+              "wrist_turn_deg": 28.425118242743086,
+              "margins_m": [
+                0.0020614794136196157,
+                0.026773805766036274
+              ],
+              "minimum_m": 0.0020614794136196157,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 103,
+              "other": 4,
+              "behind": 41,
+              "visible_contact": 62,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  19,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  44,
+                  1,
+                  0
+                ],
+                [
+                  "right_middle_distal_link",
+                  14,
+                  14,
+                  0
+                ],
+                [
+                  "right_middle_touch_link",
+                  15,
+                  15,
+                  0
+                ],
+                [
+                  "right_ring_distal_link",
+                  7,
+                  5,
+                  2
+                ],
+                [
+                  "right_ring_touch_link",
+                  8,
+                  6,
+                  2
+                ]
+              ]
+            },
+            "approved": false
+          }
+        ]
+      },
+      {
+        "offer": 24,
+        "request": {
+          "side": "right",
+          "object_region": "body",
+          "grasp_type": "tip_pinch",
+          "object_id": "cup",
+          "observation_id": "c133d45372a1806854648802",
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ],
+            "required": [
+              {
+                "digit": "thumb",
+                "surface": "pad"
+              },
+              {
+                "digit": "index",
+                "surface": "pad"
+              }
+            ]
+          },
+          "grip_reference": {
+            "frame": "pelvis",
+            "palm_normal": [
+              0.0799146939691727,
+              0.9968017063026194,
+              -0.53
+            ],
+            "wrist_to_knuckles": [
+              0.9968017063026194,
+              -0.0799146939691727,
+              -0.24
+            ]
+          }
+        },
+        "kind": "lathe",
+        "history": {
+          "out_of_range": 26,
+          "new": 4,
+          "same_palm": 3,
+          "finished_before_deadline": 1
+        },
+        "generated_ms": 235.31192995142192,
+        "initial": 3,
+        "tests": [
+          {
+            "id": "agent_hand-81cea9584fbab566f880f38b099f04be0de2b48eaea4413204a537fdfe2c475a",
+            "parent": "agent_hand-4e527a05142af819900387e02b7e0108ce877ff43486fbb9100fac7e277fc5d0",
+            "angle": -10.0,
+            "geometry": {
+              "wrist_turn_deg": 43.14835249358382,
+              "margins_m": [
+                0.0018142465970140131,
+                0.02155071078476667
+              ],
+              "minimum_m": 0.0018142465970140131,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 56,
+              "other": 5,
+              "behind": 6,
+              "visible_contact": 50,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  16,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  35,
+                  1,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  3,
+                  1,
+                  2
+                ],
+                [
+                  "right_index_touch_link",
+                  7,
+                  4,
+                  3
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-6303317e9fc072978863916f75081fb482230a9e88b0dccd2362795087168245",
+            "parent": "agent_hand-3b81cb5db426afd7edf24eea7b32783fb8529e28b7e16fd835997aa67a26cbe9",
+            "angle": -10.0,
+            "geometry": {
+              "wrist_turn_deg": 41.37344627547951,
+              "margins_m": [
+                0.004218282696224485,
+                0.02379661506060815
+              ],
+              "minimum_m": 0.004218282696224485,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 72,
+              "other": 3,
+              "behind": 11,
+              "visible_contact": 61,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  21,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  43,
+                  3,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  4,
+                  3,
+                  1
+                ],
+                [
+                  "right_index_touch_link",
+                  7,
+                  5,
+                  2
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-8c8570e2fae7485ff6ab348594b5a40b9bb6ebf5e58c8291f89c2940afea7f74",
+            "parent": "agent_hand-f778334012cc5168df69043a9cd03a5178027a6d2bab9f5c6f4ded7b2a7334ef",
+            "angle": -10.0,
+            "geometry": {
+              "wrist_turn_deg": 34.349860370438044,
+              "margins_m": [
+                0.001741272408002259,
+                0.026054581303147084
+              ],
+              "minimum_m": 0.001741272408002259,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 55,
+              "other": 3,
+              "behind": 5,
+              "visible_contact": 50,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  15,
+                  1,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  38,
+                  2,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  2,
+                  1,
+                  1
+                ],
+                [
+                  "right_index_touch_link",
+                  3,
+                  1,
+                  2
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-83e0e784d0bc2487cd8a31934c11361f0887c566c1fcdd599fb79d38934206ee",
+            "parent": "agent_hand-f778334012cc5168df69043a9cd03a5178027a6d2bab9f5c6f4ded7b2a7334ef",
+            "angle": -5.0,
+            "geometry": {
+              "wrist_turn_deg": 31.455533347032222,
+              "margins_m": [
+                0.0026515462763421205,
+                0.027043879109626856
+              ],
+              "minimum_m": 0.0026515462763421205,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 65,
+              "other": 5,
+              "behind": 7,
+              "visible_contact": 58,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  19,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  41,
+                  2,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  4,
+                  2,
+                  2
+                ],
+                [
+                  "right_index_touch_link",
+                  6,
+                  3,
+                  3
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-4e527a05142af819900387e02b7e0108ce877ff43486fbb9100fac7e277fc5d0",
+            "parent": null,
+            "angle": 0,
+            "geometry": {
+              "wrist_turn_deg": 38.70263794655209,
+              "margins_m": [
+                0.002256735018280276,
+                0.022054280604053178
+              ],
+              "minimum_m": 0.002256735018280276,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 96,
+              "other": 17,
+              "behind": 22,
+              "visible_contact": 74,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  26,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  51,
+                  3,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  11,
+                  9,
+                  2
+                ],
+                [
+                  "right_index_touch_link",
+                  12,
+                  10,
+                  2
+                ],
+                [
+                  "right_middle_distal_link",
+                  9,
+                  0,
+                  9
+                ],
+                [
+                  "right_middle_touch_link",
+                  4,
+                  0,
+                  4
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-3b81cb5db426afd7edf24eea7b32783fb8529e28b7e16fd835997aa67a26cbe9",
+            "parent": null,
+            "angle": 0,
+            "geometry": {
+              "wrist_turn_deg": 37.817314430569375,
+              "margins_m": [
+                0.0021378272531248355,
+                0.02164693527645395
+              ],
+              "minimum_m": 0.0021378272531248355,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 104,
+              "other": 27,
+              "behind": 24,
+              "visible_contact": 80,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  51,
+                  1,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  14,
+                  13,
+                  1
+                ],
+                [
+                  "right_index_touch_link",
+                  12,
+                  10,
+                  2
+                ],
+                [
+                  "right_middle_distal_link",
+                  17,
+                  0,
+                  17
+                ],
+                [
+                  "right_middle_touch_link",
+                  7,
+                  0,
+                  7
+                ]
+              ]
+            },
+            "approved": false
+          },
+          {
+            "id": "agent_hand-f778334012cc5168df69043a9cd03a5178027a6d2bab9f5c6f4ded7b2a7334ef",
+            "parent": null,
+            "angle": 0,
+            "geometry": {
+              "wrist_turn_deg": 29.12176343200513,
+              "margins_m": [
+                0.0019249126253647053,
+                0.026290251812227494
+              ],
+              "minimum_m": 0.0019249126253647053,
+              "flags": []
+            },
+            "occlusion": {
+              "self_shadow": 0,
+              "target_shadow": 77,
+              "other": 6,
+              "behind": 14,
+              "visible_contact": 63,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  20,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  46,
+                  3,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  7,
+                  5,
+                  2
+                ],
+                [
+                  "right_index_touch_link",
+                  9,
+                  6,
+                  3
+                ],
+                [
+                  "right_middle_distal_link",
+                  1,
+                  0,
+                  1
+                ]
+              ]
+            },
+            "approved": false
+          }
+        ]
+      },
+      {
+        "offer": 26,
+        "request": {
+          "side": "right",
+          "object_region": "body",
+          "grasp_type": "power_wrap",
+          "object_id": "cup",
+          "observation_id": "c133d45372a1806854648802",
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ]
+          }
+        },
+        "kind": "lathe",
+        "history": {
+          "no_parent": 1
+        },
+        "generated_ms": 0.25564292445778847,
+        "initial": 0,
+        "tests": []
+      }
+    ],
+    "elapsed_s": 13.492926231003366,
+    "physics_steps": 0,
+    "motion_authorized": false,
+    "independent_lift": null,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38894066372608,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6355718,
+  "source_sha256": "c18a7f844d549dcfd44d5d7559244931e2abd6aa37e693f5d98ccfd519b55ff2",
+  "scratch_removed": true
+}

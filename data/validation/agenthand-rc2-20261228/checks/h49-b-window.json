@@ -1,0 +1,116 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "e4c09a2ad66f52f04e661609",
+      "depth_points": 15276,
+      "shutter_ns": 43940000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271212,
+        "native_points": 348160,
+        "additional_measurements": 76948,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "results": [
+      {
+        "limit": null,
+        "selection": {
+          "labeled": 1764,
+          "input_count": 1764,
+          "eligible": 1706,
+          "outside": 58,
+          "outside_3mm": 654,
+          "outside_20mm": 13,
+          "max_excess_m": 0.16692039441553536,
+          "filter_only_for_soft_score": true,
+          "viewer_unchanged": true,
+          "pose_changed": false,
+          "motion_authorized": false
+        },
+        "points": 1764,
+        "free_rim": 41,
+        "deficit_2mm": 302,
+        "profile_sha256": "715e4fe95880465563d902d62e777294bf69c62f101c75e43b28685070af22cd"
+      },
+      {
+        "limit": 0.009,
+        "selection": {
+          "labeled": 1764,
+          "input_count": 1764,
+          "eligible": 1706,
+          "outside": 58,
+          "outside_3mm": 654,
+          "outside_20mm": 13,
+          "max_excess_m": 0.16692039441553536,
+          "filter_only_for_soft_score": true,
+          "viewer_unchanged": true,
+          "pose_changed": false,
+          "motion_authorized": false
+        },
+        "points": 1706,
+        "free_rim": 53,
+        "deficit_2mm": 268,
+        "profile_sha256": "75007ddad8710039dc25551cf1facb88fdc6cc587e5699991a2675502e915240"
+      },
+      {
+        "limit": 0.004,
+        "selection": {
+          "labeled": 1764,
+          "input_count": 1764,
+          "eligible": 1389,
+          "outside": 375,
+          "outside_3mm": 654,
+          "outside_20mm": 13,
+          "max_excess_m": 0.16692039441553536,
+          "filter_only_for_soft_score": true,
+          "viewer_unchanged": true,
+          "pose_changed": false,
+          "motion_authorized": false
+        },
+        "points": 1389,
+        "free_rim": 53,
+        "deficit_2mm": 270,
+        "profile_sha256": "4ece6b7f640b258d1fe60458726573400db43a285f3ea934fea7eb02dee028a5"
+      },
+      {
+        "limit": 0.0,
+        "selection": {
+          "labeled": 1764,
+          "input_count": 1764,
+          "eligible": 857,
+          "outside": 907,
+          "outside_3mm": 654,
+          "outside_20mm": 13,
+          "max_excess_m": 0.16692039441553536,
+          "filter_only_for_soft_score": true,
+          "viewer_unchanged": true,
+          "pose_changed": false,
+          "motion_authorized": false
+        },
+        "points": 857,
+        "free_rim": 184,
+        "deficit_2mm": 100,
+        "profile_sha256": "713fddac4c6bd640b8843d5e8e91b6fc1eeda2517207b9d5f379dd2a3eecf4d6"
+      }
+    ],
+    "scope": "cost_diagnostic_only",
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38665510944768,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6523561,
+  "source_sha256": "881ddecab781f99b563459bb4233a3a0948260603b072fff4bc37b0bb051872d",
+  "scratch_removed": true
+}

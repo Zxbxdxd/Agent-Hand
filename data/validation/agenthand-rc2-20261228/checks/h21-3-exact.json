@@ -1,0 +1,693 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "3607c5e794bac0e72b91a0bb",
+      "depth_points": 15556,
+      "shutter_ns": 32240000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 272242,
+        "native_points": 348160,
+        "additional_measurements": 75918,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "recorded_geometry": true,
+    "call": 18,
+    "file": "robot-sweep-0001.npz",
+    "measured_candidate": "agent_hand-30683579e8d993b81ae64ed5a9312d7d9c9d1b9a80c27a33983a54d24cb8f839",
+    "issues": [
+      "environment_clearance",
+      "view_coverage_insufficient"
+    ],
+    "certificates": [],
+    "reports": [
+      {
+        "segment": 1,
+        "intervals": 122,
+        "reported": {
+          "reason": "foreground_depth",
+          "lens": "depth",
+          "first_tick": 1,
+          "last_tick": 1,
+          "box": 0,
+          "roi": [
+            366,
+            464,
+            419,
+            577
+          ],
+          "missing": 0,
+          "samples": 6156,
+          "self_returns": 3892,
+          "near_return_m": 0.3035266240794389,
+          "required_m": 0.43588
+        },
+        "examples": [
+          {
+            "index": 0,
+            "summary": {
+              "shadow": 7750,
+              "initial": 7750,
+              "unknown": 6,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": {}
+          },
+          {
+            "index": 1,
+            "summary": {
+              "shadow": 7741,
+              "initial": 7741,
+              "unknown": 6,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": {}
+          },
+          {
+            "index": 2,
+            "summary": {
+              "shadow": 7742,
+              "initial": 7742,
+              "unknown": 6,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 3,
+            "summary": {
+              "shadow": 7742,
+              "initial": 7742,
+              "unknown": 6,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 4,
+            "summary": {
+              "shadow": 7743,
+              "initial": 7743,
+              "unknown": 6,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 6,
+            "summary": {
+              "shadow": 7748,
+              "initial": 7748,
+              "unknown": 6,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 12,
+            "summary": {
+              "shadow": 7616,
+              "initial": 7478,
+              "unknown": 6,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 21,
+              "self_new": 138,
+              "target_new": 0,
+              "self_behind": 117,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 18,
+            "summary": {
+              "shadow": 7044,
+              "initial": 5179,
+              "unknown": 3,
+              "missing": 0,
+              "unidentified_new": 3,
+              "first_surface_new": 206,
+              "self_new": 1862,
+              "target_new": 0,
+              "self_behind": 1656,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 24,
+            "summary": {
+              "shadow": 5743,
+              "initial": 3200,
+              "unknown": 4,
+              "missing": 0,
+              "unidentified_new": 4,
+              "first_surface_new": 172,
+              "self_new": 2539,
+              "target_new": 0,
+              "self_behind": 2367,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 30,
+            "summary": {
+              "shadow": 3822,
+              "initial": 1889,
+              "unknown": 4,
+              "missing": 0,
+              "unidentified_new": 4,
+              "first_surface_new": 116,
+              "self_new": 1929,
+              "target_new": 0,
+              "self_behind": 1813,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 37,
+            "summary": {
+              "shadow": 2115,
+              "initial": 1189,
+              "unknown": 7,
+              "missing": 0,
+              "unidentified_new": 6,
+              "first_surface_new": 27,
+              "self_new": 920,
+              "target_new": 0,
+              "self_behind": 893,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 43,
+            "summary": {
+              "shadow": 878,
+              "initial": 719,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 10,
+              "self_new": 159,
+              "target_new": 0,
+              "self_behind": 149,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 49,
+            "summary": {
+              "shadow": 94,
+              "initial": 39,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 19,
+              "self_new": 55,
+              "target_new": 0,
+              "self_behind": 36,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 55,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 61,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 67,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 73,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 79,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 85,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 92,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 98,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 104,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 110,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 116,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 122,
+            "summary": {},
+            "example": {}
+          }
+        ]
+      },
+      {
+        "segment": 2,
+        "intervals": 112,
+        "reported": {
+          "reason": "foreground_depth",
+          "lens": "depth",
+          "first_tick": 1,
+          "last_tick": 1,
+          "box": 0,
+          "roi": [
+            283,
+            414,
+            331,
+            496
+          ],
+          "missing": 0,
+          "samples": 4067,
+          "self_returns": 0,
+          "near_return_m": 0.5094183352919903,
+          "required_m": 0.58199
+        },
+        "examples": [
+          {
+            "index": 0,
+            "summary": {},
+            "example": {}
+          },
+          {
+            "index": 1,
+            "summary": {},
+            "example": {}
+          },
+          {
+            "index": 2,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 3,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 4,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 6,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 11,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 17,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 22,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 28,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 34,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 39,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 45,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 50,
+            "summary": {
+              "shadow": 7,
+              "initial": 0,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 7,
+              "self_new": 0,
+              "target_new": 7,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 56,
+            "summary": {
+              "shadow": 53,
+              "initial": 0,
+              "unknown": 1,
+              "missing": 0,
+              "unidentified_new": 1,
+              "first_surface_new": 52,
+              "self_new": 0,
+              "target_new": 52,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 62,
+            "summary": {
+              "shadow": 86,
+              "initial": 0,
+              "unknown": 5,
+              "missing": 0,
+              "unidentified_new": 5,
+              "first_surface_new": 78,
+              "self_new": 0,
+              "target_new": 81,
+              "self_behind": 0,
+              "object_behind": 3
+            },
+            "example": null
+          },
+          {
+            "index": 67,
+            "summary": {
+              "shadow": 76,
+              "initial": 0,
+              "unknown": 6,
+              "missing": 0,
+              "unidentified_new": 6,
+              "first_surface_new": 58,
+              "self_new": 0,
+              "target_new": 70,
+              "self_behind": 0,
+              "object_behind": 12
+            },
+            "example": null
+          },
+          {
+            "index": 73,
+            "summary": {
+              "shadow": 72,
+              "initial": 0,
+              "unknown": 6,
+              "missing": 0,
+              "unidentified_new": 6,
+              "first_surface_new": 52,
+              "self_new": 0,
+              "target_new": 66,
+              "self_behind": 0,
+              "object_behind": 14
+            },
+            "example": null
+          },
+          {
+            "index": 78,
+            "summary": {
+              "shadow": 70,
+              "initial": 0,
+              "unknown": 8,
+              "missing": 0,
+              "unidentified_new": 8,
+              "first_surface_new": 50,
+              "self_new": 0,
+              "target_new": 62,
+              "self_behind": 0,
+              "object_behind": 12
+            },
+            "example": null
+          },
+          {
+            "index": 84,
+            "summary": {
+              "shadow": 75,
+              "initial": 0,
+              "unknown": 10,
+              "missing": 0,
+              "unidentified_new": 10,
+              "first_surface_new": 50,
+              "self_new": 0,
+              "target_new": 65,
+              "self_behind": 0,
+              "object_behind": 15
+            },
+            "example": null
+          },
+          {
+            "index": 90,
+            "summary": {
+              "shadow": 79,
+              "initial": 0,
+              "unknown": 10,
+              "missing": 0,
+              "unidentified_new": 10,
+              "first_surface_new": 50,
+              "self_new": 0,
+              "target_new": 69,
+              "self_behind": 0,
+              "object_behind": 19
+            },
+            "example": null
+          },
+          {
+            "index": 95,
+            "summary": {
+              "shadow": 79,
+              "initial": 0,
+              "unknown": 12,
+              "missing": 0,
+              "unidentified_new": 12,
+              "first_surface_new": 46,
+              "self_new": 0,
+              "target_new": 67,
+              "self_behind": 0,
+              "object_behind": 21
+            },
+            "example": null
+          },
+          {
+            "index": 101,
+            "summary": {
+              "shadow": 79,
+              "initial": 0,
+              "unknown": 12,
+              "missing": 0,
+              "unidentified_new": 12,
+              "first_surface_new": 46,
+              "self_new": 0,
+              "target_new": 67,
+              "self_behind": 0,
+              "object_behind": 21
+            },
+            "example": null
+          },
+          {
+            "index": 106,
+            "summary": {
+              "shadow": 79,
+              "initial": 0,
+              "unknown": 12,
+              "missing": 0,
+              "unidentified_new": 12,
+              "first_surface_new": 46,
+              "self_new": 0,
+              "target_new": 67,
+              "self_behind": 0,
+              "object_behind": 21
+            },
+            "example": null
+          },
+          {
+            "index": 112,
+            "summary": {
+              "shadow": 79,
+              "initial": 0,
+              "unknown": 12,
+              "missing": 0,
+              "unidentified_new": 12,
+              "first_surface_new": 46,
+              "self_new": 0,
+              "target_new": 67,
+              "self_behind": 0,
+              "object_behind": 21
+            },
+            "example": {
+              "right_thumb_distal_link": {
+                "pixel": [
+                  253,
+                  409
+                ],
+                "lo": 0.5743729128353161,
+                "hi": 0.5856276821322317,
+                "z": 0.5820987498699269,
+                "self_hit": false,
+                "target": true,
+                "unmatched": false
+              },
+              "right_thumb_touch_link": {
+                "pixel": [
+                  254,
+                  408
+                ],
+                "lo": 0.5789225641513241,
+                "hi": 0.5892866605694582,
+                "z": 0.5734585207129393,
+                "self_hit": false,
+                "target": true,
+                "unmatched": false
+              },
+              "right_index_distal_link": {
+                "pixel": [
+                  284,
+                  401
+                ],
+                "lo": 0.6210031063269676,
+                "hi": 0.6240296974095091,
+                "z": 0.5828972779992926,
+                "self_hit": false,
+                "target": true,
+                "unmatched": false
+              },
+              "right_index_touch_link": {
+                "pixel": [
+                  284,
+                  402
+                ],
+                "lo": 0.6127641803316107,
+                "hi": 0.6239903241158654,
+                "z": 0.581572334448482,
+                "self_hit": false,
+                "target": true,
+                "unmatched": false
+              },
+              "right_middle_distal_link": {
+                "pixel": [
+                  299,
+                  405
+                ],
+                "lo": 0.6309289643736856,
+                "hi": 0.6425684856150492,
+                "z": 0.6389396503398164,
+                "self_hit": false,
+                "target": false,
+                "unmatched": true
+              },
+              "right_middle_touch_link": {
+                "pixel": [
+                  298,
+                  405
+                ],
+                "lo": 0.6382020986445393,
+                "hi": 0.6425287481691764,
+                "z": 0.6398030148831296,
+                "self_hit": false,
+                "target": false,
+                "unmatched": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "elapsed_s": 5.735216605942696,
+    "samples_not_continuous": true,
+    "physics_steps": 0,
+    "new_frames": 0,
+    "motion_authorized": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38845894291456,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6392424,
+  "source_sha256": "dd65ae7a5b25f1ce03d70b1143f82bd56d844c6144a1ac9f3f8d1c94e1f1b664",
+  "scratch_removed": true
+}

@@ -1,0 +1,241 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "f222cf4827273e8447fc2484",
+      "depth_points": 15216,
+      "shutter_ns": 44320000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271081,
+        "native_points": 348160,
+        "additional_measurements": 77079,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "results": [
+      {
+        "side": "right",
+        "segment": 1,
+        "hits": [
+          {
+            "segment": 1,
+            "tick": 71,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          }
+        ],
+        "sampled_discrepancy_m": [
+          2.220446049250313e-16,
+          0.0,
+          0.0
+        ],
+        "synthetic_controls": [
+          {
+            "knot": 0,
+            "geometry": 646,
+            "certified": false,
+            "remaining_mm": -14.523808400683436
+          },
+          {
+            "knot": 93,
+            "geometry": 646,
+            "certified": false,
+            "remaining_mm": -1.383478568733073
+          },
+          {
+            "knot": 47,
+            "geometry": 646,
+            "certified": false,
+            "remaining_mm": -0.8412124607431429
+          }
+        ],
+        "proof": {
+          "separated": true,
+          "intervals": 93,
+          "links": 1,
+          "tests": 25,
+          "mesh_checks": 0,
+          "points": 15216,
+          "closest_reserve_mm": 32.25362244428994,
+          "maximum_joint_bow_mm": 0.28947072337035196,
+          "padding_mm": 3.0,
+          "motion_authorized": false,
+          "link": "elbow",
+          "certified": true,
+          "minimum_extra_mm": 0.01,
+          "boxes_sha256": "73a055bdbbe3d131595b31973ce93def06f1552e0d2b2f3b57e9d36f150922a4"
+        },
+        "reserve_pass": true
+      },
+      {
+        "side": "left",
+        "segment": 1,
+        "hits": [],
+        "sampled_discrepancy_m": [
+          2.220446049250313e-16,
+          0.0,
+          0.0
+        ],
+        "synthetic_controls": [
+          {
+            "knot": 0,
+            "geometry": 596,
+            "certified": false,
+            "remaining_mm": -6.959299755998729
+          },
+          {
+            "knot": 93,
+            "geometry": 596,
+            "certified": false,
+            "remaining_mm": -0.06815055982253934
+          },
+          {
+            "knot": 47,
+            "geometry": 596,
+            "certified": false,
+            "remaining_mm": -4.50175221126402
+          }
+        ],
+        "proof": {
+          "separated": true,
+          "intervals": 93,
+          "links": 1,
+          "tests": 0,
+          "mesh_checks": 0,
+          "points": 15216,
+          "closest_reserve_mm": null,
+          "maximum_joint_bow_mm": 0.09605221729391353,
+          "padding_mm": 3.0,
+          "motion_authorized": false,
+          "link": "elbow",
+          "certified": true,
+          "minimum_extra_mm": 0.01,
+          "boxes_sha256": "c5fdc2e84142cff9cc903ff94668b24b3db52cdfaca9c3e43860827b59e41905"
+        },
+        "reserve_pass": true
+      },
+      {
+        "side": "right",
+        "segment": 2,
+        "hits": [
+          {
+            "segment": 2,
+            "tick": 1,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          }
+        ],
+        "sampled_discrepancy_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "synthetic_controls": [
+          {
+            "knot": 0,
+            "geometry": 646,
+            "certified": false,
+            "remaining_mm": -14.525365682374662
+          },
+          {
+            "knot": 32,
+            "geometry": 646,
+            "certified": false,
+            "remaining_mm": -0.39954233775850057
+          },
+          {
+            "knot": 63,
+            "geometry": 646,
+            "certified": false,
+            "remaining_mm": -0.3787804137470908
+          }
+        ],
+        "proof": {
+          "separated": true,
+          "intervals": 63,
+          "links": 1,
+          "tests": 63,
+          "mesh_checks": 0,
+          "points": 15216,
+          "closest_reserve_mm": 33.668237961164735,
+          "maximum_joint_bow_mm": 0.056386615689152465,
+          "padding_mm": 3.0,
+          "motion_authorized": false,
+          "link": "elbow",
+          "certified": true,
+          "minimum_extra_mm": 0.01,
+          "boxes_sha256": "fc2bc172571ba03fc3b929d33971988a3ae74850cf301b2da78299275ffed5da"
+        },
+        "reserve_pass": true
+      },
+      {
+        "side": "left",
+        "segment": 2,
+        "hits": [],
+        "sampled_discrepancy_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "synthetic_controls": [
+          {
+            "knot": 0,
+            "geometry": 596,
+            "certified": false,
+            "remaining_mm": -6.95930006001679
+          },
+          {
+            "knot": 32,
+            "geometry": 596,
+            "certified": false,
+            "remaining_mm": -9.262512644880104
+          },
+          {
+            "knot": 63,
+            "geometry": 596,
+            "certified": false,
+            "remaining_mm": -8.91872549905293
+          }
+        ],
+        "proof": {
+          "separated": true,
+          "intervals": 63,
+          "links": 1,
+          "tests": 0,
+          "mesh_checks": 0,
+          "points": 15216,
+          "closest_reserve_mm": null,
+          "maximum_joint_bow_mm": 0.04274264305630783,
+          "padding_mm": 3.0,
+          "motion_authorized": false,
+          "link": "elbow",
+          "certified": true,
+          "minimum_extra_mm": 0.01,
+          "boxes_sha256": "19b79bcd0fabc8b8055a8b0ff8c91652232ba6f3c9ae18f2dc1adff198a510d3"
+        },
+        "reserve_pass": true
+      }
+    ],
+    "elapsed_s": 0.08641900704242289,
+    "physics_steps": 0,
+    "motion_authorized": false,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38492102324224,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6607656,
+  "source_sha256": "e7b00f76fcdfa63fdf018635dc5e0f90e8866cc242afbbd26b6b4e4dbec33e08",
+  "scratch_removed": true
+}

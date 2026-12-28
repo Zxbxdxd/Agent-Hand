@@ -1,0 +1,155 @@
+{
+  "run": "r3-m8606-17203",
+  "program": "300e854cc882657d168a6a09bcda1aaab861e7a58690b59dcacaaebf8bc6b90c",
+  "stage": {
+    "gates": {
+      "native_and_protection": true,
+      "independent_lift": false,
+      "complete_grasp": false,
+      "bound_lift": false,
+      "opposition": false,
+      "stable_fk": false,
+      "held_2s": false,
+      "fresh_raised_cup": false,
+      "co_motion": false,
+      "door_not_started": false
+    },
+    "stage_accepted": false,
+    "independent_lift": false,
+    "full_accepted": false,
+    "timed_accepted": false,
+    "full_outcome": {
+      "phase": "stance",
+      "reason": "host_motion_declined",
+      "status": "locked"
+    },
+    "public_calls": 10,
+    "scope": "right_lift_hold_only",
+    "grasp_call": null
+  },
+  "profile": {
+    "provider": "agent_hand_v2",
+    "scope": "complete-oven",
+    "seed": 17203,
+    "slot": "m8606",
+    "geometry": {
+      "side": "right",
+      "object_id": "cup",
+      "translation_world_m": [
+        0,
+        0,
+        0.093
+      ],
+      "scale_m": 0.002,
+      "reserve_m": 0.003
+    },
+    "empty_hand_routes": [
+      [
+        0.115,
+        0.148,
+        0.119,
+        0.42,
+        2.45
+      ],
+      [
+        0.145,
+        0.148,
+        0.063,
+        0.72,
+        1.89
+      ],
+      [
+        0.115,
+        0.148,
+        0.063,
+        0.2,
+        1.72
+      ],
+      [
+        0.08,
+        0.148,
+        0.138,
+        0.42,
+        2.45
+      ],
+      [
+        0.08,
+        0.21,
+        0.063,
+        0.72,
+        1.89
+      ],
+      [
+        0.14,
+        0.16,
+        0.116,
+        0.56,
+        1.46
+      ]
+    ]
+  },
+  "activation": false,
+  "calls": 10,
+  "counts": {
+    "preview": 1,
+    "recheck": 1
+  },
+  "dispatches": [
+    {
+      "call": 3,
+      "stamp": true,
+      "recheck_feasible": true,
+      "preflight_reason": [],
+      "recheck_hit": null,
+      "separation": null,
+      "status": "completed",
+      "reason": null,
+      "execution": "completed",
+      "changed": true,
+      "dt_s": 1.0799999999997851,
+      "peak_dq_rad": 2.595433974711403e-05
+    }
+  ],
+  "accepted_rechecks": 1,
+  "unmatched_rechecks": 0,
+  "actual_s": 34.15741172699927,
+  "simulated_s": 25.88,
+  "candidates": 0,
+  "viable": 0,
+  "witness_counts": {},
+  "examples": [],
+  "controller": {
+    "actor_hz": 50,
+    "arm_servo": false,
+    "auxiliary_torque": false,
+    "body_dofs": 29,
+    "feedback": "five_point_only",
+    "fingers": "Revo2",
+    "gait": "FK11",
+    "graph": "8022fb53f9d73d35ec6f15d92d7d9f8046c30ff7e98a0df35ff38eb42e5b9344",
+    "history": "submitted",
+    "history_samples": 8,
+    "ik": "preview_only",
+    "owner": "Metatron",
+    "pd": "graph_native",
+    "planted": "R1-direct-pose",
+    "schema": "single-metatron-onecode/2",
+    "simulation_only": true
+  },
+  "model": "41bc8fbab37291f22610e2fbedb8091b4ee0d473a0d09620e0b03673949f8470",
+  "frames": 3,
+  "gpu_idle_on_close": true,
+  "archive": {
+    "binding": "cc8ba996a83300d86fe0113c297983f3b58600488d7274e1f5a7c47211f27c9f",
+    "bytes_unpacked": 17477819,
+    "closed": "fad7c91584c9437400ec475bfbc5189a60dc20054d5d94ca11c7d8549793b347",
+    "count": 216,
+    "file_digest": "3084f62de26eab86b82181039e7bb696f514dafc638348598fe4674ff11a6372",
+    "path": "/shared/zxb-1/runtime/rsi-code/checks/rsi3-oven-evidence-20261227/r3-m8606-17203.tar.gz",
+    "run": "r3-m8606-17203",
+    "schema": "rsi3-cam4-archive/1",
+    "sha256": "72fc38089e8c7fde91849cbfb1d82392389e506ee638ed86b837d379a49bbc3d",
+    "size": 14584440,
+    "verified": true
+  }
+}

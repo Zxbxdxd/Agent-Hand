@@ -1,0 +1,140 @@
+{
+  "counts_as_physical_validation": false,
+  "invalid": {
+    "input": {
+      "candidate_refs": [
+        "a"
+      ],
+      "execution_ref": "x",
+      "motion_authorized": true,
+      "operation": "explain_grasp_failure",
+      "preview_ref": null,
+      "request_id": "r-explain_grasp_failure",
+      "request_ref": "q",
+      "schema": "agent-hand/2"
+    },
+    "output": {
+      "budget_ms": 1000.0,
+      "budget_remaining_ms": 999.941533,
+      "deadline_exceeded": false,
+      "details": {
+        "path": [],
+        "rule": "additionalProperties"
+      },
+      "elapsed_ms": 0.058467,
+      "missing": [],
+      "motion_authorized": false,
+      "operation": "explain_grasp_failure",
+      "physics_advanced": false,
+      "reason": "schema_mismatch",
+      "request_id": "r-explain_grasp_failure",
+      "schema": "agent-hand/2",
+      "status": "invalid_request",
+      "unchecked": []
+    }
+  },
+  "scope": "synthetic_contract_example",
+  "valid": {
+    "input": {
+      "candidate_refs": [
+        "a"
+      ],
+      "execution_ref": "x",
+      "operation": "explain_grasp_failure",
+      "preview_ref": null,
+      "request_id": "r-explain_grasp_failure",
+      "request_ref": "q",
+      "schema": "agent-hand/2"
+    },
+    "output": {
+      "alternatives": [],
+      "automatic_retry": false,
+      "budget_ms": 1000.0,
+      "budget_remaining_ms": 999.889481,
+      "completed_prefix": 2,
+      "deadline_exceeded": false,
+      "dispatch": "unknown",
+      "elapsed_ms": 0.110519,
+      "failures": [
+        {
+          "adjustable": [],
+          "alternatives": [
+            "reconcile_delivery"
+          ],
+          "budget_remaining": 999.911647,
+          "candidate_id": null,
+          "evidence_refs": [
+            "x"
+          ],
+          "limit": null,
+          "margin": null,
+          "measured": null,
+          "missing": [
+            "quantitative_margin_unavailable"
+          ],
+          "object_ref": {
+            "object_id": "cup",
+            "observation_id": "O0",
+            "region": "body"
+          },
+          "obstacle": null,
+          "original_segment": null,
+          "raw_code": "native-17",
+          "reason": "unknown_dispatch",
+          "segment_index": 2,
+          "side": "right",
+          "source": "adapter",
+          "stage": "execution",
+          "tool_sequence": 7,
+          "unit": null
+        }
+      ],
+      "first_failure": {
+        "adjustable": [],
+        "alternatives": [
+          "reconcile_delivery"
+        ],
+        "budget_remaining": 999.911647,
+        "candidate_id": null,
+        "evidence_refs": [
+          "x"
+        ],
+        "limit": null,
+        "margin": null,
+        "measured": null,
+        "missing": [
+          "quantitative_margin_unavailable"
+        ],
+        "object_ref": {
+          "object_id": "cup",
+          "observation_id": "O0",
+          "region": "body"
+        },
+        "obstacle": null,
+        "original_segment": null,
+        "raw_code": "native-17",
+        "reason": "unknown_dispatch",
+        "segment_index": 2,
+        "side": "right",
+        "source": "adapter",
+        "stage": "execution",
+        "tool_sequence": 7,
+        "unit": null
+      },
+      "locked": true,
+      "missing": [],
+      "motion_authorized": false,
+      "operation": "explain_grasp_failure",
+      "physics_advanced": false,
+      "raw_code": "native-17",
+      "request_id": "r-explain_grasp_failure",
+      "schema": "agent-hand/2",
+      "solver_called": true,
+      "status": "completed",
+      "terminal_known": false,
+      "unchecked": [
+        "c"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1783 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "9b32be684be79849c872272f",
+      "depth_points": 15259,
+      "shutter_ns": 30700000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 270881,
+        "native_points": 348160,
+        "additional_measurements": 77279,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "original_id": "agent_hand-ad6ce675e8200f03fcf4410e185979b416df6cb9f90645a6119bfc602202c0d2",
+    "evaluated_id": "agent_hand-ad6ce675e8200f03fcf4410e185979b416df6cb9f90645a6119bfc602202c0d2",
+    "matched_id": true,
+    "current_approval": false,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "original_sequence": 17,
+    "expected_samples": [
+      119,
+      73
+    ],
+    "expected_trajectory": [
+      "d4e1e582f4e1e2519c868d8f9f7b4b7d772efce9b2614fa45cd357bc96c8ea88",
+      "7b92bf5618f49a9a1cd2254d020cc0a675a04d1435fb6cd338930e5038dbfd2f"
+    ],
+    "observed_samples": [
+      114,
+      59
+    ],
+    "observed_trajectory": [
+      "7b1bf5a37a471e74e327a57e8f28ae92ebcc53ff4bfd92ff0bc5fa96e3bb6aca",
+      "4725a2d1466ea77498871c464bdcddc8364dafd82c455d2eb2a157a51ff27a43"
+    ],
+    "same_trajectory": false,
+    "scope": "current_exposure_kinematic_comparison_only",
+    "samples": [
+      {
+        "fraction": 0.6,
+        "direction": [
+          0.65,
+          -0.9,
+          0.15
+        ],
+        "delta_m": [
+          -0.005410265892613061,
+          -0.0022240435785477962,
+          0.004950690916666937
+        ],
+        "samples": [],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": false,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1173,
+          "reason": "foreground_depth",
+          "tick": 69,
+          "link": "right_thumb_touch_link",
+          "early_conflict": true
+        }
+      },
+      {
+        "fraction": 0.6,
+        "direction": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "delta_m": [
+          -0.005410265892613061,
+          -0.0022240435785477962,
+          0.004950690916666937
+        ],
+        "samples": [],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": false,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1156,
+          "reason": "foreground_depth",
+          "tick": 68,
+          "link": "right_thumb_touch_link",
+          "early_conflict": true
+        }
+      },
+      {
+        "fraction": 0.6,
+        "direction": [
+          0.5,
+          0.95,
+          -0.1
+        ],
+        "delta_m": [
+          -0.005410265892613061,
+          -0.0022240435785477962,
+          0.004950690916666937
+        ],
+        "samples": [],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": false,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1139,
+          "reason": "foreground_depth",
+          "tick": 67,
+          "link": "right_thumb_touch_link",
+          "early_conflict": true
+        }
+      },
+      {
+        "fraction": 0.6,
+        "direction": [
+          1.0,
+          -0.2,
+          -0.25
+        ],
+        "delta_m": [
+          -0.005410265892613061,
+          -0.0022240435785477962,
+          0.004950690916666937
+        ],
+        "samples": [],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": false,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 2159,
+          "reason": "foreground_depth",
+          "tick": 127,
+          "link": "right_thumb_touch_link",
+          "early_conflict": true
+        }
+      },
+      {
+        "fraction": 1.0,
+        "direction": [
+          0.65,
+          -0.9,
+          0.15
+        ],
+        "delta_m": [
+          -0.005826848791127561,
+          -0.0023952918200878296,
+          0.005331887185510285
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "c341d277f6918220bf4f9f5564ed8e4cc58b2531135f660c1de342b44c295f68",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.534,
+            "same_prefix": false,
+            "identical_reference": false,
+            "standalone": {
+              "times": "fd8bbc3e9995fd6e1e194030e6799645d46f0358b14d1973f6bba7a4312c1bd0",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "8f6e3a9ae2a5910245df6a1a29fa0a6490365cc0dc44115e1231e7776947a5f0",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "0bc85e4bb9e856b59f12b41b97632f5bebc0c057fcee17a40d43dd30dfde1507",
+              "trunk": "85ebf73354538a105bfa9b1352bec9d4f84ac79cb80bb5239963449b9000349f",
+              "robot_cad_joints": "3350bc4baa9c7e1a637e424cd4a151f5681b3e92ac1729f75bc826a80890db64",
+              "knots": 68,
+              "duration": 1.34
+            },
+            "differences": [
+              "duration",
+              "knots",
+              "palms",
+              "robot_cad_joints",
+              "times",
+              "trunk"
+            ],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1530,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1530
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1139,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1139
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "ebb818a64dedd2e15de6777655dd19696c9616f667e2d63d159e57592d7b0ad9",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.542,
+            "same_prefix": false,
+            "identical_reference": false,
+            "standalone": {
+              "times": "3193e0dae77604187a78f1908e359058aca081739532851eecc2ad65f394f643",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "2b2ea5c7abad5b2dac51a691254daf3ca25682dfaf7c2263a1c16f515f11ad8e",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "d1509ec1df60a3bf6a09caeacf06985ff2ffeb4209642eea5717ca03f543378f",
+              "trunk": "3f64c0c11add1799cfac411c7a462b1d66d6d39677bd4e343a53da0be85c9424",
+              "robot_cad_joints": "eda706bbc6fde08ea4e75cb54fbf8b7ed42ee0790acb9c304341a195576ee251",
+              "knots": 80,
+              "duration": 1.58
+            },
+            "differences": [
+              "duration",
+              "knots",
+              "palms",
+              "robot_cad_joints",
+              "times",
+              "trunk"
+            ],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2601,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2601
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1173,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1173
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "154be7e8ebeadadcf0bd1e3d4ddb5ada619ab1cacc8c331007e3a09bf409f2db",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.526,
+            "same_prefix": false,
+            "identical_reference": false,
+            "standalone": {
+              "times": "46bc52dc43bcc5614f082fe4774f68ad6c0b13dcb77e913d9d23b12c810d38bd",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "3fa0b4c12d74ecec9bd1859bf14d48d88fdce26e99aabe1e44b01de2aba3b4e3",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "e3756f7ab39389739e5da60e225e8fe182eec1db242dca626462036876c70dab",
+              "trunk": "9595b3eef26f5a3c43df6d4ea81361c94c17a4bb3d685b3419e73ee77cd2a4c0",
+              "robot_cad_joints": "7d3b56713e8deec1cd65b38b2a5eeed9481c7bc01f420654b907fd9f230354ee",
+              "knots": 82,
+              "duration": 1.62
+            },
+            "differences": [
+              "duration",
+              "knots",
+              "palms",
+              "robot_cad_joints",
+              "times",
+              "trunk"
+            ],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1938,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1938
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1173,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1173
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "60b55b4e9a01b6c92f4c4c7f752130eed995b5c55a90727d9e2c512fea91d169",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.535,
+            "same_prefix": false,
+            "identical_reference": false,
+            "standalone": {
+              "times": "2c67dba176e6d9aa4c4b7d5fd17fe79a22dac32c1e7b1a6575e34bc5125a63b2",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "a8b44db9fe334d39cbe0dfcef970eaf63592288dee17c570d83b75de776511fb",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "db657be3e7ecbab138105ade919195143d04d6d057cae678a121e5d478c7cd92",
+              "trunk": "ab114a97ada081ad78f27a8a6e448ee3ed9e505969b9c1f69e03285d62c12f7f",
+              "robot_cad_joints": "efc2f2d588a0d8ae020df59686c9aa459266609b2cf558dbeeac78a9351786ba",
+              "knots": 115,
+              "duration": 2.2800000000000002
+            },
+            "differences": [
+              "duration",
+              "knots",
+              "palms",
+              "robot_cad_joints",
+              "times",
+              "trunk"
+            ],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2312,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2312
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1139,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1139
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "693ddc2bd43701257256fc5556d06df319ca2fbbef0769fff1e2c05a9cfef6c3",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.535,
+            "same_prefix": false,
+            "identical_reference": false,
+            "standalone": {
+              "times": "460acf4b4702fa8c6d6743e5e5205e2e62c0b08762d5ee7c19a80d5d5da0425b",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "e3567addf06778e8cff503957f8efd27fe3a5ad79b0af6ce37f19732d66f90d2",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "9b5e4389de565e4ce90929ca554e066a4ff0469b347d67b4d08e563b59112b49",
+              "trunk": "996bd68e09ea3c95cf2b82ddcfff344c62a91a897c950b10e407ba87d443c6c7",
+              "robot_cad_joints": "6a0c7baa7d5a23cbe75209af748464fff0150e77b2cd33daf5a7ed6a7f7af015",
+              "knots": 100,
+              "duration": 1.98
+            },
+            "differences": [
+              "duration",
+              "knots",
+              "palms",
+              "robot_cad_joints",
+              "times",
+              "trunk"
+            ],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2193,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2193
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1173,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1173
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "a558b996bd2b3cad4e6208a23bc8159eb7e21be5a5737c735b18bc4be4817ee1",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.52,
+            "same_prefix": false,
+            "identical_reference": false,
+            "standalone": {
+              "times": "2c67dba176e6d9aa4c4b7d5fd17fe79a22dac32c1e7b1a6575e34bc5125a63b2",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "4e360a1935f5faa763455e15981b5af250a320fb962e25c0b9f5cee25381e32e",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "2219b77608b0882e8897fe5b3e57258d467b0fdfec867f2f39326034a2575bab",
+              "trunk": "ab114a97ada081ad78f27a8a6e448ee3ed9e505969b9c1f69e03285d62c12f7f",
+              "robot_cad_joints": "b662b40135985d4bf456eb97abd6e30c32fdd778100f01326777bf1cf965f9af",
+              "knots": 115,
+              "duration": 2.2800000000000002
+            },
+            "differences": [
+              "duration",
+              "knots",
+              "palms",
+              "robot_cad_joints",
+              "times",
+              "trunk"
+            ],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1717,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1717
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1139,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1139
+              }
+            ]
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 986,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 986
+        }
+      },
+      {
+        "fraction": 1.0,
+        "direction": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "delta_m": [
+          -0.005826848791127561,
+          -0.0023952918200878296,
+          0.005331887185510285
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "c341d277f6918220bf4f9f5564ed8e4cc58b2531135f660c1de342b44c295f68",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.285,
+            "same_prefix": true,
+            "identical_reference": true,
+            "standalone": {
+              "times": "fd8bbc3e9995fd6e1e194030e6799645d46f0358b14d1973f6bba7a4312c1bd0",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "8f6e3a9ae2a5910245df6a1a29fa0a6490365cc0dc44115e1231e7776947a5f0",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "0bc85e4bb9e856b59f12b41b97632f5bebc0c057fcee17a40d43dd30dfde1507",
+              "trunk": "85ebf73354538a105bfa9b1352bec9d4f84ac79cb80bb5239963449b9000349f",
+              "robot_cad_joints": "3350bc4baa9c7e1a637e424cd4a151f5681b3e92ac1729f75bc826a80890db64",
+              "knots": 68,
+              "duration": 1.34
+            },
+            "differences": [],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 3621,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 3621
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2142,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2142
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "ebb818a64dedd2e15de6777655dd19696c9616f667e2d63d159e57592d7b0ad9",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.345,
+            "same_prefix": true,
+            "identical_reference": true,
+            "standalone": {
+              "times": "3193e0dae77604187a78f1908e359058aca081739532851eecc2ad65f394f643",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "2b2ea5c7abad5b2dac51a691254daf3ca25682dfaf7c2263a1c16f515f11ad8e",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "d1509ec1df60a3bf6a09caeacf06985ff2ffeb4209642eea5717ca03f543378f",
+              "trunk": "3f64c0c11add1799cfac411c7a462b1d66d6d39677bd4e343a53da0be85c9424",
+              "robot_cad_joints": "eda706bbc6fde08ea4e75cb54fbf8b7ed42ee0790acb9c304341a195576ee251",
+              "knots": 80,
+              "duration": 1.58
+            },
+            "differences": [],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 3825,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 3825
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 986,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 986
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "154be7e8ebeadadcf0bd1e3d4ddb5ada619ab1cacc8c331007e3a09bf409f2db",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.387,
+            "same_prefix": false,
+            "identical_reference": false,
+            "standalone": {
+              "times": "46bc52dc43bcc5614f082fe4774f68ad6c0b13dcb77e913d9d23b12c810d38bd",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "3fa0b4c12d74ecec9bd1859bf14d48d88fdce26e99aabe1e44b01de2aba3b4e3",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "e3756f7ab39389739e5da60e225e8fe182eec1db242dca626462036876c70dab",
+              "trunk": "9595b3eef26f5a3c43df6d4ea81361c94c17a4bb3d685b3419e73ee77cd2a4c0",
+              "robot_cad_joints": "7d3b56713e8deec1cd65b38b2a5eeed9481c7bc01f420654b907fd9f230354ee",
+              "knots": 82,
+              "duration": 1.62
+            },
+            "differences": [
+              "duration",
+              "knots",
+              "palms",
+              "robot_cad_joints",
+              "times",
+              "trunk"
+            ],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1819,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1819
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 986,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 986
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "60b55b4e9a01b6c92f4c4c7f752130eed995b5c55a90727d9e2c512fea91d169",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.393,
+            "same_prefix": false,
+            "identical_reference": false,
+            "standalone": {
+              "times": "2c67dba176e6d9aa4c4b7d5fd17fe79a22dac32c1e7b1a6575e34bc5125a63b2",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "a8b44db9fe334d39cbe0dfcef970eaf63592288dee17c570d83b75de776511fb",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "db657be3e7ecbab138105ade919195143d04d6d057cae678a121e5d478c7cd92",
+              "trunk": "ab114a97ada081ad78f27a8a6e448ee3ed9e505969b9c1f69e03285d62c12f7f",
+              "robot_cad_joints": "efc2f2d588a0d8ae020df59686c9aa459266609b2cf558dbeeac78a9351786ba",
+              "knots": 115,
+              "duration": 2.2800000000000002
+            },
+            "differences": [
+              "duration",
+              "knots",
+              "palms",
+              "robot_cad_joints",
+              "times",
+              "trunk"
+            ],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1972,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1972
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 986,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 986
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "693ddc2bd43701257256fc5556d06df319ca2fbbef0769fff1e2c05a9cfef6c3",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.3,
+            "same_prefix": true,
+            "identical_reference": true,
+            "standalone": {
+              "times": "460acf4b4702fa8c6d6743e5e5205e2e62c0b08762d5ee7c19a80d5d5da0425b",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "e3567addf06778e8cff503957f8efd27fe3a5ad79b0af6ce37f19732d66f90d2",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "9b5e4389de565e4ce90929ca554e066a4ff0469b347d67b4d08e563b59112b49",
+              "trunk": "996bd68e09ea3c95cf2b82ddcfff344c62a91a897c950b10e407ba87d443c6c7",
+              "robot_cad_joints": "6a0c7baa7d5a23cbe75209af748464fff0150e77b2cd33daf5a7ed6a7f7af015",
+              "knots": 100,
+              "duration": 1.98
+            },
+            "differences": [],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 3400,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 3400
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2142,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2142
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "a558b996bd2b3cad4e6208a23bc8159eb7e21be5a5737c735b18bc4be4817ee1",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.378,
+            "same_prefix": false,
+            "identical_reference": false,
+            "standalone": {
+              "times": "2c67dba176e6d9aa4c4b7d5fd17fe79a22dac32c1e7b1a6575e34bc5125a63b2",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "4e360a1935f5faa763455e15981b5af250a320fb962e25c0b9f5cee25381e32e",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "2219b77608b0882e8897fe5b3e57258d467b0fdfec867f2f39326034a2575bab",
+              "trunk": "ab114a97ada081ad78f27a8a6e448ee3ed9e505969b9c1f69e03285d62c12f7f",
+              "robot_cad_joints": "b662b40135985d4bf456eb97abd6e30c32fdd778100f01326777bf1cf965f9af",
+              "knots": 115,
+              "duration": 2.2800000000000002
+            },
+            "differences": [
+              "duration",
+              "knots",
+              "palms",
+              "robot_cad_joints",
+              "times",
+              "trunk"
+            ],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1632,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1632
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 986,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 986
+              }
+            ]
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 2108,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 2108
+        }
+      },
+      {
+        "fraction": 1.0,
+        "direction": [
+          0.5,
+          0.95,
+          -0.1
+        ],
+        "delta_m": [
+          -0.005826848791127561,
+          -0.0023952918200878296,
+          0.005331887185510285
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "c341d277f6918220bf4f9f5564ed8e4cc58b2531135f660c1de342b44c295f68",
+            "whole": false,
+            "whole_issues": [
+              "bent_wrist",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.252,
+            "same_prefix": true,
+            "identical_reference": true,
+            "standalone": {
+              "times": "fd8bbc3e9995fd6e1e194030e6799645d46f0358b14d1973f6bba7a4312c1bd0",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "8f6e3a9ae2a5910245df6a1a29fa0a6490365cc0dc44115e1231e7776947a5f0",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "0bc85e4bb9e856b59f12b41b97632f5bebc0c057fcee17a40d43dd30dfde1507",
+              "trunk": "85ebf73354538a105bfa9b1352bec9d4f84ac79cb80bb5239963449b9000349f",
+              "robot_cad_joints": "3350bc4baa9c7e1a637e424cd4a151f5681b3e92ac1729f75bc826a80890db64",
+              "knots": 68,
+              "duration": 1.34
+            },
+            "differences": []
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "ebb818a64dedd2e15de6777655dd19696c9616f667e2d63d159e57592d7b0ad9",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.243,
+            "same_prefix": true,
+            "identical_reference": true,
+            "standalone": {
+              "times": "3193e0dae77604187a78f1908e359058aca081739532851eecc2ad65f394f643",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "2b2ea5c7abad5b2dac51a691254daf3ca25682dfaf7c2263a1c16f515f11ad8e",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "d1509ec1df60a3bf6a09caeacf06985ff2ffeb4209642eea5717ca03f543378f",
+              "trunk": "3f64c0c11add1799cfac411c7a462b1d66d6d39677bd4e343a53da0be85c9424",
+              "robot_cad_joints": "eda706bbc6fde08ea4e75cb54fbf8b7ed42ee0790acb9c304341a195576ee251",
+              "knots": 80,
+              "duration": 1.58
+            },
+            "differences": [],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 3366,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 3366
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 986,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 986
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "154be7e8ebeadadcf0bd1e3d4ddb5ada619ab1cacc8c331007e3a09bf409f2db",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.261,
+            "same_prefix": true,
+            "identical_reference": true,
+            "standalone": {
+              "times": "46bc52dc43bcc5614f082fe4774f68ad6c0b13dcb77e913d9d23b12c810d38bd",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "3fa0b4c12d74ecec9bd1859bf14d48d88fdce26e99aabe1e44b01de2aba3b4e3",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "e3756f7ab39389739e5da60e225e8fe182eec1db242dca626462036876c70dab",
+              "trunk": "9595b3eef26f5a3c43df6d4ea81361c94c17a4bb3d685b3419e73ee77cd2a4c0",
+              "robot_cad_joints": "7d3b56713e8deec1cd65b38b2a5eeed9481c7bc01f420654b907fd9f230354ee",
+              "knots": 82,
+              "duration": 1.62
+            },
+            "differences": [],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 3264,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 3264
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2057,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2057
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "60b55b4e9a01b6c92f4c4c7f752130eed995b5c55a90727d9e2c512fea91d169",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.199,
+            "same_prefix": true,
+            "identical_reference": true,
+            "standalone": {
+              "times": "2c67dba176e6d9aa4c4b7d5fd17fe79a22dac32c1e7b1a6575e34bc5125a63b2",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "a8b44db9fe334d39cbe0dfcef970eaf63592288dee17c570d83b75de776511fb",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "db657be3e7ecbab138105ade919195143d04d6d057cae678a121e5d478c7cd92",
+              "trunk": "ab114a97ada081ad78f27a8a6e448ee3ed9e505969b9c1f69e03285d62c12f7f",
+              "robot_cad_joints": "efc2f2d588a0d8ae020df59686c9aa459266609b2cf558dbeeac78a9351786ba",
+              "knots": 115,
+              "duration": 2.2800000000000002
+            },
+            "differences": [],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 3281,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 3281
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 986,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 986
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "693ddc2bd43701257256fc5556d06df319ca2fbbef0769fff1e2c05a9cfef6c3",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.265,
+            "same_prefix": true,
+            "identical_reference": true,
+            "standalone": {
+              "times": "460acf4b4702fa8c6d6743e5e5205e2e62c0b08762d5ee7c19a80d5d5da0425b",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "e3567addf06778e8cff503957f8efd27fe3a5ad79b0af6ce37f19732d66f90d2",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "9b5e4389de565e4ce90929ca554e066a4ff0469b347d67b4d08e563b59112b49",
+              "trunk": "996bd68e09ea3c95cf2b82ddcfff344c62a91a897c950b10e407ba87d443c6c7",
+              "robot_cad_joints": "6a0c7baa7d5a23cbe75209af748464fff0150e77b2cd33daf5a7ed6a7f7af015",
+              "knots": 100,
+              "duration": 1.98
+            },
+            "differences": [],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 3298,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 3298
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2380,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2380
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "a558b996bd2b3cad4e6208a23bc8159eb7e21be5a5737c735b18bc4be4817ee1",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.376,
+            "same_prefix": false,
+            "identical_reference": false,
+            "standalone": {
+              "times": "2c67dba176e6d9aa4c4b7d5fd17fe79a22dac32c1e7b1a6575e34bc5125a63b2",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "4e360a1935f5faa763455e15981b5af250a320fb962e25c0b9f5cee25381e32e",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "2219b77608b0882e8897fe5b3e57258d467b0fdfec867f2f39326034a2575bab",
+              "trunk": "ab114a97ada081ad78f27a8a6e448ee3ed9e505969b9c1f69e03285d62c12f7f",
+              "robot_cad_joints": "b662b40135985d4bf456eb97abd6e30c32fdd778100f01326777bf1cf965f9af",
+              "knots": 115,
+              "duration": 2.2800000000000002
+            },
+            "differences": [
+              "duration",
+              "knots",
+              "palms",
+              "robot_cad_joints",
+              "times",
+              "trunk"
+            ],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1564,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1564
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 986,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 986
+              }
+            ]
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 1156,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1156
+        }
+      },
+      {
+        "fraction": 1.0,
+        "direction": [
+          1.0,
+          -0.2,
+          -0.25
+        ],
+        "delta_m": [
+          -0.005826848791127561,
+          -0.0023952918200878296,
+          0.005331887185510285
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "c341d277f6918220bf4f9f5564ed8e4cc58b2531135f660c1de342b44c295f68",
+            "whole": false,
+            "whole_issues": [
+              "bent_wrist",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.215,
+            "same_prefix": true,
+            "identical_reference": true,
+            "standalone": {
+              "times": "fd8bbc3e9995fd6e1e194030e6799645d46f0358b14d1973f6bba7a4312c1bd0",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "8f6e3a9ae2a5910245df6a1a29fa0a6490365cc0dc44115e1231e7776947a5f0",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "0bc85e4bb9e856b59f12b41b97632f5bebc0c057fcee17a40d43dd30dfde1507",
+              "trunk": "85ebf73354538a105bfa9b1352bec9d4f84ac79cb80bb5239963449b9000349f",
+              "robot_cad_joints": "3350bc4baa9c7e1a637e424cd4a151f5681b3e92ac1729f75bc826a80890db64",
+              "knots": 68,
+              "duration": 1.34
+            },
+            "differences": []
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "ebb818a64dedd2e15de6777655dd19696c9616f667e2d63d159e57592d7b0ad9",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.217,
+            "same_prefix": true,
+            "identical_reference": true,
+            "standalone": {
+              "times": "3193e0dae77604187a78f1908e359058aca081739532851eecc2ad65f394f643",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "2b2ea5c7abad5b2dac51a691254daf3ca25682dfaf7c2263a1c16f515f11ad8e",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "d1509ec1df60a3bf6a09caeacf06985ff2ffeb4209642eea5717ca03f543378f",
+              "trunk": "3f64c0c11add1799cfac411c7a462b1d66d6d39677bd4e343a53da0be85c9424",
+              "robot_cad_joints": "eda706bbc6fde08ea4e75cb54fbf8b7ed42ee0790acb9c304341a195576ee251",
+              "knots": 80,
+              "duration": 1.58
+            },
+            "differences": [],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 3621,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 3621
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2125,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2125
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "154be7e8ebeadadcf0bd1e3d4ddb5ada619ab1cacc8c331007e3a09bf409f2db",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.248,
+            "same_prefix": true,
+            "identical_reference": true,
+            "standalone": {
+              "times": "46bc52dc43bcc5614f082fe4774f68ad6c0b13dcb77e913d9d23b12c810d38bd",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "3fa0b4c12d74ecec9bd1859bf14d48d88fdce26e99aabe1e44b01de2aba3b4e3",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "e3756f7ab39389739e5da60e225e8fe182eec1db242dca626462036876c70dab",
+              "trunk": "9595b3eef26f5a3c43df6d4ea81361c94c17a4bb3d685b3419e73ee77cd2a4c0",
+              "robot_cad_joints": "7d3b56713e8deec1cd65b38b2a5eeed9481c7bc01f420654b907fd9f230354ee",
+              "knots": 82,
+              "duration": 1.62
+            },
+            "differences": [],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 3961,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 3961
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1547,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1547
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "60b55b4e9a01b6c92f4c4c7f752130eed995b5c55a90727d9e2c512fea91d169",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.253,
+            "same_prefix": true,
+            "identical_reference": true,
+            "standalone": {
+              "times": "2c67dba176e6d9aa4c4b7d5fd17fe79a22dac32c1e7b1a6575e34bc5125a63b2",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "a8b44db9fe334d39cbe0dfcef970eaf63592288dee17c570d83b75de776511fb",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "db657be3e7ecbab138105ade919195143d04d6d057cae678a121e5d478c7cd92",
+              "trunk": "ab114a97ada081ad78f27a8a6e448ee3ed9e505969b9c1f69e03285d62c12f7f",
+              "robot_cad_joints": "efc2f2d588a0d8ae020df59686c9aa459266609b2cf558dbeeac78a9351786ba",
+              "knots": 115,
+              "duration": 2.2800000000000002
+            },
+            "differences": [],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 3604,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 3604
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2125,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2125
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "693ddc2bd43701257256fc5556d06df319ca2fbbef0769fff1e2c05a9cfef6c3",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.187,
+            "same_prefix": true,
+            "identical_reference": true,
+            "standalone": {
+              "times": "460acf4b4702fa8c6d6743e5e5205e2e62c0b08762d5ee7c19a80d5d5da0425b",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "e3567addf06778e8cff503957f8efd27fe3a5ad79b0af6ce37f19732d66f90d2",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "9b5e4389de565e4ce90929ca554e066a4ff0469b347d67b4d08e563b59112b49",
+              "trunk": "996bd68e09ea3c95cf2b82ddcfff344c62a91a897c950b10e407ba87d443c6c7",
+              "robot_cad_joints": "6a0c7baa7d5a23cbe75209af748464fff0150e77b2cd33daf5a7ed6a7f7af015",
+              "knots": 100,
+              "duration": 1.98
+            },
+            "differences": [],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2992,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2992
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2176,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2176
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "a558b996bd2b3cad4e6208a23bc8159eb7e21be5a5737c735b18bc4be4817ee1",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.191,
+            "same_prefix": true,
+            "identical_reference": true,
+            "standalone": {
+              "times": "2c67dba176e6d9aa4c4b7d5fd17fe79a22dac32c1e7b1a6575e34bc5125a63b2",
+              "start_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "end_hand": "4650caf162e59643d34861bcf9d079c5f068d12c1f42f4f1d9169af1540560ae",
+              "goals": "4e360a1935f5faa763455e15981b5af250a320fb962e25c0b9f5cee25381e32e",
+              "candidate": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "palms": "2219b77608b0882e8897fe5b3e57258d467b0fdfec867f2f39326034a2575bab",
+              "trunk": "ab114a97ada081ad78f27a8a6e448ee3ed9e505969b9c1f69e03285d62c12f7f",
+              "robot_cad_joints": "b662b40135985d4bf456eb97abd6e30c32fdd778100f01326777bf1cf965f9af",
+              "knots": 115,
+              "duration": 2.2800000000000002
+            },
+            "differences": [],
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 3519,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 3519
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1071,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1071
+              }
+            ]
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 1054,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1054
+        }
+      },
+      {
+        "fraction": 0.3,
+        "direction": [
+          0.65,
+          -0.9,
+          0.15
+        ],
+        "delta_m": [
+          -0.005075721518735054,
+          -0.002086519604452816,
+          0.004644564410899224
+        ],
+        "samples": [],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": false,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1241,
+          "reason": "foreground_depth",
+          "tick": 73,
+          "link": "right_thumb_touch_link",
+          "early_conflict": true
+        }
+      },
+      {
+        "fraction": 0.3,
+        "direction": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "delta_m": [
+          -0.005075721518735054,
+          -0.002086519604452816,
+          0.004644564410899224
+        ],
+        "samples": [],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": false,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 2006,
+          "reason": "foreground_depth",
+          "tick": 118,
+          "link": "right_thumb_touch_link",
+          "early_conflict": true
+        }
+      },
+      {
+        "fraction": 0.3,
+        "direction": [
+          0.5,
+          0.95,
+          -0.1
+        ],
+        "delta_m": [
+          -0.005075721518735054,
+          -0.002086519604452816,
+          0.004644564410899224
+        ],
+        "samples": [],
+        "qualifies_for_dispatch": false,
+        "failure": "no_entry"
+      },
+      {
+        "fraction": 0.3,
+        "direction": [
+          1.0,
+          -0.2,
+          -0.25
+        ],
+        "delta_m": [
+          -0.005075721518735054,
+          -0.002086519604452816,
+          0.004644564410899224
+        ],
+        "samples": [],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": false,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 986,
+          "reason": "foreground_depth",
+          "tick": 58,
+          "link": "right_thumb_touch_link",
+          "early_conflict": true
+        }
+      }
+    ],
+    "elapsed_s": 101.32254037505481,
+    "approval": false,
+    "physics_advanced": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38753465868288,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6439025,
+  "source_sha256": "dfe56c27dc43b45c60fc190410f18893a8c0e0aa89864dd40b645df3b5d21e09",
+  "scratch_removed": true
+}

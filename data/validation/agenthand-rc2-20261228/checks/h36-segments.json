@@ -1,0 +1,1367 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "7d1fab8dc0a564e135d3fb4a",
+      "depth_points": 15359,
+      "shutter_ns": 29720000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271898,
+        "native_points": 348160,
+        "additional_measurements": 76262,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "original_id": "agent_hand-4bb2ff75fa01e4d2d8923e191c4fdd100d5b33d5794ce4bb5a50ad645982cc85",
+    "evaluated_id": "agent_hand-4bb2ff75fa01e4d2d8923e191c4fdd100d5b33d5794ce4bb5a50ad645982cc85",
+    "matched_id": true,
+    "current_approval": false,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "original_sequence": 16,
+    "expected_samples": [
+      112,
+      59
+    ],
+    "expected_trajectory": [
+      "a21415ee3489d1c2e7f13effc38bb0dc180041a9704e631d0725b9772fd0e54d",
+      "d3a4acf2cea47212b448187848fc7f14effd5a9fb33be7427cd7d822b6fa4056"
+    ],
+    "observed_samples": [
+      59
+    ],
+    "observed_trajectory": [
+      "95cd6f0cbf7fe8a787a235afc23ba7e6b7bbc41f20952f66795d0866798b2f66"
+    ],
+    "same_trajectory": false,
+    "scope": "current_exposure_kinematic_comparison_only",
+    "samples": [
+      {
+        "fraction": 0.6,
+        "direction": [
+          0.65,
+          -0.9,
+          0.15
+        ],
+        "delta_m": [
+          -0.005906343907208922,
+          -0.0015386210448483117,
+          0.005395789417813031
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "1d72ec3106f6408d6beed8e6fe0c9d8dfdb82f342c2a527821ac5d20bc517df3"
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "e79b2472af1182ecda1bf2bdecf268283ac2490649f106deb873662e4d680af0"
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "db29efb0ef828520c49454741bc9e25e2bdd78d318456e381921db009f2eb043"
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "10fad9632707970dda64c8dbe40e5d93dac14d367d1dec862bf18081ec4b8feb"
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cd2b0094aa864074c93f8bf44bf93161ea16c154c105b3dfbfe1747e9c5c015a"
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cfb4e7a26138c6a657ded3eb6d7060b253af0a2c830e5944d6b13dd1164031b2"
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 986,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 986
+        }
+      },
+      {
+        "fraction": 0.6,
+        "direction": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "delta_m": [
+          -0.005906343907208922,
+          -0.0015386210448483117,
+          0.005395789417813031
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "1d72ec3106f6408d6beed8e6fe0c9d8dfdb82f342c2a527821ac5d20bc517df3"
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "e79b2472af1182ecda1bf2bdecf268283ac2490649f106deb873662e4d680af0"
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "db29efb0ef828520c49454741bc9e25e2bdd78d318456e381921db009f2eb043"
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "10fad9632707970dda64c8dbe40e5d93dac14d367d1dec862bf18081ec4b8feb"
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cd2b0094aa864074c93f8bf44bf93161ea16c154c105b3dfbfe1747e9c5c015a"
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cfb4e7a26138c6a657ded3eb6d7060b253af0a2c830e5944d6b13dd1164031b2"
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 986,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 986
+        }
+      },
+      {
+        "fraction": 0.6,
+        "direction": [
+          0.5,
+          0.95,
+          -0.1
+        ],
+        "delta_m": [
+          -0.005906343907208922,
+          -0.0015386210448483117,
+          0.005395789417813031
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "1d72ec3106f6408d6beed8e6fe0c9d8dfdb82f342c2a527821ac5d20bc517df3"
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "e79b2472af1182ecda1bf2bdecf268283ac2490649f106deb873662e4d680af0"
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "db29efb0ef828520c49454741bc9e25e2bdd78d318456e381921db009f2eb043"
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "10fad9632707970dda64c8dbe40e5d93dac14d367d1dec862bf18081ec4b8feb"
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cd2b0094aa864074c93f8bf44bf93161ea16c154c105b3dfbfe1747e9c5c015a"
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cfb4e7a26138c6a657ded3eb6d7060b253af0a2c830e5944d6b13dd1164031b2"
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 986,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 986
+        }
+      },
+      {
+        "fraction": 0.6,
+        "direction": [
+          1.0,
+          -0.2,
+          -0.25
+        ],
+        "delta_m": [
+          -0.005906343907208922,
+          -0.0015386210448483117,
+          0.005395789417813031
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "1d72ec3106f6408d6beed8e6fe0c9d8dfdb82f342c2a527821ac5d20bc517df3"
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "e79b2472af1182ecda1bf2bdecf268283ac2490649f106deb873662e4d680af0"
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "db29efb0ef828520c49454741bc9e25e2bdd78d318456e381921db009f2eb043"
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "10fad9632707970dda64c8dbe40e5d93dac14d367d1dec862bf18081ec4b8feb"
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cd2b0094aa864074c93f8bf44bf93161ea16c154c105b3dfbfe1747e9c5c015a"
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cfb4e7a26138c6a657ded3eb6d7060b253af0a2c830e5944d6b13dd1164031b2"
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 1445,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1445
+        }
+      },
+      {
+        "fraction": 1.0,
+        "direction": [
+          0.65,
+          -0.9,
+          0.15
+        ],
+        "delta_m": [
+          -0.006181415288657103,
+          -0.001610277999299457,
+          0.005647083157642464
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "1d72ec3106f6408d6beed8e6fe0c9d8dfdb82f342c2a527821ac5d20bc517df3"
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "e79b2472af1182ecda1bf2bdecf268283ac2490649f106deb873662e4d680af0"
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "db29efb0ef828520c49454741bc9e25e2bdd78d318456e381921db009f2eb043"
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "10fad9632707970dda64c8dbe40e5d93dac14d367d1dec862bf18081ec4b8feb"
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cd2b0094aa864074c93f8bf44bf93161ea16c154c105b3dfbfe1747e9c5c015a"
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cfb4e7a26138c6a657ded3eb6d7060b253af0a2c830e5944d6b13dd1164031b2"
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 986,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 986
+        }
+      },
+      {
+        "fraction": 1.0,
+        "direction": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "delta_m": [
+          -0.006181415288657103,
+          -0.001610277999299457,
+          0.005647083157642464
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "1d72ec3106f6408d6beed8e6fe0c9d8dfdb82f342c2a527821ac5d20bc517df3"
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "e79b2472af1182ecda1bf2bdecf268283ac2490649f106deb873662e4d680af0"
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "db29efb0ef828520c49454741bc9e25e2bdd78d318456e381921db009f2eb043"
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "10fad9632707970dda64c8dbe40e5d93dac14d367d1dec862bf18081ec4b8feb"
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cd2b0094aa864074c93f8bf44bf93161ea16c154c105b3dfbfe1747e9c5c015a"
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cfb4e7a26138c6a657ded3eb6d7060b253af0a2c830e5944d6b13dd1164031b2"
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 986,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 986
+        }
+      },
+      {
+        "fraction": 1.0,
+        "direction": [
+          0.5,
+          0.95,
+          -0.1
+        ],
+        "delta_m": [
+          -0.006181415288657103,
+          -0.001610277999299457,
+          0.005647083157642464
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "1d72ec3106f6408d6beed8e6fe0c9d8dfdb82f342c2a527821ac5d20bc517df3"
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "e79b2472af1182ecda1bf2bdecf268283ac2490649f106deb873662e4d680af0"
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "db29efb0ef828520c49454741bc9e25e2bdd78d318456e381921db009f2eb043"
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "10fad9632707970dda64c8dbe40e5d93dac14d367d1dec862bf18081ec4b8feb"
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cd2b0094aa864074c93f8bf44bf93161ea16c154c105b3dfbfe1747e9c5c015a"
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cfb4e7a26138c6a657ded3eb6d7060b253af0a2c830e5944d6b13dd1164031b2"
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 986,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 986
+        }
+      },
+      {
+        "fraction": 1.0,
+        "direction": [
+          1.0,
+          -0.2,
+          -0.25
+        ],
+        "delta_m": [
+          -0.006181415288657103,
+          -0.001610277999299457,
+          0.005647083157642464
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "1d72ec3106f6408d6beed8e6fe0c9d8dfdb82f342c2a527821ac5d20bc517df3"
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "e79b2472af1182ecda1bf2bdecf268283ac2490649f106deb873662e4d680af0"
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "db29efb0ef828520c49454741bc9e25e2bdd78d318456e381921db009f2eb043"
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "10fad9632707970dda64c8dbe40e5d93dac14d367d1dec862bf18081ec4b8feb"
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cd2b0094aa864074c93f8bf44bf93161ea16c154c105b3dfbfe1747e9c5c015a"
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cfb4e7a26138c6a657ded3eb6d7060b253af0a2c830e5944d6b13dd1164031b2"
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 1241,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1241
+        }
+      },
+      {
+        "fraction": 0.3,
+        "direction": [
+          0.65,
+          -0.9,
+          0.15
+        ],
+        "delta_m": [
+          -0.005500664310255049,
+          -0.0014329402421139898,
+          0.005025177460457373
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "1d72ec3106f6408d6beed8e6fe0c9d8dfdb82f342c2a527821ac5d20bc517df3"
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "e79b2472af1182ecda1bf2bdecf268283ac2490649f106deb873662e4d680af0"
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "db29efb0ef828520c49454741bc9e25e2bdd78d318456e381921db009f2eb043"
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "10fad9632707970dda64c8dbe40e5d93dac14d367d1dec862bf18081ec4b8feb"
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cd2b0094aa864074c93f8bf44bf93161ea16c154c105b3dfbfe1747e9c5c015a"
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cfb4e7a26138c6a657ded3eb6d7060b253af0a2c830e5944d6b13dd1164031b2"
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 1513,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1513
+        }
+      },
+      {
+        "fraction": 0.3,
+        "direction": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "delta_m": [
+          -0.005500664310255049,
+          -0.0014329402421139898,
+          0.005025177460457373
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "1d72ec3106f6408d6beed8e6fe0c9d8dfdb82f342c2a527821ac5d20bc517df3"
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "e79b2472af1182ecda1bf2bdecf268283ac2490649f106deb873662e4d680af0"
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "db29efb0ef828520c49454741bc9e25e2bdd78d318456e381921db009f2eb043"
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "10fad9632707970dda64c8dbe40e5d93dac14d367d1dec862bf18081ec4b8feb"
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cd2b0094aa864074c93f8bf44bf93161ea16c154c105b3dfbfe1747e9c5c015a"
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cfb4e7a26138c6a657ded3eb6d7060b253af0a2c830e5944d6b13dd1164031b2"
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 986,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 986
+        }
+      },
+      {
+        "fraction": 0.3,
+        "direction": [
+          0.5,
+          0.95,
+          -0.1
+        ],
+        "delta_m": [
+          -0.005500664310255049,
+          -0.0014329402421139898,
+          0.005025177460457373
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "1d72ec3106f6408d6beed8e6fe0c9d8dfdb82f342c2a527821ac5d20bc517df3"
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "e79b2472af1182ecda1bf2bdecf268283ac2490649f106deb873662e4d680af0"
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "db29efb0ef828520c49454741bc9e25e2bdd78d318456e381921db009f2eb043"
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "10fad9632707970dda64c8dbe40e5d93dac14d367d1dec862bf18081ec4b8feb"
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cd2b0094aa864074c93f8bf44bf93161ea16c154c105b3dfbfe1747e9c5c015a"
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cfb4e7a26138c6a657ded3eb6d7060b253af0a2c830e5944d6b13dd1164031b2"
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 986,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 986
+        }
+      },
+      {
+        "fraction": 0.3,
+        "direction": [
+          1.0,
+          -0.2,
+          -0.25
+        ],
+        "delta_m": [
+          -0.005500664310255049,
+          -0.0014329402421139898,
+          0.005025177460457373
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "1d72ec3106f6408d6beed8e6fe0c9d8dfdb82f342c2a527821ac5d20bc517df3"
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "e79b2472af1182ecda1bf2bdecf268283ac2490649f106deb873662e4d680af0"
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "db29efb0ef828520c49454741bc9e25e2bdd78d318456e381921db009f2eb043"
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "10fad9632707970dda64c8dbe40e5d93dac14d367d1dec862bf18081ec4b8feb"
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cd2b0094aa864074c93f8bf44bf93161ea16c154c105b3dfbfe1747e9c5c015a"
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": false,
+            "role": "inward",
+            "issues": [
+              "environment_clearance"
+            ],
+            "source": "cfb4e7a26138c6a657ded3eb6d7060b253af0a2c830e5944d6b13dd1164031b2"
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 986,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 986
+        }
+      }
+    ],
+    "elapsed_s": 50.297613867907785,
+    "approval": false,
+    "physics_advanced": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38747812925440,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6450130,
+  "source_sha256": "74935ca5ca31aa894ce7bee0abb04872571fb2f6d47ddfd0c2d0d841548e67e8",
+  "scratch_removed": true
+}

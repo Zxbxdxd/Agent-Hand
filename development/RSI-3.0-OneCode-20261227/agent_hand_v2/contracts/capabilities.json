@@ -1,0 +1,34 @@
+{
+  "capture": false,
+  "motion_authorized": false,
+  "operations": [
+    "evaluate_grasp",
+    "inspect_grip",
+    "inspect_slip",
+    "refine_grasp",
+    "plan_regrasp",
+    "generate_bimanual_grasps",
+    "evaluate_release",
+    "explain_grasp_failure"
+  ],
+  "optional_sources": [
+    "verified_b74",
+    "confirmed_writes",
+    "paired_encoders",
+    "palm_fk",
+    "same_frame_registration",
+    "calibrated_tactile",
+    "body_preview"
+  ],
+  "production_selected": false,
+  "required_host": [
+    "binding",
+    "monotonic_budget"
+  ],
+  "revision": "2.0.0-rc1",
+  "schema": "agent-hand/2",
+  "signs_plans": false,
+  "simulation_only": true,
+  "tool_contract": "a5ae0f4a7a504a2c6fbd4fa15c0804e1c2a8bf7c8e4daded688c5996f0a3894d",
+  "writes": false
+}

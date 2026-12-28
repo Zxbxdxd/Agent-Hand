@@ -1,0 +1,238 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "809ce6ac00227e4112dd90db",
+      "depth_points": 15406,
+      "shutter_ns": 43960000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271690,
+        "native_points": 348160,
+        "additional_measurements": 76470,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "scope": "inspect_only",
+    "unassigned": 5,
+    "recorded": 5,
+    "unsupported": 0,
+    "rays": [
+      {
+        "intervals": [
+          {
+            "link": "right_hand_base_link",
+            "near": 0.3422069486933826,
+            "far": 0.3620777176319465
+          },
+          {
+            "link": "right_middle_proximal_link",
+            "near": 0.35216517617686544,
+            "far": 0.35491052055902683
+          },
+          {
+            "link": "right_hand_base_link/surface",
+            "near": 0.3422069486933826,
+            "far": 0.3620777176319465
+          },
+          {
+            "link": "right_middle_proximal_link/surface",
+            "near": 0.35216517617686544,
+            "far": 0.35491052055902683
+          }
+        ],
+        "pixel": [
+          313,
+          508
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": false,
+        "shell_match": false,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 0,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_hand_base_link",
+          "triangle": 18641,
+          "farther_than_return": true,
+          "within_original_window": false,
+          "optical_z_m": 0.34504694504904115,
+          "front_face": true,
+          "return_minus_surface_mm": -19.767693829057798
+        },
+        "center_and_distance": false,
+        "depth": 0.328182520961255
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_middle_proximal_link",
+            "near": 0.3690746818021344,
+            "far": 0.379574515391749
+          },
+          {
+            "link": "right_middle_proximal_link/surface",
+            "near": 0.3690746818021344,
+            "far": 0.379574515391749
+          }
+        ],
+        "pixel": [
+          303,
+          485
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": false,
+        "shell_match": false,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 0,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_middle_proximal_link",
+          "triangle": 5018,
+          "farther_than_return": true,
+          "within_original_window": false,
+          "optical_z_m": 0.3718847313998525,
+          "front_face": true,
+          "return_minus_surface_mm": -9.572235276242195
+        },
+        "center_and_distance": false,
+        "depth": 0.3634318261276392
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_middle_distal_link",
+            "near": 0.404266108233882,
+            "far": 0.4176980447515101
+          },
+          {
+            "link": "right_middle_distal_link/surface",
+            "near": 0.404266108233882,
+            "far": 0.4176980447515101
+          }
+        ],
+        "pixel": [
+          293,
+          463
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": false,
+        "shell_match": false,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 0,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003
+        },
+        "center_and_distance": false,
+        "depth": 0.39425479278251396
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_middle_distal_link",
+            "near": 0.3937919330012508,
+            "far": 0.40708160599836063
+          },
+          {
+            "link": "right_middle_distal_link/surface",
+            "near": 0.39379193299916304,
+            "far": 0.40708160599836063
+          }
+        ],
+        "pixel": [
+          295,
+          468
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": false,
+        "shell_match": false,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 0,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_middle_distal_link",
+          "triangle": 7972,
+          "farther_than_return": true,
+          "within_original_window": false,
+          "optical_z_m": 0.3949424495256678,
+          "front_face": true,
+          "return_minus_surface_mm": -10.143989539283643
+        },
+        "center_and_distance": false,
+        "depth": 0.3857697951632679
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_pinky_proximal_link",
+            "near": 0.3597870534200345,
+            "far": 0.3682853920297394
+          },
+          {
+            "link": "right_pinky_proximal_link/surface",
+            "near": 0.3597870534200345,
+            "far": 0.3682853920297394
+          }
+        ],
+        "pixel": [
+          342,
+          491
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": false,
+        "shell_match": false,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 0,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_pinky_proximal_link",
+          "triangle": 5082,
+          "farther_than_return": true,
+          "within_original_window": false,
+          "optical_z_m": 0.3606523965496425,
+          "front_face": true,
+          "return_minus_surface_mm": -12.998678379347025
+        },
+        "center_and_distance": false,
+        "depth": 0.3494437013336644
+      }
+    ],
+    "groups": {
+      "core_unresolved": 5
+    },
+    "elapsed_s": 0.7983244709903374,
+    "has_added_masks": false,
+    "physics_steps": 0,
+    "robot_output": false,
+    "motion_authorized": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38719653904384,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6474291,
+  "source_sha256": "7c1f312997cfa5dea90abda01110fe13c79c352af0f6ec033627e8f0d9f88f2b",
+  "scratch_removed": true
+}

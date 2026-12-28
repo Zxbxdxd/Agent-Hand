@@ -1,0 +1,183 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "7d1fab8dc0a564e135d3fb4a",
+      "depth_points": 15359,
+      "shutter_ns": 29720000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271898,
+        "native_points": 348160,
+        "additional_measurements": 76262,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "source_file": "robot-sweep-0001.npz",
+    "sequence": 16,
+    "sensor_offset": {
+      "frame_id": "7d1fab8dc0a564e135d3fb4a",
+      "observation_id": "7d1fab8dc0a564e135d3fb4a",
+      "instance_id": "cup",
+      "object_id": "cup",
+      "delta_m": [
+        -0.005094984713301176,
+        -0.0013272594393796682,
+        0.004654565503101716
+      ],
+      "offset_m": 0.007027479985224481,
+      "residual_m": 0.00468965512281537,
+      "reference": "support_clearance",
+      "spread_reserve_m": 0.0,
+      "spread_fraction": 0.0,
+      "support_p90_m": 0.001244686364553536,
+      "motion_authorized": false,
+      "pose_changed": false,
+      "original_preview_required": true
+    },
+    "scale_m": 0.0018651709530253583,
+    "unchanged_offset": [
+      -0.005906343907208922,
+      -0.0015386210448483106,
+      0.005395789417813032
+    ],
+    "tests": [
+      {
+        "shift_m": [
+          -0.005906343907208922,
+          -0.0015386210448483106,
+          0.005395789417813032
+        ],
+        "extra_p90": null,
+        "certificate": {
+          "version": "strict-native-hull/1",
+          "side": "right",
+          "certified": true,
+          "checked": 986,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "motion_authorized": false,
+          "total": 986,
+          "intervals": 58,
+          "elapsed_ms": 990.1419940870255
+        }
+      },
+      {
+        "shift_m": [
+          -0.005094984713301176,
+          -0.0013272594393796682,
+          0.004654565503101716
+        ],
+        "extra_p90": 0.0,
+        "certificate": {
+          "version": "strict-native-hull/1",
+          "side": "right",
+          "certified": false,
+          "checked": 22,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "motion_authorized": false,
+          "total": 986,
+          "intervals": 58,
+          "reason": "foreground_depth",
+          "elapsed_ms": 79.88588395528495,
+          "tick": 58,
+          "link": "right_thumb_touch_link"
+        }
+      },
+      {
+        "shift_m": [
+          -0.00550066431025505,
+          -0.00143294024211399,
+          0.005025177460457374
+        ],
+        "extra_p90": 0.3,
+        "certificate": {
+          "version": "strict-native-hull/1",
+          "side": "right",
+          "certified": true,
+          "checked": 986,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "motion_authorized": false,
+          "total": 986,
+          "intervals": 58,
+          "elapsed_ms": 987.1619899058715
+        }
+      },
+      {
+        "shift_m": [
+          -0.005906343907208921,
+          -0.001538621044848312,
+          0.005395789417813031
+        ],
+        "extra_p90": 0.6,
+        "certificate": {
+          "version": "strict-native-hull/1",
+          "side": "right",
+          "certified": true,
+          "checked": 986,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "motion_authorized": false,
+          "total": 986,
+          "intervals": 58,
+          "elapsed_ms": 988.3313139434904
+        }
+      },
+      {
+        "shift_m": [
+          -0.006447250036480753,
+          -0.001679528781827408,
+          0.005889938694287242
+        ],
+        "extra_p90": 1.0,
+        "certificate": {
+          "version": "strict-native-hull/1",
+          "side": "right",
+          "certified": true,
+          "checked": 986,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "motion_authorized": false,
+          "total": 986,
+          "intervals": 58,
+          "elapsed_ms": 977.7666330337524
+        }
+      }
+    ],
+    "negative_controls": [
+      "rgb_boundary",
+      "rgb_boundary",
+      "rgb_boundary"
+    ],
+    "elapsed_s": 4.058006602921523,
+    "physics_steps": 0,
+    "approved": false,
+    "scope": "recorded_closing_sweep_at_hypothetical_wrist_offsets",
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38748126928896,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6450130,
+  "source_sha256": "74935ca5ca31aa894ce7bee0abb04872571fb2f6d47ddfd0c2d0d841548e67e8",
+  "scratch_removed": true
+}

@@ -1,0 +1,852 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "2b9f12c73a6047d91f923237",
+      "depth_points": 15487,
+      "shutter_ns": 31000000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 270969,
+        "native_points": 348160,
+        "additional_measurements": 77191,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "original_id": "agent_hand-b1c15558dad0a39f01c2e16f7d9ab991892349d69630209eb441122f2d0c2983",
+    "evaluated_id": "agent_hand-b1c15558dad0a39f01c2e16f7d9ab991892349d69630209eb441122f2d0c2983",
+    "matched_id": true,
+    "current_approval": false,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "original_sequence": 17,
+    "expected_samples": [
+      114,
+      82
+    ],
+    "expected_trajectory": [
+      "5a305ffdc384209da8084b84ac6883b9640cb12b5b03c4b69ac3b3b0547ad051",
+      "871d995f8982e1e017930204988e46307adbcd90dbb6c21bdd9089aa3c941a2c"
+    ],
+    "observed_samples": [
+      114,
+      82
+    ],
+    "observed_trajectory": [
+      "c8de31abf5a02859ac8f37d3e3d7c7bd8ecea9eba5b97961eb2a136e755e0084",
+      "d8a6062ef0d472d1826ab485ad2b65ab6deb21671a8418bea0abc9e7882eeeb9"
+    ],
+    "same_trajectory": false,
+    "checked": [
+      {
+        "side": "right",
+        "link": "hand",
+        "segment": 1,
+        "hits": [],
+        "contact": null,
+        "intervals": 114,
+        "rays": [
+          {
+            "tick": 0,
+            "self_shadow": 7848,
+            "target_shadow": 0,
+            "other": 76,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_hand_base_link",
+                3010,
+                0,
+                68
+              ],
+              [
+                "right_thumb_metacarpal_link",
+                505,
+                0,
+                0
+              ],
+              [
+                "right_thumb_proximal_link",
+                842,
+                0,
+                0
+              ],
+              [
+                "right_thumb_distal_link",
+                372,
+                0,
+                0
+              ],
+              [
+                "right_thumb_touch_link",
+                296,
+                0,
+                0
+              ],
+              [
+                "right_index_proximal_link",
+                412,
+                0,
+                0
+              ],
+              [
+                "right_index_distal_link",
+                284,
+                0,
+                3
+              ],
+              [
+                "right_index_touch_link",
+                33,
+                0,
+                1
+              ],
+              [
+                "right_middle_proximal_link",
+                448,
+                0,
+                2
+              ],
+              [
+                "right_middle_distal_link",
+                313,
+                0,
+                2
+              ],
+              [
+                "right_middle_touch_link",
+                38,
+                0,
+                0
+              ],
+              [
+                "right_ring_proximal_link",
+                400,
+                0,
+                0
+              ],
+              [
+                "right_ring_distal_link",
+                297,
+                0,
+                0
+              ],
+              [
+                "right_ring_touch_link",
+                38,
+                0,
+                0
+              ],
+              [
+                "right_pinky_proximal_link",
+                343,
+                0,
+                0
+              ],
+              [
+                "right_pinky_distal_link",
+                252,
+                0,
+                0
+              ],
+              [
+                "right_pinky_touch_link",
+                41,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "tick": 1,
+            "self_shadow": 7848,
+            "target_shadow": 0,
+            "other": 75,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_hand_base_link",
+                3010,
+                0,
+                68
+              ],
+              [
+                "right_thumb_metacarpal_link",
+                505,
+                0,
+                0
+              ],
+              [
+                "right_thumb_proximal_link",
+                842,
+                0,
+                0
+              ],
+              [
+                "right_thumb_distal_link",
+                372,
+                0,
+                0
+              ],
+              [
+                "right_thumb_touch_link",
+                293,
+                0,
+                0
+              ],
+              [
+                "right_index_proximal_link",
+                412,
+                0,
+                0
+              ],
+              [
+                "right_index_distal_link",
+                283,
+                0,
+                2
+              ],
+              [
+                "right_index_touch_link",
+                33,
+                0,
+                1
+              ],
+              [
+                "right_middle_proximal_link",
+                448,
+                0,
+                2
+              ],
+              [
+                "right_middle_distal_link",
+                314,
+                0,
+                2
+              ],
+              [
+                "right_middle_touch_link",
+                38,
+                0,
+                0
+              ],
+              [
+                "right_ring_proximal_link",
+                400,
+                0,
+                0
+              ],
+              [
+                "right_ring_distal_link",
+                298,
+                0,
+                0
+              ],
+              [
+                "right_ring_touch_link",
+                39,
+                0,
+                0
+              ],
+              [
+                "right_pinky_proximal_link",
+                343,
+                0,
+                0
+              ],
+              [
+                "right_pinky_distal_link",
+                252,
+                0,
+                0
+              ],
+              [
+                "right_pinky_touch_link",
+                41,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "tick": 11,
+            "self_shadow": 7735,
+            "target_shadow": 0,
+            "other": 70,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_hand_base_link",
+                2998,
+                0,
+                64
+              ],
+              [
+                "right_thumb_metacarpal_link",
+                504,
+                0,
+                0
+              ],
+              [
+                "right_thumb_proximal_link",
+                825,
+                0,
+                0
+              ],
+              [
+                "right_thumb_distal_link",
+                363,
+                0,
+                0
+              ],
+              [
+                "right_thumb_touch_link",
+                267,
+                0,
+                0
+              ],
+              [
+                "right_index_proximal_link",
+                409,
+                0,
+                0
+              ],
+              [
+                "right_index_distal_link",
+                279,
+                0,
+                3
+              ],
+              [
+                "right_index_touch_link",
+                29,
+                0,
+                0
+              ],
+              [
+                "right_middle_proximal_link",
+                437,
+                0,
+                1
+              ],
+              [
+                "right_middle_distal_link",
+                308,
+                0,
+                2
+              ],
+              [
+                "right_middle_touch_link",
+                37,
+                0,
+                0
+              ],
+              [
+                "right_ring_proximal_link",
+                393,
+                0,
+                0
+              ],
+              [
+                "right_ring_distal_link",
+                292,
+                0,
+                0
+              ],
+              [
+                "right_ring_touch_link",
+                37,
+                0,
+                0
+              ],
+              [
+                "right_pinky_proximal_link",
+                341,
+                0,
+                0
+              ],
+              [
+                "right_pinky_distal_link",
+                247,
+                0,
+                0
+              ],
+              [
+                "right_pinky_touch_link",
+                39,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "tick": 28,
+            "self_shadow": 4071,
+            "target_shadow": 0,
+            "other": 6,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_hand_base_link",
+                1962,
+                0,
+                0
+              ],
+              [
+                "right_thumb_metacarpal_link",
+                268,
+                0,
+                0
+              ],
+              [
+                "right_thumb_proximal_link",
+                213,
+                0,
+                0
+              ],
+              [
+                "right_thumb_distal_link",
+                10,
+                0,
+                0
+              ],
+              [
+                "right_index_proximal_link",
+                221,
+                0,
+                1
+              ],
+              [
+                "right_index_distal_link",
+                176,
+                0,
+                2
+              ],
+              [
+                "right_middle_proximal_link",
+                259,
+                0,
+                1
+              ],
+              [
+                "right_middle_distal_link",
+                199,
+                0,
+                2
+              ],
+              [
+                "right_middle_touch_link",
+                1,
+                0,
+                0
+              ],
+              [
+                "right_ring_proximal_link",
+                248,
+                0,
+                0
+              ],
+              [
+                "right_ring_distal_link",
+                184,
+                0,
+                0
+              ],
+              [
+                "right_ring_touch_link",
+                2,
+                0,
+                0
+              ],
+              [
+                "right_pinky_proximal_link",
+                189,
+                0,
+                0
+              ],
+              [
+                "right_pinky_distal_link",
+                145,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "tick": 57,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "tick": 85,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "tick": 113,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "tick": 114,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "link": "hand",
+        "segment": 2,
+        "hits": [],
+        "contact": "cup",
+        "intervals": 81,
+        "rays": [
+          {
+            "tick": 0,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "tick": 1,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "tick": 8,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "tick": 20,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "tick": 40,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "tick": 60,
+            "self_shadow": 0,
+            "target_shadow": 33,
+            "other": 2,
+            "behind": 3,
+            "visible_contact": 30,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_thumb_distal_link",
+                5,
+                0,
+                0
+              ],
+              [
+                "right_thumb_touch_link",
+                28,
+                3,
+                0
+              ],
+              [
+                "right_index_touch_link",
+                2,
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "tick": 80,
+            "self_shadow": 0,
+            "target_shadow": 36,
+            "other": 2,
+            "behind": 5,
+            "visible_contact": 31,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_thumb_distal_link",
+                8,
+                1,
+                0
+              ],
+              [
+                "right_thumb_touch_link",
+                28,
+                4,
+                0
+              ],
+              [
+                "right_index_touch_link",
+                2,
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "tick": 81,
+            "self_shadow": 0,
+            "target_shadow": 36,
+            "other": 2,
+            "behind": 5,
+            "visible_contact": 31,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_thumb_distal_link",
+                8,
+                1,
+                0
+              ],
+              [
+                "right_thumb_touch_link",
+                28,
+                4,
+                0
+              ],
+              [
+                "right_index_touch_link",
+                2,
+                0,
+                2
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "link": "forearm",
+        "segment": 2,
+        "hits": [
+          {
+            "segment": 2,
+            "tick": 47,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          }
+        ],
+        "contact": "cup",
+        "separation": {
+          "separated": true,
+          "intervals": 81,
+          "links": 6,
+          "tests": 18068,
+          "mesh_checks": 40,
+          "points": 15487,
+          "closest_reserve_mm": 0.09326685889310057,
+          "maximum_joint_bow_mm": 0.05971636357245226,
+          "padding_mm": 3.0,
+          "motion_authorized": false
+        }
+      }
+    ],
+    "original_request_preview": {
+      "feasible": false,
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "separation": null,
+      "visibility_evidence": [
+        {
+          "side": "right",
+          "segment": 1,
+          "section": "measured_static",
+          "first_gap": {
+            "part": "right_hand_base_link",
+            "reason": "foreground_depth",
+            "raw_interval": null,
+            "lens": "depth"
+          }
+        },
+        {
+          "side": "right",
+          "segment": 1,
+          "section": "encoder_to_plan",
+          "first_gap": {
+            "part": "right_hand_base_link",
+            "reason": "foreground_depth",
+            "raw_interval": 0,
+            "lens": "depth"
+          }
+        },
+        {
+          "side": "right",
+          "segment": 1,
+          "section": "planned_sweep",
+          "first_gap": {
+            "part": "right_hand_base_link",
+            "reason": "foreground_depth",
+            "raw_interval": 1,
+            "lens": "depth"
+          }
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "section": "planned_sweep",
+          "first_gap": {
+            "part": "right_hand_base_link",
+            "reason": "foreground_depth",
+            "raw_interval": 0,
+            "lens": "depth"
+          }
+        }
+      ],
+      "motion_type": "target",
+      "trajectory_digest": "5388cbd719e5c24b0c08ccb38b0fef5e5df88cd9463c222a0ec0b1bdab2855b6",
+      "clearance_mm": null,
+      "tilt_margin_deg": 5.873,
+      "wrist_mm": 0.454,
+      "arm_issues": [],
+      "contact_checks": 4,
+      "hits": [
+        {
+          "segment": 2,
+          "tick": 47,
+          "side": "right",
+          "link": "forearm",
+          "obstacle": "depth"
+        }
+      ],
+      "visibility": "unverified",
+      "visibility_required": true,
+      "gaps": [
+        {
+          "reason": "foreground_depth",
+          "lens": "depth",
+          "first_tick": 1,
+          "last_tick": 1,
+          "box": 0,
+          "roi": [
+            369,
+            461,
+            422,
+            574
+          ],
+          "missing": 0,
+          "samples": 6156,
+          "self_returns": 3898,
+          "near_return_m": 0.3253510594367981,
+          "required_m": 0.43131,
+          "segment": 1,
+          "side": "right",
+          "link": "hand"
+        },
+        {
+          "reason": "foreground_depth",
+          "lens": "depth",
+          "first_tick": 1,
+          "last_tick": 1,
+          "box": 0,
+          "roi": [
+            261,
+            419,
+            330,
+            515
+          ],
+          "missing": 0,
+          "samples": 6790,
+          "self_returns": 0,
+          "near_return_m": 0.46609317767183706,
+          "required_m": 0.50472,
+          "segment": 2,
+          "side": "right",
+          "link": "hand"
+        }
+      ],
+      "stale": false,
+      "depth_points": 15487,
+      "side": "right",
+      "elapsed_ms": 1353.027052,
+      "motion_authorized": false
+    },
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38850296999936,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6378676,
+  "source_sha256": "3bf697478e25365e58236f49cec15f1fca8b00fa91e7c9f2abce1cd07f82b384",
+  "scratch_removed": true
+}

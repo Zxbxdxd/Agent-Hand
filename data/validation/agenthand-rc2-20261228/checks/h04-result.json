@@ -1,0 +1,112 @@
+{
+  "run": "r3-m8604-17203",
+  "program": "b1b518374a58822447991a36c45e75ba361021624526a4e0db540684218adb6e",
+  "stage": {
+    "gates": {
+      "native_and_protection": true,
+      "independent_lift": false,
+      "complete_grasp": false,
+      "bound_lift": false,
+      "opposition": false,
+      "stable_fk": false,
+      "held_2s": false,
+      "fresh_raised_cup": false,
+      "co_motion": false,
+      "door_not_started": false
+    },
+    "stage_accepted": false,
+    "independent_lift": false,
+    "full_accepted": false,
+    "timed_accepted": false,
+    "full_outcome": {
+      "phase": "stance",
+      "reason": "host_motion_declined",
+      "status": "locked"
+    },
+    "public_calls": 10,
+    "scope": "right_lift_hold_only",
+    "grasp_call": null
+  },
+  "profile": {
+    "provider": "agent_hand_v2",
+    "scope": "right-lift",
+    "seed": 17203,
+    "slot": "m8604",
+    "geometry": {
+      "side": "right",
+      "object_id": "cup",
+      "translation_world_m": [
+        0,
+        0,
+        0.093
+      ],
+      "scale_m": 0.002,
+      "reserve_m": 0.003
+    },
+    "near_leg": true
+  },
+  "activation": false,
+  "calls": 10,
+  "counts": {
+    "preview": 1,
+    "recheck": 1
+  },
+  "dispatches": [
+    {
+      "call": 3,
+      "stamp": true,
+      "recheck_feasible": true,
+      "preflight_reason": [],
+      "recheck_hit": null,
+      "separation": null,
+      "status": "completed",
+      "reason": null,
+      "execution": "completed",
+      "changed": true,
+      "dt_s": 0.8399999999998329,
+      "peak_dq_rad": 2.015005471750486e-05
+    }
+  ],
+  "accepted_rechecks": 1,
+  "unmatched_rechecks": 0,
+  "actual_s": 30.743638756997825,
+  "simulated_s": 22.98,
+  "candidates": 0,
+  "viable": 0,
+  "witness_counts": {},
+  "examples": [],
+  "controller": {
+    "actor_hz": 50,
+    "arm_servo": false,
+    "auxiliary_torque": false,
+    "body_dofs": 29,
+    "feedback": "five_point_only",
+    "fingers": "Revo2",
+    "gait": "FK11",
+    "graph": "8022fb53f9d73d35ec6f15d92d7d9f8046c30ff7e98a0df35ff38eb42e5b9344",
+    "history": "submitted",
+    "history_samples": 8,
+    "ik": "preview_only",
+    "owner": "Metatron",
+    "pd": "graph_native",
+    "planted": "R1-direct-pose",
+    "schema": "single-metatron-onecode/2",
+    "simulation_only": true
+  },
+  "model": "41bc8fbab37291f22610e2fbedb8091b4ee0d473a0d09620e0b03673949f8470",
+  "frames": 3,
+  "gpu_idle_on_close": true,
+  "archive": {
+    "binding": "cbf88be0144f87b9cb30db44a230965d8e1b87632852aae07aeda077ee420cb0",
+    "bytes_unpacked": 17030469,
+    "closed": "ffe35403bd60d5225c222130f8fbbcb9b4f920be54059a8ba22097e6f03d71fb",
+    "count": 216,
+    "file_digest": "37b2b79839728e0768a9d0373228494c513509cd67be8e006075c186afefe8fc",
+    "path": "/shared/zxb-1/runtime/rsi-code/checks/rsi3-oven-evidence-20261227/r3-m8604-17203.tar.gz",
+    "run": "r3-m8604-17203",
+    "schema": "rsi3-cam4-archive/1",
+    "sha256": "3c49f6abd7d0be27725bf9623ee27741f9dc3a7ed6faa5e58cd94b42a31be278",
+    "size": 14142277,
+    "verified": true
+  }
+}

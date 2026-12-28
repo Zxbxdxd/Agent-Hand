@@ -1,0 +1,188 @@
+{
+  "counts_as_physical_validation": false,
+  "invalid": {
+    "input": {
+      "baseline_ref": "right-rules",
+      "feedback_ref": "right-window-1",
+      "motion_authorized": true,
+      "object_ref": {
+        "object_id": "cup",
+        "observation_id": "O1",
+        "region": "body"
+      },
+      "operation": "inspect_grip",
+      "request_id": "r-inspect_grip",
+      "schema": "agent-hand/2",
+      "side": "right"
+    },
+    "output": {
+      "budget_ms": 1000.0,
+      "budget_remaining_ms": 999.93776,
+      "deadline_exceeded": false,
+      "details": {
+        "path": [],
+        "rule": "additionalProperties"
+      },
+      "elapsed_ms": 0.06224,
+      "missing": [],
+      "motion_authorized": false,
+      "operation": "inspect_grip",
+      "physics_advanced": false,
+      "reason": "schema_mismatch",
+      "request_id": "r-inspect_grip",
+      "schema": "agent-hand/2",
+      "status": "invalid_request",
+      "unchecked": []
+    }
+  },
+  "scope": "synthetic_contract_example",
+  "valid": {
+    "input": {
+      "baseline_ref": "right-rules",
+      "feedback_ref": "right-window-1",
+      "object_ref": {
+        "object_id": "cup",
+        "observation_id": "O1",
+        "region": "body"
+      },
+      "operation": "inspect_grip",
+      "request_id": "r-inspect_grip",
+      "schema": "agent-hand/2",
+      "side": "right"
+    },
+    "output": {
+      "budget_ms": 1000.0,
+      "budget_remaining_ms": 999.13512,
+      "command_refs": [
+        "command-0",
+        "command-1",
+        "command-2",
+        "command-3",
+        "command-4"
+      ],
+      "contact_group_satisfied": true,
+      "deadline_exceeded": false,
+      "digit_evidence": {
+        "index": {
+          "drives": [
+            "right_index_proximal_joint"
+          ],
+          "expected": true,
+          "gap_m": 0.001
+        },
+        "middle": {
+          "drives": [
+            "right_middle_proximal_joint"
+          ],
+          "expected": true,
+          "gap_m": 0.001
+        },
+        "pinky": {
+          "drives": [
+            "right_pinky_proximal_joint"
+          ],
+          "expected": false,
+          "gap_m": 0.001
+        },
+        "ring": {
+          "drives": [
+            "right_ring_proximal_joint"
+          ],
+          "expected": false,
+          "gap_m": 0.001
+        },
+        "thumb": {
+          "drives": [
+            "right_thumb_metacarpal_joint",
+            "right_thumb_proximal_joint"
+          ],
+          "expected": true,
+          "gap_m": 0.001
+        }
+      },
+      "digits": {
+        "index": "contact_likely",
+        "middle": "contact_likely",
+        "pinky": "no_residual",
+        "ring": "no_residual",
+        "thumb": "contact_likely"
+      },
+      "drives": {
+        "right_index_proximal_joint": {
+          "blocked": true,
+          "margin_rad": 0.368,
+          "paired_error_ns": 0,
+          "residual_rad": 0.04999999999999999,
+          "valid_ns": 40000000
+        },
+        "right_middle_proximal_joint": {
+          "blocked": true,
+          "margin_rad": 0.368,
+          "paired_error_ns": 0,
+          "residual_rad": 0.04999999999999999,
+          "valid_ns": 40000000
+        },
+        "right_pinky_proximal_joint": {
+          "blocked": false,
+          "margin_rad": 0.418,
+          "paired_error_ns": 0,
+          "residual_rad": 0.0,
+          "valid_ns": 0
+        },
+        "right_ring_proximal_joint": {
+          "blocked": false,
+          "margin_rad": 0.418,
+          "paired_error_ns": 0,
+          "residual_rad": 0.0,
+          "valid_ns": 0
+        },
+        "right_thumb_metacarpal_joint": {
+          "blocked": true,
+          "margin_rad": 0.368,
+          "paired_error_ns": 0,
+          "residual_rad": 0.04999999999999999,
+          "valid_ns": 40000000
+        },
+        "right_thumb_proximal_joint": {
+          "blocked": true,
+          "margin_rad": 0.368,
+          "paired_error_ns": 0,
+          "residual_rad": 0.04999999999999999,
+          "valid_ns": 40000000
+        }
+      },
+      "duration_ns": 40000000,
+      "elapsed_ms": 0.86488,
+      "evidence_ref": "grip-6e1fb6a694e60311beaa4c7e501f522a255046ac7a7ebfa737e7c0c66e9e7f3f",
+      "evidence_refs": [
+        "right-window-1",
+        "right-rules",
+        "grip-a2d6a6789b92c0ad10cb96e6c7901fb11aea0d4d4250d71bbcf2245dfd375120"
+      ],
+      "grasp_epoch": "right-grip",
+      "grip": "load_verified",
+      "last_paired_ns": 1100000000,
+      "load_verified": true,
+      "measured_force_N": null,
+      "measured_lift_m": 0.07,
+      "missing": [],
+      "motion_authorized": false,
+      "object_following": true,
+      "object_id": "cup",
+      "obstructed": [],
+      "operation": "inspect_grip",
+      "opposition": true,
+      "phase": "holding",
+      "physics_advanced": false,
+      "recommended_action": "review_next_stage",
+      "request_id": "r-inspect_grip",
+      "schema": "agent-hand/2",
+      "side": "right",
+      "stability": "stable_hold",
+      "status": "completed",
+      "submission": 104,
+      "unchecked": [],
+      "valid_until_ns": 1150000000
+    }
+  }
+}

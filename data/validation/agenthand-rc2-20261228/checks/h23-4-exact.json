@@ -1,0 +1,697 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "d505983fc57a54bf8ba0976e",
+      "depth_points": 15583,
+      "shutter_ns": 45440000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 272519,
+        "native_points": 348160,
+        "additional_measurements": 75641,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "recorded_geometry": true,
+    "call": 25,
+    "file": "robot-sweep-0002.npz",
+    "measured_candidate": "agent_hand-0ca1c4da7b284f88cac90f9253144756cabc383136a05975239370a72d757955",
+    "issues": [
+      "view_coverage_insufficient"
+    ],
+    "certificates": [
+      {
+        "certificate": {
+          "boxes_sha256": "492de0b5e45d78d5297f126ead3e9ab737fd70c9b67b99afa7c275f2e99aaf9f",
+          "certified": true,
+          "closest_reserve_mm": 0.8319908113791287,
+          "intervals": 60,
+          "links": 6,
+          "maximum_joint_bow_mm": 0.1070601492606378,
+          "mesh_checks": 0,
+          "minimum_extra_mm": 0.01,
+          "motion_authorized": false,
+          "padding_mm": 3.0,
+          "points": 15583,
+          "separated": true,
+          "tests": 13848
+        },
+        "frame_id": "d505983fc57a54bf8ba0976e",
+        "link": "forearm",
+        "motion_authorized": false,
+        "original": [
+          {
+            "link": "forearm",
+            "obstacle": "depth",
+            "segment": 2,
+            "side": "right",
+            "tick": 36
+          }
+        ],
+        "segment": 2,
+        "side": "right",
+        "stage": "forearm",
+        "version": "bound-forearm-depth/1",
+        "witness": []
+      }
+    ],
+    "reports": [
+      {
+        "segment": 1,
+        "intervals": 175,
+        "reported": {
+          "reason": "foreground_depth",
+          "lens": "depth",
+          "first_tick": 1,
+          "last_tick": 1,
+          "box": 0,
+          "roi": [
+            323,
+            475,
+            395,
+            604
+          ],
+          "missing": 0,
+          "samples": 9490,
+          "self_returns": 6182,
+          "near_return_m": 0.26505028768441175,
+          "required_m": 0.38618
+        },
+        "examples": [
+          {
+            "index": 0,
+            "summary": {
+              "shadow": 11206,
+              "initial": 11206,
+              "unknown": 1,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": {}
+          },
+          {
+            "index": 1,
+            "summary": {
+              "shadow": 11204,
+              "initial": 11204,
+              "unknown": 1,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": {}
+          },
+          {
+            "index": 2,
+            "summary": {
+              "shadow": 11203,
+              "initial": 11203,
+              "unknown": 1,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 3,
+            "summary": {
+              "shadow": 11199,
+              "initial": 11199,
+              "unknown": 1,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 4,
+            "summary": {
+              "shadow": 11198,
+              "initial": 11198,
+              "unknown": 1,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 9,
+            "summary": {
+              "shadow": 11166,
+              "initial": 11166,
+              "unknown": 1,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 18,
+            "summary": {
+              "shadow": 10814,
+              "initial": 10453,
+              "unknown": 1,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 166,
+              "self_new": 361,
+              "target_new": 0,
+              "self_behind": 195,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 26,
+            "summary": {
+              "shadow": 9990,
+              "initial": 7458,
+              "unknown": 1,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 823,
+              "self_new": 2532,
+              "target_new": 0,
+              "self_behind": 1709,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 35,
+            "summary": {
+              "shadow": 8167,
+              "initial": 4760,
+              "unknown": 2,
+              "missing": 0,
+              "unidentified_new": 1,
+              "first_surface_new": 786,
+              "self_new": 3406,
+              "target_new": 0,
+              "self_behind": 2620,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 44,
+            "summary": {
+              "shadow": 6576,
+              "initial": 3443,
+              "unknown": 2,
+              "missing": 0,
+              "unidentified_new": 2,
+              "first_surface_new": 780,
+              "self_new": 3131,
+              "target_new": 0,
+              "self_behind": 2351,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 52,
+            "summary": {
+              "shadow": 5047,
+              "initial": 2586,
+              "unknown": 2,
+              "missing": 0,
+              "unidentified_new": 2,
+              "first_surface_new": 758,
+              "self_new": 2459,
+              "target_new": 0,
+              "self_behind": 1701,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 61,
+            "summary": {
+              "shadow": 3500,
+              "initial": 995,
+              "unknown": 4,
+              "missing": 0,
+              "unidentified_new": 4,
+              "first_surface_new": 766,
+              "self_new": 2501,
+              "target_new": 0,
+              "self_behind": 1735,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 70,
+            "summary": {
+              "shadow": 2386,
+              "initial": 661,
+              "unknown": 7,
+              "missing": 0,
+              "unidentified_new": 7,
+              "first_surface_new": 463,
+              "self_new": 1718,
+              "target_new": 0,
+              "self_behind": 1255,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 79,
+            "summary": {
+              "shadow": 1439,
+              "initial": 110,
+              "unknown": 7,
+              "missing": 0,
+              "unidentified_new": 7,
+              "first_surface_new": 314,
+              "self_new": 1322,
+              "target_new": 0,
+              "self_behind": 1008,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 88,
+            "summary": {
+              "shadow": 757,
+              "initial": 19,
+              "unknown": 2,
+              "missing": 0,
+              "unidentified_new": 2,
+              "first_surface_new": 131,
+              "self_new": 736,
+              "target_new": 0,
+              "self_behind": 605,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 96,
+            "summary": {
+              "shadow": 297,
+              "initial": 0,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 36,
+              "self_new": 297,
+              "target_new": 0,
+              "self_behind": 261,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 105,
+            "summary": {
+              "shadow": 36,
+              "initial": 0,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 36,
+              "target_new": 0,
+              "self_behind": 36,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 114,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 122,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 131,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 140,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 149,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 158,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 166,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 175,
+            "summary": {},
+            "example": {}
+          }
+        ]
+      },
+      {
+        "segment": 2,
+        "intervals": 60,
+        "reported": {
+          "reason": "foreground_depth",
+          "lens": "depth",
+          "first_tick": 1,
+          "last_tick": 1,
+          "box": 0,
+          "roi": [
+            248,
+            423,
+            317,
+            517
+          ],
+          "missing": 0,
+          "samples": 6650,
+          "self_returns": 0,
+          "near_return_m": 0.47101747743421274,
+          "required_m": 0.51512
+        },
+        "examples": [
+          {
+            "index": 0,
+            "summary": {},
+            "example": {}
+          },
+          {
+            "index": 1,
+            "summary": {},
+            "example": {}
+          },
+          {
+            "index": 2,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 3,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 4,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 6,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 9,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 12,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 15,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 18,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 21,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 24,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 27,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 30,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 33,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 36,
+            "summary": {
+              "shadow": 9,
+              "initial": 0,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 9,
+              "self_new": 0,
+              "target_new": 9,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 39,
+            "summary": {
+              "shadow": 26,
+              "initial": 0,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 25,
+              "self_new": 0,
+              "target_new": 26,
+              "self_behind": 0,
+              "object_behind": 1
+            },
+            "example": null
+          },
+          {
+            "index": 42,
+            "summary": {
+              "shadow": 42,
+              "initial": 0,
+              "unknown": 3,
+              "missing": 0,
+              "unidentified_new": 3,
+              "first_surface_new": 36,
+              "self_new": 0,
+              "target_new": 39,
+              "self_behind": 0,
+              "object_behind": 3
+            },
+            "example": null
+          },
+          {
+            "index": 45,
+            "summary": {
+              "shadow": 44,
+              "initial": 0,
+              "unknown": 3,
+              "missing": 0,
+              "unidentified_new": 3,
+              "first_surface_new": 39,
+              "self_new": 0,
+              "target_new": 41,
+              "self_behind": 0,
+              "object_behind": 2
+            },
+            "example": null
+          },
+          {
+            "index": 48,
+            "summary": {
+              "shadow": 44,
+              "initial": 0,
+              "unknown": 3,
+              "missing": 0,
+              "unidentified_new": 3,
+              "first_surface_new": 38,
+              "self_new": 0,
+              "target_new": 41,
+              "self_behind": 0,
+              "object_behind": 3
+            },
+            "example": null
+          },
+          {
+            "index": 51,
+            "summary": {
+              "shadow": 44,
+              "initial": 0,
+              "unknown": 3,
+              "missing": 0,
+              "unidentified_new": 3,
+              "first_surface_new": 38,
+              "self_new": 0,
+              "target_new": 41,
+              "self_behind": 0,
+              "object_behind": 3
+            },
+            "example": null
+          },
+          {
+            "index": 54,
+            "summary": {
+              "shadow": 44,
+              "initial": 0,
+              "unknown": 3,
+              "missing": 0,
+              "unidentified_new": 3,
+              "first_surface_new": 38,
+              "self_new": 0,
+              "target_new": 41,
+              "self_behind": 0,
+              "object_behind": 3
+            },
+            "example": null
+          },
+          {
+            "index": 57,
+            "summary": {
+              "shadow": 44,
+              "initial": 0,
+              "unknown": 3,
+              "missing": 0,
+              "unidentified_new": 3,
+              "first_surface_new": 38,
+              "self_new": 0,
+              "target_new": 41,
+              "self_behind": 0,
+              "object_behind": 3
+            },
+            "example": null
+          },
+          {
+            "index": 60,
+            "summary": {
+              "shadow": 44,
+              "initial": 0,
+              "unknown": 3,
+              "missing": 0,
+              "unidentified_new": 3,
+              "first_surface_new": 38,
+              "self_new": 0,
+              "target_new": 41,
+              "self_behind": 0,
+              "object_behind": 3
+            },
+            "example": {
+              "right_thumb_distal_link": {
+                "pixel": [
+                  249,
+                  417
+                ],
+                "lo": 0.5683433947262176,
+                "hi": 0.5797755877377615,
+                "z": 0.5756837306786863,
+                "self_hit": false,
+                "target": true,
+                "unmatched": false
+              },
+              "right_thumb_touch_link": {
+                "pixel": [
+                  251,
+                  417
+                ],
+                "lo": 0.5686910074209197,
+                "hi": 0.5799565248616927,
+                "z": 0.5707686060522741,
+                "self_hit": false,
+                "target": true,
+                "unmatched": false
+              },
+              "right_index_touch_link": {
+                "pixel": [
+                  279,
+                  415
+                ],
+                "lo": 0.5890518822313255,
+                "hi": 0.5970595384872971,
+                "z": 0.5899155900784915,
+                "self_hit": false,
+                "target": false,
+                "unmatched": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "elapsed_s": 5.487214674940333,
+    "samples_not_continuous": true,
+    "physics_steps": 0,
+    "new_frames": 0,
+    "motion_authorized": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38837626175488,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6393765,
+  "source_sha256": "d89cf71e4c44b2e50d4fa3eb337ca83fa0fff465e603f1a63674964fca2d6d6d",
+  "scratch_removed": true
+}

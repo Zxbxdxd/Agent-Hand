@@ -1,0 +1,844 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "e4c09a2ad66f52f04e661609",
+      "depth_points": 15276,
+      "shutter_ns": 43940000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271212,
+        "native_points": 348160,
+        "additional_measurements": 76948,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "scope": "two_empty_steps_only",
+    "earlier": [
+      "observed_surface",
+      "environment_clearance",
+      "view_coverage_insufficient"
+    ],
+    "hints": 5,
+    "total": 66,
+    "cost_ms": 70.31051709782332,
+    "elapsed_s": 7.467216027085669,
+    "results": [
+      {
+        "original": {
+          "delta": [
+            0.009,
+            -0.014,
+            0.086
+          ],
+          "rotation_world": [
+            -0.4270219124153022,
+            -0.18859571955965415,
+            -0.13588842682360736
+          ],
+          "scale": 0.33,
+          "goal_gap": 1.4733061702482162,
+          "axis": [
+            -1.2940057951978854,
+            -0.5715021804838004,
+            -0.41178311158668895
+          ],
+          "image_margin": 20.687913081340866,
+          "contact_overlap": 194,
+          "entry_overlap": 51,
+          "cost": 527.8403620659674,
+          "arm_margin_m": 0.0466
+        },
+        "first_delta": [
+          0.004230000000000005,
+          -0.03158000000000007,
+          0.033420000000000054
+        ],
+        "fraction": 0.31,
+        "relative_mm": [
+          0,
+          -25,
+          -7
+        ],
+        "inside": 4,
+        "near": 12,
+        "score": 623.7134190460134,
+        "motion_authorized": false,
+        "preview": {
+          "feasible": true,
+          "issues": [],
+          "hits": [],
+          "motion_type": "inward",
+          "wrist_mm": 0.042
+        }
+      },
+      {
+        "original": {
+          "delta": [
+            0.009,
+            -0.014,
+            0.092
+          ],
+          "rotation_world": [
+            -0.4270219124153022,
+            -0.18859571955965415,
+            -0.13588842682360736
+          ],
+          "scale": 0.33,
+          "goal_gap": 1.4733061702482162,
+          "axis": [
+            -1.2940057951978854,
+            -0.5715021804838004,
+            -0.41178311158668895
+          ],
+          "image_margin": 15.500799176267265,
+          "contact_overlap": 200,
+          "entry_overlap": 48,
+          "cost": 540.3395628897001,
+          "arm_margin_m": 0.0446
+        },
+        "first_delta": [
+          0.004230000000000005,
+          -0.03158000000000007,
+          0.03624000000000006
+        ],
+        "fraction": 0.31,
+        "relative_mm": [
+          0,
+          -25,
+          -7
+        ],
+        "inside": 4,
+        "near": 12,
+        "score": 636.2126198697462,
+        "motion_authorized": false,
+        "preview": {
+          "feasible": true,
+          "issues": [],
+          "hits": [],
+          "motion_type": "inward",
+          "wrist_mm": 0.047
+        }
+      },
+      {
+        "original": {
+          "delta": [
+            0.009,
+            -0.014,
+            0.092
+          ],
+          "rotation_world": [
+            -0.36232162265540796,
+            -0.16002061053546413,
+            -0.11529927124427292
+          ],
+          "scale": 0.28,
+          "goal_gap": 1.4733061702482162,
+          "axis": [
+            -1.2940057951978854,
+            -0.5715021804838004,
+            -0.41178311158668895
+          ],
+          "image_margin": 12.777740409426315,
+          "contact_overlap": 202,
+          "entry_overlap": 47,
+          "cost": 552.6924994226581,
+          "arm_margin_m": 0.047200000000000006
+        },
+        "first_delta": [
+          0.004230000000000005,
+          -0.03158000000000007,
+          0.03624000000000006
+        ],
+        "fraction": 0.31,
+        "relative_mm": [
+          0,
+          -25,
+          -7
+        ],
+        "inside": 4,
+        "near": 12,
+        "score": 648.5655564027041,
+        "motion_authorized": false,
+        "preview": {
+          "feasible": true,
+          "issues": [],
+          "hits": [],
+          "motion_type": "inward",
+          "wrist_mm": 0.047
+        }
+      },
+      {
+        "original": {
+          "delta": [
+            0.009,
+            -0.014,
+            0.086
+          ],
+          "rotation_world": [
+            -0.36232162265540796,
+            -0.16002061053546413,
+            -0.11529927124427292
+          ],
+          "scale": 0.28,
+          "goal_gap": 1.4733061702482162,
+          "axis": [
+            -1.2940057951978854,
+            -0.5715021804838004,
+            -0.41178311158668895
+          ],
+          "image_margin": 18.47887022670784,
+          "contact_overlap": 200,
+          "entry_overlap": 57,
+          "cost": 552.9913696053766,
+          "arm_margin_m": 0.0494
+        },
+        "first_delta": [
+          0.004230000000000005,
+          -0.03158000000000007,
+          0.033420000000000054
+        ],
+        "fraction": 0.31,
+        "relative_mm": [
+          0,
+          -25,
+          -7
+        ],
+        "inside": 4,
+        "near": 12,
+        "score": 648.8644265854226,
+        "motion_authorized": false,
+        "preview": {
+          "feasible": true,
+          "issues": [],
+          "hits": [],
+          "motion_type": "inward",
+          "wrist_mm": 0.042
+        }
+      },
+      {
+        "original": {
+          "delta": [
+            0.009,
+            -0.014,
+            0.086
+          ],
+          "rotation_world": [
+            -0.4270219124153022,
+            -0.18859571955965415,
+            -0.13588842682360736
+          ],
+          "scale": 0.33,
+          "goal_gap": 1.4733061702482162,
+          "axis": [
+            -1.2940057951978854,
+            -0.5715021804838004,
+            -0.41178311158668895
+          ],
+          "image_margin": 20.687913081340866,
+          "contact_overlap": 194,
+          "entry_overlap": 51,
+          "cost": 527.8403620659674,
+          "arm_margin_m": 0.0466
+        },
+        "first_delta": [
+          0.004230000000000005,
+          -0.03158000000000007,
+          0.033420000000000054
+        ],
+        "fraction": 0.68,
+        "relative_mm": [
+          0,
+          -25,
+          -7
+        ],
+        "inside": 5,
+        "near": 12,
+        "score": 623.4134190460134,
+        "motion_authorized": false,
+        "preview": {
+          "feasible": true,
+          "issues": [],
+          "hits": [],
+          "motion_type": "inward",
+          "wrist_mm": 0.044
+        }
+      },
+      {
+        "original": {
+          "delta": [
+            0.009,
+            -0.014,
+            0.086
+          ],
+          "rotation_world": [
+            -0.4270219124153022,
+            -0.18859571955965415,
+            -0.13588842682360736
+          ],
+          "scale": 0.33,
+          "goal_gap": 1.4733061702482162,
+          "axis": [
+            -1.2940057951978854,
+            -0.5715021804838004,
+            -0.41178311158668895
+          ],
+          "image_margin": 20.687913081340866,
+          "contact_overlap": 194,
+          "entry_overlap": 51,
+          "cost": 527.8403620659674,
+          "arm_margin_m": 0.0466
+        },
+        "first_delta": [
+          0.004230000000000005,
+          -0.03158000000000007,
+          0.033420000000000054
+        ],
+        "fraction": 0.5,
+        "relative_mm": [
+          0,
+          -25,
+          -7
+        ],
+        "inside": 5,
+        "near": 13,
+        "score": 624.0134190460134,
+        "motion_authorized": false,
+        "preview": {
+          "feasible": true,
+          "issues": [],
+          "hits": [],
+          "motion_type": "inward",
+          "wrist_mm": 0.043
+        }
+      },
+      {
+        "original": {
+          "delta": [
+            0.009,
+            -0.014,
+            0.092
+          ],
+          "rotation_world": [
+            -0.4270219124153022,
+            -0.18859571955965415,
+            -0.13588842682360736
+          ],
+          "scale": 0.33,
+          "goal_gap": 1.4733061702482162,
+          "axis": [
+            -1.2940057951978854,
+            -0.5715021804838004,
+            -0.41178311158668895
+          ],
+          "image_margin": 15.500799176267265,
+          "contact_overlap": 200,
+          "entry_overlap": 48,
+          "cost": 540.3395628897001,
+          "arm_margin_m": 0.0446
+        },
+        "first_delta": [
+          0.004230000000000005,
+          -0.03158000000000007,
+          0.03624000000000006
+        ],
+        "fraction": 0.5,
+        "relative_mm": [
+          0,
+          -25,
+          -7
+        ],
+        "inside": 5,
+        "near": 12,
+        "score": 630.5126198697461,
+        "motion_authorized": false,
+        "preview": {
+          "feasible": true,
+          "issues": [],
+          "hits": [],
+          "motion_type": "inward",
+          "wrist_mm": 0.048
+        }
+      },
+      {
+        "original": {
+          "delta": [
+            0.009,
+            -0.014,
+            0.092
+          ],
+          "rotation_world": [
+            -0.4270219124153022,
+            -0.18859571955965415,
+            -0.13588842682360736
+          ],
+          "scale": 0.33,
+          "goal_gap": 1.4733061702482162,
+          "axis": [
+            -1.2940057951978854,
+            -0.5715021804838004,
+            -0.41178311158668895
+          ],
+          "image_margin": 15.500799176267265,
+          "contact_overlap": 200,
+          "entry_overlap": 48,
+          "cost": 540.3395628897001,
+          "arm_margin_m": 0.0446
+        },
+        "first_delta": [
+          0.004230000000000005,
+          -0.03158000000000007,
+          0.03624000000000006
+        ],
+        "fraction": 0.68,
+        "relative_mm": [
+          0,
+          -25,
+          -7
+        ],
+        "inside": 5,
+        "near": 13,
+        "score": 641.9126198697461,
+        "motion_authorized": false,
+        "preview": {
+          "feasible": true,
+          "issues": [],
+          "hits": [],
+          "motion_type": "inward",
+          "wrist_mm": 0.05
+        }
+      },
+      {
+        "original": {
+          "delta": [
+            0.009,
+            -0.014,
+            0.092
+          ],
+          "rotation_world": [
+            -0.36232162265540796,
+            -0.16002061053546413,
+            -0.11529927124427292
+          ],
+          "scale": 0.28,
+          "goal_gap": 1.4733061702482162,
+          "axis": [
+            -1.2940057951978854,
+            -0.5715021804838004,
+            -0.41178311158668895
+          ],
+          "image_margin": 12.777740409426315,
+          "contact_overlap": 202,
+          "entry_overlap": 47,
+          "cost": 552.6924994226581,
+          "arm_margin_m": 0.047200000000000006
+        },
+        "first_delta": [
+          0.004230000000000005,
+          -0.03158000000000007,
+          0.03624000000000006
+        ],
+        "fraction": 0.5,
+        "relative_mm": [
+          0,
+          -25,
+          -7
+        ],
+        "inside": 5,
+        "near": 12,
+        "score": 642.8655564027041,
+        "motion_authorized": false,
+        "preview": {
+          "feasible": true,
+          "issues": [],
+          "hits": [],
+          "motion_type": "inward",
+          "wrist_mm": 0.048
+        }
+      },
+      {
+        "original": {
+          "delta": [
+            0.009,
+            -0.014,
+            0.086
+          ],
+          "rotation_world": [
+            -0.36232162265540796,
+            -0.16002061053546413,
+            -0.11529927124427292
+          ],
+          "scale": 0.28,
+          "goal_gap": 1.4733061702482162,
+          "axis": [
+            -1.2940057951978854,
+            -0.5715021804838004,
+            -0.41178311158668895
+          ],
+          "image_margin": 18.47887022670784,
+          "contact_overlap": 200,
+          "entry_overlap": 57,
+          "cost": 552.9913696053766,
+          "arm_margin_m": 0.0494
+        },
+        "first_delta": [
+          0.004230000000000005,
+          -0.03158000000000007,
+          0.033420000000000054
+        ],
+        "fraction": 0.5,
+        "relative_mm": [
+          0,
+          -25,
+          -7
+        ],
+        "inside": 5,
+        "near": 12,
+        "score": 643.1644265854226,
+        "motion_authorized": false,
+        "preview": {
+          "feasible": true,
+          "issues": [],
+          "hits": [],
+          "motion_type": "inward",
+          "wrist_mm": 0.043
+        }
+      },
+      {
+        "original": {
+          "delta": [
+            0.009,
+            -0.014,
+            0.092
+          ],
+          "rotation_world": [
+            -0.36232162265540796,
+            -0.16002061053546413,
+            -0.11529927124427292
+          ],
+          "scale": 0.28,
+          "goal_gap": 1.4733061702482162,
+          "axis": [
+            -1.2940057951978854,
+            -0.5715021804838004,
+            -0.41178311158668895
+          ],
+          "image_margin": 12.777740409426315,
+          "contact_overlap": 202,
+          "entry_overlap": 47,
+          "cost": 552.6924994226581,
+          "arm_margin_m": 0.047200000000000006
+        },
+        "first_delta": [
+          0.004230000000000005,
+          -0.03158000000000007,
+          0.03624000000000006
+        ],
+        "fraction": 0.68,
+        "relative_mm": [
+          0,
+          -25,
+          -7
+        ],
+        "inside": 5,
+        "near": 13,
+        "score": 654.2655564027041,
+        "motion_authorized": false,
+        "preview": {
+          "feasible": true,
+          "issues": [],
+          "hits": [],
+          "motion_type": "inward",
+          "wrist_mm": 0.049
+        }
+      },
+      {
+        "original": {
+          "delta": [
+            0.009,
+            -0.014,
+            0.086
+          ],
+          "rotation_world": [
+            -0.36232162265540796,
+            -0.16002061053546413,
+            -0.11529927124427292
+          ],
+          "scale": 0.28,
+          "goal_gap": 1.4733061702482162,
+          "axis": [
+            -1.2940057951978854,
+            -0.5715021804838004,
+            -0.41178311158668895
+          ],
+          "image_margin": 18.47887022670784,
+          "contact_overlap": 200,
+          "entry_overlap": 57,
+          "cost": 552.9913696053766,
+          "arm_margin_m": 0.0494
+        },
+        "first_delta": [
+          0.004230000000000005,
+          -0.03158000000000007,
+          0.033420000000000054
+        ],
+        "fraction": 0.68,
+        "relative_mm": [
+          0,
+          -25,
+          -7
+        ],
+        "inside": 5,
+        "near": 13,
+        "score": 654.5644265854226,
+        "motion_authorized": false,
+        "preview": {
+          "feasible": true,
+          "issues": [],
+          "hits": [],
+          "motion_type": "inward",
+          "wrist_mm": 0.044
+        }
+      },
+      {
+        "original": {
+          "delta": [
+            -0.007,
+            0.0,
+            0.086
+          ],
+          "rotation_world": [
+            -0.4270219124153022,
+            -0.18859571955965415,
+            -0.13588842682360736
+          ],
+          "scale": 0.33,
+          "goal_gap": 1.4733061702482162,
+          "axis": [
+            -1.2940057951978854,
+            -0.5715021804838004,
+            -0.41178311158668895
+          ],
+          "image_margin": 37.17655667541908,
+          "contact_overlap": 260,
+          "entry_overlap": 111,
+          "cost": 719.8403620659674,
+          "arm_margin_m": 0.036199999999999996
+        },
+        "first_delta": [
+          -0.003290000000000006,
+          -0.025000000000000053,
+          0.033420000000000054
+        ],
+        "fraction": 0.68,
+        "relative_mm": [
+          0,
+          -25,
+          -7
+        ],
+        "inside": 7,
+        "near": 19,
+        "score": 857.4134190460134,
+        "motion_authorized": false,
+        "preview": {
+          "feasible": true,
+          "issues": [],
+          "hits": [],
+          "motion_type": "inward",
+          "wrist_mm": 0.052
+        }
+      },
+      {
+        "original": {
+          "delta": [
+            -0.007,
+            0.0,
+            0.086
+          ],
+          "rotation_world": [
+            -0.4270219124153022,
+            -0.18859571955965415,
+            -0.13588842682360736
+          ],
+          "scale": 0.33,
+          "goal_gap": 1.4733061702482162,
+          "axis": [
+            -1.2940057951978854,
+            -0.5715021804838004,
+            -0.41178311158668895
+          ],
+          "image_margin": 37.17655667541908,
+          "contact_overlap": 260,
+          "entry_overlap": 111,
+          "cost": 719.8403620659674,
+          "arm_margin_m": 0.036199999999999996
+        },
+        "first_delta": [
+          -0.003290000000000006,
+          -0.025000000000000053,
+          0.033420000000000054
+        ],
+        "fraction": 0.31,
+        "relative_mm": [
+          0,
+          -25,
+          -7
+        ],
+        "inside": 8,
+        "near": 16,
+        "score": 839.7134190460134,
+        "motion_authorized": false,
+        "preview": {
+          "feasible": false,
+          "issues": [
+            "environment_clearance"
+          ],
+          "hits": [
+            {
+              "segment": 1,
+              "tick": 12,
+              "side": "right",
+              "link": "hand",
+              "obstacle": "depth"
+            }
+          ],
+          "motion_type": "inward",
+          "wrist_mm": 0.048
+        }
+      },
+      {
+        "original": {
+          "delta": [
+            0.009,
+            -0.014,
+            0.086
+          ],
+          "rotation_world": [
+            -0.4270219124153022,
+            -0.18859571955965415,
+            -0.13588842682360736
+          ],
+          "scale": 0.33,
+          "goal_gap": 1.4733061702482162,
+          "axis": [
+            -1.2940057951978854,
+            -0.5715021804838004,
+            -0.41178311158668895
+          ],
+          "image_margin": 20.687913081340866,
+          "contact_overlap": 194,
+          "entry_overlap": 51,
+          "cost": 527.8403620659674,
+          "arm_margin_m": 0.0466
+        },
+        "first_delta": [
+          0.004230000000000006,
+          -0.006580000000000014,
+          0.04042000000000006
+        ],
+        "fraction": 0.31,
+        "relative_mm": [
+          0,
+          0,
+          0
+        ],
+        "inside": 10,
+        "near": 12,
+        "score": 605.5403620659674,
+        "motion_authorized": false,
+        "preview": {
+          "feasible": false,
+          "issues": [
+            "environment_clearance"
+          ],
+          "hits": [
+            {
+              "segment": 1,
+              "tick": 10,
+              "side": "right",
+              "link": "hand",
+              "obstacle": "depth"
+            }
+          ],
+          "motion_type": "inward",
+          "wrist_mm": 0.047
+        }
+      },
+      {
+        "original": {
+          "delta": [
+            0.009,
+            -0.014,
+            0.086
+          ],
+          "rotation_world": [
+            -0.4270219124153022,
+            -0.18859571955965415,
+            -0.13588842682360736
+          ],
+          "scale": 0.33,
+          "goal_gap": 1.4733061702482162,
+          "axis": [
+            -1.2940057951978854,
+            -0.5715021804838004,
+            -0.41178311158668895
+          ],
+          "image_margin": 20.687913081340866,
+          "contact_overlap": 194,
+          "entry_overlap": 51,
+          "cost": 527.8403620659674,
+          "arm_margin_m": 0.0466
+        },
+        "first_delta": [
+          0.004230000000000006,
+          -0.006580000000000014,
+          0.04042000000000006
+        ],
+        "fraction": 0.5,
+        "relative_mm": [
+          0,
+          0,
+          0
+        ],
+        "inside": 10,
+        "near": 13,
+        "score": 605.8403620659674,
+        "motion_authorized": false,
+        "preview": {
+          "feasible": false,
+          "issues": [
+            "environment_clearance"
+          ],
+          "hits": [
+            {
+              "segment": 1,
+              "tick": 11,
+              "side": "right",
+              "link": "hand",
+              "obstacle": "depth"
+            }
+          ],
+          "motion_type": "inward",
+          "wrist_mm": 0.046
+        }
+      }
+    ],
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38687131070464,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6519952,
+  "source_sha256": "b12ddd8c61687a51a9b17736c1e441f2da5e21ffed5326f3cfb42c0d7edd6ac1",
+  "scratch_removed": true
+}

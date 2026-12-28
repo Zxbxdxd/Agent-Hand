@@ -1,0 +1,1191 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "f7d5ab9483d1a3f84e58b375",
+      "depth_points": 16523,
+      "shutter_ns": 20120000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 273024,
+        "native_points": 348160,
+        "additional_measurements": 75136,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "logged": {
+      "xy_m": [
+        0.6666011962497803,
+        0.517666731747716
+      ],
+      "yaw_rad": 0.13295031248065825,
+      "held": []
+    },
+    "assumptions": "no navigation error or tracking error; full live preflight mandatory",
+    "proposals": [
+      [
+        0.115,
+        0.21,
+        0.063,
+        0.42,
+        2.45
+      ],
+      [
+        0.08,
+        0.21,
+        0.063,
+        0.42,
+        2.45
+      ],
+      [
+        0.145,
+        0.21,
+        0.063,
+        0.72,
+        1.89
+      ],
+      [
+        0.115,
+        0.148,
+        0.119,
+        0.42,
+        2.45
+      ],
+      [
+        0.145,
+        0.148,
+        0.119,
+        0.42,
+        2.45
+      ],
+      [
+        0.14,
+        0.16,
+        0.116,
+        0.56,
+        1.46
+      ],
+      [
+        0.115,
+        0.265,
+        0.063,
+        0.72,
+        1.89
+      ],
+      [
+        0.08,
+        0.265,
+        0.063,
+        0.42,
+        2.45
+      ]
+    ],
+    "trials": [
+      {
+        "limit": 0.636,
+        "margin": 0.164,
+        "aim": 0.19,
+        "delta": [
+          0.6352994066254092,
+          0.555635369591788
+        ],
+        "yaw": 0.13295031248065825,
+        "n": 248,
+        "items": [
+          {
+            "index": 0,
+            "screened": true
+          },
+          {
+            "index": 1,
+            "screened": true
+          },
+          {
+            "index": 2,
+            "screened": true
+          },
+          {
+            "index": 3,
+            "screened": true
+          },
+          {
+            "index": 4,
+            "screened": true
+          },
+          {
+            "index": 5,
+            "screened": true
+          },
+          {
+            "index": 6,
+            "screened": true
+          },
+          {
+            "index": 7,
+            "screened": true
+          }
+        ]
+      },
+      {
+        "limit": 0.636,
+        "margin": 0.164,
+        "aim": 0.19,
+        "delta": [
+          0.6682994066254092,
+          0.530635369591788
+        ],
+        "yaw": 0.17295031248065826,
+        "n": 272,
+        "items": [
+          {
+            "index": 0,
+            "screened": true
+          },
+          {
+            "index": 1,
+            "screened": true
+          },
+          {
+            "index": 2,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 231,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "screened": true
+          },
+          {
+            "index": 4,
+            "screened": true
+          },
+          {
+            "index": 5,
+            "screened": true
+          },
+          {
+            "index": 6,
+            "screened": true
+          },
+          {
+            "index": 7,
+            "screened": true
+          }
+        ]
+      },
+      {
+        "limit": 0.636,
+        "margin": 0.164,
+        "aim": 0.19,
+        "delta": [
+          0.6022994066254092,
+          0.5806353695917881
+        ],
+        "yaw": 0.09295031248065824,
+        "n": 248,
+        "items": [
+          {
+            "index": 0,
+            "screened": true
+          },
+          {
+            "index": 1,
+            "screened": true
+          },
+          {
+            "index": 2,
+            "screened": true
+          },
+          {
+            "index": 3,
+            "screened": true
+          },
+          {
+            "index": 4,
+            "screened": true
+          },
+          {
+            "index": 5,
+            "screened": true
+          },
+          {
+            "index": 6,
+            "screened": true
+          },
+          {
+            "index": 7,
+            "screened": true
+          }
+        ]
+      },
+      {
+        "limit": 0.66,
+        "margin": 0.135,
+        "aim": 0.23,
+        "delta": [
+          0.6593356973437847,
+          0.5268893984587137
+        ],
+        "yaw": 0.17295031248065826,
+        "n": 272,
+        "items": [
+          {
+            "index": 0,
+            "screened": true
+          },
+          {
+            "index": 1,
+            "screened": true
+          },
+          {
+            "index": 2,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 238,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "screened": true
+          },
+          {
+            "index": 4,
+            "screened": true
+          },
+          {
+            "index": 5,
+            "screened": true
+          },
+          {
+            "index": 6,
+            "screened": true
+          },
+          {
+            "index": 7,
+            "screened": true
+          }
+        ]
+      },
+      {
+        "limit": 0.66,
+        "margin": 0.135,
+        "aim": 0.23,
+        "delta": [
+          0.6923356973437848,
+          0.5018893984587137
+        ],
+        "yaw": 0.21295031248065827,
+        "n": 272,
+        "items": [
+          {
+            "index": 0,
+            "screened": true
+          },
+          {
+            "index": 1,
+            "screened": true
+          },
+          {
+            "index": 2,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 219,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              },
+              {
+                "segment": 1,
+                "tick": 228,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "screened": true
+          },
+          {
+            "index": 4,
+            "screened": true
+          },
+          {
+            "index": 5,
+            "screened": true
+          },
+          {
+            "index": 6,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 225,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              },
+              {
+                "segment": 1,
+                "tick": 237,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 7,
+            "screened": true
+          }
+        ]
+      },
+      {
+        "limit": 0.66,
+        "margin": 0.135,
+        "aim": 0.23,
+        "delta": [
+          0.6263356973437847,
+          0.5518893984587138
+        ],
+        "yaw": 0.13295031248065825,
+        "n": 248,
+        "items": [
+          {
+            "index": 0,
+            "screened": true
+          },
+          {
+            "index": 1,
+            "screened": true
+          },
+          {
+            "index": 2,
+            "screened": true
+          },
+          {
+            "index": 3,
+            "screened": true
+          },
+          {
+            "index": 4,
+            "screened": true
+          },
+          {
+            "index": 5,
+            "screened": true
+          },
+          {
+            "index": 6,
+            "screened": true
+          },
+          {
+            "index": 7,
+            "screened": true
+          }
+        ]
+      },
+      {
+        "limit": 0.67,
+        "margin": 0.125,
+        "aim": 0.26,
+        "delta": [
+          0.6693518364283669,
+          0.5141051634344599
+        ],
+        "yaw": 0.20295031248065826,
+        "n": 272,
+        "items": [
+          {
+            "index": 0,
+            "screened": true
+          },
+          {
+            "index": 1,
+            "screened": true
+          },
+          {
+            "index": 2,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 230,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "screened": true
+          },
+          {
+            "index": 4,
+            "screened": true
+          },
+          {
+            "index": 5,
+            "screened": true
+          },
+          {
+            "index": 6,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 234,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 7,
+            "screened": true
+          }
+        ]
+      },
+      {
+        "limit": 0.67,
+        "margin": 0.125,
+        "aim": 0.26,
+        "delta": [
+          0.702351836428367,
+          0.48910516343445987
+        ],
+        "yaw": 0.24295031248065826,
+        "n": 272,
+        "items": [
+          {
+            "index": 0,
+            "screened": true
+          },
+          {
+            "index": 1,
+            "screened": true
+          },
+          {
+            "index": 2,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 214,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              },
+              {
+                "segment": 1,
+                "tick": 222,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "screened": true
+          },
+          {
+            "index": 4,
+            "screened": true
+          },
+          {
+            "index": 5,
+            "screened": false,
+            "reason": "stance sweep right elbow vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 236,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 6,
+            "screened": false,
+            "reason": "stance sweep right elbow vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 221,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              },
+              {
+                "segment": 1,
+                "tick": 207,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 7,
+            "screened": true
+          }
+        ]
+      },
+      {
+        "limit": 0.67,
+        "margin": 0.125,
+        "aim": 0.26,
+        "delta": [
+          0.6363518364283669,
+          0.5391051634344599
+        ],
+        "yaw": 0.16295031248065825,
+        "n": 248,
+        "items": [
+          {
+            "index": 0,
+            "screened": true
+          },
+          {
+            "index": 1,
+            "screened": true
+          },
+          {
+            "index": 2,
+            "screened": true
+          },
+          {
+            "index": 3,
+            "screened": true
+          },
+          {
+            "index": 4,
+            "screened": true
+          },
+          {
+            "index": 5,
+            "screened": true
+          },
+          {
+            "index": 6,
+            "screened": true
+          },
+          {
+            "index": 7,
+            "screened": true
+          }
+        ]
+      },
+      {
+        "limit": 0.686,
+        "margin": 0.116,
+        "aim": 0.269,
+        "delta": [
+          0.6853790653191233,
+          0.4925358228822397
+        ],
+        "yaw": 0.21195031248065827,
+        "n": 272,
+        "items": [
+          {
+            "index": 0,
+            "screened": true
+          },
+          {
+            "index": 1,
+            "screened": true
+          },
+          {
+            "index": 2,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 221,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              },
+              {
+                "segment": 1,
+                "tick": 232,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "screened": true
+          },
+          {
+            "index": 4,
+            "screened": true
+          },
+          {
+            "index": 5,
+            "screened": true
+          },
+          {
+            "index": 6,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 228,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 7,
+            "screened": true
+          }
+        ]
+      },
+      {
+        "limit": 0.686,
+        "margin": 0.116,
+        "aim": 0.269,
+        "delta": [
+          0.7183790653191233,
+          0.46753582288223966
+        ],
+        "yaw": 0.25195031248065825,
+        "n": 272,
+        "items": [
+          {
+            "index": 0,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 227,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              },
+              {
+                "segment": 1,
+                "tick": 236,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "screened": true
+          },
+          {
+            "index": 2,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 211,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              },
+              {
+                "segment": 1,
+                "tick": 218,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "screened": true
+          },
+          {
+            "index": 4,
+            "screened": false,
+            "reason": "stance sweep right elbow vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 230,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 5,
+            "screened": false,
+            "reason": "stance sweep right elbow vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 226,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 6,
+            "screened": false,
+            "reason": "stance sweep right elbow vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 216,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              },
+              {
+                "segment": 1,
+                "tick": 203,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 7,
+            "screened": false,
+            "reason": "stance sweep right elbow vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 216,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "limit": 0.686,
+        "margin": 0.116,
+        "aim": 0.269,
+        "delta": [
+          0.6523790653191233,
+          0.5175358228822396
+        ],
+        "yaw": 0.17195031248065826,
+        "n": 272,
+        "items": [
+          {
+            "index": 0,
+            "screened": true
+          },
+          {
+            "index": 1,
+            "screened": true
+          },
+          {
+            "index": 2,
+            "screened": true
+          },
+          {
+            "index": 3,
+            "screened": true
+          },
+          {
+            "index": 4,
+            "screened": true
+          },
+          {
+            "index": 5,
+            "screened": true
+          },
+          {
+            "index": 6,
+            "screened": true
+          },
+          {
+            "index": 7,
+            "screened": true
+          }
+        ]
+      },
+      {
+        "limit": 0.702,
+        "margin": 0.101,
+        "aim": 0.269,
+        "delta": [
+          0.7014082356794036,
+          0.46942782929978294
+        ],
+        "yaw": 0.21195031248065827,
+        "n": 272,
+        "items": [
+          {
+            "index": 0,
+            "screened": true
+          },
+          {
+            "index": 1,
+            "screened": true
+          },
+          {
+            "index": 2,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 217,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              },
+              {
+                "segment": 1,
+                "tick": 225,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "screened": true
+          },
+          {
+            "index": 4,
+            "screened": true
+          },
+          {
+            "index": 5,
+            "screened": true
+          },
+          {
+            "index": 6,
+            "screened": false,
+            "reason": "stance sweep right elbow vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 224,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              },
+              {
+                "segment": 1,
+                "tick": 209,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 7,
+            "screened": false,
+            "reason": "stance sweep right elbow vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 224,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "limit": 0.702,
+        "margin": 0.101,
+        "aim": 0.269,
+        "delta": [
+          0.7344082356794036,
+          0.4444278292997829
+        ],
+        "yaw": 0.25195031248065825,
+        "n": 248,
+        "items": [
+          {
+            "index": 0,
+            "screened": false,
+            "reason": "stance sweep right elbow vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 199,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              },
+              {
+                "segment": 1,
+                "tick": 186,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 213,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "screened": false,
+            "reason": "stance sweep right elbow vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 229,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 232
+              },
+              {
+                "segment": 1,
+                "tick": 186,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              },
+              {
+                "segment": 1,
+                "tick": 176,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "screened": false,
+            "reason": "stance sweep right elbow vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 216,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "screened": false,
+            "reason": "stance sweep right elbow vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 201,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 5,
+            "screened": false,
+            "reason": "stance sweep right elbow vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 198,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 6,
+            "screened": false,
+            "reason": "stance sweep right hand vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 138,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth"
+              },
+              {
+                "segment": 1,
+                "tick": 164,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              },
+              {
+                "segment": 1,
+                "tick": 179,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 7,
+            "screened": false,
+            "reason": "stance sweep right hand vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 141,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 143
+              },
+              {
+                "segment": 1,
+                "tick": 206,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              },
+              {
+                "segment": 1,
+                "tick": 190,
+                "side": "right",
+                "link": "elbow",
+                "obstacle": "depth"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "limit": 0.702,
+        "margin": 0.101,
+        "aim": 0.269,
+        "delta": [
+          0.6684082356794036,
+          0.49442782929978296
+        ],
+        "yaw": 0.17195031248065826,
+        "n": 272,
+        "items": [
+          {
+            "index": 0,
+            "screened": true
+          },
+          {
+            "index": 1,
+            "screened": true
+          },
+          {
+            "index": 2,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 232,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "screened": true
+          },
+          {
+            "index": 4,
+            "screened": true
+          },
+          {
+            "index": 5,
+            "screened": true
+          },
+          {
+            "index": 6,
+            "screened": true
+          },
+          {
+            "index": 7,
+            "screened": true
+          }
+        ]
+      }
+    ],
+    "elapsed_s": 24.018936226028018,
+    "physics_steps": 0,
+    "new_exposures": 0,
+    "motion_authorized": false,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38896337764352,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6346833,
+  "source_sha256": "13a5b251a3af94b04d2463d3726de4bb90d2973e7adedf5d3933bd8b455a841e",
+  "scratch_removed": true
+}

@@ -1,0 +1,195 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "05089799911cf7e97098436d",
+      "depth_points": 15317,
+      "shutter_ns": 29600000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271242,
+        "native_points": 348160,
+        "additional_measurements": 76918,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "source_file": "robot-sweep-0001.npz",
+    "sequence": 16,
+    "sensor_offset": {
+      "frame_id": "05089799911cf7e97098436d",
+      "observation_id": "05089799911cf7e97098436d",
+      "instance_id": "cup",
+      "object_id": "cup",
+      "delta_m": [
+        -0.004372294400674443,
+        -0.001077513901375802,
+        0.004064724973960007
+      ],
+      "offset_m": 0.006066299262575735,
+      "residual_m": 0.00409423105410122,
+      "reference": "support_clearance",
+      "spread_reserve_m": 0.0,
+      "spread_fraction": 0.0,
+      "support_p90_m": 0.0012132348751440077,
+      "motion_authorized": false,
+      "pose_changed": false,
+      "original_preview_required": true
+    },
+    "scale_m": 0.0017976136986809401,
+    "unchanged_offset": [
+      -0.005149674081674337,
+      -0.0012690923579397656,
+      0.004787419814252991
+    ],
+    "tests": [
+      {
+        "shift_m": [
+          -0.005149674081674337,
+          -0.0012690923579397656,
+          0.004787419814252991
+        ],
+        "extra_p90": null,
+        "certificate": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "groups": [],
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1122,
+          "reason": "foreground_depth",
+          "tick": 66,
+          "link": "right_thumb_touch_link",
+          "early_conflict": true,
+          "elapsed_ms": 38.925744011066854
+        }
+      },
+      {
+        "shift_m": [
+          -0.004372294400674443,
+          -0.001077513901375802,
+          0.004064724973960007
+        ],
+        "extra_p90": 0.0,
+        "certificate": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "groups": [],
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1122,
+          "reason": "foreground_depth",
+          "tick": 66,
+          "link": "right_thumb_touch_link",
+          "early_conflict": true,
+          "elapsed_ms": 37.81796200200915
+        }
+      },
+      {
+        "shift_m": [
+          -0.00476098424117439,
+          -0.0011733031296577837,
+          0.0044260723941065
+        ],
+        "extra_p90": 0.3,
+        "certificate": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "groups": [],
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1122,
+          "reason": "foreground_depth",
+          "tick": 66,
+          "link": "right_thumb_touch_link",
+          "early_conflict": true,
+          "elapsed_ms": 35.148113034665585
+        }
+      },
+      {
+        "shift_m": [
+          -0.005149674081674336,
+          -0.0012690923579397656,
+          0.004787419814252992
+        ],
+        "extra_p90": 0.6,
+        "certificate": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "groups": [],
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1122,
+          "reason": "foreground_depth",
+          "tick": 66,
+          "link": "right_thumb_touch_link",
+          "early_conflict": true,
+          "elapsed_ms": 35.13642307370901
+        }
+      },
+      {
+        "shift_m": [
+          -0.005667927202340931,
+          -0.0013968113289824081,
+          0.0052692163744483145
+        ],
+        "extra_p90": 1.0,
+        "certificate": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "groups": [],
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1122,
+          "reason": "foreground_depth",
+          "tick": 66,
+          "link": "right_thumb_touch_link",
+          "early_conflict": true,
+          "elapsed_ms": 35.111872013658285
+        }
+      }
+    ],
+    "negative_controls": [
+      "rgb_boundary",
+      "rgb_boundary",
+      "rgb_boundary"
+    ],
+    "elapsed_s": 0.21668843203224242,
+    "physics_steps": 0,
+    "approved": false,
+    "scope": "recorded_closing_sweep_at_hypothetical_wrist_offsets",
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38707710418944,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6486763,
+  "source_sha256": "95ae4e80976510e55bb0d1f7c73214a094be26772ead9a73899e4495dfc5db9a",
+  "scratch_removed": true
+}

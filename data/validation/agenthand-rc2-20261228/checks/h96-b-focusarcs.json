@@ -1,0 +1,730 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "ed6e1ce12a23c539960fad4e",
+      "depth_points": 15245,
+      "shutter_ns": 49060000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271049,
+        "native_points": 348160,
+        "additional_measurements": 77111,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "offers": [
+      {
+        "rule": [
+          58,
+          0.55,
+          0.05,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "outside_requested_patch": 5,
+          "contact_position": 4,
+          "required_contact_gap": 2,
+          "finger_side_instead_of_pad": 1
+        },
+        "ms": 596.725038,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.55,
+          0.05,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "outside_requested_patch": 4,
+          "contact_position": 5,
+          "required_contact_gap": 2,
+          "finger_side_instead_of_pad": 1
+        },
+        "ms": 589.108009,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.55,
+          0.05,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "contact_position": 4,
+          "outside_requested_patch": 4,
+          "required_contact_gap": 3,
+          "finger_side_instead_of_pad": 1
+        },
+        "ms": 577.290247,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.73,
+          0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "outside_requested_patch": 10,
+          "required_contact_gap": 1,
+          "contact_position": 1
+        },
+        "ms": 597.959284,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.73,
+          0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "outside_requested_patch": 10,
+          "required_contact_gap": 1,
+          "finger_side_instead_of_pad": 1
+        },
+        "ms": 574.37664,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.73,
+          0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "outside_requested_patch": 9,
+          "required_contact_gap": 2
+        },
+        "ms": 698.936077,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-1bd65b4fd60d3c6216a179c1b81e18b3dce08dd0e82ed51836d4627c6b76aee4",
+            "pose": {
+              "wrist_turn_deg": 92.83375941783864,
+              "margins_m": [
+                0.022509023453408328,
+                0.04210172318674349
+              ],
+              "minimum_m": 0.022509023453408328,
+              "flags": []
+            },
+            "turn": 0.0,
+            "ray": {
+              "self_shadow": 291,
+              "target_shadow": 21,
+              "other": 2,
+              "behind": 0,
+              "visible_contact": 21,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  246,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  21,
+                  0,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  1,
+                  0,
+                  1
+                ],
+                [
+                  "right_index_touch_link",
+                  1,
+                  0,
+                  1
+                ],
+                [
+                  "right_pinky_proximal_link",
+                  39,
+                  0,
+                  0
+                ],
+                [
+                  "right_pinky_distal_link",
+                  6,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 322,
+              "target_shadow": 0,
+              "other": 2,
+              "behind": 0,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          58,
+          0.49,
+          -0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "contact_position": 2,
+          "required_contact_gap": 6,
+          "outside_requested_patch": 3,
+          "finger_side_instead_of_pad": 1
+        },
+        "ms": 536.916232,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.49,
+          -0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "contact_position": 2,
+          "required_contact_gap": 7,
+          "outside_requested_patch": 3
+        },
+        "ms": 533.704722,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.49,
+          -0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "contact_position": 3,
+          "required_contact_gap": 5,
+          "outside_requested_patch": 3,
+          "finger_side_instead_of_pad": 1
+        },
+        "ms": 535.012841,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.35,
+          0.08,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "outside_requested_patch": 5,
+          "required_contact_gap": 6,
+          "contact_position": 1
+        },
+        "ms": 539.606961,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.35,
+          0.08,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "outside_requested_patch": 4,
+          "required_contact_gap": 6,
+          "finger_side_instead_of_pad": 1,
+          "contact_position": 1
+        },
+        "ms": 571.535391,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.35,
+          0.08,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "outside_requested_patch": 4,
+          "required_contact_gap": 5,
+          "finger_side_instead_of_pad": 1,
+          "contact_position": 2
+        },
+        "ms": 566.605875,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.55,
+          0.05,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "contact_position": 7,
+          "outside_requested_patch": 4,
+          "required_contact_gap": 1
+        },
+        "ms": 573.875446,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.55,
+          0.05,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "contact_position": 6,
+          "outside_requested_patch": 5,
+          "required_contact_gap": 1
+        },
+        "ms": 634.604068,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.55,
+          0.05,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "outside_requested_patch": 6,
+          "contact_position": 4,
+          "finger_side_instead_of_pad": 1,
+          "required_contact_gap": 1
+        },
+        "ms": 566.163876,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.73,
+          0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "outside_requested_patch": 10,
+          "required_contact_gap": 1,
+          "finger_side_instead_of_pad": 1
+        },
+        "ms": 578.557025,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.73,
+          0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "outside_requested_patch": 10,
+          "required_contact_gap": 1,
+          "contact_position": 1
+        },
+        "ms": 586.05759,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.73,
+          0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "outside_requested_patch": 9,
+          "contact_position": 1,
+          "required_contact_gap": 1,
+          "finger_side_instead_of_pad": 1
+        },
+        "ms": 563.679186,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.49,
+          -0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "contact_position": 2,
+          "required_contact_gap": 6,
+          "outside_requested_patch": 4
+        },
+        "ms": 542.208924,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.49,
+          -0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "required_contact_gap": 6,
+          "outside_requested_patch": 3,
+          "finger_side_instead_of_pad": 1,
+          "contact_position": 2
+        },
+        "ms": 527.699551,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.49,
+          -0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "contact_position": 3,
+          "required_contact_gap": 5,
+          "outside_requested_patch": 4
+        },
+        "ms": 542.449396,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.35,
+          0.08,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "outside_requested_patch": 5,
+          "required_contact_gap": 6,
+          "contact_position": 1
+        },
+        "ms": 566.867681,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.35,
+          0.08,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "outside_requested_patch": 4,
+          "required_contact_gap": 6,
+          "contact_position": 2
+        },
+        "ms": 555.440235,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.35,
+          0.08,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "required_contact_gap": 6,
+          "outside_requested_patch": 3,
+          "contact_position": 2,
+          "finger_side_instead_of_pad": 1
+        },
+        "ms": 550.212185,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.55,
+          0.05,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "outside_requested_patch": 5,
+          "contact_position": 7
+        },
+        "ms": 569.315216,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.55,
+          0.05,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "outside_requested_patch": 5,
+          "contact_position": 6,
+          "required_contact_gap": 1
+        },
+        "ms": 586.426029,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.55,
+          0.05,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "outside_requested_patch": 6,
+          "contact_position": 5,
+          "required_contact_gap": 1
+        },
+        "ms": 574.16044,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.73,
+          0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "outside_requested_patch": 9,
+          "required_contact_gap": 1,
+          "finger_side_instead_of_pad": 1,
+          "contact_position": 1
+        },
+        "ms": 617.142038,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.73,
+          0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "outside_requested_patch": 10,
+          "required_contact_gap": 2
+        },
+        "ms": 615.971,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.73,
+          0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "outside_requested_patch": 8,
+          "contact_position": 2,
+          "finger_side_instead_of_pad": 1,
+          "required_contact_gap": 1
+        },
+        "ms": 575.63472,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.49,
+          -0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "required_contact_gap": 7,
+          "outside_requested_patch": 4,
+          "contact_position": 1
+        },
+        "ms": 491.953954,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.49,
+          -0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "contact_position": 3,
+          "required_contact_gap": 5,
+          "outside_requested_patch": 4
+        },
+        "ms": 536.400176,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.49,
+          -0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "required_contact_gap": 8,
+          "outside_requested_patch": 3,
+          "finger_side_instead_of_pad": 1
+        },
+        "ms": 541.162067,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.35,
+          0.08,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "outside_requested_patch": 5,
+          "required_contact_gap": 6,
+          "contact_position": 1
+        },
+        "ms": 528.996781,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.35,
+          0.08,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "contact_position": 2,
+          "required_contact_gap": 6,
+          "outside_requested_patch": 4
+        },
+        "ms": 550.51953,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.35,
+          0.08,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "outside_requested_patch": 5,
+          "required_contact_gap": 6,
+          "contact_position": 1
+        },
+        "ms": 530.127027,
+        "status": "no_solution",
+        "candidates": []
+      }
+    ],
+    "roi": 0.009,
+    "elapsed_s": 20.75095167895779,
+    "robot_output": false,
+    "physics_steps": 0,
+    "motion_authorized": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38444346785792,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6628318,
+  "source_sha256": "66bdc74529a6e69bc8e7bd6a13226eff109aed0efe500d5ec77d56cd9fdf8351",
+  "scratch_removed": true
+}

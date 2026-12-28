@@ -1,0 +1,233 @@
+{
+  "agent_turns": 0,
+  "approach_harness": {
+    "arm_length_m": 0.41,
+    "combined_risks": "withdrawn_stance_only",
+    "preview_feedback": "depth_conflict_side",
+    "source_sha256": "d50b418325b15d1b9c0a2cd0e6497812807e7a50ac0f56a9170d025f9c55c568",
+    "tolerance_m": 0.05,
+    "version": "rsi3-approach/1"
+  },
+  "archive": "A4-project",
+  "assembly": "7e40a7f7b844692b64402f6f5e5d64dd322e0bcaf6497078bb95102a0d8001fa",
+  "assembly_extension": "a5bcf92686c233944c8d31a1bd89822ccd9248a9956fddab5ad51818489784dd",
+  "attempts": 1,
+  "automatic_dispatch": false,
+  "changes": {
+    "entry.py": {
+      "after": "617325b03f09df8c5d7a7daf54c58294bdd40fdd65fd9813774f53d7489cc9d8",
+      "before": "364bda0614b0ac8669dc89a05877dd0ce57e72c95f2bfa208d6c64c4d54ed061"
+    },
+    "frame.sh": {
+      "after": "6e31e6f8b5121bca281e0465adcc9a9d1e249ab7be3b562921c805f9577a541e",
+      "before": "f49a6b8995125b089c1864727c74943077dcec899339fe94308c352b0966d7dd"
+    },
+    "rsi_oven2/__init__.py": {
+      "after": "38104671dca95af404d4b8dadfeb61024f290c3bd6b387f9223ee5a7908da2da",
+      "before": "a06998bc60a30d861d851e66aa8a210d24f1750934dea9402a1749c4becbfa33"
+    },
+    "rsi_oven2/dual.py": {
+      "after": "c117a487ba3fffcc5289bf61bd506b88bb1eca4e7e85ce37134cdc320bb8efc3",
+      "before": "bbc99b9f023e8e61b5ce499e0fb64474b135883a0d79e79c4b317f5552fce20f"
+    },
+    "rsi_oven2/layout.py": {
+      "after": "857995f242725a025a3a406ccba0909024972e9b49c450a7dff5028f43c4d485",
+      "before": "bdb7921b79afe7232ff287603dcf0e0a884389ce76e136b3cd1f6d8b5b9ff2fd"
+    },
+    "rsi_oven2/worker.py": {
+      "after": "54dfef7202feb5df838494de999a9519a501b67e3373c99a707499ddabadf33a",
+      "before": "48530ae5ae47ef4512743871553e5913f59372b5ded32dec44fb3e7677079c0e"
+    },
+    "worker_env.sh": {
+      "after": "6e31e6f8b5121bca281e0465adcc9a9d1e249ab7be3b562921c805f9577a541e",
+      "before": "f49a6b8995125b089c1864727c74943077dcec899339fe94308c352b0966d7dd"
+    }
+  },
+  "diagnostic_harness": {
+    "automatic_recovery": false,
+    "host_journal": "diagnostics.jsonl",
+    "inspection": "assessment.environment.inspection",
+    "modules": {
+      "__init__.py": "afefbe3c9169fdad8c10cd2fc7f869107a47423248176fd6a325ff3959b6162e",
+      "contact.py": "cac3f2513d39459d5ac39aedda1559e24173fe802a5dc1b89fcf7013646a8ae9",
+      "diagnostics.py": "baf6f0e22563b3eb3a6ff6ff483ab5cb5e279ec80203f634a7cda3f5230bbc62",
+      "entry_geometry.py": "8a9692c8c4999cfc6680793dbf2856953a3cb159f6fd952e96f6f8853441e446",
+      "entry_rank.py": "3c0ca0a9e2cfc5d32e7b831fd265e57f306366d6484667fc82e8c001d8855ca0",
+      "feedback.py": "820323c37b633ff7317dff756710d98a338369d68dc7cfc9d8dccdb476e901d4",
+      "outcome.py": "71cdb5ecf0999bc281515b4b484bfebadba0b357d94aafb705c3ea5cb09815ca",
+      "probe.py": "b2c4d0d05399cffb7ad9c3160dad74d9240e89cf2d1113d6713ca4ebdb1fac5d",
+      "recorded_tracking.json": "9522de60725e0b4bcfb95d2b36f206a92f14e29cfaf2c09b29cf78fd7e762ffe",
+      "sim_log.py": "3ccf667dbd0d52fca675852ce0ec67851ed1ab262f47cdf985f8f947a730df95",
+      "track_review.py": "00a40e3b8ed6c42f2334522824e2309e498e58fb9df232a7ac22cb5d0c9e7e05",
+      "visibility.py": "b6c87f897b9e4d980499c5d2320409c0c25df602eddcb4047c4bc5afb567ade1"
+    },
+    "motion_authorized": false,
+    "registered_entry": "registered_entry/2",
+    "response": "diagnostic",
+    "scope": "bound_summary",
+    "version": "rsi3-diagnostics/1"
+  },
+  "feedback_policy": {
+    "foot_force_estimation": false,
+    "foot_force_feedback": false,
+    "force_derived_readiness": false,
+    "force_fields_required": [],
+    "hand_fields": [
+      "fk",
+      "wrist_fk",
+      "encoder_rad",
+      "command_rad"
+    ],
+    "independent_scoring": "original_environment_only",
+    "pressure_admission": false,
+    "robot_fields": [
+      "time_s",
+      "base_T",
+      "q_rad",
+      "dq_rad_s",
+      "hands",
+      "control_phase",
+      "kinematic_ready"
+    ],
+    "source_sha256": "820323c37b633ff7317dff756710d98a338369d68dc7cfc9d8dccdb476e901d4",
+    "version": "kinematic-feedback/1"
+  },
+  "feedback_verified_sources": {
+    "rsi_sim2real/compact_approach.py": "244aff28a06d7d115323f3104fe0e85d7fb7f4ef788e9c7fa6b43e196774ef0c",
+    "rsi_sim2real/direct_pose.py": "0c8e89eec7eb45939ebf6e3364021969d6ae11681c673a6d32feee390fb51d9f",
+    "rsi_sim2real/free_arm_arrival.py": "eeb9998783a056e34c9ae0c353fcb948411921bf0dc60f56c17146b2d9d54876",
+    "rsi_sim2real/metatron_runtime.py": "2035e6072de188d5718f5527132e3bd759f73a04479497479d965f7cc9813507",
+    "rsi_sim2real/metatron_walk.py": "0e57f69ab87f3b7a7474600ed719dac4f3581687ce00da69134a2cf6c440df88",
+    "rsi_sim2real/minimal.py": "a94b90c412e9311bdaf1c45975b0d18ae65dc0e3d5725601f964f340ce9738e4",
+    "rsi_sim2real/native_plant.py": "9021c6149aceae8fa6f895244f5e59c2225439c46e438df521e8c64e9e53ae4a",
+    "rsi_sim2real/tracking.py": "f8ac08c097ca9c32dd78aa7458a4a4fea3a5a50c920a6db3fd043b3563b89f36"
+  },
+  "frozen_validation": false,
+  "gpu": 7,
+  "launcher": "37247c926b8a21861eebaf5d6fcac69f559fbd1a98385cff61fef084862406b0",
+  "launcher_base": "f5a7065ad349e58e7439091edce0350d25b23448fb3446168213199c598436c5",
+  "mode": "program_development",
+  "model": false,
+  "model_api": false,
+  "natural_start": {
+    "base_supervisor": "9cc5f7527fcf44e15045ec2849e3cb062aea903deccaa0bd1003eb947b33953a",
+    "body_arm_joints": {
+      "left_elbow_joint": 1.0304,
+      "left_shoulder_pitch_joint": -0.0154,
+      "left_shoulder_roll_joint": 0.2411,
+      "left_shoulder_yaw_joint": 0.2089,
+      "left_wrist_pitch_joint": 0.3105,
+      "left_wrist_roll_joint": -1.5022,
+      "left_wrist_yaw_joint": 0.1836,
+      "right_elbow_joint": 1.1112,
+      "right_shoulder_pitch_joint": -0.0257,
+      "right_shoulder_roll_joint": -0.261,
+      "right_shoulder_yaw_joint": -0.1632,
+      "right_wrist_pitch_joint": 0.3073,
+      "right_wrist_roll_joint": 1.5703,
+      "right_wrist_yaw_joint": -0.1248
+    },
+    "execution_controller_unchanged": true,
+    "foot_force_feedback": false,
+    "instruction": "后续机器人仿真初态使用双臂下垂自然站立，掌心向身体。",
+    "layout_check": "scene_materialization",
+    "scope": "pre_initialization_only",
+    "source": "rsi_oven2/layout.py",
+    "source_sha256": "5dc47bb4a332f73bca4dc23cd435f71acf2ed2a3db209aba7293a1979a088465",
+    "time_s": 0.0,
+    "version": "natural-inward/2"
+  },
+  "observations": {
+    "rsi_code/contracts.py": "741d79c63ace217d26b7cbac61aefa04df3ea074b9919bc8403b799776207269",
+    "rsi_oven2/approach_v2.py": "e607ab625456d5d0252956325da4c8608014e640d203b535e902fbcd8a0c93b8",
+    "rsi_oven2/block_bounds.py": "208b6dabfa809b21b20cbcc1ec0ceec8ecb5c41427d0a902e954c57f652d2a89",
+    "rsi_oven2/clear_space.py": "8dcfaf9a16f5eb8db5bad3193d02fb8c8ed85c1dacdf88b899810b02a8eb224f",
+    "rsi_oven2/coherent.py": "5a82718bc04e71ec5c6cc842d4c825dd81fb07caf3600ff3d88ef30ebd2fa63f",
+    "rsi_oven2/common.py": "93468f644b71335349283a0e48dcfc07b01545375513c1a1c53deb63d3d0b9cd",
+    "rsi_oven2/contact.py": "cac3f2513d39459d5ac39aedda1559e24173fe802a5dc1b89fcf7013646a8ae9",
+    "rsi_oven2/distance.py": "32bba60f9cab8cf03f56edab9b2ba87aeb319409584d7961f27cedbc0d3143b7",
+    "rsi_oven2/early_left.py": "5186d3062d10dabe36bb84cd19e531626816fdcaec09fb3b881857485af932fe",
+    "rsi_oven2/entry_geometry.py": "8a9692c8c4999cfc6680793dbf2856953a3cb159f6fd952e96f6f8853441e446",
+    "rsi_oven2/entry_rank.py": "3c0ca0a9e2cfc5d32e7b831fd265e57f306366d6484667fc82e8c001d8855ca0",
+    "rsi_oven2/flexion.py": "069629b949ddc23a3ef334bdcfb8379a8b7dd49136b656b2988e1633bdf4cbea",
+    "rsi_oven2/forearm_witness.py": "ea9cb2a07f5bec90dc4d5720a2f10bc2525f0fc14dbb2a4f72949ed76133d372",
+    "rsi_oven2/free_palm.py": "26d3bce3fc545abf66e8d4d65987177235de75a7ea60b6b9d94fa53c1f94081a",
+    "rsi_oven2/geometry_projection.py": "da14890745fb713a149acad82227cf604fedf28951e353469c788f792a60596b",
+    "rsi_oven2/incline.py": "ce986b23f659bb669407f2ef6e98583714aa67b95eb1ba448bee0a02cfde4aa3",
+    "rsi_oven2/lead_curve.py": "da7dd4cbad8d83f794ef1b6d355acb476148bfc4288a15c561642813ed4e9b17",
+    "rsi_oven2/lead_options.py": "df695893ec73aafd4bcd4a30e3c8e5810536be6f88a47cff082c7270ce5c1bba",
+    "rsi_oven2/native_grid.py": "939dc3b0b1cd131786f1f5694d429480bedda8caced0c17ba9679585b0db7c38",
+    "rsi_oven2/observed_stance.py": "c34b52c9fb8f356e0e355a21a8870e5d68b1d073fda44cf7849745f3446c3e30",
+    "rsi_oven2/open_path.py": "8fc6cd339cbfbd3f88b9de0c5504bfa6a37089d15bec2a3c4eaff43dabdbc170",
+    "rsi_oven2/optical_fit.py": "133f6906b35320f63faa62c895a8bdb453c16e1b65b3de2688e3dfeddbb1b30f",
+    "rsi_oven2/optical_order.py": "b8f5c129f8625e05fa19924040a734c3928234a2254130ac0c7b88273492751c",
+    "rsi_oven2/origin_proof.py": "1380d19ec80dfd9f174b2aee8163cc05f58bb1d4257203c5035d2f542a941926",
+    "rsi_oven2/palm_priority.py": "e78d7fa205a1e634027756993c7b75c4ddf0392baf64bf2e9288dad5d32c5e98",
+    "rsi_oven2/precheck.py": "81bc2d12f7821a742e2dad7ad5204d80e6300efaacf189bb2acbd56dbca3026c",
+    "rsi_oven2/precise_view.py": "0cb62ac5159fdb66267360cc1c6160bb899cdbc42d1f1d88d860f03721624365",
+    "rsi_oven2/probe.py": "b2c4d0d05399cffb7ad9c3160dad74d9240e89cf2d1113d6713ca4ebdb1fac5d",
+    "rsi_oven2/reach_bridge.py": "5ac41a9e3a33e1b8e9a6c61390c02112df1f6ad2758dbead825c04450d21480a",
+    "rsi_oven2/separation.py": "aadd2a9b36ff1250721bbdb221c076c4c281d475d66ca8bb3da95b921a9af0a5",
+    "rsi_oven2/stance_sweep_hint.py": "d8b5e94d6501f36dc6608f6ae06ecd22d7141e35d7ea61dc71ae0e18fa8a334f",
+    "rsi_oven2/support_offset.py": "f501b3ffa739be9a111bf1cf8adf413a8872473bbc48f867c573b759be5be61f",
+    "rsi_oven2/surface_window.py": "5371f83c4cdede9401febb0fde6aee52c5707f3c660b09789dd96e50dbb2a972",
+    "rsi_oven2/sweep_review.py": "c36f537dd6ca66fa77682cace5f68199ec57c01ab9c995fdcbf74eb1cc88cd12",
+    "rsi_oven2/synthesis.py": "58a7e6ad1d1bebff8c5bbc2660578b91d356b6b04fcb6594d75bd9a85d9d9f5a",
+    "rsi_oven2/tangent.py": "8e3749469fddba58fbe08168aca220371b6fed5f9acea047e8a331c85ad7888d",
+    "rsi_oven2/transit.py": "40a8a6aeb978e07fbaed411822f6b93765e9c97778a50409dd94bcea33cde6c4",
+    "rsi_oven2/view_advice.py": "92014d7e364f124906655975912caa3b54b88409dc6eb8fc11bfccad99af2587",
+    "rsi_oven2/view_direction.py": "48a49bfeb0f91b7594a2535a340ab5a73b2c344ebcd493bd7945cf248ad4db20",
+    "rsi_oven2/visibility.py": "b6c87f897b9e4d980499c5d2320409c0c25df602eddcb4047c4bc5afb567ade1",
+    "rsi_oven2/worktop.py": "22cd8fa9572e13be7dcbab7e948ff7443c0483e482b79929896ba1491c99e1d1",
+    "rsi_oven2/yaw_family.py": "5be15a1f0ab98c5a2454ce8e86a95202702e520cfcac19611712ba7872b3c82a"
+  },
+  "original": "b1cd7da1115f6f658e7655025de654e6a4aca83858437ecfbdff5f1ffaecd61f",
+  "oven_goal": "complete_oven",
+  "owner": "bbceb61004a04c0e3303ad502bdfd65e6ee7baaa003f46f0f314df1ff0729a52",
+  "physical_validation": true,
+  "pool": "onecode-mc23-r3m8654",
+  "profile_sha256": "1a041604b6892962d034c1a3cb3e90c998cdc902c2afa1276c1fd7f3391a1096",
+  "program": "b893647b89eff5637a50f2434e2d88bab19873401b784011af8212e3836c40f3",
+  "program_file": "82771c66904ed9e510a48b5c1d415bf6ffd9ef411bc5b6620d5cbe809c84cb39",
+  "release_sha": "c792a86e5f7c747d25594fcb6e5c49c22bcd810499dc567d12d3f98d3d4f90da",
+  "restore": false,
+  "review_sources": {
+    "__init__.py": "7ea5ad03773b38e82da5e7dc4812ce4ba47eee7e2ffdd1420a51bae82fbc476c",
+    "assemble.py": "a5bcf92686c233944c8d31a1bd89822ccd9248a9956fddab5ad51818489784dd",
+    "cli.py": "6f15a6c92ce4d25875553d9c01ab18a6d8472aaecd72269ed05917e869d48eb1",
+    "distance.py": "32bba60f9cab8cf03f56edab9b2ba87aeb319409584d7961f27cedbc0d3143b7",
+    "owner.py": "37247c926b8a21861eebaf5d6fcac69f559fbd1a98385cff61fef084862406b0",
+    "precheck.py": "81bc2d12f7821a742e2dad7ad5204d80e6300efaacf189bb2acbd56dbca3026c",
+    "reach_bridge.py": "35ff2a2cf4fcd3500f0c7ccf4b53282f8dd152ba6d6b2f31352ca1f081e56c38",
+    "runner.py": "ad97e7ff692bd02afc66a90a0e0f303347aca4c10e128bfa7051f290b982c557",
+    "wiring.py": "906fdfd66433276cc538540c1c61d41dab231cf817eca2aeaae08f005376df82"
+  },
+  "robot_output": false,
+  "run": "r3-m8654-17203",
+  "scene_truth": false,
+  "seed": 17203,
+  "server": "A4",
+  "simulation_only": true,
+  "simulation_request": {
+    "expires_utc": 1798417641,
+    "scope": "r3-m8654-17203",
+    "source_authority_sha256": "41c14feb37fd15ce1a70140fbad670205b3b4051aac5d17812e40aad8a30cb70"
+  },
+  "source": "sim25w",
+  "supervisor": "b6b925244bb804b08e8b94060cc8e48f3c2f9a1bdd360833bfbae98f4c908832",
+  "task": "putin_oven2",
+  "task_input_sha": "abcc51629e41b76cf437bd754819c52eb71fa56b9e052a977d039f8beaab028e",
+  "tool_contract": "8bb4368da419bfaeac0a65ef147bea8a0b7b478e51de9b3c050fded995bdcc6e",
+  "tracking_graph": "8022fb53f9d73d35ec6f15d92d7d9f8046c30ff7e98a0df35ff38eb42e5b9344",
+  "transit_palms": [
+    0.152,
+    0.175,
+    0.106,
+    0.16,
+    2.45
+  ],
+  "vault_host": "e7c3acbe528ad3c4bed8574a83402802a2b544635ece24a2cd96b311d2ae7742",
+  "vault_policy": "3a1f2ebaad730e7e28b81d8069d5cba0b9496f0b59482d4194dbf32b4b032c91",
+  "vault_server": "0b4456e54bd8eee88678d8e561b6d02e64e002727fc39aba547b609abeaa0e1a",
+  "worker_base": "48530ae5ae47ef4512743871553e5913f59372b5ded32dec44fb3e7677079c0e"
+}

@@ -1,0 +1,2733 @@
+{
+  "result": {
+    "scope": "robot_only_recorded_state_no_environment_screen",
+    "tests": [
+      {
+        "input": "paired_view",
+        "family": [
+          "tripod"
+        ],
+        "candidate_ids": [
+          "agent_hand-c1a0910182c82318c7daa0f32238a1cca951b3fb629e28706180904451a1d9e1"
+        ],
+        "trajectory_sha256": "e488a66d1ea6ac0b99276344a9bd8f73e53e46136e6dddb3d7feac54ab75913f",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze",
+          "hinge0",
+          "hinge1",
+          "hinge2",
+          "hinge3"
+        ],
+        "elapsed_ms": 1421.21067,
+        "body_preview": {
+          "feasible": false,
+          "issues": [
+            "tilt_headroom",
+            "stance_twist",
+            "wrist_position",
+            "wrist_rotation",
+            "support_margin",
+            "body_clearance"
+          ],
+          "score": 412.2521,
+          "max_tilt_deg": 21.275,
+          "tilt_margin_deg": -1.275,
+          "pelvis_to_feet_yaw_deg": 28.859,
+          "torso_to_pelvis_yaw_deg": 44.008,
+          "wrist_mm": 306.207,
+          "wrist_deg": 58.475,
+          "ankle_mm": 2.488,
+          "com_margin_mm": -26.332,
+          "capture_margin_mm": -32.903,
+          "robot_gap_under_5mm": 0.0,
+          "table_link_z_mm": null,
+          "first_pair": {
+            "segment": 1,
+            "tick": 141,
+            "gap_mm": 0.0,
+            "links": [
+              "left_shoulder_yaw_link",
+              "torso_link"
+            ]
+          },
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          489,
+          150,
+          19,
+          150,
+          169,
+          170,
+          170
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "paired_view",
+        "family": [
+          "tripod"
+        ],
+        "candidate_ids": [
+          "agent_hand-45fd0050654c7a5b4fa861bdaba8d23567e9c7df2ff4732a6419b3ccc304cd45"
+        ],
+        "trajectory_sha256": "e673c775ffc28b7bb0bd9bbabbdc4618efef75bd49a0229a71f18bcfa4fe10e8",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze",
+          "hinge0",
+          "hinge1",
+          "hinge2",
+          "hinge3"
+        ],
+        "elapsed_ms": 1522.779021,
+        "body_preview": {
+          "feasible": false,
+          "issues": [
+            "tilt_headroom",
+            "stance_twist",
+            "wrist_position",
+            "wrist_rotation",
+            "planted_ankles",
+            "support_margin",
+            "body_clearance"
+          ],
+          "score": 408.5069,
+          "max_tilt_deg": 21.323,
+          "tilt_margin_deg": -1.323,
+          "pelvis_to_feet_yaw_deg": 26.384,
+          "torso_to_pelvis_yaw_deg": 41.932,
+          "wrist_mm": 285.466,
+          "wrist_deg": 75.523,
+          "ankle_mm": 3.913,
+          "com_margin_mm": -33.247,
+          "capture_margin_mm": -38.277,
+          "robot_gap_under_5mm": 0.0,
+          "table_link_z_mm": null,
+          "first_pair": {
+            "segment": 1,
+            "tick": 229,
+            "gap_mm": 0.0,
+            "links": [
+              "right_shoulder_yaw_link",
+              "torso_link"
+            ]
+          },
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          499,
+          152,
+          19,
+          152,
+          365,
+          164,
+          153
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "paired_view",
+        "family": [
+          "tip_pinch"
+        ],
+        "candidate_ids": [
+          "agent_hand-ddd2f1772c718cc767044aa82c42cb3a18b3be4435c82b6300a3813c53500594"
+        ],
+        "trajectory_sha256": "fcea185bd5439887db851ffe31fe87d83250ce7dedbd9bc0ef8a45549cd18f9e",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze",
+          "hinge0",
+          "hinge1",
+          "hinge2",
+          "hinge3"
+        ],
+        "elapsed_ms": 1374.492115,
+        "body_preview": {
+          "feasible": false,
+          "issues": [
+            "tilt_headroom",
+            "stance_twist",
+            "wrist_position",
+            "wrist_rotation",
+            "planted_ankles",
+            "support_margin",
+            "body_clearance"
+          ],
+          "score": 408.2914,
+          "max_tilt_deg": 21.258,
+          "tilt_margin_deg": -1.258,
+          "pelvis_to_feet_yaw_deg": 28.571,
+          "torso_to_pelvis_yaw_deg": 43.704,
+          "wrist_mm": 304.101,
+          "wrist_deg": 56.124,
+          "ankle_mm": 2.556,
+          "com_margin_mm": -26.024,
+          "capture_margin_mm": -32.646,
+          "robot_gap_under_5mm": 0.0,
+          "table_link_z_mm": null,
+          "first_pair": {
+            "segment": 1,
+            "tick": 191,
+            "gap_mm": 0.0,
+            "links": [
+              "right_shoulder_yaw_link",
+              "torso_link"
+            ]
+          },
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          412,
+          150,
+          19,
+          151,
+          158,
+          175,
+          153
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "cup_view",
+        "family": [
+          "tripod"
+        ],
+        "candidate_ids": [
+          "agent_hand-831c6786a341e8b7707636122cbae278fbf6774a44fca408a91e0f509e5b674d"
+        ],
+        "trajectory_sha256": "23527cdfa3848d87855985aa3acca91bd011880bc28d0e958cbdff994ae575e8",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze",
+          "lift"
+        ],
+        "elapsed_ms": 462.387842,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.6562,
+          "max_tilt_deg": 14.415,
+          "tilt_margin_deg": 5.585,
+          "pelvis_to_feet_yaw_deg": 19.254,
+          "torso_to_pelvis_yaw_deg": 3.724,
+          "wrist_mm": 0.095,
+          "wrist_deg": 0.019,
+          "ankle_mm": 0.057,
+          "com_margin_mm": 54.626,
+          "capture_margin_mm": 52.941,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          57,
+          37,
+          19,
+          52
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "cup_view",
+        "family": [
+          "tripod"
+        ],
+        "candidate_ids": [
+          "agent_hand-7e8e21eaf241ab415a1a3cfb747e67b9fd6701caa0ea37c6fb2da28be84f798f"
+        ],
+        "trajectory_sha256": "fa66df2060f3a93fb76b7aed5684ecadb4b50bd38cc29c86bc99871ee78aa4bc",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze",
+          "lift"
+        ],
+        "elapsed_ms": 416.891972,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.851,
+          "max_tilt_deg": 15.475,
+          "tilt_margin_deg": 4.525,
+          "pelvis_to_feet_yaw_deg": 19.228,
+          "torso_to_pelvis_yaw_deg": 5.086,
+          "wrist_mm": 0.12,
+          "wrist_deg": 0.056,
+          "ankle_mm": 0.043,
+          "com_margin_mm": 43.535,
+          "capture_margin_mm": 41.112,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          93,
+          37,
+          19,
+          32
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "cup_view",
+        "family": [
+          "tripod"
+        ],
+        "candidate_ids": [
+          "agent_hand-ba4610f917cecd5a96b1461d5be22eafdd3c19ba5a2f2f148cb2f81bb1e8fbc3"
+        ],
+        "trajectory_sha256": "f7525884000f9c8d654d8515002cca6e4c0858e1fe6045a04e595d45bf72e923",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze",
+          "lift"
+        ],
+        "elapsed_ms": 422.031863,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 3.0349,
+          "max_tilt_deg": 15.5,
+          "tilt_margin_deg": 4.5,
+          "pelvis_to_feet_yaw_deg": 19.444,
+          "torso_to_pelvis_yaw_deg": 6.473,
+          "wrist_mm": 0.218,
+          "wrist_deg": 0.124,
+          "ankle_mm": 0.05,
+          "com_margin_mm": 41.808,
+          "capture_margin_mm": 40.912,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          103,
+          37,
+          19,
+          32
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "cup_view",
+        "family": [
+          "tripod"
+        ],
+        "candidate_ids": [
+          "agent_hand-a05de488690bd8d17392ba13fd9582c8749b7fe95f75c9ae2a455f8cc67ff376"
+        ],
+        "trajectory_sha256": "6e39ed45e74164d837de06335f8cb2a4f6e7ee54f401476917bbb7d85e510b18",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze",
+          "lift"
+        ],
+        "elapsed_ms": 407.049668,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.7001,
+          "max_tilt_deg": 14.708,
+          "tilt_margin_deg": 5.292,
+          "pelvis_to_feet_yaw_deg": 19.202,
+          "torso_to_pelvis_yaw_deg": 3.702,
+          "wrist_mm": 0.079,
+          "wrist_deg": 0.026,
+          "ankle_mm": 0.064,
+          "com_margin_mm": 53.439,
+          "capture_margin_mm": 50.752,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          57,
+          37,
+          19,
+          33
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "cup_view",
+        "family": [
+          "tripod"
+        ],
+        "candidate_ids": [
+          "agent_hand-864fda7a7d39644df4e3a82939bb63c64da970ff08cee088f04cbc0b1d909494"
+        ],
+        "trajectory_sha256": "6660a0a80b3ef9f86a682070f98ac73190b4c80cdb6b430be23b216c9f0e8037",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze",
+          "lift"
+        ],
+        "elapsed_ms": 403.579021,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.7243,
+          "max_tilt_deg": 14.372,
+          "tilt_margin_deg": 5.628,
+          "pelvis_to_feet_yaw_deg": 19.46,
+          "torso_to_pelvis_yaw_deg": 4.896,
+          "wrist_mm": 0.142,
+          "wrist_deg": 0.02,
+          "ankle_mm": 0.06,
+          "com_margin_mm": 53.761,
+          "capture_margin_mm": 50.404,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          57,
+          37,
+          19,
+          49
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "cup_view",
+        "family": [
+          "tip_pinch"
+        ],
+        "candidate_ids": [
+          "agent_hand-88707de3378000f818c66de26cfdd493d74b7ee45da39a4661077deae346e4a8"
+        ],
+        "trajectory_sha256": "42f124fcba80f1f8bd7717c4a5f16fbe6f97ddcadc1cb76d9cca6dc9ab83a051",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze",
+          "lift"
+        ],
+        "elapsed_ms": 479.022851,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.7313,
+          "max_tilt_deg": 14.752,
+          "tilt_margin_deg": 5.248,
+          "pelvis_to_feet_yaw_deg": 19.272,
+          "torso_to_pelvis_yaw_deg": 3.881,
+          "wrist_mm": 0.094,
+          "wrist_deg": 0.02,
+          "ankle_mm": 0.069,
+          "com_margin_mm": 53.569,
+          "capture_margin_mm": 51.919,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          57,
+          37,
+          19,
+          34
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "cup_view",
+        "family": [
+          "tip_pinch"
+        ],
+        "candidate_ids": [
+          "agent_hand-a0b2b5cb2fe3ccccc823c51373e98318f1d116766144b945cea947840355df01"
+        ],
+        "trajectory_sha256": "bb082f322da0865940bb87f8613b0eec580358128e3f717781b46bc1a08c0c8a",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze",
+          "lift"
+        ],
+        "elapsed_ms": 496.583606,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.7255,
+          "max_tilt_deg": 14.452,
+          "tilt_margin_deg": 5.548,
+          "pelvis_to_feet_yaw_deg": 19.497,
+          "torso_to_pelvis_yaw_deg": 5.032,
+          "wrist_mm": 0.139,
+          "wrist_deg": 0.02,
+          "ankle_mm": 0.055,
+          "com_margin_mm": 52.874,
+          "capture_margin_mm": 49.562,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          57,
+          37,
+          19,
+          49
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "cup_view",
+        "family": [
+          "tip_pinch"
+        ],
+        "candidate_ids": [
+          "agent_hand-5a4d1b1313670f32a0837b92f67f7f9d846c33715e064049c14f0faf88e0cdb4"
+        ],
+        "trajectory_sha256": "7f04c2fdbee21f21a4ef24c7b52f1a419391764d5fb97aba27e76c9f1984cd0a",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze",
+          "lift"
+        ],
+        "elapsed_ms": 467.494563,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.7086,
+          "max_tilt_deg": 14.79,
+          "tilt_margin_deg": 5.21,
+          "pelvis_to_feet_yaw_deg": 19.245,
+          "torso_to_pelvis_yaw_deg": 3.899,
+          "wrist_mm": 0.08,
+          "wrist_deg": 0.029,
+          "ankle_mm": 0.059,
+          "com_margin_mm": 52.048,
+          "capture_margin_mm": 51.113,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          72,
+          37,
+          19,
+          33
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "cup_view",
+        "family": [
+          "tip_pinch"
+        ],
+        "candidate_ids": [
+          "agent_hand-7485357586c76735712e14a12f2de6185116f52bdbcd3868517854b016ef49ea"
+        ],
+        "trajectory_sha256": "314fdd28bb855341f82927ef7e301c535fe51866255330285b004aeb30ec2fa7",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze",
+          "lift"
+        ],
+        "elapsed_ms": 434.717321,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.8685,
+          "max_tilt_deg": 15.496,
+          "tilt_margin_deg": 4.504,
+          "pelvis_to_feet_yaw_deg": 19.27,
+          "torso_to_pelvis_yaw_deg": 5.281,
+          "wrist_mm": 0.125,
+          "wrist_deg": 0.059,
+          "ankle_mm": 0.045,
+          "com_margin_mm": 43.56,
+          "capture_margin_mm": 41.359,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          97,
+          37,
+          19,
+          32
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "cup_view",
+        "family": [
+          "tip_pinch"
+        ],
+        "candidate_ids": [
+          "agent_hand-239b54770e13206482fbd3c6217c14179e4e75c540b2582c5d8a82abdcc432ee"
+        ],
+        "trajectory_sha256": "feea07533049dc3da1f217067dbe394abfa38c4a49fa080f163d381ad544c3fb",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze",
+          "lift"
+        ],
+        "elapsed_ms": 1324.718663,
+        "body_preview": {
+          "feasible": false,
+          "issues": [
+            "wrist_position",
+            "wrist_rotation",
+            "planted_ankles",
+            "body_clearance"
+          ],
+          "score": 148.5208,
+          "max_tilt_deg": 16.602,
+          "tilt_margin_deg": 3.398,
+          "pelvis_to_feet_yaw_deg": 20.396,
+          "torso_to_pelvis_yaw_deg": 11.311,
+          "wrist_mm": 31.096,
+          "wrist_deg": 11.763,
+          "ankle_mm": 24.78,
+          "com_margin_mm": 26.812,
+          "capture_margin_mm": 26.288,
+          "robot_gap_under_5mm": -17.112,
+          "table_link_z_mm": null,
+          "first_pair": {
+            "segment": 1,
+            "tick": 87,
+            "gap_mm": 0.0,
+            "links": [
+              "right_shoulder_yaw_link",
+              "torso_link"
+            ]
+          },
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          292,
+          152,
+          19,
+          132
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "cup_view",
+        "family": [
+          "tripod"
+        ],
+        "candidate_ids": [
+          "agent_hand-43020f9bfda03fe8e2259ee824eb966b4d30cdf80abff465a995e0ea46b9aabc"
+        ],
+        "trajectory_sha256": "bda40b9d2ba5cdcb689a57b48f1b27f6a570ef6d17dbccf7d517bfa9c82746a2",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze",
+          "lift"
+        ],
+        "elapsed_ms": 385.840736,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.0262,
+          "max_tilt_deg": 10.495,
+          "tilt_margin_deg": 9.505,
+          "pelvis_to_feet_yaw_deg": 19.071,
+          "torso_to_pelvis_yaw_deg": 3.152,
+          "wrist_mm": 0.079,
+          "wrist_deg": 0.037,
+          "ankle_mm": 0.034,
+          "com_margin_mm": 67.182,
+          "capture_margin_mm": 65.871,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          57,
+          37,
+          19,
+          32
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-722c22a5622a581428986403c340990375c5185a7925ea48613cacece8968fd3",
+          "agent_hand-cadedd1cb8d3b8654ea158e2442b69fdf34e11dedcb3103563bc648a80776085"
+        ],
+        "trajectory_sha256": "057003e97850ef6ab9ee171908489cd5b95f57da3fbff7524e9a2ff2db04c563",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 335.646262,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.8411,
+          "max_tilt_deg": 13.39,
+          "tilt_margin_deg": 6.61,
+          "pelvis_to_feet_yaw_deg": 5.388,
+          "torso_to_pelvis_yaw_deg": 1.801,
+          "wrist_mm": 0.485,
+          "wrist_deg": 0.078,
+          "ankle_mm": 0.128,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.473,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          120,
+          42,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-722c22a5622a581428986403c340990375c5185a7925ea48613cacece8968fd3",
+          "agent_hand-dbfc82ddc32f99b94734383d908d5878e9f57dd4935a3f29713fefe41e405e92"
+        ],
+        "trajectory_sha256": "e5f1759017f6eefb79b9a08fbb60c30f43ecb80459d5c23109f40aa9925085dc",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 319.266006,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.6049,
+          "max_tilt_deg": 13.369,
+          "tilt_margin_deg": 6.631,
+          "pelvis_to_feet_yaw_deg": 5.511,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.363,
+          "wrist_deg": 0.055,
+          "ankle_mm": 0.079,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.473,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          110,
+          47,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-722c22a5622a581428986403c340990375c5185a7925ea48613cacece8968fd3",
+          "agent_hand-877a125bd185da72f806644ee32d6e0decae8233d8be731c1887e5b8bca05040"
+        ],
+        "trajectory_sha256": "7eb2ef76c968f59cecfce2177c8bd93259834577ad4c54fd38745f10a80e4acd",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 321.670375,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.5383,
+          "max_tilt_deg": 13.515,
+          "tilt_margin_deg": 6.485,
+          "pelvis_to_feet_yaw_deg": 5.423,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.289,
+          "wrist_deg": 0.042,
+          "ankle_mm": 0.077,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.473,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          115,
+          46,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-722c22a5622a581428986403c340990375c5185a7925ea48613cacece8968fd3",
+          "agent_hand-ddf03e7750b555d72da94b13eaa8d23c06eed17cc52803468ff6f023d7930ae2"
+        ],
+        "trajectory_sha256": "6c2df851236ad6af0c7ca2398cc2845547cb2a5e27f17887237a7d480f91a483",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 319.647519,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.745,
+          "max_tilt_deg": 13.428,
+          "tilt_margin_deg": 6.572,
+          "pelvis_to_feet_yaw_deg": 5.4,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.433,
+          "wrist_deg": 0.066,
+          "ankle_mm": 0.107,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          102,
+          45,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-722c22a5622a581428986403c340990375c5185a7925ea48613cacece8968fd3",
+          "agent_hand-425e203900277e63d7899f949d19dd2ba7621d6399f9d548977e855a716101eb"
+        ],
+        "trajectory_sha256": "c258d3de2826821fc382d704669e295d6d93d70fc411175edc364597161b97a6",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 312.893427,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.679,
+          "max_tilt_deg": 13.44,
+          "tilt_margin_deg": 6.56,
+          "pelvis_to_feet_yaw_deg": 5.392,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.394,
+          "wrist_deg": 0.059,
+          "ankle_mm": 0.095,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          102,
+          44,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-722c22a5622a581428986403c340990375c5185a7925ea48613cacece8968fd3",
+          "agent_hand-8231c8ea71604d326a6c501187e5c090515b2b462f14e442108e814cd220b134"
+        ],
+        "trajectory_sha256": "1edc5cfb2eafd2c2691205ab05a2011be3b1f8f9947063c56d86bb0f90cd9f63",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 324.584287,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.8367,
+          "max_tilt_deg": 13.412,
+          "tilt_margin_deg": 6.588,
+          "pelvis_to_feet_yaw_deg": 5.388,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.484,
+          "wrist_deg": 0.074,
+          "ankle_mm": 0.126,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          112,
+          46,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-3c2a7c98458e62bd9b9d91c1f00a0a0b725ec6902a70725a1ca70a85042c5b48",
+          "agent_hand-cadedd1cb8d3b8654ea158e2442b69fdf34e11dedcb3103563bc648a80776085"
+        ],
+        "trajectory_sha256": "7ca11476da46e35fb19e224482d15d743cbf601ce9166aa4bcce08990943d050",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 329.369804,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.8913,
+          "max_tilt_deg": 13.528,
+          "tilt_margin_deg": 6.472,
+          "pelvis_to_feet_yaw_deg": 5.57,
+          "torso_to_pelvis_yaw_deg": 1.962,
+          "wrist_mm": 0.543,
+          "wrist_deg": 0.092,
+          "ankle_mm": 0.107,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          113,
+          39,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-3c2a7c98458e62bd9b9d91c1f00a0a0b725ec6902a70725a1ca70a85042c5b48",
+          "agent_hand-dbfc82ddc32f99b94734383d908d5878e9f57dd4935a3f29713fefe41e405e92"
+        ],
+        "trajectory_sha256": "f22f18987ce8e737dbbce4b95ac7ead41f7102c4722369c54eeba8b2b133c9f9",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 319.75489,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.7179,
+          "max_tilt_deg": 13.41,
+          "tilt_margin_deg": 6.59,
+          "pelvis_to_feet_yaw_deg": 6.752,
+          "torso_to_pelvis_yaw_deg": 2.732,
+          "wrist_mm": 0.415,
+          "wrist_deg": 0.068,
+          "ankle_mm": 0.086,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          110,
+          42,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-3c2a7c98458e62bd9b9d91c1f00a0a0b725ec6902a70725a1ca70a85042c5b48",
+          "agent_hand-877a125bd185da72f806644ee32d6e0decae8233d8be731c1887e5b8bca05040"
+        ],
+        "trajectory_sha256": "b5e41398272746fb983d8fdc3eca15706bb709d8d25d53b814c4548f948e6869",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 324.93205,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.6367,
+          "max_tilt_deg": 13.543,
+          "tilt_margin_deg": 6.457,
+          "pelvis_to_feet_yaw_deg": 6.339,
+          "torso_to_pelvis_yaw_deg": 2.761,
+          "wrist_mm": 0.336,
+          "wrist_deg": 0.053,
+          "ankle_mm": 0.083,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          105,
+          37,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-3c2a7c98458e62bd9b9d91c1f00a0a0b725ec6902a70725a1ca70a85042c5b48",
+          "agent_hand-ddf03e7750b555d72da94b13eaa8d23c06eed17cc52803468ff6f023d7930ae2"
+        ],
+        "trajectory_sha256": "37a68491c911b3753ddd8da833314b3764f0fde5e1ad57efdb7558b73be1770b",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 334.343942,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.8621,
+          "max_tilt_deg": 13.483,
+          "tilt_margin_deg": 6.517,
+          "pelvis_to_feet_yaw_deg": 6.375,
+          "torso_to_pelvis_yaw_deg": 2.365,
+          "wrist_mm": 0.488,
+          "wrist_deg": 0.08,
+          "ankle_mm": 0.118,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.473,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          118,
+          37,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-3c2a7c98458e62bd9b9d91c1f00a0a0b725ec6902a70725a1ca70a85042c5b48",
+          "agent_hand-425e203900277e63d7899f949d19dd2ba7621d6399f9d548977e855a716101eb"
+        ],
+        "trajectory_sha256": "1becdc89cc90458deb2a6abeef6e95b78934258b9bf9813f2201a33a82104c9a",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 335.143969,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.7645,
+          "max_tilt_deg": 13.471,
+          "tilt_margin_deg": 6.529,
+          "pelvis_to_feet_yaw_deg": 6.204,
+          "torso_to_pelvis_yaw_deg": 2.315,
+          "wrist_mm": 0.448,
+          "wrist_deg": 0.073,
+          "ankle_mm": 0.094,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.473,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          118,
+          37,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-3c2a7c98458e62bd9b9d91c1f00a0a0b725ec6902a70725a1ca70a85042c5b48",
+          "agent_hand-8231c8ea71604d326a6c501187e5c090515b2b462f14e442108e814cd220b134"
+        ],
+        "trajectory_sha256": "17b84629c77b18a9febee4170ebcbea287254fac9e33e79496ac10609cbf5776",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 943.49275,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 3.3371,
+          "max_tilt_deg": 13.621,
+          "tilt_margin_deg": 6.379,
+          "pelvis_to_feet_yaw_deg": 6.418,
+          "torso_to_pelvis_yaw_deg": 2.222,
+          "wrist_mm": 0.568,
+          "wrist_deg": 0.093,
+          "ankle_mm": 0.302,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          100,
+          99,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-f10a08bbd0d42611db3cfadfde510364db3f28d320dd32233983e4ae22c7c0ed",
+          "agent_hand-cadedd1cb8d3b8654ea158e2442b69fdf34e11dedcb3103563bc648a80776085"
+        ],
+        "trajectory_sha256": "8179afb7ec3554c22268d386e93ebdf6d3a54427b961f770b7bebdeea60f74b0",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 328.282956,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.8594,
+          "max_tilt_deg": 13.435,
+          "tilt_margin_deg": 6.565,
+          "pelvis_to_feet_yaw_deg": 5.388,
+          "torso_to_pelvis_yaw_deg": 1.924,
+          "wrist_mm": 0.497,
+          "wrist_deg": 0.081,
+          "ankle_mm": 0.126,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.473,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          124,
+          37,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-f10a08bbd0d42611db3cfadfde510364db3f28d320dd32233983e4ae22c7c0ed",
+          "agent_hand-dbfc82ddc32f99b94734383d908d5878e9f57dd4935a3f29713fefe41e405e92"
+        ],
+        "trajectory_sha256": "2bd44e91db97f605b9c281bc82d6ad7117508191d8f08d76dc5c8f49d928a1bf",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 311.790179,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.6329,
+          "max_tilt_deg": 13.41,
+          "tilt_margin_deg": 6.59,
+          "pelvis_to_feet_yaw_deg": 5.784,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.375,
+          "wrist_deg": 0.058,
+          "ankle_mm": 0.081,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          101,
+          42,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-f10a08bbd0d42611db3cfadfde510364db3f28d320dd32233983e4ae22c7c0ed",
+          "agent_hand-877a125bd185da72f806644ee32d6e0decae8233d8be731c1887e5b8bca05040"
+        ],
+        "trajectory_sha256": "7944946602cf8c75b0ac0ebf656f9968dd53a8a55cb909fdc560fa039c97d0bc",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 316.111772,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.5591,
+          "max_tilt_deg": 13.539,
+          "tilt_margin_deg": 6.461,
+          "pelvis_to_feet_yaw_deg": 5.513,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.299,
+          "wrist_deg": 0.045,
+          "ankle_mm": 0.079,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.473,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          108,
+          45,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-f10a08bbd0d42611db3cfadfde510364db3f28d320dd32233983e4ae22c7c0ed",
+          "agent_hand-ddf03e7750b555d72da94b13eaa8d23c06eed17cc52803468ff6f023d7930ae2"
+        ],
+        "trajectory_sha256": "1a5ab033d639a997cd75c2f47777099a4880358bb383c427248e840fce4a2950",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 319.887452,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.7642,
+          "max_tilt_deg": 13.458,
+          "tilt_margin_deg": 6.542,
+          "pelvis_to_feet_yaw_deg": 5.532,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.444,
+          "wrist_deg": 0.069,
+          "ankle_mm": 0.107,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          106,
+          45,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-f10a08bbd0d42611db3cfadfde510364db3f28d320dd32233983e4ae22c7c0ed",
+          "agent_hand-425e203900277e63d7899f949d19dd2ba7621d6399f9d548977e855a716101eb"
+        ],
+        "trajectory_sha256": "2c069051ca02d188805d69cef3210f302a4468b28fb2967f4cee43654f39da92",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 318.712083,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.692,
+          "max_tilt_deg": 13.451,
+          "tilt_margin_deg": 6.549,
+          "pelvis_to_feet_yaw_deg": 5.423,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.405,
+          "wrist_deg": 0.062,
+          "ankle_mm": 0.094,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          109,
+          45,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-f10a08bbd0d42611db3cfadfde510364db3f28d320dd32233983e4ae22c7c0ed",
+          "agent_hand-8231c8ea71604d326a6c501187e5c090515b2b462f14e442108e814cd220b134"
+        ],
+        "trajectory_sha256": "5c000ae941da3de8ed6d87f2ec1952509f1bf5be7f774bbd505d7bd08077abea",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 324.098045,
+        "body_preview": {
+          "feasible": false,
+          "issues": [
+            "body_clearance"
+          ],
+          "score": 8.8571,
+          "max_tilt_deg": 13.454,
+          "tilt_margin_deg": 6.546,
+          "pelvis_to_feet_yaw_deg": 5.412,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.496,
+          "wrist_deg": 0.077,
+          "ankle_mm": 0.126,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.473,
+          "robot_gap_under_5mm": 0.0,
+          "table_link_z_mm": null,
+          "first_pair": {
+            "segment": 2,
+            "tick": 34,
+            "gap_mm": 0.0,
+            "links": [
+              "right_shoulder_yaw_link",
+              "torso_link"
+            ]
+          },
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          117,
+          41,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-e952dac6b176aed3e3c9e3bd1247b613bc8a05cf100329dcf8f50c5310964207",
+          "agent_hand-cadedd1cb8d3b8654ea158e2442b69fdf34e11dedcb3103563bc648a80776085"
+        ],
+        "trajectory_sha256": "22417388e2704fe765e31097d451a0f1c99d704141092b068b6dbb8860faf150",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 331.28897,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.8436,
+          "max_tilt_deg": 13.552,
+          "tilt_margin_deg": 6.448,
+          "pelvis_to_feet_yaw_deg": 5.388,
+          "torso_to_pelvis_yaw_deg": 2.557,
+          "wrist_mm": 0.466,
+          "wrist_deg": 0.076,
+          "ankle_mm": 0.122,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.473,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          124,
+          37,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-e952dac6b176aed3e3c9e3bd1247b613bc8a05cf100329dcf8f50c5310964207",
+          "agent_hand-dbfc82ddc32f99b94734383d908d5878e9f57dd4935a3f29713fefe41e405e92"
+        ],
+        "trajectory_sha256": "d0e5156c9b52526068680d16688c0b7ea184ebe2797543f3e5f166f898c1e880",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 324.518159,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.6378,
+          "max_tilt_deg": 13.546,
+          "tilt_margin_deg": 6.454,
+          "pelvis_to_feet_yaw_deg": 6.011,
+          "torso_to_pelvis_yaw_deg": 1.917,
+          "wrist_mm": 0.347,
+          "wrist_deg": 0.055,
+          "ankle_mm": 0.086,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.473,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          115,
+          46,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-e952dac6b176aed3e3c9e3bd1247b613bc8a05cf100329dcf8f50c5310964207",
+          "agent_hand-877a125bd185da72f806644ee32d6e0decae8233d8be731c1887e5b8bca05040"
+        ],
+        "trajectory_sha256": "b508fcd0a72e102f985fa05c641cb7dea88adbc8527bd937e7db53765218e753",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 322.05012,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.574,
+          "max_tilt_deg": 13.671,
+          "tilt_margin_deg": 6.329,
+          "pelvis_to_feet_yaw_deg": 5.653,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.276,
+          "wrist_deg": 0.043,
+          "ankle_mm": 0.088,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.473,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          123,
+          43,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-e952dac6b176aed3e3c9e3bd1247b613bc8a05cf100329dcf8f50c5310964207",
+          "agent_hand-ddf03e7750b555d72da94b13eaa8d23c06eed17cc52803468ff6f023d7930ae2"
+        ],
+        "trajectory_sha256": "d950886843fe6b97246f08fa0b69c4ada26cee49f6a447479bf391cca01edd8e",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 318.836594,
+        "body_preview": {
+          "feasible": false,
+          "issues": [
+            "body_clearance"
+          ],
+          "score": 8.7483,
+          "max_tilt_deg": 13.582,
+          "tilt_margin_deg": 6.418,
+          "pelvis_to_feet_yaw_deg": 5.711,
+          "torso_to_pelvis_yaw_deg": 1.822,
+          "wrist_mm": 0.415,
+          "wrist_deg": 0.066,
+          "ankle_mm": 0.104,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": 0.0,
+          "table_link_z_mm": null,
+          "first_pair": {
+            "segment": 2,
+            "tick": 24,
+            "gap_mm": 0.0,
+            "links": [
+              "right_shoulder_yaw_link",
+              "torso_link"
+            ]
+          },
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          105,
+          45,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-e952dac6b176aed3e3c9e3bd1247b613bc8a05cf100329dcf8f50c5310964207",
+          "agent_hand-425e203900277e63d7899f949d19dd2ba7621d6399f9d548977e855a716101eb"
+        ],
+        "trajectory_sha256": "54ae505896804b8521bc850b271f24ad438db907043283bb57fd8c16ac2379bb",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 322.398542,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.686,
+          "max_tilt_deg": 13.58,
+          "tilt_margin_deg": 6.42,
+          "pelvis_to_feet_yaw_deg": 5.542,
+          "torso_to_pelvis_yaw_deg": 1.939,
+          "wrist_mm": 0.377,
+          "wrist_deg": 0.058,
+          "ankle_mm": 0.095,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          107,
+          45,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-e952dac6b176aed3e3c9e3bd1247b613bc8a05cf100329dcf8f50c5310964207",
+          "agent_hand-8231c8ea71604d326a6c501187e5c090515b2b462f14e442108e814cd220b134"
+        ],
+        "trajectory_sha256": "b302d9ccd179641cd7edb6f509ab32821d6af28f5c30765513154ed2b5c9ea3b",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 322.627304,
+        "body_preview": {
+          "feasible": false,
+          "issues": [
+            "body_clearance"
+          ],
+          "score": 8.8377,
+          "max_tilt_deg": 13.573,
+          "tilt_margin_deg": 6.427,
+          "pelvis_to_feet_yaw_deg": 5.565,
+          "torso_to_pelvis_yaw_deg": 1.976,
+          "wrist_mm": 0.465,
+          "wrist_deg": 0.073,
+          "ankle_mm": 0.122,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": 0.0,
+          "table_link_z_mm": null,
+          "first_pair": {
+            "segment": 2,
+            "tick": 19,
+            "gap_mm": 0.0,
+            "links": [
+              "right_shoulder_yaw_link",
+              "torso_link"
+            ]
+          },
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          114,
+          41,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-9bb4ceafbf99976a62d58976dd2941d99aa40e7ffcdc4ca1b2d3fb9b9aaf1cb9",
+          "agent_hand-cadedd1cb8d3b8654ea158e2442b69fdf34e11dedcb3103563bc648a80776085"
+        ],
+        "trajectory_sha256": "f2f008259a29170db2f6d6813ba4eac421f4c378ff188e4f6e3379233b9ebbf1",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 323.36931,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.863,
+          "max_tilt_deg": 13.459,
+          "tilt_margin_deg": 6.541,
+          "pelvis_to_feet_yaw_deg": 5.388,
+          "torso_to_pelvis_yaw_deg": 2.13,
+          "wrist_mm": 0.496,
+          "wrist_deg": 0.081,
+          "ankle_mm": 0.125,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.473,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          121,
+          37,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-9bb4ceafbf99976a62d58976dd2941d99aa40e7ffcdc4ca1b2d3fb9b9aaf1cb9",
+          "agent_hand-dbfc82ddc32f99b94734383d908d5878e9f57dd4935a3f29713fefe41e405e92"
+        ],
+        "trajectory_sha256": "df59a2b13935872884998606541a0563abd158caf06ede14cd7a8ef7cfa54081",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 315.141256,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.6336,
+          "max_tilt_deg": 13.433,
+          "tilt_margin_deg": 6.567,
+          "pelvis_to_feet_yaw_deg": 5.938,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.374,
+          "wrist_deg": 0.058,
+          "ankle_mm": 0.079,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          106,
+          42,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-9bb4ceafbf99976a62d58976dd2941d99aa40e7ffcdc4ca1b2d3fb9b9aaf1cb9",
+          "agent_hand-877a125bd185da72f806644ee32d6e0decae8233d8be731c1887e5b8bca05040"
+        ],
+        "trajectory_sha256": "958bbd4484508d7da4f73d8b287cedcf58a09daaa0eed5615f0fe6be30eb128a",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 316.526968,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.5622,
+          "max_tilt_deg": 13.564,
+          "tilt_margin_deg": 6.436,
+          "pelvis_to_feet_yaw_deg": 5.614,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.299,
+          "wrist_deg": 0.045,
+          "ankle_mm": 0.078,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.473,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          112,
+          45,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-9bb4ceafbf99976a62d58976dd2941d99aa40e7ffcdc4ca1b2d3fb9b9aaf1cb9",
+          "agent_hand-ddf03e7750b555d72da94b13eaa8d23c06eed17cc52803468ff6f023d7930ae2"
+        ],
+        "trajectory_sha256": "17f5e11248aa2e49455aa65ccb491c4faac96ad4c3587304020a923111ed4efd",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 320.394517,
+        "body_preview": {
+          "feasible": false,
+          "issues": [
+            "body_clearance"
+          ],
+          "score": 8.7651,
+          "max_tilt_deg": 13.481,
+          "tilt_margin_deg": 6.519,
+          "pelvis_to_feet_yaw_deg": 5.658,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.443,
+          "wrist_deg": 0.07,
+          "ankle_mm": 0.105,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": 0.0,
+          "table_link_z_mm": null,
+          "first_pair": {
+            "segment": 2,
+            "tick": 42,
+            "gap_mm": 0.0,
+            "links": [
+              "right_shoulder_yaw_link",
+              "torso_link"
+            ]
+          },
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          105,
+          45,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-9bb4ceafbf99976a62d58976dd2941d99aa40e7ffcdc4ca1b2d3fb9b9aaf1cb9",
+          "agent_hand-425e203900277e63d7899f949d19dd2ba7621d6399f9d548977e855a716101eb"
+        ],
+        "trajectory_sha256": "42f91043ac5dfd0ac18aec8097a5fcc61c01c0cbb5b075596db9c2a00d3a3dd7",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 309.656214,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.6928,
+          "max_tilt_deg": 13.476,
+          "tilt_margin_deg": 6.524,
+          "pelvis_to_feet_yaw_deg": 5.5,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.405,
+          "wrist_deg": 0.062,
+          "ankle_mm": 0.092,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          101,
+          46,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-9bb4ceafbf99976a62d58976dd2941d99aa40e7ffcdc4ca1b2d3fb9b9aaf1cb9",
+          "agent_hand-8231c8ea71604d326a6c501187e5c090515b2b462f14e442108e814cd220b134"
+        ],
+        "trajectory_sha256": "445d7530e47e0497ba976a49c53177df545f92fd791f60e236d62f5053c2e0b5",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 319.826474,
+        "body_preview": {
+          "feasible": false,
+          "issues": [
+            "body_clearance"
+          ],
+          "score": 8.8573,
+          "max_tilt_deg": 13.474,
+          "tilt_margin_deg": 6.526,
+          "pelvis_to_feet_yaw_deg": 5.527,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.495,
+          "wrist_deg": 0.078,
+          "ankle_mm": 0.124,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": 0.0,
+          "table_link_z_mm": null,
+          "first_pair": {
+            "segment": 2,
+            "tick": 22,
+            "gap_mm": 0.0,
+            "links": [
+              "right_shoulder_yaw_link",
+              "torso_link"
+            ]
+          },
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          114,
+          42,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-0ab9701ca5a87e797f0679911596341565f1d8f5c63e8009dd69459ca374dcc3",
+          "agent_hand-cadedd1cb8d3b8654ea158e2442b69fdf34e11dedcb3103563bc648a80776085"
+        ],
+        "trajectory_sha256": "bc7e4653bf16ad494ec799f69efd6df4a0cdddc2f6f478542445f57b64127307",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 318.002249,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.8483,
+          "max_tilt_deg": 13.542,
+          "tilt_margin_deg": 6.458,
+          "pelvis_to_feet_yaw_deg": 5.388,
+          "torso_to_pelvis_yaw_deg": 2.498,
+          "wrist_mm": 0.475,
+          "wrist_deg": 0.076,
+          "ankle_mm": 0.121,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.473,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          119,
+          41,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-0ab9701ca5a87e797f0679911596341565f1d8f5c63e8009dd69459ca374dcc3",
+          "agent_hand-dbfc82ddc32f99b94734383d908d5878e9f57dd4935a3f29713fefe41e405e92"
+        ],
+        "trajectory_sha256": "95d77891d7326635e27e4c76b74c8ef5451cbfb4e0782698af4bdcf5fdd13434",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 317.165413,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.6255,
+          "max_tilt_deg": 13.502,
+          "tilt_margin_deg": 6.498,
+          "pelvis_to_feet_yaw_deg": 5.856,
+          "torso_to_pelvis_yaw_deg": 1.875,
+          "wrist_mm": 0.356,
+          "wrist_deg": 0.055,
+          "ankle_mm": 0.08,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.473,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          116,
+          42,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-0ab9701ca5a87e797f0679911596341565f1d8f5c63e8009dd69459ca374dcc3",
+          "agent_hand-877a125bd185da72f806644ee32d6e0decae8233d8be731c1887e5b8bca05040"
+        ],
+        "trajectory_sha256": "0d257797e3aebe02b3534c99b7f96cf3c974666849545cb9a3eeaa0a01ea9a5c",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 325.692708,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.5686,
+          "max_tilt_deg": 13.633,
+          "tilt_margin_deg": 6.367,
+          "pelvis_to_feet_yaw_deg": 5.521,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.284,
+          "wrist_deg": 0.043,
+          "ankle_mm": 0.085,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.473,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          125,
+          46,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-0ab9701ca5a87e797f0679911596341565f1d8f5c63e8009dd69459ca374dcc3",
+          "agent_hand-ddf03e7750b555d72da94b13eaa8d23c06eed17cc52803468ff6f023d7930ae2"
+        ],
+        "trajectory_sha256": "009fddb85807ac1930da0fb598f8e58f54efc0152b75a101679478c6c3864ae2",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 322.592365,
+        "body_preview": {
+          "feasible": false,
+          "issues": [
+            "body_clearance"
+          ],
+          "score": 8.7433,
+          "max_tilt_deg": 13.544,
+          "tilt_margin_deg": 6.456,
+          "pelvis_to_feet_yaw_deg": 5.57,
+          "torso_to_pelvis_yaw_deg": 1.8,
+          "wrist_mm": 0.424,
+          "wrist_deg": 0.066,
+          "ankle_mm": 0.101,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": 0.0,
+          "table_link_z_mm": null,
+          "first_pair": {
+            "segment": 2,
+            "tick": 24,
+            "gap_mm": 0.0,
+            "links": [
+              "right_shoulder_yaw_link",
+              "torso_link"
+            ]
+          },
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          108,
+          46,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-0ab9701ca5a87e797f0679911596341565f1d8f5c63e8009dd69459ca374dcc3",
+          "agent_hand-425e203900277e63d7899f949d19dd2ba7621d6399f9d548977e855a716101eb"
+        ],
+        "trajectory_sha256": "1828c410b54bfd32b2a09b374d3e8b5dd9aafc3e21ee879fffd922add53f8a51",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 321.221175,
+        "body_preview": {
+          "feasible": true,
+          "issues": [],
+          "score": 2.6771,
+          "max_tilt_deg": 13.541,
+          "tilt_margin_deg": 6.459,
+          "pelvis_to_feet_yaw_deg": 5.409,
+          "torso_to_pelvis_yaw_deg": 1.877,
+          "wrist_mm": 0.386,
+          "wrist_deg": 0.059,
+          "ankle_mm": 0.09,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": null,
+          "table_link_z_mm": null,
+          "first_pair": null,
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          108,
+          46,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "family": [
+          "power_wrap",
+          "power_wrap"
+        ],
+        "candidate_ids": [
+          "agent_hand-0ab9701ca5a87e797f0679911596341565f1d8f5c63e8009dd69459ca374dcc3",
+          "agent_hand-8231c8ea71604d326a6c501187e5c090515b2b462f14e442108e814cd220b134"
+        ],
+        "trajectory_sha256": "a4a82cfdbf9fd2720c328f1a9f04e99be877d48a0a872183a69f576c7cdd3777",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze"
+        ],
+        "elapsed_ms": 324.991393,
+        "body_preview": {
+          "feasible": false,
+          "issues": [
+            "body_clearance"
+          ],
+          "score": 8.8347,
+          "max_tilt_deg": 13.534,
+          "tilt_margin_deg": 6.466,
+          "pelvis_to_feet_yaw_deg": 5.436,
+          "torso_to_pelvis_yaw_deg": 1.909,
+          "wrist_mm": 0.474,
+          "wrist_deg": 0.074,
+          "ankle_mm": 0.12,
+          "com_margin_mm": 82.473,
+          "capture_margin_mm": 82.474,
+          "robot_gap_under_5mm": 0.0,
+          "table_link_z_mm": null,
+          "first_pair": {
+            "segment": 2,
+            "tick": 31,
+            "gap_mm": 0.0,
+            "links": [
+              "right_shoulder_yaw_link",
+              "torso_link"
+            ]
+          },
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          108,
+          50,
+          19
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      }
+    ],
+    "robot_screens": 50,
+    "timing_ms": {
+      "n": 50,
+      "p50": 324.55122300000005,
+      "p95": 1352.0940615999998
+    },
+    "full_environment_previews": 0,
+    "physics_steps": 0,
+    "exposures": 0,
+    "robot_output": false,
+    "physical_acceptance": null,
+    "controls_modified": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 39017704452096,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    },
+    "server": "A4",
+    "gpu": false
+  },
+  "input_bytes": 6114216,
+  "source_sha256": "277ed6a6cd0d964f99118e1c2b947926a364eb7c4ef03e02715aec28f9bacb2a",
+  "scratch_removed": true
+}

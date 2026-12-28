@@ -1,0 +1,4812 @@
+{
+  "summary": {
+    "all": {
+      "previews": 114,
+      "classifications": {
+        "foreground_depth": 80,
+        "later_gap": 4,
+        "outside_fov": 30
+      },
+      "required": 114,
+      "view_blocked": 114,
+      "only_view": 24,
+      "interior_evidence": 41
+    },
+    "complete_oven": {
+      "previews": 113,
+      "classifications": {
+        "foreground_depth": 79,
+        "later_gap": 4,
+        "outside_fov": 30
+      },
+      "required": 113,
+      "view_blocked": 113,
+      "only_view": 24,
+      "interior_evidence": 41
+    }
+  },
+  "criterion": "public preflight status, not physics result",
+  "preflights": [
+    {
+      "tag": "h02",
+      "call": 14,
+      "frame": "c695d8f701d77d797a817880",
+      "scope": "right-lift",
+      "candidate_ids": [
+        "agent_hand-f61adde489abd449648fac0f5708e5bcf7f58699e5c70dce7d4ae07ed4ad28a2"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 25,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h07",
+      "call": 14,
+      "frame": "d431b79b9b77967f2a5316d3",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-d35074d347680f2c58e1a74c6bd81b20c7807755c1ce6fd4d804aae7cbf1baca"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h08",
+      "call": 14,
+      "frame": "8fe1859d34f41eaba12a04c6",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-afa22ac18eb8dd99e7e4a8dfc86e4f4fad98ecb4726bec827a8c78bef98c0fb7"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 25,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h08",
+      "call": 25,
+      "frame": "8fe1859d34f41eaba12a04c6",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-e620f67d920fd619b568b3d0cca8123e60002fb06ee6dfa80395a8feab58ab06"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h08",
+      "call": 26,
+      "frame": "8fe1859d34f41eaba12a04c6",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-e620f67d920fd619b568b3d0cca8123e60002fb06ee6dfa80395a8feab58ab06"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 26,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h08",
+      "call": 27,
+      "frame": "8fe1859d34f41eaba12a04c6",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-e620f67d920fd619b568b3d0cca8123e60002fb06ee6dfa80395a8feab58ab06"
+      ],
+      "first_gap": "later_gap",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 18,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 3,
+          "first": 39,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 4,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "bent_wrist",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h08",
+      "call": 32,
+      "frame": "8fe1859d34f41eaba12a04c6",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-157d317cd410891c929927e8c9a98a5a3afbaf2a748caec6bc28f1d0040893b9"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "observed_surface",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h08",
+      "call": 33,
+      "frame": "8fe1859d34f41eaba12a04c6",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-157d317cd410891c929927e8c9a98a5a3afbaf2a748caec6bc28f1d0040893b9"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 67,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h08",
+      "call": 34,
+      "frame": "8fe1859d34f41eaba12a04c6",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-157d317cd410891c929927e8c9a98a5a3afbaf2a748caec6bc28f1d0040893b9"
+      ],
+      "first_gap": "later_gap",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 18,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 3,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 4,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "observed_surface",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h08",
+      "call": 37,
+      "frame": "8fe1859d34f41eaba12a04c6",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-5df0c13cbd51252f5f674080db7bd43488df34203bc034da22f34558b508e1af"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 20,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h08",
+      "call": 38,
+      "frame": "8fe1859d34f41eaba12a04c6",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-5df0c13cbd51252f5f674080db7bd43488df34203bc034da22f34558b508e1af"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 54,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h08",
+      "call": 39,
+      "frame": "8fe1859d34f41eaba12a04c6",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-5df0c13cbd51252f5f674080db7bd43488df34203bc034da22f34558b508e1af"
+      ],
+      "first_gap": "later_gap",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 18,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 3,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 4,
+          "first": 48,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h08",
+      "call": 41,
+      "frame": "8fe1859d34f41eaba12a04c6",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-adb13a9ded47944b72b039804ec82f2d90c6ca074c8d7e31c5af9fe320c62afb"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "observed_surface",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h08",
+      "call": 42,
+      "frame": "8fe1859d34f41eaba12a04c6",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-adb13a9ded47944b72b039804ec82f2d90c6ca074c8d7e31c5af9fe320c62afb"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 62,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h08",
+      "call": 43,
+      "frame": "8fe1859d34f41eaba12a04c6",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-adb13a9ded47944b72b039804ec82f2d90c6ca074c8d7e31c5af9fe320c62afb"
+      ],
+      "first_gap": "later_gap",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 18,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 3,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 4,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "observed_surface",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h12",
+      "call": 17,
+      "frame": "c133d45372a1806854648802",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-37807449de920420c5cd683a3436fe4731aa988cc5d11cc56bd7239304d7e74b"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h12",
+      "call": 23,
+      "frame": "1debb9419a4eeded0ce450f2",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-d35fe64f61bb3eadf3439e92e92314be5cbadd18dbc214f478be17c2e0df207f"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h12",
+      "call": 24,
+      "frame": "1debb9419a4eeded0ce450f2",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-d35fe64f61bb3eadf3439e92e92314be5cbadd18dbc214f478be17c2e0df207f"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 27,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h12",
+      "call": 25,
+      "frame": "1debb9419a4eeded0ce450f2",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-d35fe64f61bb3eadf3439e92e92314be5cbadd18dbc214f478be17c2e0df207f"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 3,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 4,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h12",
+      "call": 26,
+      "frame": "1debb9419a4eeded0ce450f2",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-ee20330e80c5b63cbbd7b9d45b4b795e005ecc2bcab05fee63599ec24668ef84"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h12",
+      "call": 27,
+      "frame": "1debb9419a4eeded0ce450f2",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-ee20330e80c5b63cbbd7b9d45b4b795e005ecc2bcab05fee63599ec24668ef84"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 14,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "needs_shoulder_shift",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h12",
+      "call": 28,
+      "frame": "1debb9419a4eeded0ce450f2",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-ee20330e80c5b63cbbd7b9d45b4b795e005ecc2bcab05fee63599ec24668ef84"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 3,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 4,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h12",
+      "call": 31,
+      "frame": "1debb9419a4eeded0ce450f2",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-40e7b69e46ee68abca79958162d45dad52b76e76e7514c5c2409cfe6dae99fce"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h12",
+      "call": 32,
+      "frame": "1debb9419a4eeded0ce450f2",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-40e7b69e46ee68abca79958162d45dad52b76e76e7514c5c2409cfe6dae99fce"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 18,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h12",
+      "call": 33,
+      "frame": "1debb9419a4eeded0ce450f2",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-40e7b69e46ee68abca79958162d45dad52b76e76e7514c5c2409cfe6dae99fce"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 3,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 4,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h12",
+      "call": 36,
+      "frame": "1debb9419a4eeded0ce450f2",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-453221a151a97d0689856257a7f53ce345602c30dba8c2c27fd7d1c377e10740"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 3,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h12",
+      "call": 37,
+      "frame": "1debb9419a4eeded0ce450f2",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-453221a151a97d0689856257a7f53ce345602c30dba8c2c27fd7d1c377e10740"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 29,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h12",
+      "call": 38,
+      "frame": "1debb9419a4eeded0ce450f2",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-453221a151a97d0689856257a7f53ce345602c30dba8c2c27fd7d1c377e10740"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 3,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 4,
+          "first": 6,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h12",
+      "call": 40,
+      "frame": "1debb9419a4eeded0ce450f2",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-19487cccd478c266324767f45063c799f88f2bacd88472a8d45611488aab9180"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 11,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "observed_surface",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h12",
+      "call": 41,
+      "frame": "1debb9419a4eeded0ce450f2",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-19487cccd478c266324767f45063c799f88f2bacd88472a8d45611488aab9180"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 37,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h12",
+      "call": 42,
+      "frame": "1debb9419a4eeded0ce450f2",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-19487cccd478c266324767f45063c799f88f2bacd88472a8d45611488aab9180"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 3,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 4,
+          "first": 15,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h16",
+      "call": 17,
+      "frame": "efb7c930dbe24bc49b9dda12",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-a419c4f39a1c09e43534dce310c5364777e65c56803cce228919ef19c258df32"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "observed_surface",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h16",
+      "call": 29,
+      "frame": "efb7c930dbe24bc49b9dda12",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-b94550068d1e58b525da921de6df3144267b3f93e9a616b61127bb51cfdf21e4"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h20",
+      "call": 17,
+      "frame": "2b9f12c73a6047d91f923237",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-b1c15558dad0a39f01c2e16f7d9ab991892349d69630209eb441122f2d0c2983"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h20",
+      "call": 26,
+      "frame": "f321c797d85dbb560f2b6fc1",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-8a20fc3fcd474394e6a789b2130bc76ed391ba756484f070c203092b5470a75a"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h20",
+      "call": 27,
+      "frame": "f321c797d85dbb560f2b6fc1",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-8a20fc3fcd474394e6a789b2130bc76ed391ba756484f070c203092b5470a75a"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h21",
+      "call": 18,
+      "frame": "3607c5e794bac0e72b91a0bb",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-30683579e8d993b81ae64ed5a9312d7d9c9d1b9a80c27a33983a54d24cb8f839"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h21",
+      "call": 27,
+      "frame": "00d811d53d93e8a92bc86113",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-fdee6678c1e7063fea032b5d365493c68f61ed570ec979fce3074c3736e93402"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h21",
+      "call": 28,
+      "frame": "00d811d53d93e8a92bc86113",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-fdee6678c1e7063fea032b5d365493c68f61ed570ec979fce3074c3736e93402"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h22",
+      "call": 14,
+      "frame": "0da168aa98f2f2a62fbfbcf0",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-2452a3501f48bf4579b217ec993d0df9a3492cb2b85505d73bb537a2730d5fa4"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h22",
+      "call": 23,
+      "frame": "0688c70beea448905b491e9e",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-7f2bdcc99442896cf815e6384f131c2a49fd6e2845df828f3889aa6d5fe444a1"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "body_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h22",
+      "call": 24,
+      "frame": "0688c70beea448905b491e9e",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-7f2bdcc99442896cf815e6384f131c2a49fd6e2845df828f3889aa6d5fe444a1"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h23",
+      "call": 16,
+      "frame": "f3836c7dc4fe1addfdb925a3",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-a4a18c64b27fc96275299da506f254fc7e3dc35f237d8e5b5f34cda043a66cf3"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h23",
+      "call": 25,
+      "frame": "d505983fc57a54bf8ba0976e",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-0ca1c4da7b284f88cac90f9253144756cabc383136a05975239370a72d757955"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h23",
+      "call": 26,
+      "frame": "d505983fc57a54bf8ba0976e",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-0ca1c4da7b284f88cac90f9253144756cabc383136a05975239370a72d757955"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h24",
+      "call": 17,
+      "frame": "47800976e470791d1e5a79ab",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-8c3d0022a00af7be7bf048066190de44f4001ab085f96a626028f34cbb4efe51"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h25",
+      "call": 17,
+      "frame": "9b32be684be79849c872272f",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-ad6ce675e8200f03fcf4410e185979b416df6cb9f90645a6119bfc602202c0d2"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h25",
+      "call": 25,
+      "frame": "e2187157fcba7dcde71b8677",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-e560adf8c26f4e6b259cf3616868bddac48c87487fa689491263bb89be97ff21"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 22,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h25",
+      "call": 26,
+      "frame": "e2187157fcba7dcde71b8677",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-e560adf8c26f4e6b259cf3616868bddac48c87487fa689491263bb89be97ff21"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h26",
+      "call": 20,
+      "frame": "b892a6b50fd1501befe65132",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-27499a53b29293ac3c01f0bd3f09ebfd4868523903fbfdcdcdf21c451dff9489"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h27",
+      "call": 19,
+      "frame": "0da4e5e56fc95bb28bdba300",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-406d09c10878e0473bc7be42be33923748c3e78aefea78440ec64627a62a0f58"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h28",
+      "call": 18,
+      "frame": "69db46751995dde1ee5d5026",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-a04d1d4ba6e5efbe311b60eb8b61d728039cabc945ce755c945647de1179bd7b"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h29",
+      "call": 19,
+      "frame": "5b1deef908af58238f59b3a9",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-f81994d04cacc2aa6e897d757156b9e89a8a3fbdaa23164ad88b71ec3f31ab2a"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "body_clearance",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h30",
+      "call": 16,
+      "frame": "9a5fce893631af578907bc11",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-50485b0f22294dc52e1315ba66e13ac15f87376378ea71858fb16e2b96345eb4"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 23,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h30",
+      "call": 27,
+      "frame": "c8e30a56d350b138ab819813",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-c917afe341896f4aee537e64c234fd546405edb7ea23c61de0c51fd6f8a2b680"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h30",
+      "call": 28,
+      "frame": "c8e30a56d350b138ab819813",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-c917afe341896f4aee537e64c234fd546405edb7ea23c61de0c51fd6f8a2b680"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h31",
+      "call": 16,
+      "frame": "e05497393fcb988b3c8c24c2",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-16d1546c7c77f142d4cd8228fe2920ed71b62c2be30807c6c8a5b963d7413840"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h34",
+      "call": 17,
+      "frame": "89c4ad28fd0965d96987c17b",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-56ab35bbb082a45836f1a670b9adc5f65cf51dd848b0222c8cad05df0544d444"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "wrist_position",
+        "planted_ankles",
+        "body_clearance",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h35",
+      "call": 19,
+      "frame": "abdbc92ec89a6cd034f8045e",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-aadb1b92e35d141132e81b862a8e6a0b095196abe64b61a2eac75bdb757c96ab"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h36",
+      "call": 16,
+      "frame": "7d1fab8dc0a564e135d3fb4a",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-4bb2ff75fa01e4d2d8923e191c4fdd100d5b33d5794ce4bb5a50ad645982cc85"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h36",
+      "call": 28,
+      "frame": "770a0ec15f7017790a4cdfc5",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-4403b259d50a52922c51adcc3a8c66ea63a06add1be59867d254e9a058b7ff4e"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "body_clearance",
+        "observed_surface",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h36",
+      "call": 29,
+      "frame": "770a0ec15f7017790a4cdfc5",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-4403b259d50a52922c51adcc3a8c66ea63a06add1be59867d254e9a058b7ff4e"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 29,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "body_clearance",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h39",
+      "call": 18,
+      "frame": "321b79b022ce86ebb887a2d0",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-c38a4135c0c8f16d994f624b9fcbf8c76d4a6051d2cb4abd339ce1720cf077b4"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h39",
+      "call": 27,
+      "frame": "850845d0bb1bf21f50714b95",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-2efeb6fb4c8e7e16c351219fdc2c5a33495442442da539b8f01bd49b97ffcd92"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "body_clearance",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h39",
+      "call": 28,
+      "frame": "850845d0bb1bf21f50714b95",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-2efeb6fb4c8e7e16c351219fdc2c5a33495442442da539b8f01bd49b97ffcd92"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "body_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h40",
+      "call": 16,
+      "frame": "05089799911cf7e97098436d",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-99dba3e3a8e1f475bd2fc63a55378fa5f4db42f00042ecbf562b14a1d7ff92f2"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 24,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h40",
+      "call": 25,
+      "frame": "809ce6ac00227e4112dd90db",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-5daea4a867203c0046ef5e918e7e1c3416abb6c85c5303fb97408c3e72483a04"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "body_clearance",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h40",
+      "call": 26,
+      "frame": "809ce6ac00227e4112dd90db",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-5daea4a867203c0046ef5e918e7e1c3416abb6c85c5303fb97408c3e72483a04"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "body_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h42",
+      "call": 18,
+      "frame": "1186f2d77d86dd4015e6c13e",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-c116023722a77c826324154cce45d446d4665e878c9aa831c107fbe35cf5d534"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h44",
+      "call": 17,
+      "frame": "d45a7e88ce26eb1d007308b9",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-cef9a04179a3b720948dba1253d3eb39aee8b7f059d7d103396fd397dd165fc5"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 69,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h46",
+      "call": 16,
+      "frame": "e31fb2a5bae80e2c176d6d35",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-58b7c472b9760f076fb0fe88bf2372b3a815f029da5ce5a31bf2d6801caa9d3e"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h48",
+      "call": 17,
+      "frame": "0e5598c6e6dec328690cdf6a",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-b12f0f7f42cfc1828710fd470b01282100110339c6f31613f28528ce1f56ee8d"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "large_forearm_turn",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h48",
+      "call": 28,
+      "frame": "8159b1ecf7bef9018d82dd32",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-1b7195ad4cd65e3e67aaa6d2ce25c51701a2c5f5db5bc713f1bc21b444a6ffac"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": null
+    },
+    {
+      "tag": "h49",
+      "call": 17,
+      "frame": "1d8e3f4b92e4a6644c69c906",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-801e224a6ba2627a8c3deb2c05b4671c7f25692dd25f5eef8fa31aecd769f1a2"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 44,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "1d8e3f4b92e4a6644c69c906",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          414,
+          559
+        ],
+        "optical_z_m": 0.2989235520362854,
+        "point_z_m": 0.3206491343941015,
+        "interior_m": 0.004530558202338631,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 18.01182492636144
+      }
+    },
+    {
+      "tag": "h49",
+      "call": 28,
+      "frame": "e4c09a2ad66f52f04e661609",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-f43700cd59d6141917b5d6790a82c05baec60329ab7c1046f50b84570089939c"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "observed_surface",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "e4c09a2ad66f52f04e661609",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          289,
+          519
+        ],
+        "optical_z_m": 0.31701450630819467,
+        "point_z_m": 0.32989327226148274,
+        "interior_m": 0.01030832623305305,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 18.962878035381436
+      }
+    },
+    {
+      "tag": "h51",
+      "call": 16,
+      "frame": "77b579ffb914855d4f035e1c",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-d23bb65b2feb01b7b7ec9f39773fb9fa5d158c676265adcb218845b3f20f338e"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "77b579ffb914855d4f035e1c",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          350,
+          503
+        ],
+        "optical_z_m": 0.335091614054587,
+        "point_z_m": 0.3519734844536971,
+        "interior_m": 0.008773475010772214,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 19.084525061771274
+      }
+    },
+    {
+      "tag": "h53",
+      "call": 19,
+      "frame": "ead9b4335c02cc48bfef3f26",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-68a7910bfcdb3c3989eacfa3494260f824e4959b76f50f35c9868006c6e08666"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "ead9b4335c02cc48bfef3f26",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          418,
+          560
+        ],
+        "optical_z_m": 0.29988640546798706,
+        "point_z_m": 0.3160689605358204,
+        "interior_m": 0.003061076571453625,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 18.6525919707492
+      }
+    },
+    {
+      "tag": "h53",
+      "call": 30,
+      "frame": "6c2336f9f35960854270457e",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-897e03c2d7cdebd55e2ca658783bcc2ebe67778a0c424223f0346d1756e19f93"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "observed_surface",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "6c2336f9f35960854270457e",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          363,
+          573
+        ],
+        "optical_z_m": 0.29082775115966797,
+        "point_z_m": 0.29975832446308626,
+        "interior_m": 0.0007011348323634601,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 42.14113799389452
+      }
+    },
+    {
+      "tag": "h54",
+      "call": 16,
+      "frame": "b2a1f5b5f473329587d7bfe7",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-3f0d04b2eab206c5395c7ff8f60ec008aa4a6b20c31ce61d76d15a16df63b579"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "b2a1f5b5f473329587d7bfe7",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          377,
+          506
+        ],
+        "optical_z_m": 0.34762635827064514,
+        "point_z_m": 0.3564292496433021,
+        "interior_m": 0.010655841409731076,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 45.140902046114206
+      }
+    },
+    {
+      "tag": "h55",
+      "call": 18,
+      "frame": "1a0594977bf2af3eec7099ee",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-262a572071efef707243c112207c61220ddfb7a91e6f1dc7f6ce5f384640fec2"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 55,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "1a0594977bf2af3eec7099ee",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          371,
+          494
+        ],
+        "optical_z_m": 0.33498215675354004,
+        "point_z_m": 0.34909153446361624,
+        "interior_m": 0.012969452448626679,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 19.279857981018722
+      }
+    },
+    {
+      "tag": "h57",
+      "call": 16,
+      "frame": "2b490f58224cc10715248beb",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-f72fca7c61bfe2249860886a1ebcd4ccfc64911e7cb2feb4207f157e79399e4e"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 68,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "2b490f58224cc10715248beb",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          414,
+          558
+        ],
+        "optical_z_m": 0.29707983136177063,
+        "point_z_m": 0.31938214366238876,
+        "interior_m": 0.00441004295166888,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 17.49326102435589
+      }
+    },
+    {
+      "tag": "h57",
+      "call": 28,
+      "frame": "164c25659f20a32885c48bf1",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-119a0486cb2bd82694a75cacbbcb871db7feaf9285adfdfe93f14fce517e949c"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "164c25659f20a32885c48bf1",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          319,
+          581
+        ],
+        "optical_z_m": 0.29153820872306824,
+        "point_z_m": 0.2932677646156084,
+        "interior_m": 0.0009292845557604096,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 20.743802073411644
+      }
+    },
+    {
+      "tag": "h58",
+      "call": 17,
+      "frame": "77e2c5bf440d8a8fa38a6694",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-32d8a349d7987fb836ee051162a5b17cb9cef9d378e614c28cb7c40750013e3e"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "77e2c5bf440d8a8fa38a6694",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          370,
+          496
+        ],
+        "optical_z_m": 0.33432772755622864,
+        "point_z_m": 0.3490769970689041,
+        "interior_m": 0.013634285626019255,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 20.386939984746277
+      }
+    },
+    {
+      "tag": "h61",
+      "call": 18,
+      "frame": "629dfab43242d295ec2a14ac",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-55acfe1630363c8af0cd095976e3eeb0d979dd2c84fee0bd3597b601529b4c0d"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "629dfab43242d295ec2a14ac",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          370,
+          479
+        ],
+        "optical_z_m": 0.358391672372818,
+        "point_z_m": 0.366170358250739,
+        "interior_m": 0.009051191853253532,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 17.22798903938383
+      }
+    },
+    {
+      "tag": "h61",
+      "call": 27,
+      "frame": "13c2ea6b74d9d46ad5981c86",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-049c3762451a38c7c75af6d98dcd5ced81799670f659da37c2738c6e5fa90b2c"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "13c2ea6b74d9d46ad5981c86",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          282,
+          518
+        ],
+        "optical_z_m": 0.3107845064569613,
+        "point_z_m": 0.32837127934148086,
+        "interior_m": 0.005219474911142162,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 20.33590094652027
+      }
+    },
+    {
+      "tag": "h63",
+      "call": 17,
+      "frame": "d31356e1cfb3c9411947d0bf",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-942f88b2e836b0e7311778cdde9f620875ff1921ccfc7077f8b4ec5511d74b59"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "d31356e1cfb3c9411947d0bf",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          368,
+          496
+        ],
+        "optical_z_m": 0.32998158681233014,
+        "point_z_m": 0.34905184066028005,
+        "interior_m": 0.013090194876321676,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 20.227052038535476
+      }
+    },
+    {
+      "tag": "h70",
+      "call": 18,
+      "frame": "a9ebe33a6e9e33e9012da661",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-7b89fb48b14c32065d143ea0131e257f493e9eef8855c2ef0762d5addf54dad6"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 25,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "a9ebe33a6e9e33e9012da661",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          363,
+          494
+        ],
+        "optical_z_m": 0.326470974917465,
+        "point_z_m": 0.3523824561249802,
+        "interior_m": 0.010404287645074168,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 20.020183990709484
+      }
+    },
+    {
+      "tag": "h71",
+      "call": 18,
+      "frame": "4ba26f860ca59dd83c57af35",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-d00d9d58a7f1f6131bc91ae73c33b2c2e27d620b58588bbe8fc56d514ecc8e78"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "4ba26f860ca59dd83c57af35",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          398,
+          490
+        ],
+        "optical_z_m": 0.3478132936426291,
+        "point_z_m": 0.37134099053916136,
+        "interior_m": 0.010078630983333387,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 18.945093965157866
+      }
+    },
+    {
+      "tag": "h71",
+      "call": 29,
+      "frame": "34b6db3238c7a54a03bb4944",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-78c0efafa4918d03eb494a5dd5763d8ca38209a61daadbaee74da42b1014531f"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "34b6db3238c7a54a03bb4944",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          317,
+          588
+        ],
+        "optical_z_m": 0.2887323796749115,
+        "point_z_m": 0.28945927636403157,
+        "interior_m": 0.0008057634475192331,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 17.359644058160484
+      }
+    },
+    {
+      "tag": "h72",
+      "call": 16,
+      "frame": "5056b5a04f1fcff0038edf88",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-2f39e2729e248d77fae3d917fb13df9836b836e6f30f3aad757643fdf925213a"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        }
+      ],
+      "issues": [
+        "body_clearance",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "5056b5a04f1fcff0038edf88",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          381,
+          479
+        ],
+        "optical_z_m": 0.3510439290104543,
+        "point_z_m": 0.3698291133917758,
+        "interior_m": 0.009464139748582645,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 17.511278041638434
+      }
+    },
+    {
+      "tag": "h74",
+      "call": 16,
+      "frame": "b4869112e90b030b794f6ed7",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-6f8ae06e2ffae7c305f4908a01111c6a8940e2efcce07c9c88b6e6a2fb20d339"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "b4869112e90b030b794f6ed7",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          412,
+          563
+        ],
+        "optical_z_m": 0.30023181438446045,
+        "point_z_m": 0.3168164010588376,
+        "interior_m": 0.003604828570847563,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 17.840208020061255
+      }
+    },
+    {
+      "tag": "h74",
+      "call": 25,
+      "frame": "f222cf4827273e8447fc2484",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-3b353cf3b694d22f515f6ecd190a5274a8f668a84562b99db4a25f1f19f008d2"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "f222cf4827273e8447fc2484",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          311,
+          495
+        ],
+        "optical_z_m": 0.3140781848498389,
+        "point_z_m": 0.32484951340069923,
+        "interior_m": 0.008819228518605277,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 17.290662974119186
+      }
+    },
+    {
+      "tag": "h75",
+      "call": 17,
+      "frame": "98129746004d1fda57b85697",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-068036c8ec0913a33ff310156e10fcb81d4a6464d51e8c99e793d50c9205e0d0"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "98129746004d1fda57b85697",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          384,
+          483
+        ],
+        "optical_z_m": 0.36227598786354065,
+        "point_z_m": 0.37079498403140165,
+        "interior_m": 0.010074195944874848,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 17.31397700496018
+      }
+    },
+    {
+      "tag": "h76",
+      "call": 16,
+      "frame": "9c595b15cc60bba60df25514",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-8ca76c6e43bf0b2512d5d8e3f0146d4981936dc87daf135127f9310ede51c0c5"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "9c595b15cc60bba60df25514",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          400,
+          536
+        ],
+        "optical_z_m": 0.30847231452864227,
+        "point_z_m": 0.33233243835641696,
+        "interior_m": 0.016810550308917198,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 17.30322395451367
+      }
+    },
+    {
+      "tag": "h76",
+      "call": 25,
+      "frame": "8bd1cba9c0d189134ae28861",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-3293e53c0dcd2cd1ade3b8aac815c25763b1c18f5dbf0156147310b3e620bf66"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "8bd1cba9c0d189134ae28861",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          309,
+          504
+        ],
+        "optical_z_m": 0.3193650428635483,
+        "point_z_m": 0.333403201989507,
+        "interior_m": 0.01107888312852206,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 18.886205041781068
+      }
+    },
+    {
+      "tag": "h77",
+      "call": 16,
+      "frame": "a8aeedf249916a6e747ecdae",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-f79e2b0aef0048a7de2dbbfc2e2df08ccf7380512771a94310b79b69b333de04"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "a8aeedf249916a6e747ecdae",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          415,
+          564
+        ],
+        "optical_z_m": 0.2997227609157562,
+        "point_z_m": 0.31309157243572033,
+        "interior_m": 0.0029636166160113987,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 19.439239986240864
+      }
+    },
+    {
+      "tag": "h78",
+      "call": 17,
+      "frame": "f35e308dd962be3eb7b76d9d",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-7a95c5cb6d562cbbc8d0cf1248b23d1038f730423dc85e8460f784598f9862c6"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "f35e308dd962be3eb7b76d9d",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          357,
+          510
+        ],
+        "optical_z_m": 0.3266994219720496,
+        "point_z_m": 0.34532286202054313,
+        "interior_m": 0.01363786085892254,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 18.061098991893232
+      }
+    },
+    {
+      "tag": "h79",
+      "call": 16,
+      "frame": "7a3ed13d9537fe2dd4cf9457",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-efc675947b22a322b791862423af31a895a0ab4b0437afc4e768aaa384aae791"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "7a3ed13d9537fe2dd4cf9457",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          367,
+          499
+        ],
+        "optical_z_m": 0.32931845776569846,
+        "point_z_m": 0.3470818825675987,
+        "interior_m": 0.0126594646432942,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 17.40451599471271
+      }
+    },
+    {
+      "tag": "h79",
+      "call": 25,
+      "frame": "3f9f52576ac7adda2672a23e",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-93aed5df6ed6bfdf97a8ef1d0c28e286fd836c3a88cfb25fd705f0d0c331200d"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "3f9f52576ac7adda2672a23e",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          291,
+          501
+        ],
+        "optical_z_m": 0.324902294626472,
+        "point_z_m": 0.33457109171825156,
+        "interior_m": 0.0024159624760815585,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 18.333534942939878
+      }
+    },
+    {
+      "tag": "h80",
+      "call": 16,
+      "frame": "79be33b8696a7393c40cccc0",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-1d15bfc000994802f4c46678a368ba9de4c7ca814efda7cd8e72adbe0e9d14ec"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "79be33b8696a7393c40cccc0",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          366,
+          497
+        ],
+        "optical_z_m": 0.32920163909596845,
+        "point_z_m": 0.34863161973402407,
+        "interior_m": 0.011808657894067815,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 19.630654947832227
+      }
+    },
+    {
+      "tag": "h82",
+      "call": 16,
+      "frame": "67c67107740f25497fe56b76",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-7924057530d2df83b4c4d5d7f96342c81cf6dfbd2afbae78c3d36a58c350fb95"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "67c67107740f25497fe56b76",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          367,
+          499
+        ],
+        "optical_z_m": 0.3291824678207043,
+        "point_z_m": 0.3473440395413969,
+        "interior_m": 0.012274345952888116,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 19.787524943239987
+      }
+    },
+    {
+      "tag": "h85",
+      "call": 17,
+      "frame": "5201266b287baa9e87118e4d",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-b0de840a4a7328aa447bfbf54eb1cf46c23dec0bba590424f709a0acc25e9295"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "5201266b287baa9e87118e4d",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          402,
+          567
+        ],
+        "optical_z_m": 0.30356618762016296,
+        "point_z_m": 0.3294689347271988,
+        "interior_m": 0.0072810123784627315,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 20.01396007835865
+      }
+    },
+    {
+      "tag": "h85",
+      "call": 26,
+      "frame": "150910b54e092b69673bf980",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-c59ab5f1fcfc36e5f830f5111957163f536210385422a5d53a4c5363d959c5d5"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "150910b54e092b69673bf980",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          343,
+          499
+        ],
+        "optical_z_m": 0.3360227644443512,
+        "point_z_m": 0.3401647256451051,
+        "interior_m": 0.004857469488237004,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 20.56518802419305
+      }
+    },
+    {
+      "tag": "h86",
+      "call": 16,
+      "frame": "9ab992d72497f3f8645c744e",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-34af027bcc719b3476ebe79f5d9e87a7e5e526334a1dfb4368e4faaf3589c789"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "9ab992d72497f3f8645c744e",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          387,
+          562
+        ],
+        "optical_z_m": 0.29257604479789734,
+        "point_z_m": 0.3197818151573582,
+        "interior_m": 0.006841450328364156,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 18.263675970956683
+      }
+    },
+    {
+      "tag": "h89",
+      "call": 16,
+      "frame": "fa3b22b96ac2f72e71a0dd01",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-e78ce9f39be89bd273c2c234a5e825f8dccc2360772bd74158257477387ef408"
+      ],
+      "first_gap": "outside_fov",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "outside_fov",
+          "lens": "rgb"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "fa3b22b96ac2f72e71a0dd01",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          373,
+          495
+        ],
+        "optical_z_m": 0.32102276401098195,
+        "point_z_m": 0.33818734563689323,
+        "interior_m": 0.012577505100649583,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 17.677368014119565
+      }
+    },
+    {
+      "tag": "h89",
+      "call": 27,
+      "frame": "867dd8ff4e4c13e70fbb4bfc",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-cccaab487c1082a9ca04369c6a7e73e17c3e1ed3de294c93d8cf0cb6ddf59479"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "867dd8ff4e4c13e70fbb4bfc",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          316,
+          491
+        ],
+        "optical_z_m": 0.30298538894412114,
+        "point_z_m": 0.31774632220435706,
+        "interior_m": 0.011261154580682992,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 20.9771899972111
+      }
+    },
+    {
+      "tag": "h91",
+      "call": 16,
+      "frame": "c0655a7c72cb39777fd0327e",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-8e7c354b0928e9f723d7560632f1394a0f69e6fe367c3a5a68e55e934ca645f7"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "c0655a7c72cb39777fd0327e",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          358,
+          500
+        ],
+        "optical_z_m": 0.3209991477752387,
+        "point_z_m": 0.3385331401192023,
+        "interior_m": 0.01206361848741993,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 17.77345093432814
+      }
+    },
+    {
+      "tag": "h94",
+      "call": 16,
+      "frame": "66ab7f3c54dda396e5b6677b",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-7df4f8d3b9d698672ba566bdc5b7cbf461a90076639b68636931a8c5698b8e0a"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "66ab7f3c54dda396e5b6677b",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          354,
+          502
+        ],
+        "optical_z_m": 0.32470560015395933,
+        "point_z_m": 0.34211828287161816,
+        "interior_m": 0.012470529501486869,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 19.114700029604137
+      }
+    },
+    {
+      "tag": "h96",
+      "call": 17,
+      "frame": "5bdae74549c7f0a06e2e3421",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-25f93a337fdaf81a31c6fb1032ddeb24ac8351333d461919ac3cbec269ad0ae5"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "body_clearance",
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "5bdae74549c7f0a06e2e3421",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          357,
+          497
+        ],
+        "optical_z_m": 0.3362683449587505,
+        "point_z_m": 0.3539044025609771,
+        "interior_m": 0.012455886951094725,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 19.440406933426857
+      }
+    },
+    {
+      "tag": "h96",
+      "call": 28,
+      "frame": "ed6e1ce12a23c539960fad4e",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-81e7a5412c1f6cfb8616773fd7172a23d466e907ae12fd7ea48988f5d6d646ae"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "ed6e1ce12a23c539960fad4e",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          321,
+          489
+        ],
+        "optical_z_m": 0.342001736164093,
+        "point_z_m": 0.3450646248351195,
+        "interior_m": 0.0035074856022071447,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 18.80300499033183
+      }
+    },
+    {
+      "tag": "h97",
+      "call": 16,
+      "frame": "c6394ee2c45e294e5e1826aa",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-37791ca0ddc8de44121f5165e022d13d9eb50765363674532e675fde36263c36"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "c6394ee2c45e294e5e1826aa",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          350,
+          495
+        ],
+        "optical_z_m": 0.3258463719227876,
+        "point_z_m": 0.3446502482936736,
+        "interior_m": 0.011316865495230333,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 17.966675921343267
+      }
+    },
+    {
+      "tag": "h97",
+      "call": 25,
+      "frame": "f8ec2d372100e60732afd9a7",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-98753a132939fb8e2fba45fca442e277c4822764bc30d7a2a3925b7e8cf9a29d"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "self_occluded",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "view_coverage_insufficient"
+      ],
+      "only": true,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "f8ec2d372100e60732afd9a7",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          292,
+          494
+        ],
+        "optical_z_m": 0.2888268908797499,
+        "point_z_m": 0.33669323239016946,
+        "interior_m": 0.011211702735907264,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 19.98097507748753
+      }
+    },
+    {
+      "tag": "h98",
+      "call": 16,
+      "frame": "ad1f3d9410fc2405cf1c6af2",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-aaec6e627afa7a67805d5bc021e020854043ce59f58280a84c1eb11a78527421"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "ad1f3d9410fc2405cf1c6af2",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          350,
+          496
+        ],
+        "optical_z_m": 0.3257064665275395,
+        "point_z_m": 0.3436094942958931,
+        "interior_m": 0.011499698632920144,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 18.3450139593333
+      }
+    },
+    {
+      "tag": "h99",
+      "call": 16,
+      "frame": "7201022ea77a542eca8cea66",
+      "scope": "complete-oven",
+      "candidate_ids": [
+        "agent_hand-89903611d270389f30116e3fa074bd1060a77b0e3568bb34c2cf2c28f88f6ad3"
+      ],
+      "first_gap": "foreground_depth",
+      "submitted": false,
+      "required": true,
+      "raw": [
+        {
+          "side": "right",
+          "segment": 1,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "first": 1,
+          "issue": "foreground_depth",
+          "lens": "depth"
+        }
+      ],
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "only": false,
+      "blocked": true,
+      "witness": {
+        "schema": "measured-opening-obstruction/1",
+        "frame_id": "7201022ea77a542eca8cea66",
+        "side": "right",
+        "link": "right_hand_base_link",
+        "hull": 0,
+        "pixel": [
+          351,
+          498
+        ],
+        "optical_z_m": 0.3262923810100152,
+        "point_z_m": 0.34365712055044445,
+        "interior_m": 0.012367375590304758,
+        "kind": "unassigned_return",
+        "negative_only": true,
+        "at_measured_origin": true,
+        "physical_collision": null,
+        "grasp_permission": false,
+        "elapsed_ms": 17.90411095134914
+      }
+    }
+  ]
+}

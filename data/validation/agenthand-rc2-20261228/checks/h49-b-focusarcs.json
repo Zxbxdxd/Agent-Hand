@@ -1,0 +1,2414 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "e4c09a2ad66f52f04e661609",
+      "depth_points": 15276,
+      "shutter_ns": 43940000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271212,
+        "native_points": 348160,
+        "additional_measurements": 76948,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "offers": [
+      {
+        "rule": [
+          58,
+          0.55,
+          0.05,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "contact_position": 5,
+          "outside_requested_patch": 4,
+          "required_contact_gap": 3
+        },
+        "ms": 598.89904,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.55,
+          0.05,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "required_contact_gap": 4,
+          "contact_position": 4,
+          "outside_requested_patch": 4
+        },
+        "ms": 591.817072,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.55,
+          0.05,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "outside_requested_patch": 5,
+          "required_contact_gap": 5,
+          "contact_position": 2
+        },
+        "ms": 566.141735,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.73,
+          0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "outside_requested_patch": 6,
+          "unplanned_squeeze_contact": 1,
+          "required_contact_gap": 1
+        },
+        "ms": 1755.335208,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-726fe62d5edf0dbe2bdd046af369b6ba80c19e0879bb12b0105de44bdf579124",
+            "pose": {
+              "wrist_turn_deg": 100.67458761106705,
+              "margins_m": [
+                0.03642587547538445,
+                0.052288456753396606
+              ],
+              "minimum_m": 0.03642587547538445,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 330,
+              "target_shadow": 24,
+              "other": 1,
+              "behind": 1,
+              "visible_contact": 23,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  330,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_distal_link",
+                  5,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  18,
+                  1,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  2,
+                  0,
+                  1
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 348,
+              "target_shadow": 1,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 1,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-e169422d44dbdb8bb9e5da5e2869e0c7d803cb4767b9121bc764d076fad186d3",
+            "pose": {
+              "wrist_turn_deg": 99.74621882627073,
+              "margins_m": [
+                0.037988079150941545,
+                0.052493310010109984
+              ],
+              "minimum_m": 0.037988079150941545,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 283,
+              "target_shadow": 22,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 22,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  283,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_distal_link",
+                  4,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  17,
+                  0,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 301,
+              "target_shadow": 0,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-f5c6dd46befce957601ebab992dc258aa502e40ad284f62d8365e0d778371a53",
+            "pose": {
+              "wrist_turn_deg": 101.24057252586606,
+              "margins_m": [
+                0.036075344334271564,
+                0.05162765642714118
+              ],
+              "minimum_m": 0.036075344334271564,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 307,
+              "target_shadow": 27,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 27,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  307,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_distal_link",
+                  8,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  18,
+                  0,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 327,
+              "target_shadow": 0,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          58,
+          0.73,
+          0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "outside_requested_patch": 7,
+          "required_contact_gap": 1
+        },
+        "ms": 1234.5405,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-1c7baf06ff11d9d532ba03cc9d4d7171000125dfe68cd6a50c1c28a145d56290",
+            "pose": {
+              "wrist_turn_deg": 100.24719399076795,
+              "margins_m": [
+                0.03801083983115855,
+                0.054474388011789554
+              ],
+              "minimum_m": 0.03801083983115855,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 373,
+              "target_shadow": 13,
+              "other": 1,
+              "behind": 0,
+              "visible_contact": 13,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  373,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  12,
+                  0,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  2,
+                  0,
+                  1
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 392,
+              "target_shadow": 0,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-a4e1c1180d912ea840e75b8519acd23a51bbe092c0487823fdf0df893fcbac80",
+            "pose": {
+              "wrist_turn_deg": 105.76398441249756,
+              "margins_m": [
+                0.035646488163682544,
+                0.05403434904382942
+              ],
+              "minimum_m": 0.035646488163682544,
+              "flags": []
+            }
+          },
+          {
+            "id": "agent_hand-36ec1d88c47f8f812ae152a4b7dfde76f8644d70b289e9e52fb28c5b0e93b176",
+            "pose": {
+              "wrist_turn_deg": 92.24473832045345,
+              "margins_m": [
+                0.037877148942609684,
+                0.054895794137663434
+              ],
+              "minimum_m": 0.037877148942609684,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 310,
+              "target_shadow": 19,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 19,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  310,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_distal_link",
+                  2,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  16,
+                  0,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 328,
+              "target_shadow": 0,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-b45fd76fb881eb938b055e6a37a2ea248ba22cc54f79300f2d4fab3497614bf2",
+            "pose": {
+              "wrist_turn_deg": 110.63002545139067,
+              "margins_m": [
+                0.03448627578443003,
+                0.05370175703418667
+              ],
+              "minimum_m": 0.03448627578443003,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          58,
+          0.73,
+          0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "outside_requested_patch": 7,
+          "required_contact_gap": 1
+        },
+        "ms": 1519.549812,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-d974829e9710838d8ac3be9062959b1b82583b1bf6b74ab5f099a0031e9a86c4",
+            "pose": {
+              "wrist_turn_deg": 93.83475047708028,
+              "margins_m": [
+                0.032929755895155566,
+                0.057180511151092794
+              ],
+              "minimum_m": 0.032929755895155566,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 612,
+              "target_shadow": 16,
+              "other": 0,
+              "behind": 2,
+              "visible_contact": 14,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  596,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_metacarpal_link",
+                  16,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  16,
+                  2,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 636,
+              "target_shadow": 0,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-1b759bc641bee5c2043e818b3db914aec27dd3b284d219fdcbe5ca0ff099ffd5",
+            "pose": {
+              "wrist_turn_deg": 99.67292112347889,
+              "margins_m": [
+                0.034392136217892944,
+                0.057240398965349826
+              ],
+              "minimum_m": 0.034392136217892944,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 622,
+              "target_shadow": 12,
+              "other": 2,
+              "behind": 0,
+              "visible_contact": 12,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  606,
+                  0,
+                  1
+                ],
+                [
+                  "right_thumb_metacarpal_link",
+                  8,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  12,
+                  0,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  1,
+                  0,
+                  1
+                ],
+                [
+                  "right_pinky_proximal_link",
+                  9,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 663,
+              "target_shadow": 0,
+              "other": 1,
+              "behind": 0,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-042591c7ee0eccb99f1cb26956f6bfa96ddbde9b9bf3a0ad1c730c66203df56c",
+            "pose": {
+              "wrist_turn_deg": 108.8242139453511,
+              "margins_m": [
+                0.030912150561106966,
+                0.05511994429511824
+              ],
+              "minimum_m": 0.030912150561106966,
+              "flags": []
+            }
+          },
+          {
+            "id": "agent_hand-9a1d51a0c8393a99be70c36c89dc830a8f2744c5bd0218d4deafc91e3d3973fd",
+            "pose": {
+              "wrist_turn_deg": 109.55580887754279,
+              "margins_m": [
+                0.02758129917648594,
+                0.05369284771198796
+              ],
+              "minimum_m": 0.02758129917648594,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          58,
+          0.49,
+          -0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "required_contact_gap": 8,
+          "outside_requested_patch": 4
+        },
+        "ms": 532.732583,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.49,
+          -0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "required_contact_gap": 7,
+          "outside_requested_patch": 4,
+          "contact_position": 1
+        },
+        "ms": 555.911476,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.49,
+          -0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "required_contact_gap": 7,
+          "outside_requested_patch": 4,
+          "contact_position": 1
+        },
+        "ms": 487.397981,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.35,
+          0.08,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "required_contact_gap": 6,
+          "outside_requested_patch": 4,
+          "contact_position": 2
+        },
+        "ms": 615.765597,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.35,
+          0.08,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "required_contact_gap": 7,
+          "outside_requested_patch": 4,
+          "finger_side_instead_of_pad": 1
+        },
+        "ms": 538.34583,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.35,
+          0.08,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "required_contact_gap": 6,
+          "outside_requested_patch": 4,
+          "contact_position": 2
+        },
+        "ms": 530.507727,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.55,
+          0.05,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "contact_position": 4,
+          "outside_requested_patch": 4,
+          "required_contact_gap": 4
+        },
+        "ms": 633.436722,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.55,
+          0.05,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "required_contact_gap": 6,
+          "contact_position": 2,
+          "outside_requested_patch": 4
+        },
+        "ms": 558.978141,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.55,
+          0.05,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "outside_requested_patch": 4,
+          "required_contact_gap": 2,
+          "contact_position": 2
+        },
+        "ms": 1252.776497,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-156c6125cadefeae68214b36b159a057f3c666a86a812a1fe5c86db013270afb",
+            "pose": {
+              "wrist_turn_deg": 98.91006623345321,
+              "margins_m": [
+                0.0300388933757198,
+                0.05154245204903651
+              ],
+              "minimum_m": 0.0300388933757198,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 507,
+              "target_shadow": 20,
+              "other": 0,
+              "behind": 2,
+              "visible_contact": 18,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  506,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  19,
+                  1,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  "right_pinky_proximal_link",
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 531,
+              "target_shadow": 0,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-3b00092a76f61b27a56b835d6c8775d2d6735cffb69e95b4cd57272eed735998",
+            "pose": {
+              "wrist_turn_deg": 99.940177374973,
+              "margins_m": [
+                0.028109606256760566,
+                0.05166157313975156
+              ],
+              "minimum_m": 0.028109606256760566,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 592,
+              "target_shadow": 21,
+              "other": 2,
+              "behind": 1,
+              "visible_contact": 20,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  580,
+                  0,
+                  1
+                ],
+                [
+                  "right_thumb_metacarpal_link",
+                  7,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  20,
+                  0,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  2,
+                  1,
+                  1
+                ],
+                [
+                  "right_pinky_proximal_link",
+                  6,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 624,
+              "target_shadow": 0,
+              "other": 1,
+              "behind": 0,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-adc41607beb80d9492faa26599af2fea5fc823a0204f063f43e1204146fd963c",
+            "pose": {
+              "wrist_turn_deg": 106.68447674829322,
+              "margins_m": [
+                0.02628466419467901,
+                0.050605516423677
+              ],
+              "minimum_m": 0.02628466419467901,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          67,
+          0.73,
+          0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "outside_requested_patch": 6,
+          "contact_position": 2
+        },
+        "ms": 1687.65411,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-60e73a557a10675ac7719c866ef8e23e20b99b410c091df881e74594837daec0",
+            "pose": {
+              "wrist_turn_deg": 96.8193141354604,
+              "margins_m": [
+                0.0338555892248702,
+                0.04997182928921884
+              ],
+              "minimum_m": 0.0338555892248702,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 264,
+              "target_shadow": 25,
+              "other": 0,
+              "behind": 1,
+              "visible_contact": 24,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  264,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_distal_link",
+                  8,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  17,
+                  1,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 287,
+              "target_shadow": 2,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 2,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-eb44f6617380b600fbf68194db2fbefbf24f09493407004415904a7e03219641",
+            "pose": {
+              "wrist_turn_deg": 104.17416757303532,
+              "margins_m": [
+                0.03385529410168514,
+                0.049726807876291856
+              ],
+              "minimum_m": 0.03385529410168514,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 328,
+              "target_shadow": 27,
+              "other": 1,
+              "behind": 1,
+              "visible_contact": 26,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  328,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_distal_link",
+                  9,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  18,
+                  1,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  1,
+                  0,
+                  1
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 349,
+              "target_shadow": 0,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-4d5288856d4f63c43394c16b5cce8667315b3159fdc07cb3a9095ee13be6b772",
+            "pose": {
+              "wrist_turn_deg": 86.48264009241758,
+              "margins_m": [
+                0.03504448325120585,
+                0.04837318824764214
+              ],
+              "minimum_m": 0.03504448325120585,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 27,
+              "target_shadow": 23,
+              "other": 0,
+              "behind": 1,
+              "visible_contact": 22,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  27,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_distal_link",
+                  7,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  16,
+                  1,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 34,
+              "target_shadow": 2,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 2,
+              "missing": 0,
+              "outside": 0
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          67,
+          0.73,
+          0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "outside_requested_patch": 6,
+          "required_contact_gap": 1
+        },
+        "ms": 1223.359912,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-2a9be8475a0ca5a720d1005decdd1051ff4fed25f1f8fb834fe761c13ff000d2",
+            "pose": {
+              "wrist_turn_deg": 100.92170022676781,
+              "margins_m": [
+                0.035171534145586436,
+                0.0508595399993691
+              ],
+              "minimum_m": 0.035171534145586436,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 315,
+              "target_shadow": 14,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 14,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  315,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_distal_link",
+                  2,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  12,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 331,
+              "target_shadow": 2,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 2,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-909f79e59927fc919e63f05624786d5e497c3cc3c2e5f7fc6b9cfe19fb7f4335",
+            "pose": {
+              "wrist_turn_deg": 109.56299761724583,
+              "margins_m": [
+                0.033261254271882146,
+                0.051563320494543874
+              ],
+              "minimum_m": 0.033261254271882146,
+              "flags": []
+            }
+          },
+          {
+            "id": "agent_hand-d85e268c1e8c4ebfd795ae8a4b1a7cc46528fbd9ea0c077a3372d0583429b406",
+            "pose": {
+              "wrist_turn_deg": 100.0481901633903,
+              "margins_m": [
+                0.033462028894183427,
+                0.052024308652127316
+              ],
+              "minimum_m": 0.033462028894183427,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 408,
+              "target_shadow": 17,
+              "other": 0,
+              "behind": 2,
+              "visible_contact": 15,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  408,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_distal_link",
+                  3,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  14,
+                  2,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 423,
+              "target_shadow": 0,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          67,
+          0.73,
+          0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "outside_requested_patch": 6,
+          "required_contact_gap": 1
+        },
+        "ms": 2234.619229,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-62b316ee90303da0fbd3f3a15c90b0a9806d7ed56a5a1df54585b86d0c81eb5c",
+            "pose": {
+              "wrist_turn_deg": 94.40598841698565,
+              "margins_m": [
+                0.02954607827824035,
+                0.05470950902697391
+              ],
+              "minimum_m": 0.02954607827824035,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 618,
+              "target_shadow": 14,
+              "other": 0,
+              "behind": 1,
+              "visible_contact": 13,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  596,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_metacarpal_link",
+                  22,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  13,
+                  0,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  1,
+                  1,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 647,
+              "target_shadow": 1,
+              "other": 1,
+              "behind": 1,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-7724a473207662cdf52256355c808cbb189d1b01f1420216329313783bc0a897",
+            "pose": {
+              "wrist_turn_deg": 102.79194360101556,
+              "margins_m": [
+                0.034462018167511654,
+                0.04970987214379702
+              ],
+              "minimum_m": 0.034462018167511654,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 279,
+              "target_shadow": 15,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 15,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  279,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_distal_link",
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  14,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 298,
+              "target_shadow": 1,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 1,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-fceac4857b2d19d10408d83006cde8e2cd188f7046d5ea768cdeeae5a92af8fd",
+            "pose": {
+              "wrist_turn_deg": 101.79556864735922,
+              "margins_m": [
+                0.026974934544873375,
+                0.0527728050568107
+              ],
+              "minimum_m": 0.026974934544873375,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 703,
+              "target_shadow": 14,
+              "other": 1,
+              "behind": 2,
+              "visible_contact": 12,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  644,
+                  0,
+                  1
+                ],
+                [
+                  "right_thumb_metacarpal_link",
+                  37,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_proximal_link",
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  13,
+                  1,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  "right_pinky_proximal_link",
+                  22,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 741,
+              "target_shadow": 1,
+              "other": 2,
+              "behind": 1,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-dc1c87182045eb78e098a0dbecce68cfe97cb3548691a6729cfcb76886c5abcd",
+            "pose": {
+              "wrist_turn_deg": 110.70365619302585,
+              "margins_m": [
+                0.02959195443984286,
+                0.05188579639328966
+              ],
+              "minimum_m": 0.02959195443984286,
+              "flags": []
+            }
+          },
+          {
+            "id": "agent_hand-0f660018516dab468c307626495cd478a4d55ba836aa59fba7144d167e02c485",
+            "pose": {
+              "wrist_turn_deg": 109.6032049390274,
+              "margins_m": [
+                0.025161975515150203,
+                0.050928170181698984
+              ],
+              "minimum_m": 0.025161975515150203,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          67,
+          0.49,
+          -0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "required_contact_gap": 7,
+          "outside_requested_patch": 4,
+          "contact_position": 1
+        },
+        "ms": 566.487708,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.49,
+          -0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "required_contact_gap": 8,
+          "outside_requested_patch": 4
+        },
+        "ms": 547.381311,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.49,
+          -0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "required_contact_gap": 7,
+          "outside_requested_patch": 4,
+          "contact_position": 1
+        },
+        "ms": 499.303636,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.35,
+          0.08,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "required_contact_gap": 7,
+          "outside_requested_patch": 4,
+          "contact_position": 1
+        },
+        "ms": 548.692662,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.35,
+          0.08,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "required_contact_gap": 8,
+          "outside_requested_patch": 4
+        },
+        "ms": 555.749389,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.35,
+          0.08,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "required_contact_gap": 5,
+          "outside_requested_patch": 4,
+          "contact_position": 2
+        },
+        "ms": 722.85694,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-1eb1f48b7830d069a599ef892d456b9749ae22dc94a8322090b9a6161d530ead",
+            "pose": {
+              "wrist_turn_deg": 93.67428790647143,
+              "margins_m": [
+                0.029409919520233863,
+                0.05240688975931712
+              ],
+              "minimum_m": 0.029409919520233863,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 632,
+              "target_shadow": 15,
+              "other": 1,
+              "behind": 0,
+              "visible_contact": 15,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  618,
+                  0,
+                  1
+                ],
+                [
+                  "right_thumb_metacarpal_link",
+                  9,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  15,
+                  0,
+                  0
+                ],
+                [
+                  "right_pinky_proximal_link",
+                  6,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 663,
+              "target_shadow": 0,
+              "other": 1,
+              "behind": 0,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          74,
+          0.55,
+          0.05,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "contact_position": 3,
+          "outside_requested_patch": 4,
+          "required_contact_gap": 3
+        },
+        "ms": 985.377269,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-06d2540b9f5694e29fe232fc1d78faa53b64d8a5fe7275dfbf34c8a50f78ddcd",
+            "pose": {
+              "wrist_turn_deg": 92.07124861585191,
+              "margins_m": [
+                0.02855920848708482,
+                0.04457804366766738
+              ],
+              "minimum_m": 0.02855920848708482,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 210,
+              "target_shadow": 13,
+              "other": 0,
+              "behind": 1,
+              "visible_contact": 12,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  210,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  12,
+                  0,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  1,
+                  1,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 229,
+              "target_shadow": 0,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-f78e9e5ef44e41f8bfe642509126ca606b2f004549f07338c9e8a96cef9ae311",
+            "pose": {
+              "wrist_turn_deg": 111.06419966160017,
+              "margins_m": [
+                0.028434470057373207,
+                0.04708478427104695
+              ],
+              "minimum_m": 0.028434470057373207,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          74,
+          0.55,
+          0.05,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "contact_position": 4,
+          "outside_requested_patch": 4,
+          "required_contact_gap": 2
+        },
+        "ms": 1149.56184,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-eb0e0676d6da178ba9356ff664369ca2e8ad09d6ab9f23ad52df0411d9af8d1a",
+            "pose": {
+              "wrist_turn_deg": 98.37605792527707,
+              "margins_m": [
+                0.027464773071079862,
+                0.0447657599704418
+              ],
+              "minimum_m": 0.027464773071079862,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 318,
+              "target_shadow": 13,
+              "other": 1,
+              "behind": 1,
+              "visible_contact": 12,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  318,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  12,
+                  0,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  2,
+                  1,
+                  1
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 330,
+              "target_shadow": 0,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-ba309ae1a639173ec1f57fbd11e966dba4ec34a805bf3db37709c4e7dc3c6f6c",
+            "pose": {
+              "wrist_turn_deg": 109.95969939573753,
+              "margins_m": [
+                0.027777405187708604,
+                0.04763622817486113
+              ],
+              "minimum_m": 0.027777405187708604,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          74,
+          0.55,
+          0.05,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "outside_requested_patch": 3,
+          "required_contact_gap": 3,
+          "contact_position": 3
+        },
+        "ms": 1783.055026,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-fc15739da1b65e6f130c077a842c00050dd9450ca5111496af57a0d514843c8a",
+            "pose": {
+              "wrist_turn_deg": 98.58889983528783,
+              "margins_m": [
+                0.02711491358310303,
+                0.045224476594720064
+              ],
+              "minimum_m": 0.02711491358310303,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 340,
+              "target_shadow": 14,
+              "other": 1,
+              "behind": 1,
+              "visible_contact": 13,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  339,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  13,
+                  0,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  2,
+                  1,
+                  1
+                ],
+                [
+                  "right_pinky_proximal_link",
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 357,
+              "target_shadow": 0,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-3a8b2692ffe5503b3c548b6fbecc6f56b317fa469d212bf0aae2db0e783846c7",
+            "pose": {
+              "wrist_turn_deg": 109.83406321439907,
+              "margins_m": [
+                0.022402018470021323,
+                0.04798277966243886
+              ],
+              "minimum_m": 0.022402018470021323,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          74,
+          0.73,
+          0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "outside_requested_patch": 7,
+          "required_contact_gap": 2,
+          "contact_position": 1
+        },
+        "ms": 1112.354416,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-18fd6d72e7552f1f6286415841c5fe68416cdf02eea255a001dcc351ea5e38f4",
+            "pose": {
+              "wrist_turn_deg": 102.09446826826421,
+              "margins_m": [
+                0.03163240705265091,
+                0.047747357070123286
+              ],
+              "minimum_m": 0.03163240705265091,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 308,
+              "target_shadow": 19,
+              "other": 0,
+              "behind": 2,
+              "visible_contact": 17,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  308,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_distal_link",
+                  6,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  12,
+                  1,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  1,
+                  1,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 327,
+              "target_shadow": 1,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 1,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-f97932414bfca105c035e5e2e9cd1ae9cb8b0c6750f95bddd3bca75bd1bfc148",
+            "pose": {
+              "wrist_turn_deg": 109.47136183874831,
+              "margins_m": [
+                0.030689409129220913,
+                0.047187710625795576
+              ],
+              "minimum_m": 0.030689409129220913,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          74,
+          0.73,
+          0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "outside_requested_patch": 5,
+          "contact_position": 1,
+          "required_contact_gap": 2
+        },
+        "ms": 2411.984441,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-8d41624e407628ae7b3f410e6a615771d42f06eac3a6dc2af28d4ddc23465296",
+            "pose": {
+              "wrist_turn_deg": 98.7116171207887,
+              "margins_m": [
+                0.031458105327178354,
+                0.04708737482532249
+              ],
+              "minimum_m": 0.031458105327178354,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 253,
+              "target_shadow": 14,
+              "other": 0,
+              "behind": 1,
+              "visible_contact": 13,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  253,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_distal_link",
+                  3,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  10,
+                  0,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  1,
+                  1,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 271,
+              "target_shadow": 3,
+              "other": 0,
+              "behind": 1,
+              "visible_contact": 2,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-250279ebfcb50e4df482d404557b6f78a958fe11dbf71d51f243ca92f450c513",
+            "pose": {
+              "wrist_turn_deg": 94.41138038930865,
+              "margins_m": [
+                0.033042996955403525,
+                0.04825443926819245
+              ],
+              "minimum_m": 0.033042996955403525,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 209,
+              "target_shadow": 15,
+              "other": 0,
+              "behind": 1,
+              "visible_contact": 14,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  209,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_distal_link",
+                  4,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  11,
+                  1,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 225,
+              "target_shadow": 4,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 4,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-91380b869e9ed96088fed0799d3b24f7baee9b11e9552db229a724d968b02690",
+            "pose": {
+              "wrist_turn_deg": 107.46837742735099,
+              "margins_m": [
+                0.030059074177797185,
+                0.04784800746645612
+              ],
+              "minimum_m": 0.030059074177797185,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          74,
+          0.73,
+          0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "outside_requested_patch": 4,
+          "contact_position": 2,
+          "required_contact_gap": 1
+        },
+        "ms": 2009.12798,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-0cbf5a2b7a02e8b3f7c7ba9d0ab3da997c3315d92e81762bf4fdf462c5bb37d3",
+            "pose": {
+              "wrist_turn_deg": 100.87503250957543,
+              "margins_m": [
+                0.03133273252059593,
+                0.04827453011735361
+              ],
+              "minimum_m": 0.03133273252059593,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 313,
+              "target_shadow": 14,
+              "other": 0,
+              "behind": 4,
+              "visible_contact": 10,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  313,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_distal_link",
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  11,
+                  2,
+                  0
+                ],
+                [
+                  "right_index_touch_link",
+                  2,
+                  2,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 325,
+              "target_shadow": 4,
+              "other": 1,
+              "behind": 2,
+              "visible_contact": 2,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-4c1ed8fe3bd6a4a5280279a635f30722f82e28d44a54f42241a933f1efd43a54",
+            "pose": {
+              "wrist_turn_deg": 97.06457279554039,
+              "margins_m": [
+                0.025812099587197712,
+                0.05157284580544419
+              ],
+              "minimum_m": 0.025812099587197712,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 629,
+              "target_shadow": 13,
+              "other": 2,
+              "behind": 3,
+              "visible_contact": 10,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  598,
+                  0,
+                  1
+                ],
+                [
+                  "right_thumb_metacarpal_link",
+                  27,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  11,
+                  1,
+                  0
+                ],
+                [
+                  "right_index_distal_link",
+                  1,
+                  0,
+                  1
+                ],
+                [
+                  "right_index_touch_link",
+                  2,
+                  2,
+                  0
+                ],
+                [
+                  "right_pinky_proximal_link",
+                  5,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 663,
+              "target_shadow": 4,
+              "other": 2,
+              "behind": 2,
+              "visible_contact": 2,
+              "missing": 0,
+              "outside": 0
+            }
+          },
+          {
+            "id": "agent_hand-77cab8454cddc8d51ce204d14dfffcee60293fb331b6896c7e19b6ed79d81c32",
+            "pose": {
+              "wrist_turn_deg": 107.88963075652484,
+              "margins_m": [
+                0.024885193092334168,
+                0.0490651313887861
+              ],
+              "minimum_m": 0.024885193092334168,
+              "flags": []
+            }
+          },
+          {
+            "id": "agent_hand-0caa4758b3634b60f661389ec696e2e10ac997570487860118c8c468398155ea",
+            "pose": {
+              "wrist_turn_deg": 107.90433464626935,
+              "margins_m": [
+                0.022135741254104557,
+                0.04850758774787789
+              ],
+              "minimum_m": 0.022135741254104557,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          74,
+          0.49,
+          -0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "required_contact_gap": 7,
+          "outside_requested_patch": 4,
+          "contact_position": 1
+        },
+        "ms": 529.345967,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.49,
+          -0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "required_contact_gap": 7,
+          "outside_requested_patch": 4,
+          "contact_position": 1
+        },
+        "ms": 486.322084,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.49,
+          -0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "required_contact_gap": 7,
+          "outside_requested_patch": 4,
+          "contact_position": 1
+        },
+        "ms": 455.961119,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.35,
+          0.08,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "required_contact_gap": 6,
+          "outside_requested_patch": 4,
+          "contact_position": 1
+        },
+        "ms": 863.454441,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-12952467bf808eb24904d5710a8f22e1f0d1b4d5331614a7e55740ed4cb97b70",
+            "pose": {
+              "wrist_turn_deg": 86.98076696054251,
+              "margins_m": [
+                0.026817558004175013,
+                0.04412254494921691
+              ],
+              "minimum_m": 0.026817558004175013,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 234,
+              "target_shadow": 13,
+              "other": 0,
+              "behind": 1,
+              "visible_contact": 12,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  234,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  13,
+                  1,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 252,
+              "target_shadow": 0,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          74,
+          0.35,
+          0.08,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "required_contact_gap": 5,
+          "outside_requested_patch": 4,
+          "contact_position": 2
+        },
+        "ms": 651.059376,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-00e724d80ba051513ca7836fd101a31ebbe80c9d6619194a1780d908c4242ed8",
+            "pose": {
+              "wrist_turn_deg": 100.32984800668652,
+              "margins_m": [
+                0.025120104604115234,
+                0.04346247941370607
+              ],
+              "minimum_m": 0.025120104604115234,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 425,
+              "target_shadow": 12,
+              "other": 0,
+              "behind": 2,
+              "visible_contact": 10,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  406,
+                  1,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  11,
+                  1,
+                  0
+                ],
+                [
+                  "right_pinky_proximal_link",
+                  20,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 454,
+              "target_shadow": 1,
+              "other": 0,
+              "behind": 1,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          74,
+          0.35,
+          0.08,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "outside_requested_patch": 4,
+          "required_contact_gap": 6
+        },
+        "ms": 805.943193,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-99b1bcc09e76f855c3fbb1c6dba8090ca606b29866fca3c241a9d3561f3516c6",
+            "pose": {
+              "wrist_turn_deg": 98.78770276097134,
+              "margins_m": [
+                0.025078338749603413,
+                0.04429116391212401
+              ],
+              "minimum_m": 0.025078338749603413,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 438,
+              "target_shadow": 13,
+              "other": 0,
+              "behind": 1,
+              "visible_contact": 12,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_hand_base_link",
+                  425,
+                  1,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  12,
+                  0,
+                  0
+                ],
+                [
+                  "right_pinky_proximal_link",
+                  14,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "wrist_projection": {
+              "self_shadow": 466,
+              "target_shadow": 1,
+              "other": 0,
+              "behind": 1,
+              "visible_contact": 0,
+              "missing": 0,
+              "outside": 0
+            }
+          }
+        ]
+      }
+    ],
+    "roi": 0.009,
+    "elapsed_s": 40.86428321292624,
+    "robot_output": false,
+    "physics_steps": 0,
+    "motion_authorized": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38665556439040,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6523739,
+  "source_sha256": "43ca9c7e3140c449896e893f552453aeba6b9fae2df497e4333c10cc26e7ab49",
+  "scratch_removed": true
+}

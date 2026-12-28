@@ -1,0 +1,166 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "34b6db3238c7a54a03bb4944",
+      "depth_points": 15312,
+      "shutter_ns": 48660000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271823,
+        "native_points": 348160,
+        "additional_measurements": 76337,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "checks": [
+      {
+        "origin_translation_m": 2.237726045655905e-16,
+        "rotation_distance": 1.151208296956492e-16,
+        "axes_error": 0.0,
+        "comparison": {
+          "issues": [],
+          "feasible": true,
+          "motion_type": "inward",
+          "clearance_mm": null,
+          "wrist_mm": 0.05,
+          "tilt_margin_deg": 5.908,
+          "separation": null,
+          "hits": [],
+          "branches": [
+            {
+              "guarded": false,
+              "segments": [
+                {
+                  "duration": 1.9000000000000001,
+                  "samples": 96,
+                  "reference": "680516767e63091ee40034310d299e4034e9adfbb7b44685490d979e43aa01d3",
+                  "minimum": null,
+                  "wrist": [
+                    0.005,
+                    0.05
+                  ],
+                  "tilt": [
+                    5.122,
+                    14.092
+                  ],
+                  "peak": null,
+                  "extras": {
+                    "first_change_deg": 0.000546,
+                    "max_speed_rad_s": 0.611746,
+                    "max_accel_rad_s2": 1.494946,
+                    "max_jerk_rad_s3": 9.526153,
+                    "sample_count": 95,
+                    "settle_s": 0.34,
+                    "sole_gap_mm": 0.24,
+                    "support_shift_mm": 0.0,
+                    "com_margin_mm": 65.075,
+                    "capture_margin_mm": 65.071,
+                    "duration": 1.9000000000000001,
+                    "requested_s": 1.56,
+                    "ankle_mm": 0.001,
+                    "tilt_margin_deg": 5.908,
+                    "hand_link_spacing_mm": 163.4,
+                    "table_link_z_mm": 110.27
+                  }
+                }
+              ]
+            }
+          ],
+          "matches_reference": true,
+          "operation": "preview",
+          "sealed": [
+            {
+              "count": 96,
+              "gap": null,
+              "duration": 1.9000000000000001
+            }
+          ]
+        }
+      },
+      {
+        "origin_translation_m": 1.6653345369377348e-16,
+        "rotation_distance": 7.757919228897728e-18,
+        "axes_error": 0.0,
+        "comparison": {
+          "issues": [],
+          "feasible": true,
+          "motion_type": "inward",
+          "clearance_mm": null,
+          "wrist_mm": 0.05,
+          "tilt_margin_deg": 5.907,
+          "separation": null,
+          "hits": [],
+          "branches": [
+            {
+              "guarded": false,
+              "segments": [
+                {
+                  "duration": 1.9000000000000001,
+                  "samples": 96,
+                  "reference": "ae809f9a452d4b8fcdb7672d6f8e583f4499523d42b0d19e70216eb9eec8aea8",
+                  "minimum": null,
+                  "wrist": [
+                    0.005,
+                    0.05
+                  ],
+                  "tilt": [
+                    5.123,
+                    14.093
+                  ],
+                  "peak": null,
+                  "extras": {
+                    "first_change_deg": 0.000546,
+                    "max_speed_rad_s": 0.611748,
+                    "max_accel_rad_s2": 1.494919,
+                    "max_jerk_rad_s3": 9.525948,
+                    "sample_count": 95,
+                    "settle_s": 0.34,
+                    "sole_gap_mm": 0.24,
+                    "support_shift_mm": 0.0,
+                    "com_margin_mm": 65.073,
+                    "capture_margin_mm": 65.068,
+                    "duration": 1.9000000000000001,
+                    "requested_s": 1.56,
+                    "ankle_mm": 0.001,
+                    "tilt_margin_deg": 5.907,
+                    "hand_link_spacing_mm": 163.39,
+                    "table_link_z_mm": 110.27
+                  }
+                }
+              ]
+            }
+          ],
+          "matches_reference": true,
+          "operation": "recheck",
+          "sealed": [
+            {
+              "count": 96,
+              "gap": null,
+              "duration": 1.9000000000000001
+            }
+          ]
+        }
+      }
+    ],
+    "scope": "closed_robot_only_check",
+    "elapsed_s": 1.345780205912888,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38499172179968,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6576931,
+  "source_sha256": "10d33ea1017b083b7d8726594e4acd253bd8b6af11744d5de3fa0c594fdea386",
+  "scratch_removed": true
+}

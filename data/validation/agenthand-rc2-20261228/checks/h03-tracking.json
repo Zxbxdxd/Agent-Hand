@@ -1,0 +1,100 @@
+{
+  "tag": "h03",
+  "source": "command_vs_encoder_fk",
+  "scope": "submitted_samples_only",
+  "method": "reference residual in the measured base immediately before execution",
+  "signed_archive": "073ba3fb8e6935a9f118fdd3c81a78cec6c00f18948e8f48f310280e3b9e8806",
+  "actions": [
+    {
+      "sequence": 3,
+      "execution": "completed",
+      "stop_reason": null,
+      "prefix": {
+        "completed_segments": 1,
+        "confirmed_ticks": 125,
+        "reconciled": true,
+        "prefix_status": "complete"
+      },
+      "stopped_side": null,
+      "sides": {
+        "left": {
+          "referenced": true,
+          "ticks": 125,
+          "terminal": {
+            "tick": 125,
+            "s": 2.4799999999995066,
+            "segment": 1,
+            "mm": 9.648021734332216,
+            "deg": 1.6567653789562091,
+            "position_error_base_mm": [
+              1.420543389345407,
+              -2.4512837914870866,
+              -9.222667056699303
+            ],
+            "rotation_vector_base_deg": [
+              0.2216512959621291,
+              -0.7131089066272353,
+              1.478924579278852
+            ],
+            "position_bound": false,
+            "rotation_bound": false
+          },
+          "peak_position": {
+            "tick": 41,
+            "s": 0.7999999999998408,
+            "segment": 1,
+            "mm": 18.764072608386208,
+            "deg": 3.3589943609839397,
+            "position_error_base_mm": [
+              -14.249971314300925,
+              4.036238552972082,
+              11.521176881633757
+            ],
+            "rotation_vector_base_deg": [
+              -2.2386053327337083,
+              -2.1630317775773062,
+              -1.262054995065139
+            ],
+            "position_bound": false,
+            "rotation_bound": false
+          },
+          "peak_orientation": {
+            "tick": 93,
+            "s": 1.839999999999634,
+            "segment": 1,
+            "mm": 14.859791996017707,
+            "deg": 4.450740581523127,
+            "position_error_base_mm": [
+              2.1225131855599626,
+              1.172572204769724,
+              -14.660608117217972
+            ],
+            "rotation_vector_base_deg": [
+              1.0628076556741008,
+              -3.7930412736497616,
+              2.0718034432461834
+            ],
+            "position_bound": false,
+            "rotation_bound": false
+          },
+          "position": {
+            "first": null,
+            "intervals": [],
+            "ticks": 0
+          },
+          "rotation": {
+            "first": null,
+            "intervals": [],
+            "ticks": 0
+          },
+          "effort_limited": {},
+          "joint_limited": {}
+        },
+        "right": {
+          "referenced": false
+        }
+      }
+    }
+  ],
+  "motion_authorized": false
+}

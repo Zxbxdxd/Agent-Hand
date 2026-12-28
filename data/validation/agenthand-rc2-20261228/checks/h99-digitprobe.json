@@ -1,0 +1,170 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "7201022ea77a542eca8cea66",
+      "depth_points": 15226,
+      "shutter_ns": 30640000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 270881,
+        "native_points": 348160,
+        "additional_measurements": 77279,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "reported": [
+      "environment_clearance",
+      "view_coverage_insufficient"
+    ],
+    "candidate_verified": true,
+    "callbacks": [
+      {
+        "command_mismatch_rad": 0.0,
+        "max_shape_shift_mm": 0.5154519196727312,
+        "estimates": [
+          {
+            "request": [
+              -0.026,
+              0.087,
+              0.016,
+              -0.45,
+              -0.17,
+              0.245
+            ],
+            "bent": false,
+            "original": {
+              "samples": 37,
+              "hit": [
+                1,
+                0
+              ],
+              "clear": false
+            },
+            "revised": {
+              "samples": 37,
+              "measured_origins": 1,
+              "clear": false,
+              "role": "advice",
+              "hit": [
+                2,
+                0
+              ],
+              "permission": false
+            }
+          },
+          {
+            "request": [
+              -0.026,
+              0.087,
+              0.016,
+              -0.48,
+              -0.15,
+              0.25
+            ],
+            "bent": false,
+            "original": {
+              "samples": 37,
+              "hit": [
+                1,
+                0
+              ],
+              "clear": false
+            },
+            "revised": {
+              "samples": 37,
+              "measured_origins": 1,
+              "clear": false,
+              "role": "advice",
+              "hit": [
+                2,
+                0
+              ],
+              "permission": false
+            }
+          },
+          {
+            "request": [
+              -0.03,
+              0.072,
+              0.057,
+              -0.49,
+              -0.12,
+              0.065
+            ],
+            "bent": false,
+            "original": {
+              "samples": 37,
+              "hit": [
+                1,
+                0
+              ],
+              "clear": false
+            },
+            "revised": {
+              "samples": 37,
+              "measured_origins": 1,
+              "clear": false,
+              "role": "advice",
+              "hit": [
+                2,
+                0
+              ],
+              "permission": false
+            }
+          },
+          {
+            "request": [
+              -0.03,
+              0.072,
+              0.057,
+              -0.49,
+              -0.12,
+              0.065
+            ],
+            "bent": true,
+            "original": {
+              "samples": 37,
+              "hit": [
+                2,
+                0
+              ],
+              "clear": false
+            },
+            "revised": {
+              "samples": 37,
+              "measured_origins": 1,
+              "clear": false,
+              "role": "advice",
+              "hit": [
+                3,
+                0
+              ],
+              "permission": false
+            }
+          }
+        ]
+      }
+    ],
+    "elapsed_s": 2.1526168340351433,
+    "physics_steps": 0,
+    "robot_output": false,
+    "motion_authorized": false,
+    "exposure_calls": 0,
+    "scope": "new callback on closed preview only",
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38437289168896,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6642285,
+  "source_sha256": "4d5865940a0b1f361f4952df4b65434920313292c926d3176678c76db01a0857",
+  "scratch_removed": true
+}

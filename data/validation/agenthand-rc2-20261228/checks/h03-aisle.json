@@ -1,0 +1,1046 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "ebc991a69e9e0e9faceff673",
+      "depth_points": 16555,
+      "shutter_ns": 20500000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 273033,
+        "native_points": 348160,
+        "additional_measurements": 75127,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "logged": {
+      "xy_m": [
+        0.6648108965324224,
+        0.5199639139899582
+      ],
+      "yaw_rad": 0.1364010547041921,
+      "held": []
+    },
+    "assumptions": "no navigation error or tracking error; full live preflight mandatory",
+    "proposals": [
+      [
+        0.14,
+        0.16,
+        0.116,
+        0.56,
+        1.46
+      ],
+      [
+        0.14,
+        0.152,
+        0.128,
+        0.45,
+        1.46
+      ],
+      [
+        0.145,
+        0.16,
+        0.115,
+        0.24,
+        1.6
+      ],
+      [
+        0.108,
+        0.15,
+        0.13,
+        0.3,
+        1.5
+      ],
+      [
+        0.095,
+        0.152,
+        0.125,
+        0.54,
+        1.42
+      ],
+      [
+        0.085,
+        0.14,
+        0.112,
+        0.56,
+        1.43
+      ],
+      [
+        0.113,
+        0.154,
+        0.137,
+        0.79,
+        1.6
+      ],
+      [
+        0.139,
+        0.18,
+        0.127,
+        0.69,
+        1.35
+      ]
+    ],
+    "trials": [
+      {
+        "limit": 0.602,
+        "margin": 0.18,
+        "aim": 0.19,
+        "delta": [
+          0.6006997145330132,
+          0.5928708568988331
+        ],
+        "yaw": 0.13639900947836078,
+        "n": 272,
+        "items": [
+          {
+            "index": 0,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 28,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 31,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 30,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 32
+              },
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "screened": false,
+            "reason": "stance sweep right hand vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 28,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 29
+              }
+            ]
+          },
+          {
+            "index": 5,
+            "screened": false,
+            "reason": "stance sweep right hand vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 30
+              }
+            ]
+          },
+          {
+            "index": 6,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 30,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 7,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 27,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "limit": 0.636,
+        "margin": 0.164,
+        "aim": 0.19,
+        "delta": [
+          0.6347802504755358,
+          0.556228400574994
+        ],
+        "yaw": 0.13639900947836078,
+        "n": 248,
+        "items": [
+          {
+            "index": 0,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 31,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 31,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 35
+              },
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "screened": false,
+            "reason": "stance sweep right hand vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 30
+              }
+            ]
+          },
+          {
+            "index": 5,
+            "screened": false,
+            "reason": "stance sweep right hand vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 30,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 6,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 31,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 7,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 27,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "limit": 0.643,
+        "margin": 0.153,
+        "aim": 0.19,
+        "delta": [
+          0.641798079183723,
+          0.5481160694196839
+        ],
+        "yaw": 0.13639900947836078,
+        "n": 248,
+        "items": [
+          {
+            "index": 0,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 31,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 31,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 35
+              },
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "screened": false,
+            "reason": "stance sweep right hand vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 30
+              }
+            ]
+          },
+          {
+            "index": 5,
+            "screened": false,
+            "reason": "stance sweep right hand vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 30,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 6,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 31,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 7,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 27,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "limit": 0.665,
+        "margin": 0.13,
+        "aim": 0.19,
+        "delta": [
+          0.6638572724204915,
+          0.5211808916819815
+        ],
+        "yaw": 0.13639900947836078,
+        "n": 272,
+        "items": [
+          {
+            "index": 0,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 28,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 31,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 30,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 33
+              },
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "screened": false,
+            "reason": "stance sweep right hand vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 28,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 29
+              }
+            ]
+          },
+          {
+            "index": 5,
+            "screened": false,
+            "reason": "stance sweep right hand vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 30
+              }
+            ]
+          },
+          {
+            "index": 6,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 30,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 7,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 27,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "limit": 0.68,
+        "margin": 0.12,
+        "aim": 0.19,
+        "delta": [
+          0.6789006793778462,
+          0.5014278288450882
+        ],
+        "yaw": 0.13639900947836078,
+        "n": 272,
+        "items": [
+          {
+            "index": 0,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 28,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 31,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 31,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 34
+              },
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "screened": false,
+            "reason": "stance sweep right hand vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 28,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 29
+              }
+            ]
+          },
+          {
+            "index": 5,
+            "screened": false,
+            "reason": "stance sweep right hand vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 30
+              }
+            ]
+          },
+          {
+            "index": 6,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 30,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 7,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 27,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "limit": 0.645,
+        "margin": 0.15,
+        "aim": 0.12,
+        "delta": [
+          0.6438032583402138,
+          0.5457594383522139
+        ],
+        "yaw": 0.06639900947836078,
+        "n": 248,
+        "items": [
+          {
+            "index": 0,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 31,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 31,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 35
+              },
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "screened": false,
+            "reason": "stance sweep right hand vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 30
+              }
+            ]
+          },
+          {
+            "index": 5,
+            "screened": false,
+            "reason": "stance sweep right hand vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 30,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 6,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 31,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 7,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 27,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "limit": 0.645,
+        "margin": 0.15,
+        "aim": 0.23,
+        "delta": [
+          0.6438032583402138,
+          0.5457594383522139
+        ],
+        "yaw": 0.1763990094783608,
+        "n": 248,
+        "items": [
+          {
+            "index": 0,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 31,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 31,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 35
+              },
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "screened": false,
+            "reason": "stance sweep right hand vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 29,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth",
+                "unresolved_tick": 30
+              }
+            ]
+          },
+          {
+            "index": 5,
+            "screened": false,
+            "reason": "stance sweep right hand vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 30,
+                "side": "right",
+                "link": "hand",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 6,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 31,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          },
+          {
+            "index": 7,
+            "screened": false,
+            "reason": "stance sweep right forearm vs depth, preview retract first",
+            "hits": [
+              {
+                "segment": 1,
+                "tick": 27,
+                "side": "right",
+                "link": "forearm",
+                "obstacle": "depth"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elapsed_s": 4.455347363022156,
+    "physics_steps": 0,
+    "new_exposures": 0,
+    "motion_authorized": false,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 39005930020864,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6311221,
+  "source_sha256": "e1d84592be6135c7bd5f8fee4a686748b18f6b2d43a3ab1ef9765a8b71a99efe",
+  "scratch_removed": true
+}

@@ -1,0 +1,317 @@
+{
+  "result": {
+    "scope": "compare_only_added_body_on_both_sides",
+    "measured_normals": [
+      -0.37864967897036983,
+      0.06549025973453254,
+      0.9232201506117266
+    ],
+    "frame": {
+      "frame_id": "770a0ec15f7017790a4cdfc5",
+      "depth_points": 15501,
+      "shutter_ns": 49100000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 272098,
+        "native_points": 348160,
+        "additional_measurements": 76062,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "trial": [
+      {
+        "mode": "contact",
+        "mm": 0,
+        "body_count": 17,
+        "cost": 0,
+        "counts": {
+          "not_assigned": 4
+        },
+        "per_link": {},
+        "largest": {}
+      },
+      {
+        "mode": "contact",
+        "mm": 4,
+        "body_count": 17,
+        "cost": 65,
+        "counts": {
+          "not_assigned": 4,
+          "ahead": 65,
+          "facing_own": 65
+        },
+        "per_link": {
+          "right_thumb_proximal_link": 65
+        },
+        "largest": {
+          "ahead": {
+            "pixel": [
+              295,
+              557
+            ],
+            "z": 0.31068183769393953,
+            "occupied": [
+              [
+                0.3150508135364921,
+                0.3365756829458819
+              ]
+            ],
+            "low": 0.31235504743283515,
+            "high": 0.3247075529291936,
+            "classification": "own",
+            "overlap_mm": 2.6957661036569602,
+            "link": "right_thumb_proximal_link"
+          }
+        }
+      },
+      {
+        "mode": "contact",
+        "mm": 31,
+        "body_count": 17,
+        "cost": 210,
+        "counts": {
+          "not_assigned": 4,
+          "ahead": 210,
+          "facing_own": 210
+        },
+        "per_link": {
+          "right_thumb_metacarpal_link": 112,
+          "right_thumb_proximal_link": 98
+        },
+        "largest": {
+          "ahead": {
+            "pixel": [
+              296,
+              555
+            ],
+            "z": 0.3102056406981902,
+            "occupied": [
+              [
+                0.31538357879894463,
+                0.3368318483643345
+              ]
+            ],
+            "low": 0.2936884325948976,
+            "high": 0.32897807399990453,
+            "classification": "own",
+            "overlap_mm": 5.177938100754453,
+            "link": "right_thumb_metacarpal_link"
+          }
+        }
+      },
+      {
+        "mode": "contact",
+        "mm": 77,
+        "body_count": 17,
+        "cost": 210,
+        "counts": {
+          "not_assigned": 4,
+          "ahead": 210,
+          "facing_own": 210
+        },
+        "per_link": {
+          "right_thumb_metacarpal_link": 112,
+          "right_thumb_proximal_link": 98
+        },
+        "largest": {
+          "ahead": {
+            "pixel": [
+              296,
+              555
+            ],
+            "z": 0.3102056406981902,
+            "occupied": [
+              [
+                0.31538357879894463,
+                0.3368318483643345
+              ]
+            ],
+            "low": 0.27185256631582966,
+            "high": 0.32897807399990453,
+            "classification": "own",
+            "overlap_mm": 5.177938100754453,
+            "link": "right_thumb_metacarpal_link"
+          }
+        }
+      },
+      {
+        "mode": "housing",
+        "mm": 0,
+        "body_count": 19,
+        "cost": 0,
+        "counts": {
+          "not_assigned": 7
+        },
+        "per_link": {},
+        "largest": {}
+      },
+      {
+        "mode": "housing",
+        "mm": 4,
+        "body_count": 19,
+        "cost": 13,
+        "counts": {
+          "not_assigned": 7,
+          "ahead": 13,
+          "facing_own": 13
+        },
+        "per_link": {
+          "right_thumb_proximal_link": 13
+        },
+        "largest": {
+          "ahead": {
+            "pixel": [
+              272,
+              580
+            ],
+            "z": 0.3085146953912437,
+            "occupied": [
+              [
+                0.3093673367920454,
+                0.321499081433842
+              ]
+            ],
+            "low": 0.3084496895786056,
+            "high": 0.3166128956635029,
+            "classification": "own",
+            "overlap_mm": 0.8526414008017125,
+            "link": "right_thumb_proximal_link"
+          }
+        }
+      },
+      {
+        "mode": "housing",
+        "mm": 31,
+        "body_count": 19,
+        "cost": 15,
+        "counts": {
+          "not_assigned": 7,
+          "ahead": 15,
+          "facing_own": 15
+        },
+        "per_link": {
+          "right_thumb_proximal_link": 15
+        },
+        "largest": {
+          "ahead": {
+            "pixel": [
+              276,
+              579
+            ],
+            "z": 0.3080468567234111,
+            "occupied": [
+              [
+                0.30906454413287515,
+                0.3218244954024804
+              ]
+            ],
+            "low": 0.3081405380205548,
+            "high": 0.31723033191499156,
+            "classification": "own",
+            "overlap_mm": 0.9240061123203525,
+            "link": "right_thumb_proximal_link"
+          }
+        }
+      },
+      {
+        "mode": "housing",
+        "mm": 77,
+        "body_count": 19,
+        "cost": 15,
+        "counts": {
+          "not_assigned": 7,
+          "ahead": 15,
+          "facing_own": 15
+        },
+        "per_link": {
+          "right_thumb_proximal_link": 15
+        },
+        "largest": {
+          "ahead": {
+            "pixel": [
+              276,
+              579
+            ],
+            "z": 0.3080468567234111,
+            "occupied": [
+              [
+                0.30906454413287515,
+                0.3218244954024804
+              ]
+            ],
+            "low": 0.3081405380205548,
+            "high": 0.31723033191499156,
+            "classification": "own",
+            "overlap_mm": 0.9240061123203525,
+            "link": "right_thumb_proximal_link"
+          }
+        }
+      },
+      {
+        "mode": "all",
+        "mm": 0,
+        "body_count": 35,
+        "cost": 0,
+        "counts": {
+          "not_assigned": 10
+        },
+        "per_link": {},
+        "largest": {}
+      },
+      {
+        "mode": "all",
+        "mm": 4,
+        "body_count": 35,
+        "cost": 0,
+        "counts": {
+          "not_assigned": 10
+        },
+        "per_link": {},
+        "largest": {}
+      },
+      {
+        "mode": "all",
+        "mm": 31,
+        "body_count": 35,
+        "cost": 0,
+        "counts": {
+          "not_assigned": 10
+        },
+        "per_link": {},
+        "largest": {}
+      },
+      {
+        "mode": "all",
+        "mm": 77,
+        "body_count": 35,
+        "cost": 0,
+        "counts": {
+          "not_assigned": 10
+        },
+        "per_link": {},
+        "largest": {}
+      }
+    ],
+    "topology_unknown": true,
+    "not_available": [],
+    "elapsed_s": 8.186410816968419,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38735014936576,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6469274,
+  "source_sha256": "8e654d3e3bf83bb67f8e78fe4951286b7c15f39fd473989a6efb74ab5e6dbff7",
+  "scratch_removed": true
+}

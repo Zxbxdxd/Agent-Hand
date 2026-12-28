@@ -1,0 +1,73 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "150910b54e092b69673bf980",
+      "depth_points": 15346,
+      "shutter_ns": 46080000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271312,
+        "native_points": 348160,
+        "additional_measurements": 76848,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "preview": 27,
+    "recheck": 28,
+    "same_timing": true,
+    "matched": [
+      true,
+      true
+    ],
+    "scope": "paired original planned wrist reference only",
+    "motion_authorized": false,
+    "robot_output": false,
+    "physics_steps": 0,
+    "elapsed_s": 1.6803444869583473,
+    "preflight": [
+      true,
+      true
+    ],
+    "reconstructed": true,
+    "segments": [
+      {
+        "segment": 1,
+        "preview_sha": "cbca5920ab96f96c28ee9be09fa7575b2bb15024f21e7ee10162701e0c9c8eba",
+        "recheck_sha": "539aae39e19f730b0e17fde6ffb17c1e0a5bdce9fedcbcfd42a91736f339787d",
+        "left": {
+          "samples": 116,
+          "max_mm": 0.00739296707380038,
+          "max_deg": 0.0017384640321814586,
+          "final_mm": 0.0,
+          "final_deg": 1.4973803655162176e-15,
+          "max_index_mm": 0,
+          "max_index_deg": 0
+        },
+        "right": {
+          "samples": 116,
+          "max_mm": 0.009505446913810662,
+          "max_deg": 0.0012330428602905837,
+          "final_mm": 0.009505446913695065,
+          "final_deg": 0.001233042860282894,
+          "max_index_mm": 80,
+          "max_index_deg": 74
+        }
+      }
+    ],
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38455043637248,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6612927,
+  "source_sha256": "49769f64cf4e33da5c8c24d70c25340b00011f5a1b4000597a3b3b8ec00bb699",
+  "scratch_removed": true
+}

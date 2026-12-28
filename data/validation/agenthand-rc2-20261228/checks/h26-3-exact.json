@@ -1,0 +1,622 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "b892a6b50fd1501befe65132",
+      "depth_points": 15598,
+      "shutter_ns": 31180000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 270730,
+        "native_points": 348160,
+        "additional_measurements": 77430,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "recorded_geometry": true,
+    "call": 20,
+    "file": "robot-sweep-0001.npz",
+    "measured_candidate": "agent_hand-27499a53b29293ac3c01f0bd3f09ebfd4868523903fbfdcdcdf21c451dff9489",
+    "issues": [
+      "view_coverage_insufficient"
+    ],
+    "certificates": [],
+    "reports": [
+      {
+        "segment": 1,
+        "intervals": 135,
+        "reported": {
+          "reason": "outside_fov",
+          "lens": "rgb",
+          "box": 2,
+          "first_tick": 1,
+          "last_tick": 20,
+          "full_loss_ticks": null,
+          "depth_checked": false,
+          "edges": [
+            "right"
+          ],
+          "size": [
+            1088,
+            1920
+          ],
+          "min_uv": [
+            589.51,
+            1129.34
+          ],
+          "max_uv": [
+            1101.91,
+            1668.82
+          ]
+        },
+        "examples": [
+          {
+            "index": 0,
+            "summary": {
+              "shadow": 10665,
+              "initial": 10665,
+              "unknown": 4,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": {}
+          },
+          {
+            "index": 1,
+            "summary": {
+              "shadow": 10667,
+              "initial": 10667,
+              "unknown": 4,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": {}
+          },
+          {
+            "index": 2,
+            "summary": {
+              "shadow": 10667,
+              "initial": 10667,
+              "unknown": 4,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 3,
+            "summary": {
+              "shadow": 10667,
+              "initial": 10667,
+              "unknown": 4,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 4,
+            "summary": {
+              "shadow": 10663,
+              "initial": 10663,
+              "unknown": 4,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 7,
+            "summary": {
+              "shadow": 10660,
+              "initial": 10660,
+              "unknown": 4,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 14,
+            "summary": {
+              "shadow": 10466,
+              "initial": 10390,
+              "unknown": 4,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 25,
+              "self_new": 76,
+              "target_new": 0,
+              "self_behind": 51,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 20,
+            "summary": {
+              "shadow": 9853,
+              "initial": 9278,
+              "unknown": 1,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 287,
+              "self_new": 575,
+              "target_new": 0,
+              "self_behind": 288,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 27,
+            "summary": {
+              "shadow": 8369,
+              "initial": 6820,
+              "unknown": 1,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 592,
+              "self_new": 1549,
+              "target_new": 0,
+              "self_behind": 957,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 34,
+            "summary": {
+              "shadow": 6151,
+              "initial": 4314,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 915,
+              "self_new": 1837,
+              "target_new": 0,
+              "self_behind": 922,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 40,
+            "summary": {
+              "shadow": 4355,
+              "initial": 2860,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 698,
+              "self_new": 1495,
+              "target_new": 0,
+              "self_behind": 797,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 47,
+            "summary": {
+              "shadow": 2516,
+              "initial": 1670,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 300,
+              "self_new": 846,
+              "target_new": 0,
+              "self_behind": 546,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 54,
+            "summary": {
+              "shadow": 723,
+              "initial": 279,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 108,
+              "self_new": 444,
+              "target_new": 0,
+              "self_behind": 336,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 61,
+            "summary": {
+              "shadow": 187,
+              "initial": 33,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 11,
+              "self_new": 154,
+              "target_new": 0,
+              "self_behind": 143,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 68,
+            "summary": {
+              "shadow": 23,
+              "initial": 4,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 1,
+              "self_new": 19,
+              "target_new": 0,
+              "self_behind": 18,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 74,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 81,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 88,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 94,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 101,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 108,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 115,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 122,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 128,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 135,
+            "summary": {},
+            "example": {}
+          }
+        ]
+      },
+      {
+        "segment": 2,
+        "intervals": 58,
+        "reported": {
+          "reason": "foreground_depth",
+          "lens": "depth",
+          "first_tick": 1,
+          "last_tick": 1,
+          "box": 0,
+          "roi": [
+            273,
+            417,
+            349,
+            529
+          ],
+          "missing": 0,
+          "samples": 8701,
+          "self_returns": 0,
+          "near_return_m": 0.4203251890773491,
+          "required_m": 0.45035
+        },
+        "examples": [
+          {
+            "index": 0,
+            "summary": {},
+            "example": {}
+          },
+          {
+            "index": 1,
+            "summary": {},
+            "example": {}
+          },
+          {
+            "index": 2,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 3,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 4,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 6,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 9,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 12,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 14,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 17,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 20,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 23,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 26,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 29,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 32,
+            "summary": {},
+            "example": null
+          },
+          {
+            "index": 35,
+            "summary": {
+              "shadow": 11,
+              "initial": 0,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 11,
+              "self_new": 0,
+              "target_new": 11,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 38,
+            "summary": {
+              "shadow": 11,
+              "initial": 0,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 8,
+              "self_new": 0,
+              "target_new": 11,
+              "self_behind": 0,
+              "object_behind": 3
+            },
+            "example": null
+          },
+          {
+            "index": 41,
+            "summary": {
+              "shadow": 9,
+              "initial": 0,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 9,
+              "self_new": 0,
+              "target_new": 9,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 44,
+            "summary": {
+              "shadow": 11,
+              "initial": 0,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 10,
+              "self_new": 0,
+              "target_new": 11,
+              "self_behind": 0,
+              "object_behind": 1
+            },
+            "example": null
+          },
+          {
+            "index": 46,
+            "summary": {
+              "shadow": 11,
+              "initial": 0,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 10,
+              "self_new": 0,
+              "target_new": 11,
+              "self_behind": 0,
+              "object_behind": 1
+            },
+            "example": null
+          },
+          {
+            "index": 49,
+            "summary": {
+              "shadow": 11,
+              "initial": 0,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 10,
+              "self_new": 0,
+              "target_new": 11,
+              "self_behind": 0,
+              "object_behind": 1
+            },
+            "example": null
+          },
+          {
+            "index": 52,
+            "summary": {
+              "shadow": 11,
+              "initial": 0,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 10,
+              "self_new": 0,
+              "target_new": 11,
+              "self_behind": 0,
+              "object_behind": 1
+            },
+            "example": null
+          },
+          {
+            "index": 55,
+            "summary": {
+              "shadow": 11,
+              "initial": 0,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 10,
+              "self_new": 0,
+              "target_new": 11,
+              "self_behind": 0,
+              "object_behind": 1
+            },
+            "example": null
+          },
+          {
+            "index": 58,
+            "summary": {
+              "shadow": 11,
+              "initial": 0,
+              "unknown": 0,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 10,
+              "self_new": 0,
+              "target_new": 11,
+              "self_behind": 0,
+              "object_behind": 1
+            },
+            "example": {
+              "right_thumb_touch_link": {
+                "pixel": [
+                  254,
+                  410
+                ],
+                "lo": 0.5038001858766697,
+                "hi": 0.5136422818876407,
+                "z": 0.5058266515102121,
+                "self_hit": false,
+                "target": true,
+                "unmatched": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "elapsed_s": 5.2412410790566355,
+    "samples_not_continuous": true,
+    "physics_steps": 0,
+    "new_frames": 0,
+    "motion_authorized": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38822931116032,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6403661,
+  "source_sha256": "cafe69f89fdbb3face78c4fbe22c683f679fa580a25646fed44db6b568fc7bd5",
+  "scratch_removed": true
+}

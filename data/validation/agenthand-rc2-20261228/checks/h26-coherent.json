@@ -1,0 +1,148 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "b892a6b50fd1501befe65132",
+      "depth_points": 15598,
+      "shutter_ns": 31180000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 270730,
+        "native_points": 348160,
+        "additional_measurements": 77430,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "original_id": "agent_hand-27499a53b29293ac3c01f0bd3f09ebfd4868523903fbfdcdcdf21c451dff9489",
+    "evaluated_id": "agent_hand-27499a53b29293ac3c01f0bd3f09ebfd4868523903fbfdcdcdf21c451dff9489",
+    "matched_id": true,
+    "current_approval": false,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "original_sequence": 20,
+    "expected_samples": [
+      135,
+      59
+    ],
+    "expected_trajectory": [
+      "e8cc7c7664971dcd00d310e92d5c4c96a46d4445a26364cff7f7d2a7972074c5",
+      "fe76b6ca2037e02be4de506c1bcf6060972baf84809cdf78758f867ac8f52b56"
+    ],
+    "observed_samples": [
+      173,
+      146
+    ],
+    "observed_trajectory": [
+      "342c32999e42d5d14008fca95e0ab0fc2a89574b51eafc0654ebcdaf75b2c436",
+      "4f12b9dc7a6320cd7a47a727e995e5f45e754312900925a7368f7f2f66ca8572"
+    ],
+    "same_trajectory": false,
+    "geometric_variants": [
+      {
+        "direction": [
+          0.65,
+          -0.9,
+          0.15
+        ],
+        "status": "nominal_preview",
+        "support": 0.02222295820343228,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "wrist": 0.486,
+        "clearance": null,
+        "tilt": 5.695
+      },
+      {
+        "direction": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "status": "nominal_preview",
+        "support": 0.02222295820343228,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "wrist": 0.281,
+        "clearance": 1.607,
+        "tilt": 9.483
+      },
+      {
+        "direction": [
+          1.0,
+          -0.2,
+          -0.25
+        ],
+        "status": "nominal_preview",
+        "support": 0.02222295820343228,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "wrist": 0.414,
+        "clearance": null,
+        "tilt": 7.013
+      },
+      {
+        "direction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "status": "nominal_preview",
+        "support": 0.02222295820343228,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "wrist": 0.434,
+        "clearance": null,
+        "tilt": 6.741
+      },
+      {
+        "direction": [
+          0.5,
+          0.95,
+          -0.1
+        ],
+        "status": "nominal_preview",
+        "support": 0.02222295820343228,
+        "issues": [
+          "body_clearance",
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "wrist": 0.213,
+        "clearance": 0.485,
+        "tilt": 9.848
+      },
+      {
+        "direction": [
+          0.25,
+          -0.7,
+          0.2
+        ],
+        "status": "no_entry"
+      }
+    ],
+    "scope": "counterfactual_open_hand_only",
+    "can_execute": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38805859368960,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6411160,
+  "source_sha256": "bbbaa96a4b42eb93d4647471e8596d5a46b2a72c29d0364306aa2836d6261a29",
+  "scratch_removed": true
+}

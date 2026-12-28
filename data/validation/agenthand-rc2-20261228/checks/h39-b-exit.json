@@ -1,0 +1,816 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "850845d0bb1bf21f50714b95",
+      "depth_points": 15452,
+      "shutter_ns": 46880000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271995,
+        "native_points": 348160,
+        "additional_measurements": 76165,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "elapsed_s": 43.46502393099945,
+    "tests": [
+      {
+        "travel_mm": 77.0,
+        "issues": [
+          "body_clearance"
+        ],
+        "motion_type": "inward",
+        "wrist_mm": 0.031,
+        "hits": [],
+        "feasible": false,
+        "tilt_margin_deg": 6.014,
+        "comparisons": [
+          {
+            "extended": false,
+            "groups": 17,
+            "whole": {
+              "complete": true,
+              "counts": {
+                "outside_original_self": 7,
+                "unknown": 3,
+                "outside_single": 217,
+                "ahead": 215
+              },
+              "by_link": {
+                "right_hand_base_link": 1,
+                "right_thumb_metacarpal_link": 113,
+                "right_thumb_proximal_link": 101
+              },
+              "witness": {
+                "why": "ahead",
+                "original": false,
+                "native": false,
+                "pixel": [
+                  311,
+                  567
+                ],
+                "z": 0.2787183966144204,
+                "movement": [
+                  0.23772046997548163,
+                  0.3222086996585971
+                ],
+                "measured": [
+                  [
+                    0.29303905004282743,
+                    0.3257765645656009
+                  ]
+                ],
+                "mm": 14.320653428407049,
+                "name": "right_hand_base_link"
+              },
+              "covered": 12411
+            },
+            "endpoint": {
+              "complete": true,
+              "counts": {},
+              "by_link": {},
+              "witness": {},
+              "covered": 0
+            },
+            "max_pad_m": 5.170546404095686e-07
+          },
+          {
+            "extended": true,
+            "groups": 35,
+            "whole": {
+              "complete": true,
+              "counts": {
+                "outside_original_self": 17,
+                "unknown": 8,
+                "outside_single": 732,
+                "ahead": 6
+              },
+              "by_link": {
+                "right_hand_base_link": 1,
+                "right_hand_base_link_shell": 2,
+                "right_thumb_metacarpal_link": 1,
+                "right_thumb_metacarpal_link_shell": 1,
+                "right_thumb_proximal_link_shell": 1
+              },
+              "witness": {
+                "why": "ahead",
+                "original": false,
+                "native": false,
+                "pixel": [
+                  311,
+                  567
+                ],
+                "z": 0.2787183966144204,
+                "movement": [
+                  0.23772046997548163,
+                  0.3222086996585971
+                ],
+                "measured": [
+                  [
+                    0.2930390500428274,
+                    0.33358243505349916
+                  ]
+                ],
+                "mm": 14.320653428406994,
+                "name": "right_hand_base_link"
+              },
+              "covered": 28025
+            },
+            "endpoint": {
+              "complete": true,
+              "counts": {},
+              "by_link": {},
+              "witness": {},
+              "covered": 0
+            },
+            "max_pad_m": 5.170546404095686e-07
+          }
+        ]
+      },
+      {
+        "travel_mm": 66.0,
+        "issues": [
+          "body_clearance"
+        ],
+        "motion_type": "inward",
+        "wrist_mm": 0.024,
+        "hits": [],
+        "feasible": false,
+        "tilt_margin_deg": 6.114,
+        "comparisons": [
+          {
+            "extended": false,
+            "groups": 17,
+            "whole": {
+              "complete": true,
+              "counts": {
+                "outside_original_self": 7,
+                "unknown": 3,
+                "outside_single": 217,
+                "ahead": 215
+              },
+              "by_link": {
+                "right_hand_base_link": 1,
+                "right_thumb_metacarpal_link": 113,
+                "right_thumb_proximal_link": 101
+              },
+              "witness": {
+                "why": "ahead",
+                "original": false,
+                "native": false,
+                "pixel": [
+                  311,
+                  567
+                ],
+                "z": 0.2787183966144204,
+                "movement": [
+                  0.24560038316839772,
+                  0.3222086995260878
+                ],
+                "measured": [
+                  [
+                    0.29303905004282743,
+                    0.3257765645656009
+                  ]
+                ],
+                "mm": 14.320653428407049,
+                "name": "right_hand_base_link"
+              },
+              "covered": 12411
+            },
+            "endpoint": {
+              "complete": true,
+              "counts": {},
+              "by_link": {},
+              "witness": {},
+              "covered": 0
+            },
+            "max_pad_m": 5.170546404095686e-07
+          },
+          {
+            "extended": true,
+            "groups": 35,
+            "whole": {
+              "complete": true,
+              "counts": {
+                "outside_original_self": 17,
+                "unknown": 8,
+                "outside_single": 732,
+                "ahead": 6
+              },
+              "by_link": {
+                "right_hand_base_link": 1,
+                "right_hand_base_link_shell": 2,
+                "right_thumb_metacarpal_link": 1,
+                "right_thumb_metacarpal_link_shell": 1,
+                "right_thumb_proximal_link_shell": 1
+              },
+              "witness": {
+                "why": "ahead",
+                "original": false,
+                "native": false,
+                "pixel": [
+                  311,
+                  567
+                ],
+                "z": 0.2787183966144204,
+                "movement": [
+                  0.24560038316839772,
+                  0.3222086995260878
+                ],
+                "measured": [
+                  [
+                    0.2930390500428274,
+                    0.33358243505349916
+                  ]
+                ],
+                "mm": 14.320653428406994,
+                "name": "right_hand_base_link"
+              },
+              "covered": 28023
+            },
+            "endpoint": {
+              "complete": true,
+              "counts": {},
+              "by_link": {},
+              "witness": {},
+              "covered": 0
+            },
+            "max_pad_m": 5.170546404095686e-07
+          }
+        ]
+      },
+      {
+        "travel_mm": 52.0,
+        "issues": [
+          "body_clearance"
+        ],
+        "motion_type": "inward",
+        "wrist_mm": 0.018,
+        "hits": [],
+        "feasible": false,
+        "tilt_margin_deg": 6.23,
+        "comparisons": [
+          {
+            "extended": false,
+            "groups": 17,
+            "whole": {
+              "complete": true,
+              "counts": {
+                "outside_original_self": 7,
+                "unknown": 3,
+                "outside_single": 217,
+                "ahead": 215
+              },
+              "by_link": {
+                "right_hand_base_link": 1,
+                "right_thumb_metacarpal_link": 113,
+                "right_thumb_proximal_link": 101
+              },
+              "witness": {
+                "why": "ahead",
+                "original": false,
+                "native": false,
+                "pixel": [
+                  311,
+                  567
+                ],
+                "z": 0.2787183966144204,
+                "movement": [
+                  0.2559257411584496,
+                  0.32220869941225033
+                ],
+                "measured": [
+                  [
+                    0.29303905004282743,
+                    0.3257765645656009
+                  ]
+                ],
+                "mm": 14.320653428407049,
+                "name": "right_hand_base_link"
+              },
+              "covered": 12409
+            },
+            "endpoint": {
+              "complete": true,
+              "counts": {
+                "unknown": 1,
+                "outside_original_self": 1,
+                "outside_single": 1,
+                "no_anchor": 1
+              },
+              "by_link": {
+                "right_hand_base_link": 1
+              },
+              "witness": {
+                "why": "no_anchor",
+                "original": false,
+                "native": false,
+                "pixel": [
+                  311,
+                  567
+                ],
+                "z": 0.2787183966144204,
+                "movement": [
+                  0.2559257411584496,
+                  0.2795320433750242
+                ],
+                "measured": [],
+                "mm": 0.8136467606038034,
+                "name": "right_hand_base_link"
+              },
+              "covered": 0
+            },
+            "max_pad_m": 5.170546404095686e-07
+          },
+          {
+            "extended": true,
+            "groups": 35,
+            "whole": {
+              "complete": true,
+              "counts": {
+                "outside_original_self": 17,
+                "unknown": 8,
+                "outside_single": 732,
+                "ahead": 6
+              },
+              "by_link": {
+                "right_hand_base_link": 1,
+                "right_hand_base_link_shell": 2,
+                "right_thumb_metacarpal_link": 1,
+                "right_thumb_metacarpal_link_shell": 1,
+                "right_thumb_proximal_link_shell": 1
+              },
+              "witness": {
+                "why": "ahead",
+                "original": false,
+                "native": false,
+                "pixel": [
+                  311,
+                  567
+                ],
+                "z": 0.2787183966144204,
+                "movement": [
+                  0.2559257411584496,
+                  0.32220869941225033
+                ],
+                "measured": [
+                  [
+                    0.2930390500428274,
+                    0.33358243505349916
+                  ]
+                ],
+                "mm": 14.320653428406994,
+                "name": "right_hand_base_link"
+              },
+              "covered": 28020
+            },
+            "endpoint": {
+              "complete": true,
+              "counts": {
+                "unknown": 4,
+                "outside_original_self": 4,
+                "outside_single": 4,
+                "no_anchor": 4
+              },
+              "by_link": {
+                "right_hand_base_link": 1,
+                "right_hand_base_link_shell": 2,
+                "right_thumb_proximal_link_shell": 1
+              },
+              "witness": {
+                "why": "no_anchor",
+                "original": false,
+                "native": false,
+                "pixel": [
+                  311,
+                  567
+                ],
+                "z": 0.2787183966144204,
+                "movement": [
+                  0.25987652066069294,
+                  0.2856732261034252
+                ],
+                "measured": [],
+                "mm": 6.954829489004832,
+                "name": "right_hand_base_link_shell"
+              },
+              "covered": 0
+            },
+            "max_pad_m": 5.170546404095686e-07
+          }
+        ]
+      },
+      {
+        "travel_mm": 88.0,
+        "issues": [
+          "body_clearance"
+        ],
+        "motion_type": "inward",
+        "wrist_mm": 0.102,
+        "hits": [],
+        "feasible": false,
+        "tilt_margin_deg": 5.27,
+        "comparisons": [
+          {
+            "extended": false,
+            "groups": 17,
+            "whole": {
+              "complete": true,
+              "counts": {
+                "outside_original_self": 7,
+                "unknown": 3,
+                "outside_single": 217,
+                "ahead": 215
+              },
+              "by_link": {
+                "right_hand_base_link": 1,
+                "right_thumb_metacarpal_link": 113,
+                "right_thumb_proximal_link": 101
+              },
+              "witness": {
+                "why": "ahead",
+                "original": false,
+                "native": false,
+                "pixel": [
+                  311,
+                  567
+                ],
+                "z": 0.2787183966144204,
+                "movement": [
+                  0.23065689975837872,
+                  0.3222087101129127
+                ],
+                "measured": [
+                  [
+                    0.29303905004282743,
+                    0.3257765645656009
+                  ]
+                ],
+                "mm": 14.320653428407049,
+                "name": "right_hand_base_link"
+              },
+              "covered": 12411
+            },
+            "endpoint": {
+              "complete": true,
+              "counts": {},
+              "by_link": {},
+              "witness": {},
+              "covered": 0
+            },
+            "max_pad_m": 5.170546404095686e-07
+          },
+          {
+            "extended": true,
+            "groups": 35,
+            "whole": {
+              "complete": true,
+              "counts": {
+                "outside_original_self": 17,
+                "unknown": 8,
+                "outside_single": 732,
+                "ahead": 6
+              },
+              "by_link": {
+                "right_hand_base_link": 1,
+                "right_hand_base_link_shell": 2,
+                "right_thumb_metacarpal_link": 1,
+                "right_thumb_metacarpal_link_shell": 1,
+                "right_thumb_proximal_link_shell": 1
+              },
+              "witness": {
+                "why": "ahead",
+                "original": false,
+                "native": false,
+                "pixel": [
+                  311,
+                  567
+                ],
+                "z": 0.2787183966144204,
+                "movement": [
+                  0.23065689975837872,
+                  0.3222087101129127
+                ],
+                "measured": [
+                  [
+                    0.2930390500428274,
+                    0.33358243505349916
+                  ]
+                ],
+                "mm": 14.320653428406994,
+                "name": "right_hand_base_link"
+              },
+              "covered": 28026
+            },
+            "endpoint": {
+              "complete": true,
+              "counts": {},
+              "by_link": {},
+              "witness": {},
+              "covered": 0
+            },
+            "max_pad_m": 5.170546404095686e-07
+          }
+        ]
+      },
+      {
+        "travel_mm": 41.0,
+        "issues": [
+          "body_clearance"
+        ],
+        "motion_type": "inward",
+        "wrist_mm": 0.014,
+        "hits": [],
+        "feasible": false,
+        "tilt_margin_deg": 6.328,
+        "comparisons": [
+          {
+            "extended": false,
+            "groups": 17,
+            "whole": {
+              "complete": true,
+              "counts": {
+                "outside_original_self": 7,
+                "unknown": 3,
+                "outside_single": 217,
+                "ahead": 215
+              },
+              "by_link": {
+                "right_hand_base_link": 1,
+                "right_thumb_metacarpal_link": 113,
+                "right_thumb_proximal_link": 101
+              },
+              "witness": {
+                "why": "ahead",
+                "original": false,
+                "native": false,
+                "pixel": [
+                  311,
+                  567
+                ],
+                "z": 0.2787183966144204,
+                "movement": [
+                  0.2642124610360622,
+                  0.322208699467268
+                ],
+                "measured": [
+                  [
+                    0.29303905004282743,
+                    0.3257765645656009
+                  ]
+                ],
+                "mm": 14.320653428407049,
+                "name": "right_hand_base_link"
+              },
+              "covered": 12409
+            },
+            "endpoint": {
+              "complete": true,
+              "counts": {
+                "unknown": 2,
+                "outside_original_self": 2,
+                "outside_single": 2,
+                "no_anchor": 2
+              },
+              "by_link": {
+                "right_hand_base_link": 1,
+                "right_thumb_metacarpal_link": 1
+              },
+              "witness": {
+                "why": "no_anchor",
+                "original": false,
+                "native": false,
+                "pixel": [
+                  311,
+                  567
+                ],
+                "z": 0.2787183966144204,
+                "movement": [
+                  0.2642124610360622,
+                  0.2888431282990998
+                ],
+                "measured": [],
+                "mm": 10.124731684679421,
+                "name": "right_hand_base_link"
+              },
+              "covered": 0
+            },
+            "max_pad_m": 5.170546404095686e-07
+          },
+          {
+            "extended": true,
+            "groups": 35,
+            "whole": {
+              "complete": true,
+              "counts": {
+                "outside_original_self": 17,
+                "unknown": 8,
+                "outside_single": 732,
+                "ahead": 6
+              },
+              "by_link": {
+                "right_hand_base_link": 1,
+                "right_hand_base_link_shell": 2,
+                "right_thumb_metacarpal_link": 1,
+                "right_thumb_metacarpal_link_shell": 1,
+                "right_thumb_proximal_link_shell": 1
+              },
+              "witness": {
+                "why": "ahead",
+                "original": false,
+                "native": false,
+                "pixel": [
+                  311,
+                  567
+                ],
+                "z": 0.2787183966144204,
+                "movement": [
+                  0.2642124610360622,
+                  0.322208699467268
+                ],
+                "measured": [
+                  [
+                    0.2930390500428274,
+                    0.33358243505349916
+                  ]
+                ],
+                "mm": 14.320653428406994,
+                "name": "right_hand_base_link"
+              },
+              "covered": 28020
+            },
+            "endpoint": {
+              "complete": true,
+              "counts": {
+                "unknown": 6,
+                "outside_original_self": 6,
+                "outside_single": 6,
+                "no_anchor": 6
+              },
+              "by_link": {
+                "right_hand_base_link": 1,
+                "right_hand_base_link_shell": 2,
+                "right_thumb_metacarpal_link": 1,
+                "right_thumb_metacarpal_link_shell": 1,
+                "right_thumb_proximal_link_shell": 1
+              },
+              "witness": {
+                "why": "no_anchor",
+                "original": false,
+                "native": false,
+                "pixel": [
+                  311,
+                  567
+                ],
+                "z": 0.2787183966144204,
+                "movement": [
+                  0.2690654555888517,
+                  0.29452503928667784
+                ],
+                "measured": [],
+                "mm": 15.806642672257453,
+                "name": "right_hand_base_link_shell"
+              },
+              "covered": 0
+            },
+            "max_pad_m": 5.170546404095686e-07
+          }
+        ]
+      },
+      {
+        "travel_mm": 97.0,
+        "issues": [
+          "body_clearance"
+        ],
+        "motion_type": "inward",
+        "wrist_mm": 0.156,
+        "hits": [],
+        "feasible": false,
+        "tilt_margin_deg": 5.036,
+        "comparisons": [
+          {
+            "extended": false,
+            "groups": 17,
+            "whole": {
+              "complete": true,
+              "counts": {
+                "outside_original_self": 7,
+                "unknown": 3,
+                "outside_single": 217,
+                "ahead": 215
+              },
+              "by_link": {
+                "right_hand_base_link": 1,
+                "right_thumb_metacarpal_link": 113,
+                "right_thumb_proximal_link": 101
+              },
+              "witness": {
+                "why": "ahead",
+                "original": false,
+                "native": false,
+                "pixel": [
+                  311,
+                  567
+                ],
+                "z": 0.2787183966144204,
+                "movement": [
+                  0.23068098468067336,
+                  0.3222087196170697
+                ],
+                "measured": [
+                  [
+                    0.29303905004282743,
+                    0.3257765645656009
+                  ]
+                ],
+                "mm": 14.320653428407049,
+                "name": "right_hand_base_link"
+              },
+              "covered": 12413
+            },
+            "endpoint": {
+              "complete": true,
+              "counts": {},
+              "by_link": {},
+              "witness": {},
+              "covered": 0
+            },
+            "max_pad_m": 5.170546404095686e-07
+          },
+          {
+            "extended": true,
+            "groups": 35,
+            "whole": {
+              "complete": true,
+              "counts": {
+                "outside_original_self": 17,
+                "unknown": 8,
+                "outside_single": 732,
+                "ahead": 6
+              },
+              "by_link": {
+                "right_hand_base_link": 1,
+                "right_hand_base_link_shell": 2,
+                "right_thumb_metacarpal_link": 1,
+                "right_thumb_metacarpal_link_shell": 1,
+                "right_thumb_proximal_link_shell": 1
+              },
+              "witness": {
+                "why": "ahead",
+                "original": false,
+                "native": false,
+                "pixel": [
+                  311,
+                  567
+                ],
+                "z": 0.2787183966144204,
+                "movement": [
+                  0.23068098468067336,
+                  0.3222087196170697
+                ],
+                "measured": [
+                  [
+                    0.2930390500428274,
+                    0.33358243505349916
+                  ]
+                ],
+                "mm": 14.320653428406994,
+                "name": "right_hand_base_link"
+              },
+              "covered": 28032
+            },
+            "endpoint": {
+              "complete": true,
+              "counts": {},
+              "by_link": {},
+              "witness": {},
+              "covered": 0
+            },
+            "max_pad_m": 5.170546404095686e-07
+          }
+        ]
+      }
+    ],
+    "kinematic_only": true,
+    "scope": "analytic_hull_estimate",
+    "current_approval": false,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38729856643072,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6468532,
+  "source_sha256": "d2633303e6eb120d74b8f81e34a24ace97fad97c325430365f53870bf38df865",
+  "scratch_removed": true
+}

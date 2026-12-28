@@ -1,0 +1,1503 @@
+{
+  "result": {
+    "scope": "fixed rotation geometry only; no policy change or approval",
+    "frame": {
+      "frame_id": "8bd1cba9c0d189134ae28861",
+      "depth_points": 15210,
+      "shutter_ns": 51100000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 270560,
+        "native_points": 348160,
+        "additional_measurements": 77600,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "table": [
+      {
+        "axis": "stationary",
+        "body_delta": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "inside": true,
+        "front": {
+          "counts": {
+            "occupied": 13555,
+            "unassigned_initial": 14
+          },
+          "blocked": 14,
+          "outside_opening": 0,
+          "details": {
+            "right_hand_base_link": {
+              "occupied": 6802,
+              "unassigned_initial": 8
+            },
+            "right_thumb_metacarpal_link": {
+              "occupied": 837,
+              "unassigned_initial": 1
+            },
+            "right_thumb_proximal_link": {
+              "occupied": 1528,
+              "unassigned_initial": 1
+            },
+            "right_index_distal_link": {
+              "occupied": 272,
+              "unassigned_initial": 2
+            },
+            "right_middle_proximal_link": {
+              "occupied": 538,
+              "unassigned_initial": 1
+            },
+            "right_ring_proximal_link": {
+              "occupied": 523,
+              "unassigned_initial": 1
+            }
+          },
+          "example": {
+            "unassigned_initial": {
+              "link": "right_hand_base_link",
+              "uv": [
+                309,
+                504
+              ],
+              "optical_z_m": 0.3193650428635483,
+              "begin": 0.32295495053511186,
+              "end": 0.34348374514928687,
+              "span": 0.020528794614175006,
+              "anchors": [
+                [
+                  0.317235324028385,
+                  0.35503917367849513
+                ],
+                [
+                  0.3324537626706219,
+                  0.33504704792695067
+                ]
+              ]
+            }
+          }
+        },
+        "end_uncovered": 13569,
+        "end_counts": {
+          "self_new": 13555,
+          "external_new": 14
+        }
+      },
+      {
+        "axis": "normal",
+        "body_delta": [
+          -0.02296528574209002,
+          -0.0007070126950834834,
+          0.07244374219926202
+        ],
+        "inside": true,
+        "front": {
+          "counts": {
+            "occupied": 12631,
+            "unassigned_initial": 11,
+            "external_ahead": 3,
+            "self_ahead": 1427,
+            "self_between": 227
+          },
+          "blocked": 1668,
+          "outside_opening": 1657,
+          "details": {
+            "right_hand_base_link": {
+              "occupied": 6873,
+              "unassigned_initial": 7,
+              "external_ahead": 1,
+              "self_ahead": 31
+            },
+            "right_thumb_metacarpal_link": {
+              "occupied": 943,
+              "self_ahead": 190,
+              "unassigned_initial": 1
+            },
+            "right_thumb_proximal_link": {
+              "occupied": 1278,
+              "self_ahead": 349,
+              "external_ahead": 1
+            },
+            "right_thumb_distal_link": {
+              "occupied": 407,
+              "self_ahead": 92,
+              "self_between": 7
+            },
+            "right_thumb_touch_link": {
+              "occupied": 316,
+              "self_ahead": 101,
+              "self_between": 1
+            },
+            "right_index_proximal_link": {
+              "occupied": 397,
+              "self_ahead": 86,
+              "self_between": 35
+            },
+            "right_index_distal_link": {
+              "occupied": 161,
+              "self_ahead": 86,
+              "external_ahead": 1,
+              "self_between": 36,
+              "unassigned_initial": 1
+            },
+            "right_index_touch_link": {
+              "occupied": 76,
+              "self_ahead": 31
+            },
+            "right_middle_proximal_link": {
+              "occupied": 414,
+              "self_ahead": 110,
+              "self_between": 29,
+              "unassigned_initial": 1
+            },
+            "right_middle_distal_link": {
+              "occupied": 187,
+              "self_ahead": 86,
+              "self_between": 27
+            },
+            "right_middle_touch_link": {
+              "occupied": 85,
+              "self_ahead": 31
+            },
+            "right_ring_proximal_link": {
+              "occupied": 471,
+              "self_ahead": 41,
+              "self_between": 25,
+              "unassigned_initial": 1
+            },
+            "right_ring_distal_link": {
+              "occupied": 207,
+              "self_ahead": 77,
+              "self_between": 22
+            },
+            "right_ring_touch_link": {
+              "occupied": 81,
+              "self_ahead": 29
+            },
+            "right_pinky_proximal_link": {
+              "occupied": 453,
+              "self_between": 23
+            },
+            "right_pinky_distal_link": {
+              "occupied": 203,
+              "self_ahead": 55,
+              "self_between": 22
+            },
+            "right_pinky_touch_link": {
+              "occupied": 79,
+              "self_ahead": 32
+            }
+          },
+          "example": {
+            "unassigned_initial": {
+              "link": "right_hand_base_link",
+              "uv": [
+                309,
+                504
+              ],
+              "optical_z_m": 0.3193650428635483,
+              "begin": 0.25371390259195836,
+              "end": 0.34348374514928687,
+              "span": 0.02411870228573859,
+              "anchors": [
+                [
+                  0.317235324028385,
+                  0.35503917367849513
+                ],
+                [
+                  0.3324537626706219,
+                  0.33504704792695067
+                ]
+              ]
+            },
+            "external_ahead": {
+              "link": "right_hand_base_link",
+              "uv": [
+                323,
+                494
+              ],
+              "optical_z_m": 0.30996518885214003,
+              "begin": 0.2583851104702471,
+              "end": 0.3498375263690559,
+              "span": 0.03987233751691588,
+              "anchors": [
+                [
+                  0.3254495997733429,
+                  0.3642323165978385
+                ],
+                [
+                  0.33071537358192754,
+                  0.3442431399644641
+                ],
+                [
+                  0.34966085165712674,
+                  0.35037325611423953
+                ]
+              ]
+            },
+            "self_ahead": {
+              "link": "right_hand_base_link",
+              "uv": [
+                351,
+                593
+              ],
+              "optical_z_m": 0.26381718725377723,
+              "begin": 0.2620841817201126,
+              "end": 0.29729055847064056,
+              "span": 0.033473371216863335,
+              "anchors": [
+                [
+                  0.2670342321643326,
+                  0.29885578922167266
+                ]
+              ]
+            },
+            "self_between": {
+              "link": "right_ring_distal_link",
+              "uv": [
+                300,
+                463
+              ],
+              "optical_z_m": 0.36384406852836054,
+              "begin": 0.35545346458318305,
+              "end": 0.3844878575009521,
+              "span": 0.02064378897259156,
+              "anchors": [
+                [
+                  0.3621124709880427,
+                  0.36986520666171535
+                ],
+                [
+                  0.36415035199253,
+                  0.3887435482261074
+                ]
+              ]
+            }
+          }
+        },
+        "end_uncovered": 0,
+        "end_counts": {}
+      },
+      {
+        "axis": "optical",
+        "body_delta": [
+          -0.03196756700246943,
+          0.015283851157255593,
+          0.06723450419052313
+        ],
+        "inside": true,
+        "front": {
+          "counts": {
+            "occupied": 12273,
+            "unassigned_initial": 10,
+            "external_ahead": 4,
+            "self_ahead": 1681,
+            "self_between": 260
+          },
+          "blocked": 1955,
+          "outside_opening": 1945,
+          "details": {
+            "right_hand_base_link": {
+              "occupied": 6848,
+              "unassigned_initial": 7,
+              "external_ahead": 1,
+              "self_ahead": 143
+            },
+            "right_thumb_metacarpal_link": {
+              "occupied": 653,
+              "self_ahead": 299,
+              "unassigned_initial": 1
+            },
+            "right_thumb_proximal_link": {
+              "self_ahead": 303,
+              "occupied": 1304,
+              "external_ahead": 1,
+              "self_between": 1
+            },
+            "right_thumb_distal_link": {
+              "occupied": 407,
+              "self_ahead": 95,
+              "self_between": 7
+            },
+            "right_thumb_touch_link": {
+              "occupied": 343,
+              "self_ahead": 84
+            },
+            "right_index_proximal_link": {
+              "occupied": 418,
+              "self_ahead": 86,
+              "self_between": 35
+            },
+            "right_index_distal_link": {
+              "occupied": 154,
+              "self_ahead": 92,
+              "external_ahead": 1,
+              "self_between": 40,
+              "unassigned_initial": 1
+            },
+            "right_index_touch_link": {
+              "occupied": 73,
+              "self_ahead": 43
+            },
+            "right_middle_proximal_link": {
+              "occupied": 427,
+              "self_ahead": 110,
+              "self_between": 29,
+              "unassigned_initial": 1
+            },
+            "right_middle_distal_link": {
+              "occupied": 181,
+              "self_ahead": 89,
+              "self_between": 27
+            },
+            "right_middle_touch_link": {
+              "occupied": 82,
+              "self_ahead": 35
+            },
+            "right_ring_proximal_link": {
+              "occupied": 474,
+              "self_ahead": 41,
+              "self_between": 25,
+              "external_ahead": 1
+            },
+            "right_ring_distal_link": {
+              "occupied": 174,
+              "self_ahead": 94,
+              "self_between": 35
+            },
+            "right_ring_touch_link": {
+              "occupied": 71,
+              "self_ahead": 35
+            },
+            "right_pinky_proximal_link": {
+              "occupied": 450,
+              "self_ahead": 1,
+              "self_between": 23
+            },
+            "right_pinky_distal_link": {
+              "occupied": 156,
+              "self_ahead": 86,
+              "self_between": 38
+            },
+            "right_pinky_touch_link": {
+              "occupied": 58,
+              "self_ahead": 45
+            }
+          },
+          "example": {
+            "unassigned_initial": {
+              "link": "right_hand_base_link",
+              "uv": [
+                309,
+                504
+              ],
+              "optical_z_m": 0.3193650428635483,
+              "begin": 0.2545034192001667,
+              "end": 0.34348374514928687,
+              "span": 0.02411870228573859,
+              "anchors": [
+                [
+                  0.317235324028385,
+                  0.35503917367849513
+                ],
+                [
+                  0.3324537626706219,
+                  0.33504704792695067
+                ]
+              ]
+            },
+            "external_ahead": {
+              "link": "right_hand_base_link",
+              "uv": [
+                323,
+                494
+              ],
+              "optical_z_m": 0.30996518885214003,
+              "begin": 0.26086745805094663,
+              "end": 0.3498375263690559,
+              "span": 0.03987233751691588,
+              "anchors": [
+                [
+                  0.3254495997733429,
+                  0.3642323165978385
+                ],
+                [
+                  0.33071537358192754,
+                  0.3442431399644641
+                ],
+                [
+                  0.34966085165712674,
+                  0.35037325611423953
+                ]
+              ]
+            },
+            "self_ahead": {
+              "link": "right_hand_base_link",
+              "uv": [
+                350,
+                596
+              ],
+              "optical_z_m": 0.2610684216431267,
+              "begin": 0.2357241944431829,
+              "end": 0.29589097210987186,
+              "span": 0.03482255046674515,
+              "anchors": [
+                [
+                  0.26549929511198245,
+                  0.2971379389652929
+                ]
+              ]
+            },
+            "self_between": {
+              "link": "right_ring_distal_link",
+              "uv": [
+                300,
+                463
+              ],
+              "optical_z_m": 0.36384406852836054,
+              "begin": 0.32751465703906407,
+              "end": 0.3844878575009521,
+              "span": 0.02064378897259156,
+              "anchors": [
+                [
+                  0.3621124709880427,
+                  0.36986520666171535
+                ],
+                [
+                  0.36415035199253,
+                  0.3887435482261074
+                ]
+              ]
+            }
+          }
+        },
+        "end_uncovered": 0,
+        "end_counts": {}
+      },
+      {
+        "axis": "middle",
+        "body_delta": [
+          -0.04568790476045521,
+          0.004479985967038928,
+          0.060568515619376845
+        ],
+        "inside": false,
+        "front": {
+          "counts": {
+            "outside": 4,
+            "occupied": 3262,
+            "self_ahead": 1112,
+            "unassigned_initial": 3,
+            "self_between": 253,
+            "external_ahead": 2
+          },
+          "blocked": 1374,
+          "outside_opening": 1371,
+          "details": {
+            "right_thumb_metacarpal_link": {
+              "occupied": 701,
+              "self_ahead": 244,
+              "unassigned_initial": 1
+            },
+            "right_index_proximal_link": {
+              "occupied": 412,
+              "self_ahead": 86,
+              "self_between": 35
+            },
+            "right_index_distal_link": {
+              "occupied": 140,
+              "self_ahead": 107,
+              "external_ahead": 1,
+              "self_between": 40,
+              "unassigned_initial": 1
+            },
+            "right_index_touch_link": {
+              "occupied": 41,
+              "self_ahead": 69
+            },
+            "right_middle_proximal_link": {
+              "occupied": 413,
+              "self_ahead": 110,
+              "self_between": 29,
+              "unassigned_initial": 1
+            },
+            "right_middle_distal_link": {
+              "occupied": 165,
+              "self_ahead": 101,
+              "self_between": 27
+            },
+            "right_middle_touch_link": {
+              "occupied": 53,
+              "self_ahead": 59
+            },
+            "right_ring_proximal_link": {
+              "occupied": 470,
+              "self_ahead": 41,
+              "self_between": 25,
+              "external_ahead": 1
+            },
+            "right_ring_distal_link": {
+              "occupied": 174,
+              "self_ahead": 93,
+              "self_between": 35
+            },
+            "right_ring_touch_link": {
+              "occupied": 47,
+              "self_ahead": 55
+            },
+            "right_pinky_proximal_link": {
+              "occupied": 451,
+              "self_between": 23
+            },
+            "right_pinky_distal_link": {
+              "occupied": 156,
+              "self_ahead": 84,
+              "self_between": 38
+            },
+            "right_pinky_touch_link": {
+              "occupied": 39,
+              "self_ahead": 63,
+              "self_between": 1
+            }
+          },
+          "example": {
+            "self_ahead": {
+              "link": "right_thumb_metacarpal_link",
+              "uv": [
+                308,
+                574
+              ],
+              "optical_z_m": 0.28084695490235184,
+              "begin": 0.24500213131030715,
+              "end": 0.3052243959417357,
+              "span": 0.024377441039383885,
+              "anchors": [
+                [
+                  0.2819097647753275,
+                  0.30730117124637196
+                ],
+                [
+                  0.28693595066438404,
+                  0.3059796834995471
+                ],
+                [
+                  0.2883661247783,
+                  0.29304668822198304
+                ]
+              ]
+            },
+            "unassigned_initial": {
+              "link": "right_middle_proximal_link",
+              "uv": [
+                302,
+                494
+              ],
+              "optical_z_m": 0.33369362354278564,
+              "begin": 0.26570569617902023,
+              "end": 0.34504238436593065,
+              "span": 0.01134876082314501,
+              "anchors": [
+                [
+                  0.32391490594835415,
+                  0.3570450413085355
+                ],
+                [
+                  0.33061960920119443,
+                  0.3486381553985262
+                ]
+              ]
+            },
+            "self_between": {
+              "link": "right_ring_distal_link",
+              "uv": [
+                300,
+                463
+              ],
+              "optical_z_m": 0.36384406852836054,
+              "begin": 0.3006728925583438,
+              "end": 0.3844878575009521,
+              "span": 0.02064378897259156,
+              "anchors": [
+                [
+                  0.3621124709880427,
+                  0.36986520666171535
+                ],
+                [
+                  0.36415035199253,
+                  0.3887435482261074
+                ]
+              ]
+            },
+            "external_ahead": {
+              "link": "right_ring_proximal_link",
+              "uv": [
+                323,
+                494
+              ],
+              "optical_z_m": 0.30996518885214003,
+              "begin": 0.2695504561520543,
+              "end": 0.34146028945868856,
+              "span": 0.03149510060654853,
+              "anchors": [
+                [
+                  0.3254495997733429,
+                  0.3642323165978385
+                ],
+                [
+                  0.33071537358192754,
+                  0.3442431399644641
+                ],
+                [
+                  0.34966085165712674,
+                  0.35037325611423953
+                ]
+              ]
+            }
+          }
+        },
+        "end_uncovered": 4,
+        "end_counts": {
+          "outside": 4
+        }
+      },
+      {
+        "axis": "back",
+        "body_delta": [
+          -0.03476121941028126,
+          -0.0067773514686950516,
+          0.06724377392874414
+        ],
+        "inside": true,
+        "front": {
+          "counts": {
+            "occupied": 12386,
+            "unassigned_initial": 10,
+            "external_ahead": 5,
+            "self_ahead": 1838,
+            "self_back": 1,
+            "self_new": 262,
+            "self_between": 234
+          },
+          "blocked": 2350,
+          "outside_opening": 2340,
+          "details": {
+            "right_hand_base_link": {
+              "occupied": 6760,
+              "unassigned_initial": 7,
+              "external_ahead": 1,
+              "self_ahead": 318,
+              "self_back": 1,
+              "self_new": 262
+            },
+            "right_thumb_metacarpal_link": {
+              "occupied": 923,
+              "self_ahead": 212,
+              "unassigned_initial": 1
+            },
+            "right_thumb_proximal_link": {
+              "self_ahead": 391,
+              "occupied": 1277,
+              "external_ahead": 1
+            },
+            "right_thumb_distal_link": {
+              "occupied": 394,
+              "self_ahead": 76,
+              "self_between": 7
+            },
+            "right_thumb_touch_link": {
+              "occupied": 316,
+              "self_ahead": 101,
+              "self_between": 7
+            },
+            "right_index_proximal_link": {
+              "occupied": 390,
+              "self_ahead": 86,
+              "self_between": 35
+            },
+            "right_index_distal_link": {
+              "occupied": 152,
+              "self_ahead": 96,
+              "external_ahead": 1,
+              "self_between": 36,
+              "unassigned_initial": 1
+            },
+            "right_index_touch_link": {
+              "occupied": 58,
+              "self_ahead": 46,
+              "external_ahead": 1
+            },
+            "right_middle_proximal_link": {
+              "occupied": 405,
+              "self_ahead": 110,
+              "self_between": 29,
+              "unassigned_initial": 1
+            },
+            "right_middle_distal_link": {
+              "occupied": 179,
+              "self_ahead": 94,
+              "self_between": 27
+            },
+            "right_middle_touch_link": {
+              "occupied": 70,
+              "self_ahead": 47
+            },
+            "right_ring_proximal_link": {
+              "occupied": 465,
+              "self_ahead": 41,
+              "self_between": 25,
+              "external_ahead": 1
+            },
+            "right_ring_distal_link": {
+              "occupied": 207,
+              "self_ahead": 77,
+              "self_between": 23
+            },
+            "right_ring_touch_link": {
+              "occupied": 70,
+              "self_ahead": 42
+            },
+            "right_pinky_proximal_link": {
+              "occupied": 446,
+              "self_between": 23
+            },
+            "right_pinky_distal_link": {
+              "occupied": 205,
+              "self_ahead": 56,
+              "self_between": 22
+            },
+            "right_pinky_touch_link": {
+              "occupied": 69,
+              "self_ahead": 45
+            }
+          },
+          "example": {
+            "unassigned_initial": {
+              "link": "right_hand_base_link",
+              "uv": [
+                309,
+                504
+              ],
+              "optical_z_m": 0.3193650428635483,
+              "begin": 0.25606353800367726,
+              "end": 0.34348374514928687,
+              "span": 0.02411870228573859,
+              "anchors": [
+                [
+                  0.317235324028385,
+                  0.35503917367849513
+                ],
+                [
+                  0.3324537626706219,
+                  0.33504704792695067
+                ]
+              ]
+            },
+            "external_ahead": {
+              "link": "right_hand_base_link",
+              "uv": [
+                323,
+                494
+              ],
+              "optical_z_m": 0.30996518885214003,
+              "begin": 0.26078419981666784,
+              "end": 0.3498375263690559,
+              "span": 0.03987233751691588,
+              "anchors": [
+                [
+                  0.3254495997733429,
+                  0.3642323165978385
+                ],
+                [
+                  0.33071537358192754,
+                  0.3442431399644641
+                ],
+                [
+                  0.34966085165712674,
+                  0.35037325611423953
+                ]
+              ]
+            },
+            "self_ahead": {
+              "link": "right_hand_base_link",
+              "uv": [
+                350,
+                596
+              ],
+              "optical_z_m": 0.2610684216431267,
+              "begin": 0.2135308543262693,
+              "end": 0.29589097210987186,
+              "span": 0.03482255046674515,
+              "anchors": [
+                [
+                  0.26549929511198245,
+                  0.2971379389652929
+                ]
+              ]
+            },
+            "self_back": {
+              "link": "right_hand_base_link",
+              "uv": [
+                371,
+                585
+              ],
+              "optical_z_m": 0.27331098313823377,
+              "begin": 0.2145686816746292,
+              "end": 0.2823063603499635,
+              "span": 0.008995377211729716,
+              "anchors": [
+                [
+                  0.2721023054483698,
+                  0.27731889347657196
+                ]
+              ]
+            },
+            "self_new": {
+              "link": "right_hand_base_link",
+              "uv": [
+                363,
+                593
+              ],
+              "optical_z_m": 0.26070774283075626,
+              "begin": 0.21242590508080836,
+              "end": 0.28213108904670825,
+              "span": 0.02142334621595199,
+              "anchors": []
+            },
+            "self_between": {
+              "link": "right_ring_distal_link",
+              "uv": [
+                300,
+                463
+              ],
+              "optical_z_m": 0.36384406852836054,
+              "begin": 0.3540437658674969,
+              "end": 0.3844878575009521,
+              "span": 0.02064378897259156,
+              "anchors": [
+                [
+                  0.3621124709880427,
+                  0.36986520666171535
+                ],
+                [
+                  0.36415035199253,
+                  0.3887435482261074
+                ]
+              ]
+            }
+          }
+        },
+        "end_uncovered": 0,
+        "end_counts": {}
+      },
+      {
+        "axis": "tip",
+        "body_delta": [
+          -0.010362097096397285,
+          0.005388178350068379,
+          0.07509723348987417
+        ],
+        "inside": true,
+        "front": {
+          "counts": {
+            "occupied": 12975,
+            "self_ahead": 1349,
+            "self_between": 238,
+            "unassigned_initial": 11,
+            "external_ahead": 3
+          },
+          "blocked": 1601,
+          "outside_opening": 1590,
+          "details": {
+            "right_hand_base_link": {
+              "occupied": 6938,
+              "self_ahead": 31,
+              "self_between": 11,
+              "unassigned_initial": 7,
+              "external_ahead": 1
+            },
+            "right_thumb_metacarpal_link": {
+              "occupied": 1078,
+              "self_ahead": 171,
+              "self_between": 3,
+              "unassigned_initial": 1
+            },
+            "right_thumb_proximal_link": {
+              "occupied": 1321,
+              "self_ahead": 335,
+              "external_ahead": 1
+            },
+            "right_thumb_distal_link": {
+              "occupied": 432,
+              "self_ahead": 101,
+              "self_between": 7
+            },
+            "right_thumb_touch_link": {
+              "occupied": 330,
+              "self_ahead": 91
+            },
+            "right_index_proximal_link": {
+              "occupied": 404,
+              "self_ahead": 86,
+              "self_between": 35
+            },
+            "right_index_distal_link": {
+              "occupied": 166,
+              "self_ahead": 85,
+              "external_ahead": 1,
+              "self_between": 34,
+              "unassigned_initial": 1
+            },
+            "right_index_touch_link": {
+              "occupied": 89,
+              "self_ahead": 20
+            },
+            "right_middle_proximal_link": {
+              "occupied": 421,
+              "self_ahead": 110,
+              "self_between": 29,
+              "unassigned_initial": 1
+            },
+            "right_middle_distal_link": {
+              "occupied": 184,
+              "self_ahead": 86,
+              "self_between": 27
+            },
+            "right_middle_touch_link": {
+              "occupied": 95,
+              "self_ahead": 20
+            },
+            "right_ring_proximal_link": {
+              "occupied": 481,
+              "self_ahead": 41,
+              "self_between": 25,
+              "unassigned_initial": 1
+            },
+            "right_ring_distal_link": {
+              "occupied": 204,
+              "self_ahead": 77,
+              "self_between": 22
+            },
+            "right_ring_touch_link": {
+              "occupied": 89,
+              "self_ahead": 17
+            },
+            "right_pinky_proximal_link": {
+              "occupied": 460,
+              "self_between": 23
+            },
+            "right_pinky_distal_link": {
+              "occupied": 199,
+              "self_ahead": 56,
+              "self_between": 22
+            },
+            "right_pinky_touch_link": {
+              "occupied": 84,
+              "self_ahead": 22
+            }
+          },
+          "example": {
+            "self_ahead": {
+              "link": "right_hand_base_link",
+              "uv": [
+                352,
+                590
+              ],
+              "optical_z_m": 0.26856751732515777,
+              "begin": 0.26421244744254246,
+              "end": 0.2984167567078947,
+              "span": 0.029849239382736925,
+              "anchors": [
+                [
+                  0.26858702035213133,
+                  0.3005936178723197
+                ]
+              ]
+            },
+            "self_between": {
+              "link": "right_ring_distal_link",
+              "uv": [
+                300,
+                463
+              ],
+              "optical_z_m": 0.36384406852836054,
+              "begin": 0.35663263621140184,
+              "end": 0.3844878575009521,
+              "span": 0.02064378897259156,
+              "anchors": [
+                [
+                  0.3621124709880427,
+                  0.36986520666171535
+                ],
+                [
+                  0.36415035199253,
+                  0.3887435482261074
+                ]
+              ]
+            },
+            "unassigned_initial": {
+              "link": "right_hand_base_link",
+              "uv": [
+                309,
+                504
+              ],
+              "optical_z_m": 0.3193650428635483,
+              "begin": 0.2538792586914895,
+              "end": 0.34348374514928687,
+              "span": 0.02411870228573859,
+              "anchors": [
+                [
+                  0.317235324028385,
+                  0.35503917367849513
+                ],
+                [
+                  0.3324537626706219,
+                  0.33504704792695067
+                ]
+              ]
+            },
+            "external_ahead": {
+              "link": "right_hand_base_link",
+              "uv": [
+                323,
+                494
+              ],
+              "optical_z_m": 0.30996518885214003,
+              "begin": 0.258813466606884,
+              "end": 0.3498375263690559,
+              "span": 0.03987233751691588,
+              "anchors": [
+                [
+                  0.3254495997733429,
+                  0.3642323165978385
+                ],
+                [
+                  0.33071537358192754,
+                  0.3442431399644641
+                ],
+                [
+                  0.34966085165712674,
+                  0.35037325611423953
+                ]
+              ]
+            }
+          }
+        },
+        "end_uncovered": 0,
+        "end_counts": {}
+      },
+      {
+        "axis": "inside",
+        "body_delta": [
+          -0.027077354843715984,
+          0.008818743688403706,
+          0.07046308689254055
+        ],
+        "inside": true,
+        "front": {
+          "counts": {
+            "occupied": 12350,
+            "unassigned_initial": 11,
+            "external_ahead": 3,
+            "self_ahead": 1508,
+            "self_between": 244
+          },
+          "blocked": 1766,
+          "outside_opening": 1755,
+          "details": {
+            "right_hand_base_link": {
+              "occupied": 6877,
+              "unassigned_initial": 7,
+              "external_ahead": 1,
+              "self_ahead": 32
+            },
+            "right_thumb_metacarpal_link": {
+              "occupied": 726,
+              "self_ahead": 259,
+              "unassigned_initial": 1
+            },
+            "right_thumb_proximal_link": {
+              "self_ahead": 319,
+              "occupied": 1275,
+              "external_ahead": 1
+            },
+            "right_thumb_distal_link": {
+              "occupied": 406,
+              "self_ahead": 95,
+              "self_between": 7
+            },
+            "right_thumb_touch_link": {
+              "occupied": 339,
+              "self_ahead": 85
+            },
+            "right_index_proximal_link": {
+              "occupied": 398,
+              "self_ahead": 86,
+              "self_between": 35
+            },
+            "right_index_distal_link": {
+              "occupied": 147,
+              "self_ahead": 90,
+              "external_ahead": 1,
+              "self_between": 40,
+              "unassigned_initial": 1
+            },
+            "right_index_touch_link": {
+              "occupied": 74,
+              "self_ahead": 37
+            },
+            "right_middle_proximal_link": {
+              "occupied": 414,
+              "self_ahead": 110,
+              "self_between": 29,
+              "unassigned_initial": 1
+            },
+            "right_middle_distal_link": {
+              "occupied": 181,
+              "self_ahead": 88,
+              "self_between": 27
+            },
+            "right_middle_touch_link": {
+              "occupied": 82,
+              "self_ahead": 35
+            },
+            "right_ring_proximal_link": {
+              "occupied": 475,
+              "self_ahead": 41,
+              "self_between": 25,
+              "unassigned_initial": 1
+            },
+            "right_ring_distal_link": {
+              "occupied": 196,
+              "self_ahead": 82,
+              "self_between": 25
+            },
+            "right_ring_touch_link": {
+              "occupied": 75,
+              "self_ahead": 31
+            },
+            "right_pinky_proximal_link": {
+              "occupied": 454,
+              "self_between": 23
+            },
+            "right_pinky_distal_link": {
+              "occupied": 166,
+              "self_ahead": 77,
+              "self_between": 33
+            },
+            "right_pinky_touch_link": {
+              "occupied": 65,
+              "self_ahead": 41
+            }
+          },
+          "example": {
+            "unassigned_initial": {
+              "link": "right_hand_base_link",
+              "uv": [
+                309,
+                504
+              ],
+              "optical_z_m": 0.3193650428635483,
+              "begin": 0.25317338344902157,
+              "end": 0.34348374514928687,
+              "span": 0.02411870228573859,
+              "anchors": [
+                [
+                  0.317235324028385,
+                  0.35503917367849513
+                ],
+                [
+                  0.3324537626706219,
+                  0.33504704792695067
+                ]
+              ]
+            },
+            "external_ahead": {
+              "link": "right_hand_base_link",
+              "uv": [
+                323,
+                494
+              ],
+              "optical_z_m": 0.30996518885214003,
+              "begin": 0.25909176557306857,
+              "end": 0.3498375263690559,
+              "span": 0.03987233751691588,
+              "anchors": [
+                [
+                  0.3254495997733429,
+                  0.3642323165978385
+                ],
+                [
+                  0.33071537358192754,
+                  0.3442431399644641
+                ],
+                [
+                  0.34966085165712674,
+                  0.35037325611423953
+                ]
+              ]
+            },
+            "self_ahead": {
+              "link": "right_hand_base_link",
+              "uv": [
+                351,
+                593
+              ],
+              "optical_z_m": 0.26381718725377723,
+              "begin": 0.26208418200119,
+              "end": 0.29729055847064056,
+              "span": 0.033473371216863335,
+              "anchors": [
+                [
+                  0.2670342321643326,
+                  0.29885578922167266
+                ]
+              ]
+            },
+            "self_between": {
+              "link": "right_ring_distal_link",
+              "uv": [
+                300,
+                463
+              ],
+              "optical_z_m": 0.36384406852836054,
+              "begin": 0.34139748382696483,
+              "end": 0.3844878575009521,
+              "span": 0.02064378897259156,
+              "anchors": [
+                [
+                  0.3621124709880427,
+                  0.36986520666171535
+                ],
+                [
+                  0.36415035199253,
+                  0.3887435482261074
+                ]
+              ]
+            }
+          }
+        },
+        "end_uncovered": 0,
+        "end_counts": {}
+      },
+      {
+        "axis": "edge",
+        "body_delta": [
+          -0.018409607545677067,
+          -0.010219112063143508,
+          0.0730250374779435
+        ],
+        "inside": true,
+        "front": {
+          "counts": {
+            "occupied": 13052,
+            "unassigned_initial": 12,
+            "external_ahead": 3,
+            "self_ahead": 1327,
+            "self_between": 229
+          },
+          "blocked": 1571,
+          "outside_opening": 1559,
+          "details": {
+            "right_hand_base_link": {
+              "occupied": 6871,
+              "unassigned_initial": 7,
+              "external_ahead": 1,
+              "self_ahead": 31
+            },
+            "right_thumb_metacarpal_link": {
+              "occupied": 1180,
+              "self_ahead": 130,
+              "self_between": 3,
+              "unassigned_initial": 1
+            },
+            "right_thumb_proximal_link": {
+              "occupied": 1361,
+              "self_ahead": 362,
+              "external_ahead": 1
+            },
+            "right_thumb_distal_link": {
+              "occupied": 434,
+              "self_ahead": 89,
+              "self_between": 7
+            },
+            "right_thumb_touch_link": {
+              "occupied": 336,
+              "self_ahead": 101,
+              "self_between": 7
+            },
+            "right_index_proximal_link": {
+              "occupied": 398,
+              "self_ahead": 85,
+              "self_between": 34
+            },
+            "right_index_distal_link": {
+              "occupied": 172,
+              "self_ahead": 78,
+              "external_ahead": 1,
+              "self_between": 33,
+              "unassigned_initial": 1
+            },
+            "right_index_touch_link": {
+              "occupied": 82,
+              "self_ahead": 22,
+              "unassigned_initial": 1
+            },
+            "right_middle_proximal_link": {
+              "occupied": 412,
+              "self_ahead": 110,
+              "self_between": 29,
+              "unassigned_initial": 1
+            },
+            "right_middle_distal_link": {
+              "occupied": 195,
+              "self_ahead": 80,
+              "self_between": 24
+            },
+            "right_middle_touch_link": {
+              "occupied": 93,
+              "self_ahead": 24
+            },
+            "right_ring_proximal_link": {
+              "occupied": 471,
+              "self_ahead": 41,
+              "self_between": 25,
+              "unassigned_initial": 1
+            },
+            "right_ring_distal_link": {
+              "occupied": 212,
+              "self_ahead": 74,
+              "self_between": 22
+            },
+            "right_ring_touch_link": {
+              "occupied": 89,
+              "self_ahead": 22
+            },
+            "right_pinky_proximal_link": {
+              "occupied": 452,
+              "self_between": 23
+            },
+            "right_pinky_distal_link": {
+              "occupied": 209,
+              "self_ahead": 51,
+              "self_between": 22
+            },
+            "right_pinky_touch_link": {
+              "occupied": 85,
+              "self_ahead": 27
+            }
+          },
+          "example": {
+            "unassigned_initial": {
+              "link": "right_hand_base_link",
+              "uv": [
+                309,
+                504
+              ],
+              "optical_z_m": 0.3193650428635483,
+              "begin": 0.2572020265867417,
+              "end": 0.34348374514928687,
+              "span": 0.02411870228573859,
+              "anchors": [
+                [
+                  0.317235324028385,
+                  0.35503917367849513
+                ],
+                [
+                  0.3324537626706219,
+                  0.33504704792695067
+                ]
+              ]
+            },
+            "external_ahead": {
+              "link": "right_hand_base_link",
+              "uv": [
+                323,
+                494
+              ],
+              "optical_z_m": 0.30996518885214003,
+              "begin": 0.26021148657775983,
+              "end": 0.3498375263690559,
+              "span": 0.03987233751691588,
+              "anchors": [
+                [
+                  0.3254495997733429,
+                  0.3642323165978385
+                ],
+                [
+                  0.33071537358192754,
+                  0.3442431399644641
+                ],
+                [
+                  0.34966085165712674,
+                  0.35037325611423953
+                ]
+              ]
+            },
+            "self_ahead": {
+              "link": "right_hand_base_link",
+              "uv": [
+                351,
+                593
+              ],
+              "optical_z_m": 0.26381718725377723,
+              "begin": 0.262084181539792,
+              "end": 0.29729055847064056,
+              "span": 0.033473371216863335,
+              "anchors": [
+                [
+                  0.2670342321643326,
+                  0.29885578922167266
+                ]
+              ]
+            },
+            "self_between": {
+              "link": "right_ring_distal_link",
+              "uv": [
+                300,
+                463
+              ],
+              "optical_z_m": 0.36384406852836054,
+              "begin": 0.3604719618517319,
+              "end": 0.3844878575009521,
+              "span": 0.02064378897259156,
+              "anchors": [
+                [
+                  0.3621124709880427,
+                  0.36986520666171535
+                ],
+                [
+                  0.36415035199253,
+                  0.3887435482261074
+                ]
+              ]
+            }
+          }
+        },
+        "end_uncovered": 0,
+        "end_counts": {}
+      }
+    ],
+    "elapsed_s": 4.275137524004094,
+    "physics_steps": 0,
+    "robot_output": false,
+    "motion_authorized": false,
+    "additional_exposures": 0,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38485072396288,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6580170,
+  "source_sha256": "e1ab26ee18cc8141efc8964f407c7675c6a71d499424dfdc9337a226a404b4ff",
+  "scratch_removed": true
+}

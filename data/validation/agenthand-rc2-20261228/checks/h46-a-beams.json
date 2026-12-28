@@ -1,0 +1,5665 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "e31fb2a5bae80e2c176d6d35",
+      "depth_points": 15371,
+      "shutter_ns": 30380000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271871,
+        "native_points": 348160,
+        "additional_measurements": 76289,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "scope": "inspect_only",
+    "unassigned": 48,
+    "recorded": 48,
+    "unsupported": 0,
+    "rays": [
+      {
+        "intervals": [
+          {
+            "link": "right_hand_base_link",
+            "near": 0.3612543376794017,
+            "far": 0.3751916068630832
+          },
+          {
+            "link": "right_middle_proximal_link",
+            "near": 0.3742724648111936,
+            "far": 0.3793338952739277
+          },
+          {
+            "link": "right_hand_base_link/surface",
+            "near": 0.3612543376792206,
+            "far": 0.3751916068630832
+          },
+          {
+            "link": "right_middle_proximal_link/surface",
+            "near": 0.3742724648111936,
+            "far": 0.3793338952739277
+          }
+        ],
+        "pixel": [
+          366,
+          468
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 2,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_middle_proximal_link",
+          "triangle": 6205,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.3743722555617498,
+          "front_face": true,
+          "return_minus_surface_mm": 0.7548004407101481
+        },
+        "center_and_distance": true,
+        "depth": 0.3750314712524414,
+        "patch_m": [
+          [
+            0.361764,
+            0.379114,
+            0.375827,
+            0.373866,
+            0.372228
+          ],
+          [
+            0.360446,
+            0.361039,
+            0.375375,
+            0.373376,
+            0.371688
+          ],
+          [
+            0.357785,
+            0.361431,
+            0.375031,
+            0.372875,
+            0.371152
+          ],
+          [
+            0.358495,
+            0.358908,
+            0.362469,
+            0.372446,
+            0.370648
+          ],
+          [
+            0.357008,
+            0.357397,
+            0.358564,
+            0.372015,
+            0.370148
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_hand_base_link",
+            "near": 0.3598739005271878,
+            "far": 0.37609387585088755
+          },
+          {
+            "link": "right_middle_proximal_link",
+            "near": 0.37200763592055147,
+            "far": 0.3786447598007066
+          },
+          {
+            "link": "right_hand_base_link/surface",
+            "near": 0.3598739005271878,
+            "far": 0.37609387585088755
+          },
+          {
+            "link": "right_middle_proximal_link/surface",
+            "near": 0.37200763592055147,
+            "far": 0.3786447598007066
+          }
+        ],
+        "pixel": [
+          367,
+          469
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 2,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_middle_proximal_link",
+          "triangle": 6207,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.37198798873406963,
+          "front_face": true,
+          "return_minus_surface_mm": 0.5253311194493145
+        },
+        "center_and_distance": true,
+        "depth": 0.3724459111690521,
+        "patch_m": [
+          [
+            0.361039,
+            0.375375,
+            0.373376,
+            0.371688,
+            0.37019
+          ],
+          [
+            0.361431,
+            0.375031,
+            0.372875,
+            0.371152,
+            0.369629
+          ],
+          [
+            0.358908,
+            0.362469,
+            0.372446,
+            0.370648,
+            0.369028
+          ],
+          [
+            0.357397,
+            0.358564,
+            0.372015,
+            0.370148,
+            0.368526
+          ],
+          [
+            0.356034,
+            0.356698,
+            0.371639,
+            0.36965,
+            0.367995
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_hand_base_link",
+            "near": 0.35522396783760135,
+            "far": 0.37654708352624733
+          },
+          {
+            "link": "right_middle_proximal_link",
+            "near": 0.3685641970531695,
+            "far": 0.37321445159380673
+          },
+          {
+            "link": "right_hand_base_link/surface",
+            "near": 0.35522396783760135,
+            "far": 0.37654708352624733
+          },
+          {
+            "link": "right_middle_proximal_link/surface",
+            "near": 0.3685641970531695,
+            "far": 0.37321445159380673
+          }
+        ],
+        "pixel": [
+          368,
+          473
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 3,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_middle_proximal_link",
+          "triangle": 1859,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.3686507577106859,
+          "front_face": true,
+          "return_minus_surface_mm": 0.1709283210757447
+        },
+        "center_and_distance": true,
+        "depth": 0.3687989413738251,
+        "patch_m": [
+          [
+            0.356698,
+            0.371639,
+            0.36965,
+            0.367995,
+            0.366503
+          ],
+          [
+            0.355273,
+            0.356143,
+            0.369238,
+            0.367497,
+            0.365999
+          ],
+          [
+            0.354008,
+            0.354828,
+            0.368799,
+            0.368519,
+            0.365488
+          ],
+          [
+            0.352976,
+            0.353421,
+            0.354805,
+            0.36746,
+            0.364995
+          ],
+          [
+            0.351904,
+            0.352334,
+            0.35302,
+            0.366177,
+            0.364538
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_hand_base_link",
+            "near": 0.35347910779488384,
+            "far": 0.3762854747215664
+          },
+          {
+            "link": "right_middle_proximal_link",
+            "near": 0.3660024806202048,
+            "far": 0.3708122619568724
+          },
+          {
+            "link": "right_hand_base_link/surface",
+            "near": 0.35347910779488384,
+            "far": 0.3762854747215664
+          },
+          {
+            "link": "right_middle_proximal_link/surface",
+            "near": 0.3660024806202048,
+            "far": 0.3708122619568724
+          }
+        ],
+        "pixel": [
+          369,
+          475
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 3,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_middle_proximal_link",
+          "triangle": 6068,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.36581553616712126,
+          "front_face": true,
+          "return_minus_surface_mm": 0.41818011424976165
+        },
+        "center_and_distance": true,
+        "depth": 0.36617693305015564,
+        "patch_m": [
+          [
+            0.354828,
+            0.368799,
+            0.368519,
+            0.365488,
+            0.364054
+          ],
+          [
+            0.353421,
+            0.354805,
+            0.36746,
+            0.364995,
+            0.363548
+          ],
+          [
+            0.352334,
+            0.35302,
+            0.366177,
+            0.364538,
+            0.363093
+          ],
+          [
+            0.351176,
+            0.35191,
+            0.353009,
+            0.364091,
+            0.363175
+          ],
+          [
+            0.350216,
+            0.350771,
+            0.351742,
+            0.364246,
+            0.362035
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_hand_base_link",
+            "near": 0.35279445489564853,
+            "far": 0.3763829757511362
+          },
+          {
+            "link": "right_middle_proximal_link",
+            "near": 0.3639600465945498,
+            "far": 0.36989656191647424
+          },
+          {
+            "link": "right_hand_base_link/surface",
+            "near": 0.35279445489564853,
+            "far": 0.3763829757511362
+          },
+          {
+            "link": "right_middle_proximal_link/surface",
+            "near": 0.36396004659504344,
+            "far": 0.36989656191647424
+          }
+        ],
+        "pixel": [
+          370,
+          476
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 3,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_middle_proximal_link",
+          "triangle": 5693,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.3639084469416438,
+          "front_face": true,
+          "return_minus_surface_mm": 0.21221482679406173
+        },
+        "center_and_distance": true,
+        "depth": 0.3640914857387543,
+        "patch_m": [
+          [
+            0.354805,
+            0.36746,
+            0.364995,
+            0.363548,
+            0.362283
+          ],
+          [
+            0.35302,
+            0.366177,
+            0.364538,
+            0.363093,
+            0.361744
+          ],
+          [
+            0.35191,
+            0.353009,
+            0.364091,
+            0.363175,
+            0.361072
+          ],
+          [
+            0.350771,
+            0.351742,
+            0.364246,
+            0.362035,
+            0.360495
+          ],
+          [
+            0.349625,
+            0.35046,
+            0.351533,
+            0.361448,
+            0.359705
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_hand_base_link",
+            "near": 0.35178176513637127,
+            "far": 0.3760225603948664
+          },
+          {
+            "link": "right_middle_proximal_link",
+            "near": 0.3644542150194165,
+            "far": 0.36770030953653726
+          },
+          {
+            "link": "right_hand_base_link/surface",
+            "near": 0.35178176513637127,
+            "far": 0.3760225603948664
+          },
+          {
+            "link": "right_middle_proximal_link/surface",
+            "near": 0.36445421502057024,
+            "far": 0.36770030953653726
+          }
+        ],
+        "pixel": [
+          370,
+          477
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 4,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_hand_base_link",
+          "triangle": 19049,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.3633419840624578,
+          "front_face": true,
+          "return_minus_surface_mm": 1.0488989719316393
+        },
+        "center_and_distance": true,
+        "depth": 0.36424559354782104,
+        "patch_m": [
+          [
+            0.35302,
+            0.366177,
+            0.364538,
+            0.363093,
+            0.361744
+          ],
+          [
+            0.35191,
+            0.353009,
+            0.364091,
+            0.363175,
+            0.361072
+          ],
+          [
+            0.350771,
+            0.351742,
+            0.364246,
+            0.362035,
+            0.360495
+          ],
+          [
+            0.349625,
+            0.35046,
+            0.351533,
+            0.361448,
+            0.359705
+          ],
+          [
+            0.348604,
+            0.349182,
+            0.350322,
+            0.360579,
+            0.358748
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_hand_base_link",
+            "near": 0.351135610634123,
+            "far": 0.37611992520456994
+          },
+          {
+            "link": "right_hand_base_link/surface",
+            "near": 0.351135610634123,
+            "far": 0.37611992520456994
+          }
+        ],
+        "pixel": [
+          371,
+          478
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 2,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_hand_base_link",
+          "triangle": 20524,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.36103569820422315,
+          "front_face": true,
+          "return_minus_surface_mm": 0.47925292520418
+        },
+        "center_and_distance": true,
+        "depth": 0.3614477515220642,
+        "patch_m": [
+          [
+            0.353009,
+            0.364091,
+            0.363175,
+            0.361072,
+            0.359906
+          ],
+          [
+            0.351742,
+            0.364246,
+            0.362035,
+            0.360495,
+            0.359168
+          ],
+          [
+            0.35046,
+            0.351533,
+            0.361448,
+            0.359705,
+            0.358192
+          ],
+          [
+            0.349182,
+            0.350322,
+            0.360579,
+            0.358748,
+            0.356736
+          ],
+          [
+            0.348068,
+            0.348833,
+            0.350199,
+            0.351484,
+            0.352394
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_hand_base_link",
+            "near": 0.3564310851772321,
+            "far": 0.3827237703779187
+          },
+          {
+            "link": "right_ring_proximal_link",
+            "near": 0.36872586676291325,
+            "far": 0.3766516616461727
+          },
+          {
+            "link": "right_hand_base_link/surface",
+            "near": 0.3564310851772321,
+            "far": 0.3827237703779187
+          },
+          {
+            "link": "right_ring_proximal_link/surface",
+            "near": 0.36872586676291325,
+            "far": 0.3766516616461727
+          }
+        ],
+        "pixel": [
+          386,
+          479
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 3,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_hand_base_link",
+          "triangle": 18163,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.36566775452538786,
+          "front_face": true,
+          "return_minus_surface_mm": 0.4375195343748883
+        },
+        "center_and_distance": true,
+        "depth": 0.36603885889053345,
+        "patch_m": [
+          [
+            0.357336,
+            0.368646,
+            0.368004,
+            0.366409,
+            0.365443
+          ],
+          [
+            0.355901,
+            0.368067,
+            0.36679,
+            0.365624,
+            0.364576
+          ],
+          [
+            0.354674,
+            0.355879,
+            0.366039,
+            0.364721,
+            0.363573
+          ],
+          [
+            0.353517,
+            0.354536,
+            0.356235,
+            0.360759,
+            0.36152
+          ],
+          [
+            0.35238,
+            0.353109,
+            0.354515,
+            0.355964,
+            0.357516
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_hand_base_link",
+            "near": 0.3634061100560423,
+            "far": 0.38624136623909505
+          },
+          {
+            "link": "right_pinky_proximal_link",
+            "near": 0.37504745731566036,
+            "far": 0.3901452672967177
+          },
+          {
+            "link": "right_hand_base_link/surface",
+            "near": 0.3634061100560423,
+            "far": 0.38624136623909505
+          },
+          {
+            "link": "right_pinky_proximal_link/surface",
+            "near": 0.37504745731566036,
+            "far": 0.3901452672967177
+          }
+        ],
+        "pixel": [
+          398,
+          480
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": false,
+        "shell_match": false,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 0,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_pinky_proximal_link",
+          "triangle": 6351,
+          "farther_than_return": true,
+          "within_original_window": false,
+          "optical_z_m": 0.37494800403389317,
+          "front_face": true,
+          "return_minus_surface_mm": -25.95349798133452
+        },
+        "center_and_distance": false,
+        "depth": 0.3531977204161335,
+        "patch_m": [
+          [
+            0.363245,
+            0.364491,
+            0.376646,
+            0.375738,
+            0.375002
+          ],
+          [
+            0.362081,
+            0.363028,
+            0.375808,
+            0.374917,
+            0.375159
+          ],
+          [
+            0.360939,
+            0.361554,
+            0.353198,
+            0.37413,
+            0.373333
+          ],
+          [
+            0.359879,
+            0.360463,
+            0.361604,
+            0.373175,
+            0.372434
+          ],
+          [
+            0.358831,
+            0.35929,
+            0.360182,
+            0.372432,
+            0.371579
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_hand_base_link",
+            "near": 0.36154650838053204,
+            "far": 0.3854395751412929
+          },
+          {
+            "link": "right_pinky_proximal_link",
+            "near": 0.37210611854325604,
+            "far": 0.3867954543939597
+          },
+          {
+            "link": "right_hand_base_link/surface",
+            "near": 0.36154650838053204,
+            "far": 0.3854395751412929
+          },
+          {
+            "link": "right_pinky_proximal_link/surface",
+            "near": 0.37210611854325604,
+            "far": 0.3867954543939597
+          }
+        ],
+        "pixel": [
+          400,
+          483
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 3,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_hand_base_link",
+          "triangle": 16393,
+          "farther_than_return": true,
+          "within_original_window": true,
+          "optical_z_m": 0.3707910400267448,
+          "front_face": true,
+          "return_minus_surface_mm": -0.016973459669526868
+        },
+        "center_and_distance": true,
+        "depth": 0.370776891708374,
+        "patch_m": [
+          [
+            0.361604,
+            0.373175,
+            0.372434,
+            0.371639,
+            0.371219
+          ],
+          [
+            0.360182,
+            0.372432,
+            0.371579,
+            0.370793,
+            0.370109
+          ],
+          [
+            0.358766,
+            0.359998,
+            0.370777,
+            0.369949,
+            0.369265
+          ],
+          [
+            0.357664,
+            0.358856,
+            0.36996,
+            0.3691,
+            0.36837
+          ],
+          [
+            0.356551,
+            0.357411,
+            0.358813,
+            0.368214,
+            0.367394
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_hand_base_link",
+            "near": 0.3599995306680584,
+            "far": 0.3835067800717902
+          },
+          {
+            "link": "right_pinky_proximal_link",
+            "near": 0.37230590436009287,
+            "far": 0.38463981298171485
+          },
+          {
+            "link": "right_hand_base_link/surface",
+            "near": 0.3599995306680584,
+            "far": 0.3835067800717902
+          },
+          {
+            "link": "right_pinky_proximal_link/surface",
+            "near": 0.37230590436033045,
+            "far": 0.38463981298117267
+          }
+        ],
+        "pixel": [
+          401,
+          485
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 3,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_hand_base_link",
+          "triangle": 16399,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.3681228550200749,
+          "front_face": true,
+          "return_minus_surface_mm": 0.10986205458823306
+        },
+        "center_and_distance": true,
+        "depth": 0.36821413040161133,
+        "patch_m": [
+          [
+            0.359998,
+            0.370777,
+            0.369949,
+            0.369265,
+            0.368728
+          ],
+          [
+            0.358856,
+            0.36996,
+            0.3691,
+            0.36837,
+            0.367727
+          ],
+          [
+            0.357411,
+            0.358813,
+            0.368214,
+            0.367394,
+            0.36688
+          ],
+          [
+            0.356071,
+            0.357229,
+            0.367141,
+            0.366196,
+            0.366739
+          ],
+          [
+            0.354964,
+            0.355908,
+            0.357412,
+            0.362818,
+            0.363629
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_hand_base_link",
+            "near": 0.3114205012120045,
+            "far": 0.31393688222821303
+          },
+          {
+            "link": "right_hand_base_link/surface",
+            "near": 0.3114205012120045,
+            "far": 0.31393688222821303
+          }
+        ],
+        "pixel": [
+          422,
+          560
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 0,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003
+        },
+        "center_and_distance": false,
+        "depth": 0.3089301884174347,
+        "patch_m": [
+          [
+            0.30338,
+            0.306489,
+            0.308615,
+            0.312027,
+            0.421233
+          ],
+          [
+            0.304331,
+            0.306121,
+            0.308422,
+            0.420042,
+            0.42009
+          ],
+          [
+            0.297051,
+            0.305449,
+            0.30893,
+            0.418905,
+            0.418953
+          ],
+          [
+            0.294073,
+            0.294987,
+            0.295954,
+            0.417775,
+            0.417822
+          ],
+          [
+            0.291549,
+            0.292176,
+            0.293044,
+            0.294062,
+            0.295026
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_thumb_proximal_link",
+            "near": 0.3198342681022343,
+            "far": 0.32956879729660143
+          },
+          {
+            "link": "right_thumb_proximal_link/surface",
+            "near": 0.3188588005940734,
+            "far": 0.3363487842442104
+          }
+        ],
+        "pixel": [
+          341,
+          516
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": false,
+        "shell_match": false,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 0,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_thumb_proximal_link",
+          "triangle": 12771,
+          "farther_than_return": true,
+          "within_original_window": false,
+          "optical_z_m": 0.3227820949963945,
+          "front_face": true,
+          "return_minus_surface_mm": -10.3949480482418
+        },
+        "center_and_distance": false,
+        "depth": 0.3141148622592597,
+        "patch_m": [
+          [
+            0.473372,
+            0.473432,
+            0.473492,
+            0.473552,
+            0.473612
+          ],
+          [
+            0.322033,
+            0.322673,
+            0.472048,
+            0.472108,
+            0.472167
+          ],
+          [
+            0.32045,
+            0.320968,
+            0.314115,
+            0.322585,
+            0.323351
+          ],
+          [
+            0.319148,
+            0.319538,
+            0.320151,
+            0.320831,
+            0.321317
+          ],
+          [
+            0.318042,
+            0.318443,
+            0.318859,
+            0.319514,
+            0.319894
+          ]
+        ],
+        "assigned_patch": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_thumb_proximal_link",
+            "near": 0.3164416817993396,
+            "far": 0.33129966709432673
+          },
+          {
+            "link": "right_thumb_proximal_link/surface",
+            "near": 0.31280338429235643,
+            "far": 0.3335637176037811
+          }
+        ],
+        "pixel": [
+          353,
+          536
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": false,
+        "shell_match": false,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 0,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_thumb_proximal_link",
+          "triangle": 13175,
+          "farther_than_return": true,
+          "within_original_window": false,
+          "optical_z_m": 0.3131061822378601,
+          "front_face": true,
+          "return_minus_surface_mm": -26.976314141466553
+        },
+        "center_and_distance": false,
+        "depth": 0.291389777847307,
+        "patch_m": [
+          [
+            0.312387,
+            0.312458,
+            0.312542,
+            0.31266,
+            0.312781
+          ],
+          [
+            0.31236,
+            0.312387,
+            0.31248,
+            0.312572,
+            0.312667
+          ],
+          [
+            0.312416,
+            0.312431,
+            0.29139,
+            0.312557,
+            0.312593
+          ],
+          [
+            0.312543,
+            0.31257,
+            0.312595,
+            0.312624,
+            0.312639
+          ],
+          [
+            0.312837,
+            0.312821,
+            0.312805,
+            0.312749,
+            0.312789
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_middle_proximal_link",
+            "near": 0.3805940400249851,
+            "far": 0.38595895186286655
+          },
+          {
+            "link": "right_middle_proximal_link/surface",
+            "near": 0.3805940400249851,
+            "far": 0.38595895186286655
+          }
+        ],
+        "pixel": [
+          364,
+          462
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 2,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_middle_proximal_link",
+          "triangle": 6337,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.38136994501671756,
+          "front_face": true,
+          "return_minus_surface_mm": 1.8626008427509453
+        },
+        "center_and_distance": true,
+        "depth": 0.3830103874206543,
+        "patch_m": [
+          [
+            0.369034,
+            0.569091,
+            0.382382,
+            0.380298,
+            0.378593
+          ],
+          [
+            0.367812,
+            0.567006,
+            0.382282,
+            0.379914,
+            0.378107
+          ],
+          [
+            0.366268,
+            0.366723,
+            0.38301,
+            0.379532,
+            0.377676
+          ],
+          [
+            0.364765,
+            0.365549,
+            0.562967,
+            0.379262,
+            0.377163
+          ],
+          [
+            0.363455,
+            0.36403,
+            0.560927,
+            0.379018,
+            0.37672
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_middle_proximal_link",
+            "near": 0.3770517630245622,
+            "far": 0.381266068401516
+          },
+          {
+            "link": "right_middle_proximal_link/surface",
+            "near": 0.37705176302387283,
+            "far": 0.381266068401516
+          }
+        ],
+        "pixel": [
+          365,
+          466
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 2,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_middle_proximal_link",
+          "triangle": 6216,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.3775401755928398,
+          "front_face": true,
+          "return_minus_surface_mm": 1.7965345207275334
+        },
+        "center_and_distance": true,
+        "depth": 0.379114031791687,
+        "patch_m": [
+          [
+            0.36403,
+            0.560927,
+            0.379018,
+            0.37672,
+            0.374958
+          ],
+          [
+            0.362585,
+            0.36314,
+            0.378889,
+            0.376238,
+            0.37441
+          ],
+          [
+            0.361262,
+            0.361764,
+            0.379114,
+            0.375827,
+            0.373866
+          ],
+          [
+            0.360085,
+            0.360446,
+            0.361039,
+            0.375375,
+            0.373376
+          ],
+          [
+            0.35967,
+            0.357785,
+            0.361431,
+            0.375031,
+            0.372875
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_middle_proximal_link",
+            "near": 0.3746667443321235,
+            "far": 0.38093868393350516
+          },
+          {
+            "link": "right_middle_proximal_link/surface",
+            "near": 0.3746667443321235,
+            "far": 0.38093868393350516
+          }
+        ],
+        "pixel": [
+          366,
+          467
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 1,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_middle_proximal_link",
+          "triangle": 6220,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.37482230520465626,
+          "front_face": true,
+          "return_minus_surface_mm": 0.6317639624869384
+        },
+        "center_and_distance": true,
+        "depth": 0.3753747045993805,
+        "patch_m": [
+          [
+            0.36314,
+            0.378889,
+            0.376238,
+            0.37441,
+            0.372792
+          ],
+          [
+            0.361764,
+            0.379114,
+            0.375827,
+            0.373866,
+            0.372228
+          ],
+          [
+            0.360446,
+            0.361039,
+            0.375375,
+            0.373376,
+            0.371688
+          ],
+          [
+            0.357785,
+            0.361431,
+            0.375031,
+            0.372875,
+            0.371152
+          ],
+          [
+            0.358495,
+            0.358908,
+            0.362469,
+            0.372446,
+            0.370648
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_proximal_link",
+            "near": 0.4043803696601278,
+            "far": 0.40641662069925694
+          },
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.4058805935169507,
+            "far": 0.4138108041456754
+          },
+          {
+            "link": "right_ring_proximal_link/surface",
+            "near": 0.40438036966046376,
+            "far": 0.40641662069925694
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.4058805935169507,
+            "far": 0.4138108041456754
+          }
+        ],
+        "pixel": [
+          373,
+          450
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 3,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_proximal_link",
+          "triangle": 5446,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.4040876078741286,
+          "front_face": true,
+          "return_minus_surface_mm": 0.9810236204672413
+        },
+        "center_and_distance": true,
+        "depth": 0.4049566984176636,
+        "patch_m": [
+          [
+            0.389068,
+            0.409686,
+            0.408553,
+            0.403698,
+            0.401936
+          ],
+          [
+            0.387357,
+            0.388134,
+            0.405319,
+            0.403011,
+            0.401132
+          ],
+          [
+            0.385687,
+            0.386521,
+            0.404957,
+            0.402368,
+            0.403074
+          ],
+          [
+            0.384136,
+            0.384768,
+            0.385709,
+            0.401922,
+            0.399755
+          ],
+          [
+            0.382557,
+            0.383154,
+            0.383926,
+            0.401492,
+            0.399168
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_proximal_link",
+            "near": 0.4015323416798316,
+            "far": 0.4064555400397093
+          },
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.4037877756752208,
+            "far": 0.4125882714699114
+          },
+          {
+            "link": "right_ring_proximal_link/surface",
+            "near": 0.4015323416798316,
+            "far": 0.4064555400397093
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.4037877756752208,
+            "far": 0.4125882714699114
+          }
+        ],
+        "pixel": [
+          374,
+          451
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 1,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_proximal_link",
+          "triangle": 5490,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.4012335137481708,
+          "front_face": true,
+          "return_minus_surface_mm": 0.7782443529063598
+        },
+        "center_and_distance": true,
+        "depth": 0.40192165970802307,
+        "patch_m": [
+          [
+            0.388134,
+            0.405319,
+            0.403011,
+            0.401132,
+            0.399574
+          ],
+          [
+            0.386521,
+            0.404957,
+            0.402368,
+            0.403074,
+            0.398796
+          ],
+          [
+            0.384768,
+            0.385709,
+            0.401922,
+            0.399755,
+            0.398045
+          ],
+          [
+            0.383154,
+            0.383926,
+            0.401492,
+            0.399168,
+            0.397319
+          ],
+          [
+            0.381623,
+            0.382281,
+            0.383235,
+            0.398585,
+            0.396681
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_proximal_link",
+            "near": 0.3941346308723965,
+            "far": 0.4006852450778002
+          },
+          {
+            "link": "right_ring_proximal_link/surface",
+            "near": 0.3941346308723965,
+            "far": 0.4006852450778002
+          }
+        ],
+        "pixel": [
+          376,
+          457
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 1,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_proximal_link",
+          "triangle": 5197,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.39410039601270597,
+          "front_face": true,
+          "return_minus_surface_mm": 0.734570298623536
+        },
+        "center_and_distance": true,
+        "depth": 0.3947446942329407,
+        "patch_m": [
+          [
+            0.379879,
+            0.38084,
+            0.395561,
+            0.393812,
+            0.392326
+          ],
+          [
+            0.378315,
+            0.379135,
+            0.395059,
+            0.3932,
+            0.391622
+          ],
+          [
+            0.376772,
+            0.377507,
+            0.394745,
+            0.392589,
+            0.39092
+          ],
+          [
+            0.375323,
+            0.375934,
+            0.376824,
+            0.392178,
+            0.390401
+          ],
+          [
+            0.373884,
+            0.374435,
+            0.375145,
+            0.391711,
+            0.389817
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_proximal_link",
+            "near": 0.39114639734840534,
+            "far": 0.39893140206360184
+          },
+          {
+            "link": "right_ring_proximal_link/surface",
+            "near": 0.39114639734840534,
+            "far": 0.39893140206360184
+          }
+        ],
+        "pixel": [
+          377,
+          459
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 2,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_proximal_link",
+          "triangle": 5268,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.39117525555332316,
+          "front_face": true,
+          "return_minus_surface_mm": 0.6127543478827007
+        },
+        "center_and_distance": true,
+        "depth": 0.3917110860347748,
+        "patch_m": [
+          [
+            0.377507,
+            0.394745,
+            0.392589,
+            0.39092,
+            0.389597
+          ],
+          [
+            0.375934,
+            0.376824,
+            0.392178,
+            0.390401,
+            0.388917
+          ],
+          [
+            0.374435,
+            0.375145,
+            0.391711,
+            0.389817,
+            0.388264
+          ],
+          [
+            0.372999,
+            0.373628,
+            0.374535,
+            0.389254,
+            0.387613
+          ],
+          [
+            0.371623,
+            0.372199,
+            0.372918,
+            0.388876,
+            0.387111
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_proximal_link",
+            "near": 0.3794295013024212,
+            "far": 0.38969114082037604
+          },
+          {
+            "link": "right_ring_proximal_link/surface",
+            "near": 0.37942950130192926,
+            "far": 0.38969114082037604
+          }
+        ],
+        "pixel": [
+          381,
+          468
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 2,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_proximal_link",
+          "triangle": 5328,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.37954347826274537,
+          "front_face": true,
+          "return_minus_surface_mm": 0.3759585920480461
+        },
+        "center_and_distance": true,
+        "depth": 0.3798678517341614,
+        "patch_m": [
+          [
+            0.367543,
+            0.367634,
+            0.381092,
+            0.379707,
+            0.378426
+          ],
+          [
+            0.371737,
+            0.368922,
+            0.38046,
+            0.379045,
+            0.377778
+          ],
+          [
+            0.364925,
+            0.3696,
+            0.379868,
+            0.378353,
+            0.377077
+          ],
+          [
+            0.363235,
+            0.363848,
+            0.379217,
+            0.377696,
+            0.376375
+          ],
+          [
+            0.362066,
+            0.362619,
+            0.363437,
+            0.377049,
+            0.375675
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.4327664531526929,
+            "far": 0.43808630225390355
+          },
+          {
+            "link": "right_ring_touch_link",
+            "near": 0.4378867190743524,
+            "far": 0.44142499400086016
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.4327664531526929,
+            "far": 0.43808630225390355
+          },
+          {
+            "link": "right_ring_touch_link/surface",
+            "near": 0.4378867190743524,
+            "far": 0.44142499400086016
+          }
+        ],
+        "pixel": [
+          363,
+          434
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 1,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 7606,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.4324786932414522,
+          "front_face": true,
+          "return_minus_surface_mm": 0.47307199711360043
+        },
+        "center_and_distance": true,
+        "depth": 0.4329080581665039,
+        "patch_m": [
+          [
+            0.619955,
+            0.607705,
+            0.435353,
+            0.434502,
+            0.605007
+          ],
+          [
+            0.413576,
+            0.631706,
+            0.434066,
+            0.432197,
+            0.43145
+          ],
+          [
+            0.411179,
+            0.412326,
+            0.432908,
+            0.430989,
+            0.42939
+          ],
+          [
+            0.408848,
+            0.409542,
+            0.432224,
+            0.430117,
+            0.428393
+          ],
+          [
+            0.406546,
+            0.407054,
+            0.408145,
+            0.429497,
+            0.427603
+          ]
+        ],
+        "assigned_patch": [
+          [
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.430989167141223,
+            "far": 0.4380609681173922
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.430989167141223,
+            "far": 0.4380609681173922
+          }
+        ],
+        "pixel": [
+          369,
+          434
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": false,
+        "shell_match": false,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 0,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 2430,
+          "farther_than_return": true,
+          "within_original_window": false,
+          "optical_z_m": 0.4311462032757355,
+          "front_face": true,
+          "return_minus_surface_mm": -12.345018665552757
+        },
+        "center_and_distance": false,
+        "depth": 0.419996592815673,
+        "patch_m": [
+          [
+            0.603174,
+            0.602517,
+            0.601862,
+            0.601208,
+            0.600556
+          ],
+          [
+            0.431305,
+            0.604307,
+            0.603415,
+            0.602135,
+            0.60148
+          ],
+          [
+            0.426892,
+            0.426208,
+            0.419997,
+            0.615317,
+            0.603607
+          ],
+          [
+            0.425439,
+            0.424126,
+            0.423344,
+            0.422307,
+            0.62754
+          ],
+          [
+            0.424266,
+            0.422839,
+            0.421693,
+            0.420762,
+            0.420424
+          ]
+        ],
+        "assigned_patch": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.43191818160927137,
+            "far": 0.4359335381943005
+          },
+          {
+            "link": "right_ring_touch_link",
+            "near": 0.4357802863854366,
+            "far": 0.44083914206928365
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.4319181816076236,
+            "far": 0.4359335381943005
+          },
+          {
+            "link": "right_ring_touch_link/surface",
+            "near": 0.4357802863854366,
+            "far": 0.44083914206928365
+          }
+        ],
+        "pixel": [
+          363,
+          435
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 1,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 6413,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.43165394116514305,
+          "front_face": true,
+          "return_minus_surface_mm": 0.6283019603012869
+        },
+        "center_and_distance": true,
+        "depth": 0.4322236478328705,
+        "patch_m": [
+          [
+            0.413576,
+            0.631706,
+            0.434066,
+            0.432197,
+            0.43145
+          ],
+          [
+            0.411179,
+            0.412326,
+            0.432908,
+            0.430989,
+            0.42939
+          ],
+          [
+            0.408848,
+            0.409542,
+            0.432224,
+            0.430117,
+            0.428393
+          ],
+          [
+            0.406546,
+            0.407054,
+            0.408145,
+            0.429497,
+            0.427603
+          ],
+          [
+            0.404481,
+            0.404821,
+            0.405497,
+            0.406374,
+            0.427137
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.4300162766548478,
+            "far": 0.43719348683038795
+          },
+          {
+            "link": "right_ring_touch_link",
+            "near": 0.4369427440020117,
+            "far": 0.4413902704659809
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.4300162766548478,
+            "far": 0.43719348683038795
+          },
+          {
+            "link": "right_ring_touch_link/surface",
+            "near": 0.4369427440020117,
+            "far": 0.4413902704659809
+          }
+        ],
+        "pixel": [
+          364,
+          435
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 1,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 7602,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.4297840501912003,
+          "front_face": true,
+          "return_minus_surface_mm": 0.36723641963191256
+        },
+        "center_and_distance": true,
+        "depth": 0.43011677265167236,
+        "patch_m": [
+          [
+            0.631706,
+            0.434066,
+            0.432197,
+            0.43145,
+            0.430393
+          ],
+          [
+            0.412326,
+            0.432908,
+            0.430989,
+            0.42939,
+            0.427987
+          ],
+          [
+            0.409542,
+            0.432224,
+            0.430117,
+            0.428393,
+            0.426789
+          ],
+          [
+            0.407054,
+            0.408145,
+            0.429497,
+            0.427603,
+            0.425917
+          ],
+          [
+            0.404821,
+            0.405497,
+            0.406374,
+            0.427137,
+            0.425305
+          ]
+        ],
+        "assigned_patch": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.4292975236083341,
+            "far": 0.4350394329121492
+          },
+          {
+            "link": "right_ring_touch_link",
+            "near": 0.43484535889557396,
+            "far": 0.44060748122984295
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.4292975236083341,
+            "far": 0.4350394329121492
+          },
+          {
+            "link": "right_ring_touch_link/surface",
+            "near": 0.43484535889557396,
+            "far": 0.44060748122984295
+          }
+        ],
+        "pixel": [
+          364,
+          436
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 1,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 8141,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.42909167473099363,
+          "front_face": true,
+          "return_minus_surface_mm": 0.4473120872586873
+        },
+        "center_and_distance": true,
+        "depth": 0.42949655652046204,
+        "patch_m": [
+          [
+            0.412326,
+            0.432908,
+            0.430989,
+            0.42939,
+            0.427987
+          ],
+          [
+            0.409542,
+            0.432224,
+            0.430117,
+            0.428393,
+            0.426789
+          ],
+          [
+            0.407054,
+            0.408145,
+            0.429497,
+            0.427603,
+            0.425917
+          ],
+          [
+            0.404821,
+            0.405497,
+            0.406374,
+            0.427137,
+            0.425305
+          ],
+          [
+            0.402606,
+            0.403024,
+            0.403794,
+            0.401329,
+            0.424876
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.42677152422825654,
+            "far": 0.43411918851484327
+          },
+          {
+            "link": "right_ring_touch_link",
+            "near": 0.4339144369608297,
+            "far": 0.4398011292869427
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.42677152422825654,
+            "far": 0.4341191885137905
+          },
+          {
+            "link": "right_ring_touch_link/surface",
+            "near": 0.4339144369608297,
+            "far": 0.4398011292869427
+          }
+        ],
+        "pixel": [
+          365,
+          437
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 1,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 8115,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.4267363737070982,
+          "front_face": true,
+          "return_minus_surface_mm": 0.4430854648719313
+        },
+        "center_and_distance": true,
+        "depth": 0.42713671922683716,
+        "patch_m": [
+          [
+            0.432224,
+            0.430117,
+            0.428393,
+            0.426789,
+            0.425439
+          ],
+          [
+            0.408145,
+            0.429497,
+            0.427603,
+            0.425917,
+            0.424266
+          ],
+          [
+            0.405497,
+            0.406374,
+            0.427137,
+            0.425305,
+            0.423609
+          ],
+          [
+            0.403024,
+            0.403794,
+            0.401329,
+            0.424876,
+            0.423044
+          ],
+          [
+            0.400755,
+            0.401259,
+            0.401997,
+            0.424667,
+            0.422688
+          ]
+        ],
+        "assigned_patch": [
+          [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.42427507707277295,
+            "far": 0.4331774693658826
+          },
+          {
+            "link": "right_ring_touch_link",
+            "near": 0.43298749258831193,
+            "far": 0.43854986405819885
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.42427507707277295,
+            "far": 0.4331774693658826
+          },
+          {
+            "link": "right_ring_touch_link/surface",
+            "near": 0.43298749258831193,
+            "far": 0.43854986405819885
+          }
+        ],
+        "pixel": [
+          366,
+          438
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 2,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 9150,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.42448054869385804,
+          "front_face": true,
+          "return_minus_surface_mm": 0.4387527452777344
+        },
+        "center_and_distance": true,
+        "depth": 0.42487627267837524,
+        "patch_m": [
+          [
+            0.429497,
+            0.427603,
+            0.425917,
+            0.424266,
+            0.422839
+          ],
+          [
+            0.406374,
+            0.427137,
+            0.425305,
+            0.423609,
+            0.421996
+          ],
+          [
+            0.403794,
+            0.401329,
+            0.424876,
+            0.423044,
+            0.421311
+          ],
+          [
+            0.401259,
+            0.401997,
+            0.424667,
+            0.422688,
+            0.420787
+          ],
+          [
+            0.398835,
+            0.39947,
+            0.400379,
+            0.422543,
+            0.420445
+          ]
+        ],
+        "assigned_patch": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.42254362355166886,
+            "far": 0.4343198670596222
+          },
+          {
+            "link": "right_ring_touch_link",
+            "near": 0.43413508158254716,
+            "far": 0.43818752823470775
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.42254362355166886,
+            "far": 0.4343198670598659
+          },
+          {
+            "link": "right_ring_touch_link/surface",
+            "near": 0.43413508158254716,
+            "far": 0.43818752823470775
+          }
+        ],
+        "pixel": [
+          367,
+          438
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 3,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 9134,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.422681124021167,
+          "front_face": true,
+          "return_minus_surface_mm": 0.402491543229112
+        },
+        "center_and_distance": true,
+        "depth": 0.4230438470840454,
+        "patch_m": [
+          [
+            0.427603,
+            0.425917,
+            0.424266,
+            0.422839,
+            0.421693
+          ],
+          [
+            0.427137,
+            0.425305,
+            0.423609,
+            0.421996,
+            0.420458
+          ],
+          [
+            0.401329,
+            0.424876,
+            0.423044,
+            0.421311,
+            0.419607
+          ],
+          [
+            0.401997,
+            0.424667,
+            0.422688,
+            0.420787,
+            0.418936
+          ],
+          [
+            0.39947,
+            0.400379,
+            0.422543,
+            0.420445,
+            0.418411
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.42181369394979984,
+            "far": 0.43222665055854925
+          },
+          {
+            "link": "right_ring_touch_link",
+            "near": 0.4320645001205882,
+            "far": 0.4368794139430567
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.42181369394979984,
+            "far": 0.43222665055854925
+          },
+          {
+            "link": "right_ring_touch_link/surface",
+            "near": 0.4320645001205882,
+            "far": 0.4368794139442454
+          }
+        ],
+        "pixel": [
+          367,
+          439
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 3,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 9181,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.4222514516485106,
+          "front_face": true,
+          "return_minus_surface_mm": 0.4853243471814134
+        },
+        "center_and_distance": true,
+        "depth": 0.42268839478492737,
+        "patch_m": [
+          [
+            0.427137,
+            0.425305,
+            0.423609,
+            0.421996,
+            0.420458
+          ],
+          [
+            0.401329,
+            0.424876,
+            0.423044,
+            0.421311,
+            0.419607
+          ],
+          [
+            0.401997,
+            0.424667,
+            0.422688,
+            0.420787,
+            0.418936
+          ],
+          [
+            0.39947,
+            0.400379,
+            0.422543,
+            0.420445,
+            0.418411
+          ],
+          [
+            0.397214,
+            0.397814,
+            0.39864,
+            0.420301,
+            0.418
+          ]
+        ],
+        "assigned_patch": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.42123114666666,
+            "far": 0.4301429976348184
+          },
+          {
+            "link": "right_ring_touch_link",
+            "near": 0.4300135759347896,
+            "far": 0.43521508251887664
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.42123114666666,
+            "far": 0.4301429976348184
+          },
+          {
+            "link": "right_ring_touch_link/surface",
+            "near": 0.4300135759347896,
+            "far": 0.43521508251887664
+          }
+        ],
+        "pixel": [
+          367,
+          440
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 1,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 9180,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.4220186038737183,
+          "front_face": true,
+          "return_minus_surface_mm": 0.5825929452073025
+        },
+        "center_and_distance": true,
+        "depth": 0.42254260182380676,
+        "patch_m": [
+          [
+            0.401329,
+            0.424876,
+            0.423044,
+            0.421311,
+            0.419607
+          ],
+          [
+            0.401997,
+            0.424667,
+            0.422688,
+            0.420787,
+            0.418936
+          ],
+          [
+            0.39947,
+            0.400379,
+            0.422543,
+            0.420445,
+            0.418411
+          ],
+          [
+            0.397214,
+            0.397814,
+            0.39864,
+            0.420301,
+            0.418
+          ],
+          [
+            0.395337,
+            0.395876,
+            0.396493,
+            0.397378,
+            0.417707
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.41938356143679517,
+            "far": 0.43127209281679385
+          },
+          {
+            "link": "right_ring_touch_link",
+            "near": 0.43114543586107046,
+            "far": 0.4347955073901011
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.41938356143679517,
+            "far": 0.43127209281679385
+          },
+          {
+            "link": "right_ring_touch_link/surface",
+            "near": 0.43114543586107046,
+            "far": 0.43479550738991596
+          }
+        ],
+        "pixel": [
+          368,
+          440
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 3,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 9042,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.419926894489415,
+          "front_face": true,
+          "return_minus_surface_mm": 0.5769063981166355
+        },
+        "center_and_distance": true,
+        "depth": 0.42044535279273987,
+        "patch_m": [
+          [
+            0.424876,
+            0.423044,
+            0.421311,
+            0.419607,
+            0.418224
+          ],
+          [
+            0.424667,
+            0.422688,
+            0.420787,
+            0.418936,
+            0.417376
+          ],
+          [
+            0.400379,
+            0.422543,
+            0.420445,
+            0.418411,
+            0.416652
+          ],
+          [
+            0.397814,
+            0.39864,
+            0.420301,
+            0.418,
+            0.415961
+          ],
+          [
+            0.395876,
+            0.396493,
+            0.397378,
+            0.417707,
+            0.415443
+          ]
+        ],
+        "assigned_patch": [
+          [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.41878705719474085,
+            "far": 0.4292051857653206
+          },
+          {
+            "link": "right_ring_touch_link",
+            "near": 0.42910320574557165,
+            "far": 0.43287130511139954
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.41878705719474085,
+            "far": 0.4292051857653206
+          },
+          {
+            "link": "right_ring_touch_link/surface",
+            "near": 0.42910320574557165,
+            "far": 0.43287130511139954
+          }
+        ],
+        "pixel": [
+          368,
+          441
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 1,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 9105,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.41962644236335445,
+          "front_face": true,
+          "return_minus_surface_mm": 0.7508727042168902
+        },
+        "center_and_distance": true,
+        "depth": 0.42030057311058044,
+        "patch_m": [
+          [
+            0.424667,
+            0.422688,
+            0.420787,
+            0.418936,
+            0.417376
+          ],
+          [
+            0.400379,
+            0.422543,
+            0.420445,
+            0.418411,
+            0.416652
+          ],
+          [
+            0.397814,
+            0.39864,
+            0.420301,
+            0.418,
+            0.415961
+          ],
+          [
+            0.395876,
+            0.396493,
+            0.397378,
+            0.417707,
+            0.415443
+          ],
+          [
+            0.394423,
+            0.394894,
+            0.395621,
+            0.394766,
+            0.414989
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.41698126925363105,
+            "far": 0.4303156682984367
+          },
+          {
+            "link": "right_ring_touch_link",
+            "near": 0.43023027676099823,
+            "far": 0.4323087764842132
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.41698126925363105,
+            "far": 0.4303156682986809
+          },
+          {
+            "link": "right_ring_touch_link/surface",
+            "near": 0.43023027676099823,
+            "far": 0.4323087764840082
+          }
+        ],
+        "pixel": [
+          369,
+          441
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 3,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 9075,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.41749500699160885,
+          "front_face": true,
+          "return_minus_surface_mm": 0.5628592946632494
+        },
+        "center_and_distance": true,
+        "depth": 0.41799992322921753,
+        "patch_m": [
+          [
+            0.422688,
+            0.420787,
+            0.418936,
+            0.417376,
+            0.41594
+          ],
+          [
+            0.422543,
+            0.420445,
+            0.418411,
+            0.416652,
+            0.415071
+          ],
+          [
+            0.39864,
+            0.420301,
+            0.418,
+            0.415961,
+            0.414278
+          ],
+          [
+            0.396493,
+            0.397378,
+            0.417707,
+            0.415443,
+            0.413563
+          ],
+          [
+            0.394894,
+            0.395621,
+            0.394766,
+            0.414989,
+            0.412874
+          ]
+        ],
+        "assigned_patch": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.4163711665545552,
+            "far": 0.42826541781367355
+          },
+          {
+            "link": "right_ring_touch_link",
+            "near": 0.42819668577165587,
+            "far": 0.43013175082054694
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.4163711665545552,
+            "far": 0.42826541781367355
+          },
+          {
+            "link": "right_ring_touch_link/surface",
+            "near": 0.42819668577165587,
+            "far": 0.43013175082054694
+          }
+        ],
+        "pixel": [
+          369,
+          442
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 1,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 8955,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.41706215834080557,
+          "front_face": true,
+          "return_minus_surface_mm": 0.7200868428607687
+        },
+        "center_and_distance": true,
+        "depth": 0.4177074730396271,
+        "patch_m": [
+          [
+            0.422543,
+            0.420445,
+            0.418411,
+            0.416652,
+            0.415071
+          ],
+          [
+            0.39864,
+            0.420301,
+            0.418,
+            0.415961,
+            0.414278
+          ],
+          [
+            0.396493,
+            0.397378,
+            0.417707,
+            0.415443,
+            0.413563
+          ],
+          [
+            0.394894,
+            0.395621,
+            0.394766,
+            0.414989,
+            0.412874
+          ],
+          [
+            0.393842,
+            0.394453,
+            0.395228,
+            0.414669,
+            0.412331
+          ]
+        ],
+        "assigned_patch": [
+          [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.41399118385379585,
+            "far": 0.42725460653081354
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.41399118385379585,
+            "far": 0.42725460653081354
+          }
+        ],
+        "pixel": [
+          370,
+          443
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 1,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 9936,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.41441752430822565,
+          "front_face": true,
+          "return_minus_surface_mm": 0.6388221878865645
+        },
+        "center_and_distance": true,
+        "depth": 0.4149889647960663,
+        "patch_m": [
+          [
+            0.420301,
+            0.418,
+            0.415961,
+            0.414278,
+            0.41285
+          ],
+          [
+            0.397378,
+            0.417707,
+            0.415443,
+            0.413563,
+            0.411873
+          ],
+          [
+            0.395621,
+            0.394766,
+            0.414989,
+            0.412874,
+            0.411097
+          ],
+          [
+            0.394453,
+            0.395228,
+            0.414669,
+            0.412331,
+            0.410364
+          ],
+          [
+            0.393548,
+            0.394259,
+            0.393715,
+            0.411859,
+            0.409662
+          ]
+        ],
+        "assigned_patch": [
+          [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.4122648466751731,
+            "far": 0.4276670668848628
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.4122648466751731,
+            "far": 0.4276670668848628
+          }
+        ],
+        "pixel": [
+          371,
+          443
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 1,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 9942,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.4124925900517404,
+          "front_face": true,
+          "return_minus_surface_mm": 0.42705559116997843
+        },
+        "center_and_distance": true,
+        "depth": 0.4128742814064026,
+        "patch_m": [
+          [
+            0.418,
+            0.415961,
+            0.414278,
+            0.41285,
+            0.411628
+          ],
+          [
+            0.417707,
+            0.415443,
+            0.413563,
+            0.411873,
+            0.410546
+          ],
+          [
+            0.394766,
+            0.414989,
+            0.412874,
+            0.411097,
+            0.409534
+          ],
+          [
+            0.395228,
+            0.414669,
+            0.412331,
+            0.410364,
+            0.408607
+          ],
+          [
+            0.394259,
+            0.393715,
+            0.411859,
+            0.409662,
+            0.407778
+          ]
+        ],
+        "assigned_patch": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.41352763050618724,
+            "far": 0.42495370733683585
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.41352763050618724,
+            "far": 0.42495370733683585
+          }
+        ],
+        "pixel": [
+          370,
+          444
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 1,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 9938,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.4139618827000655,
+          "front_face": true,
+          "return_minus_surface_mm": 0.7912691619761958
+        },
+        "center_and_distance": true,
+        "depth": 0.4146689772605896,
+        "patch_m": [
+          [
+            0.397378,
+            0.417707,
+            0.415443,
+            0.413563,
+            0.411873
+          ],
+          [
+            0.395621,
+            0.394766,
+            0.414989,
+            0.412874,
+            0.411097
+          ],
+          [
+            0.394453,
+            0.395228,
+            0.414669,
+            0.412331,
+            0.410364
+          ],
+          [
+            0.393548,
+            0.394259,
+            0.393715,
+            0.411859,
+            0.409662
+          ],
+          [
+            0.390237,
+            0.390906,
+            0.391694,
+            0.411577,
+            0.409035
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.4108426138157418,
+            "far": 0.4212118816855507
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.4108426138157418,
+            "far": 0.4212118816855507
+          }
+        ],
+        "pixel": [
+          371,
+          446
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 3,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 4413,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.41075088648554575,
+          "front_face": true,
+          "return_minus_surface_mm": 0.9271615821412269
+        },
+        "center_and_distance": true,
+        "depth": 0.411577045917511,
+        "patch_m": [
+          [
+            0.395228,
+            0.414669,
+            0.412331,
+            0.410364,
+            0.408607
+          ],
+          [
+            0.394259,
+            0.393715,
+            0.411859,
+            0.409662,
+            0.407778
+          ],
+          [
+            0.390906,
+            0.391694,
+            0.411577,
+            0.409035,
+            0.407585
+          ],
+          [
+            0.389257,
+            0.389961,
+            0.390699,
+            0.409116,
+            0.408631
+          ],
+          [
+            0.387634,
+            0.388262,
+            0.389068,
+            0.409686,
+            0.408553
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.40679084595312365,
+            "far": 0.42037421771814126
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.40679084595312365,
+            "far": 0.42037421771814126
+          }
+        ],
+        "pixel": [
+          373,
+          447
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 1,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 4720,
+          "farther_than_return": true,
+          "within_original_window": true,
+          "optical_z_m": 0.40876175837565437,
+          "front_face": true,
+          "return_minus_surface_mm": -0.1475141029802213
+        },
+        "center_and_distance": true,
+        "depth": 0.4086306691169739,
+        "patch_m": [
+          [
+            0.411859,
+            0.409662,
+            0.407778,
+            0.406228,
+            0.405361
+          ],
+          [
+            0.411577,
+            0.409035,
+            0.407585,
+            0.407483,
+            0.401447
+          ],
+          [
+            0.390699,
+            0.409116,
+            0.408631,
+            0.404499,
+            0.402772
+          ],
+          [
+            0.389068,
+            0.409686,
+            0.408553,
+            0.403698,
+            0.401936
+          ],
+          [
+            0.387357,
+            0.388134,
+            0.405319,
+            0.403011,
+            0.401132
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.40832305589619566,
+            "far": 0.4175036661498521
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.40832305589619566,
+            "far": 0.4175036661498521
+          }
+        ],
+        "pixel": [
+          372,
+          448
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 3,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_distal_link",
+          "triangle": 4747,
+          "farther_than_return": true,
+          "within_original_window": true,
+          "optical_z_m": 0.4097096244244402,
+          "front_face": true,
+          "return_minus_surface_mm": -0.02615431085427812
+        },
+        "center_and_distance": true,
+        "depth": 0.4096863865852356,
+        "patch_m": [
+          [
+            0.391694,
+            0.411577,
+            0.409035,
+            0.407585,
+            0.407483
+          ],
+          [
+            0.389961,
+            0.390699,
+            0.409116,
+            0.408631,
+            0.404499
+          ],
+          [
+            0.388262,
+            0.389068,
+            0.409686,
+            0.408553,
+            0.403698
+          ],
+          [
+            0.38668,
+            0.387357,
+            0.388134,
+            0.405319,
+            0.403011
+          ],
+          [
+            0.385079,
+            0.385687,
+            0.386521,
+            0.404957,
+            0.402368
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_ring_distal_link",
+            "near": 0.40645747510297164,
+            "far": 0.4184072588722249
+          },
+          {
+            "link": "right_ring_distal_link/surface",
+            "near": 0.40645747510297164,
+            "far": 0.41840725887245583
+          }
+        ],
+        "pixel": [
+          373,
+          448
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 3,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_ring_proximal_link",
+          "triangle": 2877,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.4051325946897326,
+          "front_face": true,
+          "return_minus_surface_mm": 3.853064734689963
+        },
+        "center_and_distance": false,
+        "depth": 0.4085531234741211,
+        "patch_m": [
+          [
+            0.411577,
+            0.409035,
+            0.407585,
+            0.407483,
+            0.401447
+          ],
+          [
+            0.390699,
+            0.409116,
+            0.408631,
+            0.404499,
+            0.402772
+          ],
+          [
+            0.389068,
+            0.409686,
+            0.408553,
+            0.403698,
+            0.401936
+          ],
+          [
+            0.387357,
+            0.388134,
+            0.405319,
+            0.403011,
+            0.401132
+          ],
+          [
+            0.385687,
+            0.386521,
+            0.404957,
+            0.402368,
+            0.403074
+          ]
+        ],
+        "assigned_patch": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_pinky_proximal_link",
+            "near": 0.38355455036656655,
+            "far": 0.3977941954974427
+          },
+          {
+            "link": "right_pinky_proximal_link/surface",
+            "near": 0.38355455036656655,
+            "far": 0.3977941954974427
+          }
+        ],
+        "pixel": [
+          395,
+          473
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 2,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_pinky_proximal_link",
+          "triangle": 6462,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.38376217254618966,
+          "front_face": true,
+          "return_minus_surface_mm": 0.15222725449607935
+        },
+        "center_and_distance": true,
+        "depth": 0.38389113545417786,
+        "patch_m": [
+          [
+            0.37261,
+            0.374055,
+            0.38543,
+            0.384401,
+            0.383487
+          ],
+          [
+            0.36917,
+            0.369606,
+            0.384658,
+            0.383584,
+            0.382616
+          ],
+          [
+            0.367664,
+            0.368119,
+            0.383891,
+            0.382797,
+            0.381796
+          ],
+          [
+            0.366447,
+            0.366859,
+            0.367697,
+            0.382013,
+            0.380964
+          ],
+          [
+            0.365354,
+            0.365556,
+            0.366283,
+            0.366711,
+            0.380133
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_pinky_distal_link",
+            "near": 0.41820303382624535,
+            "far": 0.4309011665166523
+          },
+          {
+            "link": "right_pinky_distal_link/surface",
+            "near": 0.41820303382624535,
+            "far": 0.4309011665166523
+          }
+        ],
+        "pixel": [
+          385,
+          449
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 1,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_pinky_distal_link",
+          "triangle": 1631,
+          "farther_than_return": true,
+          "within_original_window": true,
+          "optical_z_m": 0.4179910224304279,
+          "front_face": true,
+          "return_minus_surface_mm": -0.5671104594465753
+        },
+        "center_and_distance": true,
+        "depth": 0.41749340295791626,
+        "patch_m": [
+          [
+            0.59958,
+            0.599676,
+            0.599773,
+            0.599869,
+            0.599966
+          ],
+          [
+            0.400118,
+            0.416676,
+            0.597458,
+            0.597553,
+            0.597649
+          ],
+          [
+            0.398804,
+            0.399703,
+            0.417493,
+            0.415209,
+            0.59535
+          ],
+          [
+            0.397744,
+            0.398529,
+            0.41602,
+            0.415581,
+            0.414993
+          ],
+          [
+            0.394333,
+            0.395233,
+            0.396326,
+            0.41398,
+            0.413186
+          ]
+        ],
+        "assigned_patch": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_pinky_distal_link",
+            "near": 0.4096824198744049,
+            "far": 0.42493535836039836
+          },
+          {
+            "link": "right_pinky_distal_link/surface",
+            "near": 0.4096824198744274,
+            "far": 0.42493535836039836
+          }
+        ],
+        "pixel": [
+          387,
+          454
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 3,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_pinky_distal_link",
+          "triangle": 10414,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.4097486896080038,
+          "front_face": true,
+          "return_minus_surface_mm": 0.10135802370543111
+        },
+        "center_and_distance": true,
+        "depth": 0.409837007522583,
+        "patch_m": [
+          [
+            0.394434,
+            0.41291,
+            0.411929,
+            0.411293,
+            0.41116
+          ],
+          [
+            0.392624,
+            0.393814,
+            0.410876,
+            0.409918,
+            0.409354
+          ],
+          [
+            0.390817,
+            0.391807,
+            0.409837,
+            0.40874,
+            0.407849
+          ],
+          [
+            0.389078,
+            0.390002,
+            0.391078,
+            0.407671,
+            0.406548
+          ],
+          [
+            0.387397,
+            0.388224,
+            0.389303,
+            0.406663,
+            0.40539
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_pinky_distal_link",
+            "near": 0.4065976830682885,
+            "far": 0.42157856915468683
+          },
+          {
+            "link": "right_pinky_distal_link/surface",
+            "near": 0.4065976830682885,
+            "far": 0.42157856915468683
+          }
+        ],
+        "pixel": [
+          388,
+          456
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 3,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_pinky_distal_link",
+          "triangle": 5781,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.4064824111039082,
+          "front_face": true,
+          "return_minus_surface_mm": 0.20743494371556742
+        },
+        "center_and_distance": true,
+        "depth": 0.40666261315345764,
+        "patch_m": [
+          [
+            0.391807,
+            0.409837,
+            0.40874,
+            0.407849,
+            0.407346
+          ],
+          [
+            0.390002,
+            0.391078,
+            0.407671,
+            0.406548,
+            0.405792
+          ],
+          [
+            0.388224,
+            0.389303,
+            0.406663,
+            0.40539,
+            0.404305
+          ],
+          [
+            0.386508,
+            0.387427,
+            0.388538,
+            0.404929,
+            0.403836
+          ],
+          [
+            0.384899,
+            0.385578,
+            0.386725,
+            0.406104,
+            0.401887
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "intervals": [
+          {
+            "link": "right_pinky_distal_link",
+            "near": 0.40405600570076294,
+            "far": 0.4181993992146565
+          },
+          {
+            "link": "right_pinky_distal_link/surface",
+            "near": 0.40405600570076294,
+            "far": 0.4181993992146565
+          }
+        ],
+        "pixel": [
+          389,
+          458
+        ],
+        "original_contact_geometry": true,
+        "assigned_in_original": false,
+        "objects": [],
+        "native_only": true,
+        "shell_match": true,
+        "exact_first": {
+          "source": "visual_mesh_at_exposure_fk",
+          "count": 3,
+          "correspondence_confirmed": false,
+          "test_tolerance_m": 0.003,
+          "nearest_link": "right_pinky_proximal_link",
+          "triangle": 3092,
+          "farther_than_return": false,
+          "within_original_window": true,
+          "optical_z_m": 0.40309549729223226,
+          "front_face": true,
+          "return_minus_surface_mm": 3.4737534426558967
+        },
+        "center_and_distance": false,
+        "depth": 0.40610402822494507,
+        "patch_m": [
+          [
+            0.389303,
+            0.406663,
+            0.40539,
+            0.404305,
+            0.403561
+          ],
+          [
+            0.387427,
+            0.388538,
+            0.404929,
+            0.403836,
+            0.402849
+          ],
+          [
+            0.385578,
+            0.386725,
+            0.406104,
+            0.401887,
+            0.400817
+          ],
+          [
+            0.38404,
+            0.384889,
+            0.385984,
+            0.400985,
+            0.399787
+          ],
+          [
+            0.382433,
+            0.383071,
+            0.38422,
+            0.400072,
+            0.398806
+          ]
+        ],
+        "assigned_patch": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      }
+    ],
+    "groups": {
+      "core_corroborated": 41,
+      "core_unresolved": 7
+    },
+    "elapsed_s": 2.0791827240027487,
+    "has_added_masks": false,
+    "physics_steps": 0,
+    "robot_output": false,
+    "motion_authorized": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38698321256448,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6495175,
+  "source_sha256": "26daf096ec4238def96133983c48f8d46c9e8b0b3d5b8560ec6f08affc4f38d8",
+  "scratch_removed": true
+}

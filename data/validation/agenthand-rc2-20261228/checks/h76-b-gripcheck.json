@@ -1,0 +1,421 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "8bd1cba9c0d189134ae28861",
+      "depth_points": 15210,
+      "shutter_ns": 51100000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 270560,
+        "native_points": 348160,
+        "additional_measurements": 77600,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "recorded": {
+      "file": "robot-sweep-0002.npz",
+      "candidate": "agent_hand-3293e53c0dcd2cd1ade3b8aac815c25763b1c18f5dbf0156147310b3e620bf66",
+      "call": 25,
+      "offset_m": [
+        -0.0055894048200161505,
+        -0.0011015733924845828,
+        0.004488712898751983
+      ],
+      "original_issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "nominal_end": {
+        "self_shadow": 0,
+        "target_shadow": 0,
+        "other": 0,
+        "behind": 0,
+        "visible_contact": 0,
+        "missing": 0,
+        "outside": 0,
+        "parts": []
+      },
+      "actual_preflight_end": {
+        "self_shadow": 0,
+        "target_shadow": 0,
+        "other": 0,
+        "behind": 0,
+        "visible_contact": 0,
+        "missing": 0,
+        "outside": 0,
+        "parts": []
+      },
+      "actual_preflight_start": {
+        "self_shadow": 147,
+        "target_shadow": 0,
+        "other": 0,
+        "behind": 0,
+        "visible_contact": 0,
+        "missing": 0,
+        "outside": 0,
+        "parts": [
+          [
+            "right_hand_base_link",
+            132,
+            0,
+            0
+          ],
+          [
+            "right_pinky_proximal_link",
+            15,
+            0,
+            0
+          ]
+        ]
+      },
+      "max_corner_error_mm": 0.051448009535869255,
+      "sweep": {
+        "version": "full_native_rays/2",
+        "certified": false,
+        "checked": 0,
+        "unknown_is_obstacle": true,
+        "candidate_exemption": false,
+        "self_exemption": false,
+        "reserve_m": 1e-05,
+        "motion_authorized": false,
+        "total": 1071,
+        "reason": "foreground_depth",
+        "tick": 1,
+        "link": "right_hand_base_link",
+        "early_conflict": true
+      }
+    },
+    "variants": [
+      {
+        "seed": [
+          0.65,
+          -0.9,
+          0.15
+        ],
+        "permission": false,
+        "search_ms": 70.89874194934964,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "closure": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 986,
+          "reason": "foreground_depth",
+          "tick": 1,
+          "link": "right_hand_base_link",
+          "early_conflict": true
+        },
+        "simulated_acceptance": null,
+        "estimated_feasible": false,
+        "end_error_mm": 0.2767862208007334
+      },
+      {
+        "seed": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "permission": false,
+        "search_ms": 97.68791205715388,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "closure": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1088,
+          "reason": "foreground_depth",
+          "tick": 1,
+          "link": "right_hand_base_link",
+          "early_conflict": true
+        },
+        "simulated_acceptance": null,
+        "estimated_feasible": false,
+        "end_error_mm": 0.0010181062781675044
+      },
+      {
+        "seed": [
+          0.5,
+          0.95,
+          -0.1
+        ],
+        "permission": false,
+        "search_ms": 110.14161794446409,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "closure": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1105,
+          "reason": "foreground_depth",
+          "tick": 1,
+          "link": "right_hand_base_link",
+          "early_conflict": true
+        },
+        "simulated_acceptance": null,
+        "estimated_feasible": false,
+        "end_error_mm": 0.002827126749825914
+      },
+      {
+        "seed": [
+          1.0,
+          -0.2,
+          -0.25
+        ],
+        "permission": false,
+        "search_ms": 87.7379400189966,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "closure": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1088,
+          "reason": "foreground_depth",
+          "tick": 1,
+          "link": "right_hand_base_link",
+          "early_conflict": true
+        },
+        "simulated_acceptance": null,
+        "estimated_feasible": false,
+        "end_error_mm": 0.006971173221111929
+      },
+      {
+        "seed": [
+          0.85,
+          0.65,
+          0.15
+        ],
+        "permission": false,
+        "search_ms": 97.62443194631487,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "closure": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 986,
+          "reason": "foreground_depth",
+          "tick": 1,
+          "link": "right_hand_base_link",
+          "early_conflict": true
+        },
+        "simulated_acceptance": null,
+        "estimated_feasible": false,
+        "end_error_mm": 0.0016817512153231547
+      },
+      {
+        "seed": [
+          0.7,
+          -0.2,
+          0.18
+        ],
+        "permission": false,
+        "search_ms": 97.96614607330412,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "closure": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1105,
+          "reason": "foreground_depth",
+          "tick": 1,
+          "link": "right_hand_base_link",
+          "early_conflict": true
+        },
+        "simulated_acceptance": null,
+        "estimated_feasible": false,
+        "end_error_mm": 0.0029984757421071813
+      },
+      {
+        "seed": [
+          0.48,
+          -0.46,
+          -0.16
+        ],
+        "permission": false,
+        "search_ms": 78.42715294100344,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "closure": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1054,
+          "reason": "foreground_depth",
+          "tick": 1,
+          "link": "right_hand_base_link",
+          "early_conflict": true
+        },
+        "simulated_acceptance": null,
+        "estimated_feasible": false,
+        "end_error_mm": 0.005339908536206968
+      },
+      {
+        "seed": [
+          0.3,
+          0.22,
+          0.12
+        ],
+        "permission": false,
+        "search_ms": 97.30483999010175,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "closure": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 986,
+          "reason": "foreground_depth",
+          "tick": 1,
+          "link": "right_hand_base_link",
+          "early_conflict": true
+        },
+        "simulated_acceptance": null,
+        "estimated_feasible": false,
+        "end_error_mm": 0.0015144145456118584
+      },
+      {
+        "seed": [
+          0.8,
+          -0.68,
+          -0.08
+        ],
+        "permission": false,
+        "search_ms": 78.13231099862605,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "closure": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1054,
+          "reason": "foreground_depth",
+          "tick": 1,
+          "link": "right_hand_base_link",
+          "early_conflict": true
+        },
+        "simulated_acceptance": null,
+        "estimated_feasible": false,
+        "end_error_mm": 0.006241961663237912
+      },
+      {
+        "seed": [
+          0.24,
+          -0.84,
+          0.28
+        ],
+        "permission": false,
+        "search_ms": 68.23140906635672,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "closure": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 986,
+          "reason": "foreground_depth",
+          "tick": 1,
+          "link": "right_hand_base_link",
+          "early_conflict": true
+        },
+        "simulated_acceptance": null,
+        "estimated_feasible": false,
+        "end_error_mm": 0.27563246524226864
+      }
+    ],
+    "planner_recomputed": true,
+    "physics_steps": 0,
+    "robot_output": false,
+    "motion_authorized": false,
+    "elapsed_s": 14.810202884022146,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38471852466176,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6591395,
+  "source_sha256": "591bcc24322c3bab9226a0c5b5771fa0e313a58ae788afd91bc592d4686a5984",
+  "scratch_removed": true
+}

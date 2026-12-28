@@ -1,0 +1,98 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "69db46751995dde1ee5d5026",
+      "depth_points": 15126,
+      "shutter_ns": 30260000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 267306,
+        "native_points": 348160,
+        "additional_measurements": 80854,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "original_id": "agent_hand-a04d1d4ba6e5efbe311b60eb8b61d728039cabc945ce755c945647de1179bd7b",
+    "evaluated_id": "agent_hand-a04d1d4ba6e5efbe311b60eb8b61d728039cabc945ce755c945647de1179bd7b",
+    "matched_id": true,
+    "current_approval": false,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "original_sequence": 18,
+    "expected_samples": [
+      113,
+      59
+    ],
+    "expected_trajectory": [
+      "f4aa4b0d0d266d626f356118dc05a8830eacc9507ce6fcc9a72d6e1ad2bd264f",
+      "a975a8dcdd800a6be81d5d843b4c3943855cf901128403672fb164843b888ee2"
+    ],
+    "geometric_variants": [
+      {
+        "direction": [
+          0.65,
+          -0.9,
+          0.15
+        ],
+        "status": "no_entry"
+      },
+      {
+        "direction": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "status": "no_entry"
+      },
+      {
+        "direction": [
+          1.0,
+          -0.2,
+          -0.25
+        ],
+        "status": "no_entry"
+      },
+      {
+        "direction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "status": "no_entry"
+      },
+      {
+        "direction": [
+          0.5,
+          0.95,
+          -0.1
+        ],
+        "status": "no_entry"
+      },
+      {
+        "direction": [
+          0.25,
+          -0.7,
+          0.2
+        ],
+        "status": "no_entry"
+      }
+    ],
+    "scope": "counterfactual_open_hand_only",
+    "can_execute": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38805961064448,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6408099,
+  "source_sha256": "314d138819f0650dee73678fbb1a96df64712b7791b4a409fed08bd9fff7a8eb",
+  "scratch_removed": true
+}

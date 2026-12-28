@@ -1,0 +1,1407 @@
+{
+  "result": {
+    "compact": false,
+    "scope": "single frozen exposure, whole original bimanual preview; first knots diagnostic only",
+    "candidates": [
+      {
+        "direction": "lens",
+        "distance_m": 0.07,
+        "local_m": [
+          -0.029859899376644107,
+          0.016956840147132744,
+          0.060998786721059385
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 73,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          169,
+          65
+        ],
+        "first_proof": {
+          "version": "measured-native-hull/1",
+          "side": "right",
+          "certified": false,
+          "checked": 0,
+          "total": 986,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "measured_opening_only": true,
+          "motion_authorized": false,
+          "groups": 0,
+          "elapsed_ms": 164.5606270758435,
+          "reason": "unassigned",
+          "link": "right_hand_base_link",
+          "tick": 0
+        },
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 18,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 13954,
+              "unassigned_initial": 18
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 36,
+            "outside_opening": 36,
+            "counts": {
+              "occupied": 2050,
+              "self_ahead": 36
+            }
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 50,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 2856,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": true,
+            "checked": 1088,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1088
+          }
+        ]
+      },
+      {
+        "direction": "lens",
+        "distance_m": 0.076,
+        "local_m": [
+          -0.0324193193232136,
+          0.018410283588315552,
+          0.06622725415429304
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 22,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 75,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          174,
+          64
+        ],
+        "first_proof": {
+          "version": "measured-native-hull/1",
+          "side": "right",
+          "certified": false,
+          "checked": 0,
+          "total": 986,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "measured_opening_only": true,
+          "motion_authorized": false,
+          "groups": 0,
+          "elapsed_ms": 164.55843101721257,
+          "reason": "unassigned",
+          "link": "right_hand_base_link",
+          "tick": 0
+        },
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 18,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 13954,
+              "unassigned_initial": 18
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 35,
+            "outside_opening": 35,
+            "counts": {
+              "occupied": 899,
+              "self_ahead": 35
+            }
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 52,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 2941,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": true,
+            "checked": 1071,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1071
+          }
+        ]
+      },
+      {
+        "direction": "lens",
+        "distance_m": 0.083,
+        "local_m": [
+          -0.035405309260878,
+          0.020105967603028827,
+          0.07232713282639898
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 48,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 86,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          60,
+          199,
+          63
+        ],
+        "first_proof": {
+          "version": "measured-native-hull/1",
+          "side": "right",
+          "certified": false,
+          "checked": 0,
+          "total": 1020,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "measured_opening_only": true,
+          "motion_authorized": false,
+          "groups": 0,
+          "elapsed_ms": 165.04517290741205,
+          "reason": "unassigned",
+          "link": "right_hand_base_link",
+          "tick": 0
+        },
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 18,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 13954,
+              "unassigned_initial": 18
+            }
+          },
+          {
+            "tick": 30,
+            "blocked": 33,
+            "outside_opening": 33,
+            "counts": {
+              "occupied": 10,
+              "self_ahead": 33
+            }
+          },
+          {
+            "tick": 60,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 61,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 3366,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": true,
+            "checked": 1054,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1054
+          }
+        ]
+      },
+      {
+        "direction": "normal",
+        "distance_m": 0.07,
+        "local_m": [
+          -0.022434463120513132,
+          -0.000542681166557549,
+          0.06630535696039812
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 79,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          183,
+          65
+        ],
+        "first_proof": {
+          "version": "measured-native-hull/1",
+          "side": "right",
+          "certified": false,
+          "checked": 0,
+          "total": 986,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "measured_opening_only": true,
+          "motion_authorized": false,
+          "groups": 0,
+          "elapsed_ms": 164.30189600214362,
+          "reason": "unassigned",
+          "link": "right_hand_base_link",
+          "tick": 0
+        },
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 18,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 13954,
+              "unassigned_initial": 18
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 10,
+            "outside_opening": 10,
+            "counts": {
+              "occupied": 1634,
+              "self_ahead": 10
+            }
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 53,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 3094,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": true,
+            "checked": 1088,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1088
+          }
+        ]
+      },
+      {
+        "direction": "normal",
+        "distance_m": 0.076,
+        "local_m": [
+          -0.024357417102271395,
+          -0.0005891966951196253,
+          0.07198867327128937
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 76,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          177,
+          65
+        ],
+        "first_proof": {
+          "version": "measured-native-hull/1",
+          "side": "right",
+          "certified": false,
+          "checked": 0,
+          "total": 986,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "measured_opening_only": true,
+          "motion_authorized": false,
+          "groups": 0,
+          "elapsed_ms": 163.95298403222114,
+          "reason": "unassigned",
+          "link": "right_hand_base_link",
+          "tick": 0
+        },
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 18,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 13954,
+              "unassigned_initial": 18
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 9,
+            "outside_opening": 9,
+            "counts": {
+              "occupied": 585,
+              "self_ahead": 9
+            }
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 52,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 2992,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": true,
+            "checked": 1088,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1088
+          }
+        ]
+      },
+      {
+        "direction": "normal",
+        "distance_m": 0.083,
+        "local_m": [
+          -0.026600863414322714,
+          -0.00064346481177538,
+          0.0786192089673292
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "bent_wrist",
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 71,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          164,
+          64
+        ],
+        "first_proof": {
+          "version": "measured-native-hull/1",
+          "side": "right",
+          "certified": false,
+          "checked": 0,
+          "total": 986,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "measured_opening_only": true,
+          "motion_authorized": false,
+          "groups": 0,
+          "elapsed_ms": 164.9725460447371,
+          "reason": "unassigned",
+          "link": "right_hand_base_link",
+          "tick": 0
+        },
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 18,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 13954,
+              "unassigned_initial": 18
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 6,
+            "outside_opening": 6,
+            "counts": {
+              "self_ahead": 6
+            }
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 48,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 2771,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": true,
+            "checked": 1071,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1071
+          }
+        ]
+      },
+      {
+        "direction": "toward_thumb",
+        "distance_m": 0.07,
+        "local_m": [
+          -0.025792510550867703,
+          0.008413765689011941,
+          0.06452871412335597
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 79,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          187,
+          59
+        ],
+        "first_proof": {
+          "version": "measured-native-hull/1",
+          "side": "right",
+          "certified": false,
+          "checked": 0,
+          "total": 986,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "measured_opening_only": true,
+          "motion_authorized": false,
+          "groups": 0,
+          "elapsed_ms": 164.5377140957862,
+          "reason": "unassigned",
+          "link": "right_hand_base_link",
+          "tick": 0
+        },
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 18,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 13954,
+              "unassigned_initial": 18
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 10,
+            "outside_opening": 10,
+            "counts": {
+              "occupied": 1737,
+              "self_ahead": 10
+            }
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 55,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 3162,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": true,
+            "checked": 986,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 986
+          }
+        ]
+      },
+      {
+        "direction": "toward_thumb",
+        "distance_m": 0.076,
+        "local_m": [
+          -0.0280032971695135,
+          0.009134945605212963,
+          0.07005974676250075
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 86,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          201,
+          65
+        ],
+        "first_proof": {
+          "version": "measured-native-hull/1",
+          "side": "right",
+          "certified": false,
+          "checked": 0,
+          "total": 986,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "measured_opening_only": true,
+          "motion_authorized": false,
+          "groups": 0,
+          "elapsed_ms": 164.24426506273448,
+          "reason": "unassigned",
+          "link": "right_hand_base_link",
+          "tick": 0
+        },
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 18,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 13954,
+              "unassigned_initial": 18
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 9,
+            "outside_opening": 9,
+            "counts": {
+              "occupied": 658,
+              "self_ahead": 9
+            }
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 60,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 3400,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": true,
+            "checked": 1088,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1088
+          }
+        ]
+      },
+      {
+        "direction": "toward_thumb",
+        "distance_m": 0.083,
+        "local_m": [
+          -0.030582548224600273,
+          0.00997632217411416,
+          0.07651261817483634
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 18,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 74,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          172,
+          64
+        ],
+        "first_proof": {
+          "version": "measured-native-hull/1",
+          "side": "right",
+          "certified": false,
+          "checked": 0,
+          "total": 986,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "measured_opening_only": true,
+          "motion_authorized": false,
+          "groups": 0,
+          "elapsed_ms": 164.40611297730356,
+          "reason": "unassigned",
+          "link": "right_hand_base_link",
+          "tick": 0
+        },
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 18,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 13954,
+              "unassigned_initial": 18
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 6,
+            "outside_opening": 6,
+            "counts": {
+              "self_ahead": 6
+            }
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 52,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 2907,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": true,
+            "checked": 1071,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1071
+          }
+        ]
+      },
+      {
+        "direction": "toward_tip",
+        "distance_m": 0.07,
+        "local_m": [
+          -0.01374783888892686,
+          0.003212768210846325,
+          0.06856146910843947
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 70,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          168,
+          65
+        ],
+        "first_proof": {
+          "version": "measured-native-hull/1",
+          "side": "right",
+          "certified": false,
+          "checked": 0,
+          "total": 986,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "measured_opening_only": true,
+          "motion_authorized": false,
+          "groups": 0,
+          "elapsed_ms": 163.97252108436078,
+          "reason": "unassigned",
+          "link": "right_hand_base_link",
+          "tick": 0
+        },
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 18,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 13954,
+              "unassigned_initial": 18
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 1756
+            }
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 51,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 2839,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": true,
+            "checked": 1088,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1088
+          }
+        ]
+      },
+      {
+        "direction": "toward_tip",
+        "distance_m": 0.076,
+        "local_m": [
+          -0.0149262250794063,
+          0.0034881483432045815,
+          0.07443816646059143
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 67,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          167,
+          59
+        ],
+        "first_proof": {
+          "version": "measured-native-hull/1",
+          "side": "right",
+          "certified": false,
+          "checked": 0,
+          "total": 986,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "measured_opening_only": true,
+          "motion_authorized": false,
+          "groups": 0,
+          "elapsed_ms": 165.05816404242069,
+          "reason": "unassigned",
+          "link": "right_hand_base_link",
+          "tick": 0
+        },
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 18,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 13954,
+              "unassigned_initial": 18
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 738
+            }
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 51,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 2822,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": true,
+            "checked": 986,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 986
+          }
+        ]
+      },
+      {
+        "direction": "toward_tip",
+        "distance_m": 0.083,
+        "local_m": [
+          -0.01630100896829899,
+          0.0038094251642892137,
+          0.08129431337143536
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "bent_wrist",
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 13,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 67,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          167,
+          59
+        ],
+        "first_proof": {
+          "version": "measured-native-hull/1",
+          "side": "right",
+          "certified": false,
+          "checked": 0,
+          "total": 986,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "measured_opening_only": true,
+          "motion_authorized": false,
+          "groups": 0,
+          "elapsed_ms": 165.07221898064017,
+          "reason": "unassigned",
+          "link": "right_hand_base_link",
+          "tick": 0
+        },
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 18,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 13954,
+              "unassigned_initial": 18
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 22
+            }
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 52,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 2822,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": true,
+            "checked": 986,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 986
+          }
+        ]
+      }
+    ],
+    "original_id": "agent_hand-c59ab5f1fcfc36e5f830f5111957163f536210385422a5d53a4c5363d959c5d5",
+    "matched": true,
+    "frame": {
+      "frame_id": "150910b54e092b69673bf980",
+      "depth_points": 15346,
+      "shutter_ns": 46080000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271312,
+        "native_points": 348160,
+        "additional_measurements": 76848,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "elapsed_s": 52.00321963406168,
+    "physics_steps": 0,
+    "robot_output": false,
+    "motion_authorized": false,
+    "additional_exposures": 0,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38459784515584,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6605030,
+  "source_sha256": "d8b13aa01a657df35e74eea3de81ea3ac7fe6af0a536d61a2e6edf5d9fb54271",
+  "scratch_removed": true
+}

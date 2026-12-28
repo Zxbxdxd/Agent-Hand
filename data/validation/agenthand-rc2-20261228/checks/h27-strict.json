@@ -1,0 +1,161 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "0da4e5e56fc95bb28bdba300",
+      "depth_points": 15339,
+      "shutter_ns": 33420000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 270659,
+        "native_points": 348160,
+        "additional_measurements": 77501,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "source_file": "robot-sweep-0001.npz",
+    "sequence": 19,
+    "sensor_offset": {
+      "frame_id": "0da4e5e56fc95bb28bdba300",
+      "observation_id": "0da4e5e56fc95bb28bdba300",
+      "instance_id": "cup",
+      "object_id": "cup",
+      "delta_m": [
+        -0.005235461014743149,
+        -0.0021823771498680287,
+        0.004335745076279207
+      ],
+      "offset_m": 0.007139433628564174,
+      "residual_m": 0.004373069172620515,
+      "reference": "support_clearance",
+      "motion_authorized": false,
+      "pose_changed": false,
+      "original_preview_required": true
+    },
+    "scale_m": 0.0020317517477251895,
+    "unchanged_offset": [
+      -0.005235461014743145,
+      -0.0021823771498680274,
+      0.004335745076279207
+    ],
+    "tests": [
+      {
+        "shift_m": [
+          -0.005235461014743145,
+          -0.0021823771498680274,
+          0.004335745076279207
+        ],
+        "extra_p90": null,
+        "certificate": {
+          "version": "strict-native-hull/1",
+          "side": "right",
+          "certified": false,
+          "checked": 22,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "motion_authorized": false,
+          "total": 1241,
+          "intervals": 73,
+          "reason": "foreground_depth",
+          "elapsed_ms": 81.84849203098565,
+          "tick": 73,
+          "link": "right_thumb_touch_link"
+        }
+      },
+      {
+        "shift_m": [
+          -0.005235461014743149,
+          -0.0021823771498680287,
+          0.004335745076279207
+        ],
+        "extra_p90": 0.0,
+        "certificate": {
+          "version": "strict-native-hull/1",
+          "side": "right",
+          "certified": false,
+          "checked": 22,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "motion_authorized": false,
+          "total": 1241,
+          "intervals": 73,
+          "reason": "foreground_depth",
+          "elapsed_ms": 79.67443391680717,
+          "tick": 73,
+          "link": "right_thumb_touch_link"
+        }
+      },
+      {
+        "shift_m": [
+          -0.005682435843010755,
+          -0.0023686964919527997,
+          0.004705907112712038
+        ],
+        "extra_p90": 0.3,
+        "certificate": {
+          "version": "strict-native-hull/1",
+          "side": "right",
+          "certified": true,
+          "checked": 1241,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "motion_authorized": false,
+          "total": 1241,
+          "intervals": 73,
+          "elapsed_ms": 1355.0279120681807
+        }
+      },
+      {
+        "shift_m": [
+          -0.006129410671278361,
+          -0.0025550158340375702,
+          0.005076069149144868
+        ],
+        "extra_p90": 0.6,
+        "certificate": {
+          "version": "strict-native-hull/1",
+          "side": "right",
+          "certified": true,
+          "checked": 1241,
+          "reserve_m": 1e-05,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "motion_authorized": false,
+          "total": 1241,
+          "intervals": 73,
+          "elapsed_ms": 1349.3558610789478
+        }
+      }
+    ],
+    "negative_controls": [
+      "rgb_boundary",
+      "rgb_boundary",
+      "rgb_boundary"
+    ],
+    "elapsed_s": 2.9006658219732344,
+    "physics_steps": 0,
+    "approved": false,
+    "scope": "recorded_closing_sweep_at_hypothetical_wrist_offsets",
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38781368864768,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6432572,
+  "source_sha256": "c8d86845901684578884c181bdc81e079f549d2850df6e789cd0b4e0e506f821",
+  "scratch_removed": true
+}

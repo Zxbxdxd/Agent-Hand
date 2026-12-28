@@ -1,0 +1,3009 @@
+{
+  "summary": {
+    "full_attempts": 68,
+    "reached": 54,
+    "min_s": 49.39586,
+    "fastest_tag": "h07",
+    "median_floor_s": 55.962065,
+    "demo_s": 16.767,
+    "already_over": 54
+  },
+  "definition": "cumulative sum of max(sim delta, wall_s rounded to ms minus 0.00051); excludes host gaps and startup",
+  "timing_authority": false,
+  "runs": [
+    {
+      "tag": "h01",
+      "scope": "preflight-parity",
+      "program": "044532ce9cf81530c0925fa82cdbe005960160a612adb4ef3da861408607dfad",
+      "archive": "ae959c675f9cf84fd3b1e267644e1432ca2fdb605fcc08c88c6e9ed904e3815b",
+      "full_s": 107.34050174499862,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 104.98321000000003,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.462489999999999,
+          "breakdown_lower_s": {
+            "observe": 8.462489999999999
+          },
+          "elapsed_sim_s": 5.5400000000004965
+        },
+        "first_solve": {
+          "sequence": 13,
+          "services_lower_s": 65.78237,
+          "breakdown_lower_s": {
+            "observe": 41.720960000000005,
+            "preview_bimanual": 1.85149,
+            "move_bimanual": 5.10949,
+            "hold": 0.73798,
+            "change_stance": 13.518979999999999,
+            "register_support_surface": 0.04198,
+            "generate_grasps": 2.8014900000000003
+          },
+          "elapsed_sim_s": 42.639999999994785
+        }
+      }
+    },
+    {
+      "tag": "h02",
+      "scope": "right-lift",
+      "program": "d6b904bace1d87cae1bd35a728561a9db6580fd8c9d577f63d626dc6bdcf32dc",
+      "archive": "b17daf8e27b110787fda4be53d0d9c689318b87e785475bd2a3ee82962f60595",
+      "full_s": 91.45622825799364,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 89.89431000000003,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.66349,
+          "breakdown_lower_s": {
+            "observe": 8.66349
+          },
+          "elapsed_sim_s": 5.380000000000528
+        },
+        "first_solve": {
+          "sequence": 13,
+          "services_lower_s": 70.30437000000002,
+          "breakdown_lower_s": {
+            "observe": 44.98196,
+            "preview_bimanual": 2.1474900000000003,
+            "move_bimanual": 5.26049,
+            "hold": 0.85598,
+            "change_stance": 14.514980000000001,
+            "register_support_surface": 0.09298000000000001,
+            "generate_grasps": 2.4504900000000003
+          },
+          "elapsed_sim_s": 42.419999999994985
+        },
+        "first_grasp_preview": {
+          "sequence": 14,
+          "services_lower_s": 74.25386000000002,
+          "breakdown_lower_s": {
+            "observe": 44.98196,
+            "preview_bimanual": 6.09698,
+            "move_bimanual": 5.26049,
+            "hold": 0.85598,
+            "change_stance": 14.514980000000001,
+            "register_support_surface": 0.09298000000000001,
+            "generate_grasps": 2.4504900000000003
+          },
+          "elapsed_sim_s": 44.859999999992766
+        }
+      }
+    },
+    {
+      "tag": "h03",
+      "scope": "right-lift",
+      "program": "49d3314f215e16fb7c00f47932d4e96eb1af12c85cc196a285fdaeec7991c592",
+      "archive": "073ba3fb8e6935a9f118fdd3c81a78cec6c00f18948e8f48f310280e3b9e8806",
+      "full_s": 36.06773822499963,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 35.4109,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 9.42349,
+          "breakdown_lower_s": {
+            "observe": 9.42349
+          },
+          "elapsed_sim_s": 5.880000000000429
+        }
+      }
+    },
+    {
+      "tag": "h04",
+      "scope": "right-lift",
+      "program": "b1b518374a58822447991a36c45e75ba361021624526a4e0db540684218adb6e",
+      "archive": "3c49f6abd7d0be27725bf9623ee27741f9dc3a7ed6faa5e58cd94b42a31be278",
+      "full_s": 30.743638756997825,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 30.0569,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 9.55249,
+          "breakdown_lower_s": {
+            "observe": 9.55249
+          },
+          "elapsed_sim_s": 5.5000000000005045
+        }
+      }
+    },
+    {
+      "tag": "h06",
+      "scope": "complete-oven",
+      "program": "300e854cc882657d168a6a09bcda1aaab861e7a58690b59dcacaaebf8bc6b90c",
+      "archive": "72fc38089e8c7fde91849cbfb1d82392389e506ee638ed86b837d379a49bbc3d",
+      "full_s": 34.15741172699927,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 33.4839,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.998489999999999,
+          "breakdown_lower_s": {
+            "observe": 7.998489999999999
+          },
+          "elapsed_sim_s": 5.380000000000528
+        }
+      }
+    },
+    {
+      "tag": "h07",
+      "scope": "complete-oven",
+      "program": "d3ea931b3b7fc37e1c1abde97877a0670528a350452793dffb1ac5546e9d5c4f",
+      "archive": "116a8647eb8c2798657afea565cc35904b2babffc3c6fff086f39741f11df1b7",
+      "full_s": 56.25921931499761,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 55.229839999999996,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.57649,
+          "breakdown_lower_s": {
+            "observe": 8.57649
+          },
+          "elapsed_sim_s": 5.440000000000516
+        },
+        "first_solve": {
+          "sequence": 13,
+          "services_lower_s": 47.906369999999995,
+          "breakdown_lower_s": {
+            "observe": 22.69096,
+            "preview_bimanual": 1.61749,
+            "move_bimanual": 5.248489999999999,
+            "hold": 0.77698,
+            "change_stance": 13.567979999999999,
+            "register_support_surface": 0.08098,
+            "generate_grasps": 3.92349
+          },
+          "elapsed_sim_s": 32.42000000000408
+        },
+        "first_grasp_preview": {
+          "sequence": 14,
+          "services_lower_s": 49.39586,
+          "breakdown_lower_s": {
+            "observe": 22.69096,
+            "preview_bimanual": 3.10698,
+            "move_bimanual": 5.248489999999999,
+            "hold": 0.77698,
+            "change_stance": 13.567979999999999,
+            "register_support_surface": 0.08098,
+            "generate_grasps": 3.92349
+          },
+          "elapsed_sim_s": 33.360000000003225
+        }
+      }
+    },
+    {
+      "tag": "h08",
+      "scope": "complete-oven",
+      "program": "683eb99899511351f8be3179ca3c694052ad37bf71041eb984dbbddab0fe394e",
+      "archive": "97a862912fd176af61c6c709b19d3f337e69011f9f5953a2a1431a11a45f3511",
+      "full_s": 211.3861869780012,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 208.16607,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 11.15649,
+          "breakdown_lower_s": {
+            "observe": 11.15649
+          },
+          "elapsed_sim_s": 5.980000000000409
+        },
+        "first_solve": {
+          "sequence": 13,
+          "services_lower_s": 79.83037000000002,
+          "breakdown_lower_s": {
+            "observe": 50.220960000000005,
+            "preview_bimanual": 0.97749,
+            "move_bimanual": 5.84749,
+            "hold": 1.0119799999999999,
+            "change_stance": 18.34898,
+            "register_support_surface": 0.10698,
+            "generate_grasps": 3.3164900000000004
+          },
+          "elapsed_sim_s": 41.45999999999586
+        },
+        "first_grasp_preview": {
+          "sequence": 14,
+          "services_lower_s": 84.55186000000002,
+          "breakdown_lower_s": {
+            "observe": 50.220960000000005,
+            "preview_bimanual": 5.698980000000001,
+            "move_bimanual": 5.84749,
+            "hold": 1.0119799999999999,
+            "change_stance": 18.34898,
+            "register_support_surface": 0.10698,
+            "generate_grasps": 3.3164900000000004
+          },
+          "elapsed_sim_s": 43.91999999999362
+        }
+      }
+    },
+    {
+      "tag": "h12",
+      "scope": "complete-oven",
+      "program": "9e218847d34795a81be3d8748794af368a9207c6ba3b4327fb984a0f8d578f2d",
+      "archive": "3c412d4ed6d3586b0f10ff3f89778593ee6d7c3dee6a721bbc977cddc9067920",
+      "full_s": 196.349508831001,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 193.15656000000007,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 11.52449,
+          "breakdown_lower_s": {
+            "observe": 11.52449
+          },
+          "elapsed_sim_s": 5.800000000000445
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 59.84783999999999,
+          "breakdown_lower_s": {
+            "observe": 29.28796,
+            "preview_bimanual": 1.40849,
+            "move_bimanual": 6.067489999999999,
+            "hold": 3.1954499999999997,
+            "change_stance": 17.52398,
+            "register_support_surface": 0.13998,
+            "generate_grasps": 2.2244900000000003
+          },
+          "elapsed_sim_s": 33.0600000000035
+        },
+        "first_grasp_preview": {
+          "sequence": 17,
+          "services_lower_s": 61.28432999999999,
+          "breakdown_lower_s": {
+            "observe": 29.28796,
+            "preview_bimanual": 2.84498,
+            "move_bimanual": 6.067489999999999,
+            "hold": 3.1954499999999997,
+            "change_stance": 17.52398,
+            "register_support_surface": 0.13998,
+            "generate_grasps": 2.2244900000000003
+          },
+          "elapsed_sim_s": 34.00000000000264
+        }
+      }
+    },
+    {
+      "tag": "h15",
+      "scope": "complete-oven",
+      "program": "12512f2efe363703b563319648a3513a20c7c6834b7921c0272ecf4e355923dd",
+      "archive": "4e1c57dbfa145c432f618f298346aa3cfabe4161cb8877307fbdbb02203c3719",
+      "full_s": 60.5938682019987,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 59.78431,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 9.962489999999999,
+          "breakdown_lower_s": {
+            "observe": 9.962489999999999
+          },
+          "elapsed_sim_s": 5.860000000000433
+        }
+      }
+    },
+    {
+      "tag": "h16",
+      "scope": "complete-oven",
+      "program": "f4b6fce77f2eb1fd9971bbd90ab8735d964edff3a465184f6dba69320dcc18bd",
+      "archive": "997e29e9d7b3d66ebf4c01f1fff098682e7c079e42be0effd4300b2663f2924b",
+      "full_s": 110.75092704399867,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 108.84821,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 9.44849,
+          "breakdown_lower_s": {
+            "observe": 9.44849
+          },
+          "elapsed_sim_s": 5.620000000000481
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 63.321839999999995,
+          "breakdown_lower_s": {
+            "observe": 26.39696,
+            "preview_bimanual": 1.96549,
+            "move_bimanual": 5.99549,
+            "hold": 3.01645,
+            "change_stance": 20.54498,
+            "register_support_surface": 0.14698,
+            "generate_grasps": 5.25549
+          },
+          "elapsed_sim_s": 37.219999999999715
+        },
+        "first_grasp_preview": {
+          "sequence": 17,
+          "services_lower_s": 67.10633,
+          "breakdown_lower_s": {
+            "observe": 26.39696,
+            "preview_bimanual": 5.749980000000001,
+            "move_bimanual": 5.99549,
+            "hold": 3.01645,
+            "change_stance": 20.54498,
+            "register_support_surface": 0.14698,
+            "generate_grasps": 5.25549
+          },
+          "elapsed_sim_s": 39.559999999997586
+        }
+      }
+    },
+    {
+      "tag": "h18",
+      "scope": "complete-oven",
+      "program": "cf7fae8c1e387032202f6f0df8a85be45e06b8a7fc6e8a05a948a5eb52d18186",
+      "archive": "2a2f70e2321d79501eabcb03b942c994a704b55a377b83a027474cb34e5b62f9",
+      "full_s": 36.35893819700141,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 35.6789,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 9.45749,
+          "breakdown_lower_s": {
+            "observe": 9.45749
+          },
+          "elapsed_sim_s": 5.340000000000536
+        }
+      }
+    },
+    {
+      "tag": "h20",
+      "scope": "complete-oven",
+      "program": "e024097cd7fd5dda733cd60a1f1108da15d2558b69e27d1836efe9bb58e85885",
+      "archive": "a7a4996b2cc7b476751723e30dd25d9a49db8016eedcdab65e0d3730c5d5acc9",
+      "full_s": 75.14699903099972,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 73.66323000000001,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 6.84649,
+          "breakdown_lower_s": {
+            "observe": 6.84649
+          },
+          "elapsed_sim_s": 4.700000000000557
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 47.26784000000001,
+          "breakdown_lower_s": {
+            "observe": 21.40296,
+            "preview_bimanual": 0.88649,
+            "move_bimanual": 4.966489999999999,
+            "hold": 2.35245,
+            "change_stance": 15.16298,
+            "register_support_surface": 0.13598,
+            "generate_grasps": 2.3604900000000004
+          },
+          "elapsed_sim_s": 33.10000000000346
+        },
+        "first_grasp_preview": {
+          "sequence": 17,
+          "services_lower_s": 49.67933000000001,
+          "breakdown_lower_s": {
+            "observe": 21.40296,
+            "preview_bimanual": 3.29798,
+            "move_bimanual": 4.966489999999999,
+            "hold": 2.35245,
+            "change_stance": 15.16298,
+            "register_support_surface": 0.13598,
+            "generate_grasps": 2.3604900000000004
+          },
+          "elapsed_sim_s": 34.74000000000197
+        }
+      }
+    },
+    {
+      "tag": "h21",
+      "scope": "complete-oven",
+      "program": "08381a309eeadfbf8ade2bc00b032a029116c0d84467a6677aed866f4e430c58",
+      "archive": "0c0a24782197dd1d77e2e399ad59328b1c95705d8cd8ddab7c3d13896e1d6360",
+      "full_s": 89.19978012700449,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 87.62272,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.25049,
+          "breakdown_lower_s": {
+            "observe": 8.25049
+          },
+          "elapsed_sim_s": 5.400000000000524
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 48.795840000000005,
+          "breakdown_lower_s": {
+            "observe": 21.352959999999996,
+            "preview_bimanual": 1.78049,
+            "move_bimanual": 4.46549,
+            "hold": 2.34745,
+            "change_stance": 15.71998,
+            "register_support_surface": 0.03898,
+            "generate_grasps": 3.0904900000000004
+          },
+          "elapsed_sim_s": 34.66000000000204
+        },
+        "first_grasp_preview": {
+          "sequence": 18,
+          "services_lower_s": 57.33682000000001,
+          "breakdown_lower_s": {
+            "observe": 21.352959999999996,
+            "preview_bimanual": 4.75498,
+            "move_bimanual": 4.46549,
+            "hold": 2.34745,
+            "change_stance": 15.71998,
+            "register_support_surface": 0.03898,
+            "generate_grasps": 8.65698
+          },
+          "elapsed_sim_s": 40.439999999996786
+        }
+      }
+    },
+    {
+      "tag": "h22",
+      "scope": "complete-oven",
+      "program": "746a071f61c780f37b540b3916abd997cc9727df1fb9756b4f5cb6871a0f7636",
+      "archive": "6127d3effc623d3158e727adba6ee87e480da52a54458674654aa96998136f75",
+      "full_s": 76.776194115002,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 75.38076,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.293489999999999,
+          "breakdown_lower_s": {
+            "observe": 7.293489999999999
+          },
+          "elapsed_sim_s": 5.000000000000604
+        },
+        "first_solve": {
+          "sequence": 13,
+          "services_lower_s": 46.750370000000004,
+          "breakdown_lower_s": {
+            "observe": 21.34196,
+            "preview_bimanual": 1.77749,
+            "move_bimanual": 5.05749,
+            "hold": 0.75298,
+            "change_stance": 13.500979999999998,
+            "register_support_surface": 0.13097999999999999,
+            "generate_grasps": 4.18849
+          },
+          "elapsed_sim_s": 33.10000000000346
+        },
+        "first_grasp_preview": {
+          "sequence": 14,
+          "services_lower_s": 51.847860000000004,
+          "breakdown_lower_s": {
+            "observe": 21.34196,
+            "preview_bimanual": 6.87498,
+            "move_bimanual": 5.05749,
+            "hold": 0.75298,
+            "change_stance": 13.500979999999998,
+            "register_support_surface": 0.13097999999999999,
+            "generate_grasps": 4.18849
+          },
+          "elapsed_sim_s": 36.18000000000066
+        }
+      }
+    },
+    {
+      "tag": "h23",
+      "scope": "complete-oven",
+      "program": "e388c3b94313cf96f631046014e8defe5b08ab854bccdfada99927c138d29335",
+      "archive": "37598a8137bf2de4b649387708817e8e9a7d15806e45863c5ba867d25cdb074d",
+      "full_s": 83.10518081000191,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 81.70374000000001,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.93149,
+          "breakdown_lower_s": {
+            "observe": 7.93149
+          },
+          "elapsed_sim_s": 5.360000000000532
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 46.466350000000006,
+          "breakdown_lower_s": {
+            "observe": 21.88596,
+            "preview_bimanual": 1.72249,
+            "move_bimanual": 4.78949,
+            "hold": 1.8429600000000002,
+            "change_stance": 13.630979999999997,
+            "register_support_surface": 0.08898,
+            "generate_grasps": 2.50549
+          },
+          "elapsed_sim_s": 32.6200000000039
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 52.57884000000001,
+          "breakdown_lower_s": {
+            "observe": 21.88596,
+            "preview_bimanual": 7.83498,
+            "move_bimanual": 4.78949,
+            "hold": 1.8429600000000002,
+            "change_stance": 13.630979999999997,
+            "register_support_surface": 0.08898,
+            "generate_grasps": 2.50549
+          },
+          "elapsed_sim_s": 36.52000000000035
+        }
+      }
+    },
+    {
+      "tag": "h24",
+      "scope": "complete-oven",
+      "program": "a15944052e30abae5484dded124dc0cd1b61041283f4d483f6ca1f0c7d261a4e",
+      "archive": "68bcb8863938e6948c91225a59419f6c82e881fe66a2803bac23679e426d990e",
+      "full_s": 62.612394208001206,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 61.513310000000004,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.92549,
+          "breakdown_lower_s": {
+            "observe": 8.92549
+          },
+          "elapsed_sim_s": 5.720000000000461
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 52.06284000000001,
+          "breakdown_lower_s": {
+            "observe": 23.05696,
+            "preview_bimanual": 1.77149,
+            "move_bimanual": 5.47849,
+            "hold": 2.66245,
+            "change_stance": 14.906979999999999,
+            "register_support_surface": 0.09298000000000001,
+            "generate_grasps": 4.09349
+          },
+          "elapsed_sim_s": 33.680000000002934
+        },
+        "first_grasp_preview": {
+          "sequence": 17,
+          "services_lower_s": 55.02233000000001,
+          "breakdown_lower_s": {
+            "observe": 23.05696,
+            "preview_bimanual": 4.730980000000001,
+            "move_bimanual": 5.47849,
+            "hold": 2.66245,
+            "change_stance": 14.906979999999999,
+            "register_support_surface": 0.09298000000000001,
+            "generate_grasps": 4.09349
+          },
+          "elapsed_sim_s": 35.62000000000117
+        }
+      }
+    },
+    {
+      "tag": "h25",
+      "scope": "complete-oven",
+      "program": "fe393c42dc6be13eee224514682c783e688ff3207c157819b4570160d903a23a",
+      "archive": "7e571e83336852f25d0b4878eb91774af129e88a0966160f830129ae985df028",
+      "full_s": 84.55413941000006,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 83.13474,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.19249,
+          "breakdown_lower_s": {
+            "observe": 8.19249
+          },
+          "elapsed_sim_s": 5.32000000000054
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 50.44384,
+          "breakdown_lower_s": {
+            "observe": 22.95396,
+            "preview_bimanual": 1.76449,
+            "move_bimanual": 5.02349,
+            "hold": 2.5364500000000003,
+            "change_stance": 14.77498,
+            "register_support_surface": 0.12897999999999998,
+            "generate_grasps": 3.2614900000000002
+          },
+          "elapsed_sim_s": 33.78000000000284
+        },
+        "first_grasp_preview": {
+          "sequence": 17,
+          "services_lower_s": 54.06533,
+          "breakdown_lower_s": {
+            "observe": 22.95396,
+            "preview_bimanual": 5.38598,
+            "move_bimanual": 5.02349,
+            "hold": 2.5364500000000003,
+            "change_stance": 14.77498,
+            "register_support_surface": 0.12897999999999998,
+            "generate_grasps": 3.2614900000000002
+          },
+          "elapsed_sim_s": 35.82000000000099
+        }
+      }
+    },
+    {
+      "tag": "h26",
+      "scope": "complete-oven",
+      "program": "400d519150690843ed9fe3406a268e02577872721720870ecc54088dc6a286b8",
+      "archive": "8ebdced11a3c587efc8b9f8f732fc68741d5f97a424ba1c14de9f85c9a037491",
+      "full_s": 67.46811182400415,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 66.19125,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.00149,
+          "breakdown_lower_s": {
+            "observe": 8.00149
+          },
+          "elapsed_sim_s": 5.32000000000054
+        },
+        "first_solve": {
+          "sequence": 18,
+          "services_lower_s": 49.15782,
+          "breakdown_lower_s": {
+            "observe": 21.92696,
+            "preview_bimanual": 1.92049,
+            "move_bimanual": 5.07349,
+            "hold": 3.4764299999999997,
+            "change_stance": 14.75798,
+            "register_support_surface": 0.08898,
+            "generate_grasps": 1.91349
+          },
+          "elapsed_sim_s": 32.72000000000381
+        },
+        "first_grasp_preview": {
+          "sequence": 20,
+          "services_lower_s": 57.5708,
+          "breakdown_lower_s": {
+            "observe": 21.92696,
+            "preview_bimanual": 5.90798,
+            "move_bimanual": 5.07349,
+            "hold": 3.4764299999999997,
+            "change_stance": 14.75798,
+            "register_support_surface": 0.08898,
+            "generate_grasps": 6.338979999999999
+          },
+          "elapsed_sim_s": 38.099999999998914
+        }
+      }
+    },
+    {
+      "tag": "h27",
+      "scope": "complete-oven",
+      "program": "91b38e4762acb68e7943065878a5cd9c58f0e723abaa592b7bec15c03b516e1f",
+      "archive": "e5e09356df37f162d87e2656bbd683599a30e7420646d0d58897f5542dfb706c",
+      "full_s": 80.57016820299759,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 79.40229,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.00249,
+          "breakdown_lower_s": {
+            "observe": 8.00249
+          },
+          "elapsed_sim_s": 5.360000000000532
+        },
+        "first_solve": {
+          "sequence": 17,
+          "services_lower_s": 67.09933,
+          "breakdown_lower_s": {
+            "observe": 41.33496,
+            "preview_bimanual": 1.7564899999999999,
+            "move_bimanual": 4.8364899999999995,
+            "hold": 2.8379399999999997,
+            "change_stance": 13.52798,
+            "register_support_surface": 0.13898,
+            "generate_grasps": 2.66649
+          },
+          "elapsed_sim_s": 44.67999999999293
+        },
+        "first_grasp_preview": {
+          "sequence": 19,
+          "services_lower_s": 72.49331,
+          "breakdown_lower_s": {
+            "observe": 41.33496,
+            "preview_bimanual": 3.53598,
+            "move_bimanual": 4.8364899999999995,
+            "hold": 2.8379399999999997,
+            "change_stance": 13.52798,
+            "register_support_surface": 0.13898,
+            "generate_grasps": 6.2809800000000005
+          },
+          "elapsed_sim_s": 48.1199999999898
+        }
+      }
+    },
+    {
+      "tag": "h28",
+      "scope": "complete-oven",
+      "program": "cfd04ff32e5086ead2d8ce2e114436af295b1b9291d13a0b46dc1b95b8424c1f",
+      "archive": "55d3afe84548883145d62fdf41640254f29e7aac42641c1c43a92d948a0c1a81",
+      "full_s": 67.75302979999833,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 66.76230999999999,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.97549,
+          "breakdown_lower_s": {
+            "observe": 7.97549
+          },
+          "elapsed_sim_s": 5.360000000000532
+        },
+        "first_solve": {
+          "sequence": 17,
+          "services_lower_s": 62.49832999999999,
+          "breakdown_lower_s": {
+            "observe": 35.333960000000005,
+            "preview_bimanual": 1.61349,
+            "move_bimanual": 4.96749,
+            "hold": 2.71494,
+            "change_stance": 13.31398,
+            "register_support_surface": 0.09298000000000001,
+            "generate_grasps": 4.4614899999999995
+          },
+          "elapsed_sim_s": 42.67999999999475
+        },
+        "first_grasp_preview": {
+          "sequence": 18,
+          "services_lower_s": 64.77581999999998,
+          "breakdown_lower_s": {
+            "observe": 35.333960000000005,
+            "preview_bimanual": 3.8909800000000003,
+            "move_bimanual": 4.96749,
+            "hold": 2.71494,
+            "change_stance": 13.31398,
+            "register_support_surface": 0.09298000000000001,
+            "generate_grasps": 4.4614899999999995
+          },
+          "elapsed_sim_s": 44.23999999999333
+        }
+      }
+    },
+    {
+      "tag": "h29",
+      "scope": "complete-oven",
+      "program": "756a1ca180d3feaddc569123f6e3e6d591423c96da3a6b79d75aaacdbe591414",
+      "archive": "93899eccc5df30883369cf3afee97ee9e99bbc7f9bd9262ac9f443676f92d34b",
+      "full_s": 66.025065945003,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 64.83829,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.43449,
+          "breakdown_lower_s": {
+            "observe": 8.43449
+          },
+          "elapsed_sim_s": 5.5400000000004965
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 47.74884,
+          "breakdown_lower_s": {
+            "observe": 22.16896,
+            "preview_bimanual": 1.74249,
+            "move_bimanual": 4.87549,
+            "hold": 2.3234500000000002,
+            "change_stance": 13.35698,
+            "register_support_surface": 0.13698,
+            "generate_grasps": 3.1444900000000002
+          },
+          "elapsed_sim_s": 33.5000000000031
+        },
+        "first_grasp_preview": {
+          "sequence": 19,
+          "services_lower_s": 59.632310000000004,
+          "breakdown_lower_s": {
+            "observe": 22.16896,
+            "preview_bimanual": 5.27698,
+            "move_bimanual": 4.87549,
+            "hold": 2.3234500000000002,
+            "change_stance": 13.35698,
+            "register_support_surface": 0.13698,
+            "generate_grasps": 11.49347
+          },
+          "elapsed_sim_s": 41.13999999999615
+        }
+      }
+    },
+    {
+      "tag": "h30",
+      "scope": "complete-oven",
+      "program": "d1492f161c86f47bab519ae20d743f833d5b31bd4081c5213af9903ca013c130",
+      "archive": "a618624ab8f42e2ea665eb23113eb84f954478b890ca024a944ee5b13c7a2ff4",
+      "full_s": 85.6148636930011,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 84.12071999999999,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.02249,
+          "breakdown_lower_s": {
+            "observe": 8.02249
+          },
+          "elapsed_sim_s": 5.200000000000564
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 46.99735,
+          "breakdown_lower_s": {
+            "observe": 20.86196,
+            "preview_bimanual": 1.80849,
+            "move_bimanual": 4.878489999999999,
+            "hold": 1.78796,
+            "change_stance": 13.21398,
+            "register_support_surface": 0.09098,
+            "generate_grasps": 4.35549
+          },
+          "elapsed_sim_s": 33.20000000000337
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 51.88984,
+          "breakdown_lower_s": {
+            "observe": 20.86196,
+            "preview_bimanual": 6.7009799999999995,
+            "move_bimanual": 4.878489999999999,
+            "hold": 1.78796,
+            "change_stance": 13.21398,
+            "register_support_surface": 0.09098,
+            "generate_grasps": 4.35549
+          },
+          "elapsed_sim_s": 36.28000000000057
+        }
+      }
+    },
+    {
+      "tag": "h31",
+      "scope": "complete-oven",
+      "program": "d2e59e9d84e50f64543cbf8f4a04d1938562a19c8ad4ee39d300ebf4b8477ef4",
+      "archive": "a79d95462d466e582526cf8586c19150d036ea1fb0fc67d3d1b4ee1906c252d1",
+      "full_s": 67.46574670999689,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 66.34029000000001,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.47749,
+          "breakdown_lower_s": {
+            "observe": 8.47749
+          },
+          "elapsed_sim_s": 5.200000000000564
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 50.668350000000004,
+          "breakdown_lower_s": {
+            "observe": 22.71696,
+            "preview_bimanual": 1.86249,
+            "move_bimanual": 5.39249,
+            "hold": 1.92996,
+            "change_stance": 15.183979999999998,
+            "register_support_surface": 0.09298000000000001,
+            "generate_grasps": 3.4894900000000004
+          },
+          "elapsed_sim_s": 32.88000000000366
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 58.307840000000006,
+          "breakdown_lower_s": {
+            "observe": 22.71696,
+            "preview_bimanual": 9.50198,
+            "move_bimanual": 5.39249,
+            "hold": 1.92996,
+            "change_stance": 15.183979999999998,
+            "register_support_surface": 0.09298000000000001,
+            "generate_grasps": 3.4894900000000004
+          },
+          "elapsed_sim_s": 37.51999999999944
+        }
+      }
+    },
+    {
+      "tag": "h32",
+      "scope": "complete-oven",
+      "program": "80b4efae4a791c9b409e06591d485030484d1ab4dfaf738919dc09026b3fa7b8",
+      "archive": "12d5a5b39c1b21c658b90caa7d0caec2e8c8c0f11850040cadea6ded0e9cb4a5",
+      "full_s": 27.830205985999783,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 27.192919999999997,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.48149,
+          "breakdown_lower_s": {
+            "observe": 7.48149
+          },
+          "elapsed_sim_s": 5.080000000000588
+        }
+      }
+    },
+    {
+      "tag": "h34",
+      "scope": "complete-oven",
+      "program": "3c4ab7b38d3cda8dbfc077e09b55dd35c1a0886a626abb760b929122102680fc",
+      "archive": "1cdec0cde15d8fe23d5fdda55ddc8386e3c3f090f62f625c02d93516f52a5ba0",
+      "full_s": 61.81546932299534,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 60.64678,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.65649,
+          "breakdown_lower_s": {
+            "observe": 7.65649
+          },
+          "elapsed_sim_s": 5.100000000000584
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 45.55184,
+          "breakdown_lower_s": {
+            "observe": 19.54896,
+            "preview_bimanual": 1.54949,
+            "move_bimanual": 4.73749,
+            "hold": 2.3454499999999996,
+            "change_stance": 13.506979999999999,
+            "register_support_surface": 0.46098,
+            "generate_grasps": 3.4024900000000002
+          },
+          "elapsed_sim_s": 32.38000000000412
+        },
+        "first_grasp_preview": {
+          "sequence": 17,
+          "services_lower_s": 51.57833,
+          "breakdown_lower_s": {
+            "observe": 19.54896,
+            "preview_bimanual": 7.5759799999999995,
+            "move_bimanual": 4.73749,
+            "hold": 2.3454499999999996,
+            "change_stance": 13.506979999999999,
+            "register_support_surface": 0.46098,
+            "generate_grasps": 3.4024900000000002
+          },
+          "elapsed_sim_s": 36.440000000000424
+        }
+      }
+    },
+    {
+      "tag": "h35",
+      "scope": "complete-oven",
+      "program": "aaaeb2eca4e87ab5f9507e79ed043c42b46c846597597d67f8b22e1de7cdbda0",
+      "archive": "733212248650f58057859de60acdc3b860285d18cef1bd40654916eb33d89f68",
+      "full_s": 67.88287014399975,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 66.61929,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.37549,
+          "breakdown_lower_s": {
+            "observe": 7.37549
+          },
+          "elapsed_sim_s": 5.060000000000592
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 46.888839999999995,
+          "breakdown_lower_s": {
+            "observe": 21.96496,
+            "preview_bimanual": 1.71249,
+            "move_bimanual": 5.2194899999999995,
+            "hold": 2.61245,
+            "change_stance": 13.61798,
+            "register_support_surface": 0.09398000000000001,
+            "generate_grasps": 1.66749
+          },
+          "elapsed_sim_s": 32.700000000003826
+        },
+        "first_grasp_preview": {
+          "sequence": 19,
+          "services_lower_s": 58.18231,
+          "breakdown_lower_s": {
+            "observe": 21.96496,
+            "preview_bimanual": 4.81198,
+            "move_bimanual": 5.2194899999999995,
+            "hold": 2.61245,
+            "change_stance": 13.61798,
+            "register_support_surface": 0.09398000000000001,
+            "generate_grasps": 9.861469999999999
+          },
+          "elapsed_sim_s": 39.89999999999728
+        }
+      }
+    },
+    {
+      "tag": "h36",
+      "scope": "complete-oven",
+      "program": "a13d873bf0d88228fa10a61e381b119bf55f48dd18d7cf9f4de772a0b5ec23e8",
+      "archive": "fc744a9725d213079f53fc207ccecf89e7b54504136d0202f0bb18c6d92445fd",
+      "full_s": 100.57208325999818,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 98.91621000000002,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.81549,
+          "breakdown_lower_s": {
+            "observe": 7.81549
+          },
+          "elapsed_sim_s": 4.980000000000601
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 51.52835,
+          "breakdown_lower_s": {
+            "observe": 21.99696,
+            "preview_bimanual": 1.89149,
+            "move_bimanual": 5.20449,
+            "hold": 2.03096,
+            "change_stance": 14.730979999999999,
+            "register_support_surface": 0.04398,
+            "generate_grasps": 5.62949
+          },
+          "elapsed_sim_s": 34.08000000000257
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 58.66884,
+          "breakdown_lower_s": {
+            "observe": 21.99696,
+            "preview_bimanual": 9.031979999999999,
+            "move_bimanual": 5.20449,
+            "hold": 2.03096,
+            "change_stance": 14.730979999999999,
+            "register_support_surface": 0.04398,
+            "generate_grasps": 5.62949
+          },
+          "elapsed_sim_s": 38.83999999999824
+        }
+      }
+    },
+    {
+      "tag": "h37",
+      "scope": "complete-oven",
+      "program": "6cf92f3cc9562702e9ba4d1eb49485f13da3986983003b27ea77fa27f5387221",
+      "archive": "a858aec632917ab56c977c763ff48594880ac6dac72eae0bd1889c40236c2271",
+      "full_s": 30.129511603001447,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 29.4489,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.10149,
+          "breakdown_lower_s": {
+            "observe": 8.10149
+          },
+          "elapsed_sim_s": 5.5000000000005045
+        }
+      }
+    },
+    {
+      "tag": "h38",
+      "scope": "complete-oven",
+      "program": "7fa8acdedf640f7fa02511e656d3b145c585193e3bc0ea830eaeefb6de9c2eb9",
+      "archive": "5f5ca6120740c417411704c5d14fb03a9c41e9f5816a3d1915b9950481fa3661",
+      "full_s": 31.8295780260014,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 31.14941,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.15049,
+          "breakdown_lower_s": {
+            "observe": 7.15049
+          },
+          "elapsed_sim_s": 4.900000000000588
+        }
+      }
+    },
+    {
+      "tag": "h39",
+      "scope": "complete-oven",
+      "program": "48747d08dde8c60f363f2bb1a5b1dc1bc7ee756275bb10515785b975906a6a22",
+      "archive": "fc67805b7e981afa3b8cf8e5e4d27577dad3f8994e72ce94a69cd062391524f7",
+      "full_s": 84.5274879360004,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 82.96571999999999,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.325489999999999,
+          "breakdown_lower_s": {
+            "observe": 7.325489999999999
+          },
+          "elapsed_sim_s": 5.000000000000604
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 44.60434999999999,
+          "breakdown_lower_s": {
+            "observe": 20.130959999999998,
+            "preview_bimanual": 1.76149,
+            "move_bimanual": 4.96549,
+            "hold": 1.86396,
+            "change_stance": 13.16498,
+            "register_support_surface": 0.13998,
+            "generate_grasps": 2.57749
+          },
+          "elapsed_sim_s": 31.900000000004557
+        },
+        "first_grasp_preview": {
+          "sequence": 18,
+          "services_lower_s": 55.16981999999999,
+          "breakdown_lower_s": {
+            "observe": 20.130959999999998,
+            "preview_bimanual": 4.44498,
+            "move_bimanual": 4.96549,
+            "hold": 1.86396,
+            "change_stance": 13.16498,
+            "register_support_surface": 0.13998,
+            "generate_grasps": 10.45947
+          },
+          "elapsed_sim_s": 39.07999999999802
+        }
+      }
+    },
+    {
+      "tag": "h40",
+      "scope": "complete-oven",
+      "program": "cc64ba980e4fc88b5b1970a3ad132d1a73a072f55af2ebdff9b6270d809f697d",
+      "archive": "66557829e02aea1975bbae42c14f90cdad8172a71ae9c8395ed10bf078dc9b73",
+      "full_s": 76.3023268399993,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 74.87874,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.603489999999999,
+          "breakdown_lower_s": {
+            "observe": 8.603489999999999
+          },
+          "elapsed_sim_s": 5.400000000000524
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 46.199349999999995,
+          "breakdown_lower_s": {
+            "observe": 21.11096,
+            "preview_bimanual": 1.60949,
+            "move_bimanual": 4.740489999999999,
+            "hold": 1.91296,
+            "change_stance": 13.25798,
+            "register_support_surface": 0.08898,
+            "generate_grasps": 3.4784900000000003
+          },
+          "elapsed_sim_s": 32.56000000000395
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 51.96283999999999,
+          "breakdown_lower_s": {
+            "observe": 21.11096,
+            "preview_bimanual": 7.37298,
+            "move_bimanual": 4.740489999999999,
+            "hold": 1.91296,
+            "change_stance": 13.25798,
+            "register_support_surface": 0.08898,
+            "generate_grasps": 3.4784900000000003
+          },
+          "elapsed_sim_s": 36.340000000000515
+        }
+      }
+    },
+    {
+      "tag": "h42",
+      "scope": "complete-oven",
+      "program": "b07dd20d9e3d8358656c19cf25cde638a21fd4e4b63696127c5aacea92f81f5f",
+      "archive": "a12d2eb2cf625e70ba5d8bd64fb10ae6fcd8531144233c4af9782d8c47e704dc",
+      "full_s": 63.818912299997464,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 62.5748,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.08649,
+          "breakdown_lower_s": {
+            "observe": 8.08649
+          },
+          "elapsed_sim_s": 5.5200000000005005
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 46.55735,
+          "breakdown_lower_s": {
+            "observe": 22.32396,
+            "preview_bimanual": 1.40049,
+            "move_bimanual": 5.168489999999999,
+            "hold": 1.89296,
+            "change_stance": 13.43298,
+            "register_support_surface": 0.14298,
+            "generate_grasps": 2.1954900000000004
+          },
+          "elapsed_sim_s": 32.86000000000368
+        },
+        "first_grasp_preview": {
+          "sequence": 18,
+          "services_lower_s": 56.976820000000004,
+          "breakdown_lower_s": {
+            "observe": 22.32396,
+            "preview_bimanual": 4.86398,
+            "move_bimanual": 5.168489999999999,
+            "hold": 1.89296,
+            "change_stance": 13.43298,
+            "register_support_surface": 0.14298,
+            "generate_grasps": 9.15147
+          },
+          "elapsed_sim_s": 40.11999999999708
+        }
+      }
+    },
+    {
+      "tag": "h43",
+      "scope": "complete-oven",
+      "program": "efcef2aa1635300c8158ce3d9f3d4546a4bdc3405a75f15aae1f9a6259d810fb",
+      "archive": "a45e166347e5c9ef27f27fb7fd491f2a58b264dd4ba7afc0c528727c24abc52d",
+      "full_s": 28.126168860995676,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 27.4349,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.599489999999999,
+          "breakdown_lower_s": {
+            "observe": 7.599489999999999
+          },
+          "elapsed_sim_s": 5.000000000000604
+        }
+      }
+    },
+    {
+      "tag": "h44",
+      "scope": "complete-oven",
+      "program": "385bc6c09846688c70e04f021508784d6806a629ac11b84e851cae512cf1832b",
+      "archive": "a32fdaa7d18332956a5ec043f436c304d54b404743bbe139de20b2c78b7cd99c",
+      "full_s": 57.98344203399756,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 56.856309999999986,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.378489999999999,
+          "breakdown_lower_s": {
+            "observe": 7.378489999999999
+          },
+          "elapsed_sim_s": 5.000000000000604
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 45.72583999999999,
+          "breakdown_lower_s": {
+            "observe": 20.50996,
+            "preview_bimanual": 1.90049,
+            "move_bimanual": 4.97549,
+            "hold": 2.39645,
+            "change_stance": 13.44198,
+            "register_support_surface": 0.38098,
+            "generate_grasps": 2.12049
+          },
+          "elapsed_sim_s": 32.240000000004244
+        },
+        "first_grasp_preview": {
+          "sequence": 17,
+          "services_lower_s": 51.38432999999999,
+          "breakdown_lower_s": {
+            "observe": 20.50996,
+            "preview_bimanual": 7.55898,
+            "move_bimanual": 4.97549,
+            "hold": 2.39645,
+            "change_stance": 13.44198,
+            "register_support_surface": 0.38098,
+            "generate_grasps": 2.12049
+          },
+          "elapsed_sim_s": 36.020000000000806
+        }
+      }
+    },
+    {
+      "tag": "h46",
+      "scope": "complete-oven",
+      "program": "e14ea422a5d295f5fe946bfc203d9220a151d45d50bbc49973e562d2ca375e69",
+      "archive": "d7a254ac706afcc3994dfbf27d94a99cb757e09961eb5f3c9a49a18afb4f9073",
+      "full_s": 60.01155074199778,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 58.84781999999999,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.5224899999999995,
+          "breakdown_lower_s": {
+            "observe": 7.5224899999999995
+          },
+          "elapsed_sim_s": 5.000000000000604
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 46.94434999999999,
+          "breakdown_lower_s": {
+            "observe": 20.801959999999998,
+            "preview_bimanual": 1.67149,
+            "move_bimanual": 4.84249,
+            "hold": 1.84796,
+            "change_stance": 13.224979999999999,
+            "register_support_surface": 0.14098,
+            "generate_grasps": 4.41449
+          },
+          "elapsed_sim_s": 33.580000000003025
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 53.18883999999999,
+          "breakdown_lower_s": {
+            "observe": 20.801959999999998,
+            "preview_bimanual": 7.915979999999999,
+            "move_bimanual": 4.84249,
+            "hold": 1.84796,
+            "change_stance": 13.224979999999999,
+            "register_support_surface": 0.14098,
+            "generate_grasps": 4.41449
+          },
+          "elapsed_sim_s": 37.83999999999915
+        }
+      }
+    },
+    {
+      "tag": "h48",
+      "scope": "complete-oven",
+      "program": "6132ba2940bfcb65e2cf0ec54d82340f1bc621e054a129d1de98b55abdc0aeaa",
+      "archive": "6e6975ba340ded547a17cbe3fc513f8c693cf34985bf4a5e54a66ad2c8ef1beb",
+      "full_s": 90.55332983800326,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 88.74070000000003,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.87149,
+          "breakdown_lower_s": {
+            "observe": 7.87149
+          },
+          "elapsed_sim_s": 5.300000000000544
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 49.75384,
+          "breakdown_lower_s": {
+            "observe": 21.66796,
+            "preview_bimanual": 1.69849,
+            "move_bimanual": 4.93949,
+            "hold": 2.3474500000000003,
+            "change_stance": 13.75298,
+            "register_support_surface": 0.042980000000000004,
+            "generate_grasps": 5.3044899999999995
+          },
+          "elapsed_sim_s": 34.6000000000021
+        },
+        "first_grasp_preview": {
+          "sequence": 17,
+          "services_lower_s": 55.24933,
+          "breakdown_lower_s": {
+            "observe": 21.66796,
+            "preview_bimanual": 7.19398,
+            "move_bimanual": 4.93949,
+            "hold": 2.3474500000000003,
+            "change_stance": 13.75298,
+            "register_support_surface": 0.042980000000000004,
+            "generate_grasps": 5.3044899999999995
+          },
+          "elapsed_sim_s": 38.25999999999877
+        }
+      }
+    },
+    {
+      "tag": "h49",
+      "scope": "complete-oven",
+      "program": "c3efe2dd35812cbc5770336c85699199be52c037b6bc25a521dd5e98b2380aae",
+      "archive": "2d48b1c4bf85c092cbdd1d0e73688ac0c857eb6b0173ad646a75751302c6a96a",
+      "full_s": 107.40750631400442,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 105.43617000000002,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.62049,
+          "breakdown_lower_s": {
+            "observe": 7.62049
+          },
+          "elapsed_sim_s": 5.240000000000556
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 46.859840000000005,
+          "breakdown_lower_s": {
+            "observe": 20.432959999999998,
+            "preview_bimanual": 1.70549,
+            "move_bimanual": 4.85949,
+            "hold": 2.33745,
+            "change_stance": 13.35498,
+            "register_support_surface": 0.08498,
+            "generate_grasps": 4.08449
+          },
+          "elapsed_sim_s": 33.7200000000029
+        },
+        "first_grasp_preview": {
+          "sequence": 17,
+          "services_lower_s": 49.63833,
+          "breakdown_lower_s": {
+            "observe": 20.432959999999998,
+            "preview_bimanual": 4.48398,
+            "move_bimanual": 4.85949,
+            "hold": 2.33745,
+            "change_stance": 13.35498,
+            "register_support_surface": 0.08498,
+            "generate_grasps": 4.08449
+          },
+          "elapsed_sim_s": 35.580000000001206
+        }
+      }
+    },
+    {
+      "tag": "h51",
+      "scope": "complete-oven",
+      "program": "337e8428051270b14649c4f5d9fc1b1690273b62a1a3274b0e3435fd0247d9ea",
+      "archive": "dd916bcb9c1e13541204bd31b185ad6d6b279ebae7da6c12f01e6d6be25d1a3a",
+      "full_s": 63.37353806000465,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 62.19982,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.80349,
+          "breakdown_lower_s": {
+            "observe": 7.80349
+          },
+          "elapsed_sim_s": 5.180000000000568
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 48.41835,
+          "breakdown_lower_s": {
+            "observe": 21.30396,
+            "preview_bimanual": 1.93649,
+            "move_bimanual": 4.53449,
+            "hold": 1.78796,
+            "change_stance": 13.36798,
+            "register_support_surface": 0.13898,
+            "generate_grasps": 5.34849
+          },
+          "elapsed_sim_s": 34.26000000000241
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 54.06084,
+          "breakdown_lower_s": {
+            "observe": 21.30396,
+            "preview_bimanual": 7.57898,
+            "move_bimanual": 4.53449,
+            "hold": 1.78796,
+            "change_stance": 13.36798,
+            "register_support_surface": 0.13898,
+            "generate_grasps": 5.34849
+          },
+          "elapsed_sim_s": 38.13999999999888
+        }
+      }
+    },
+    {
+      "tag": "h53",
+      "scope": "complete-oven",
+      "program": "ec5c8791a68f4110485283931bd1b82406f7bb08d0c62cd3d5d159b4e256c5ca",
+      "archive": "ba797ea26d3a18cb4d0454188697a711c5690cb6666fac744b3bcae2121d00f7",
+      "full_s": 95.00926590900053,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 93.18168,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.5624899999999995,
+          "breakdown_lower_s": {
+            "observe": 7.5624899999999995
+          },
+          "elapsed_sim_s": 5.040000000000596
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 45.308840000000004,
+          "breakdown_lower_s": {
+            "observe": 21.027959999999997,
+            "preview_bimanual": 0.79249,
+            "move_bimanual": 4.81049,
+            "hold": 2.3614499999999996,
+            "change_stance": 13.970979999999999,
+            "register_support_surface": 0.042980000000000004,
+            "generate_grasps": 2.30249
+          },
+          "elapsed_sim_s": 31.84000000000461
+        },
+        "first_grasp_preview": {
+          "sequence": 19,
+          "services_lower_s": 56.01131,
+          "breakdown_lower_s": {
+            "observe": 21.027959999999997,
+            "preview_bimanual": 3.6699800000000002,
+            "move_bimanual": 4.81049,
+            "hold": 2.3614499999999996,
+            "change_stance": 13.970979999999999,
+            "register_support_surface": 0.042980000000000004,
+            "generate_grasps": 10.127469999999999
+          },
+          "elapsed_sim_s": 39.35999999999777
+        }
+      }
+    },
+    {
+      "tag": "h54",
+      "scope": "complete-oven",
+      "program": "b893647b89eff5637a50f2434e2d88bab19873401b784011af8212e3836c40f3",
+      "archive": "b83d9115b60dbc7a714f318e7646b475af4bd1b60339547ff022127306d2511d",
+      "full_s": 74.34839414199814,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 73.20582,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.64949,
+          "breakdown_lower_s": {
+            "observe": 7.64949
+          },
+          "elapsed_sim_s": 5.000000000000604
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 62.577349999999996,
+          "breakdown_lower_s": {
+            "observe": 34.39596,
+            "preview_bimanual": 1.67149,
+            "move_bimanual": 5.33549,
+            "hold": 1.89696,
+            "change_stance": 13.916979999999999,
+            "register_support_surface": 0.08798,
+            "generate_grasps": 5.2724899999999995
+          },
+          "elapsed_sim_s": 42.099999999995276
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 66.60584,
+          "breakdown_lower_s": {
+            "observe": 34.39596,
+            "preview_bimanual": 5.69998,
+            "move_bimanual": 5.33549,
+            "hold": 1.89696,
+            "change_stance": 13.916979999999999,
+            "register_support_surface": 0.08798,
+            "generate_grasps": 5.2724899999999995
+          },
+          "elapsed_sim_s": 44.71999999999289
+        }
+      }
+    },
+    {
+      "tag": "h55",
+      "scope": "complete-oven",
+      "program": "93d000b3427b81b205fbc9e604f092e160afe26f4b916a46fa4b1092b7583087",
+      "archive": "34838617d7f96b26aa989a41d3f8b7d19d209f03d3d73ce0fbae7291600f0487",
+      "full_s": 62.413942703999055,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 61.1808,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.48649,
+          "breakdown_lower_s": {
+            "observe": 7.48649
+          },
+          "elapsed_sim_s": 5.060000000000592
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 46.41384,
+          "breakdown_lower_s": {
+            "observe": 20.11996,
+            "preview_bimanual": 1.37149,
+            "move_bimanual": 5.28749,
+            "hold": 2.6244500000000004,
+            "change_stance": 14.24298,
+            "register_support_surface": 0.04198,
+            "generate_grasps": 2.72549
+          },
+          "elapsed_sim_s": 32.10000000000437
+        },
+        "first_grasp_preview": {
+          "sequence": 18,
+          "services_lower_s": 55.40582,
+          "breakdown_lower_s": {
+            "observe": 20.11996,
+            "preview_bimanual": 6.83798,
+            "move_bimanual": 5.28749,
+            "hold": 2.6244500000000004,
+            "change_stance": 14.24298,
+            "register_support_surface": 0.04198,
+            "generate_grasps": 6.25098
+          },
+          "elapsed_sim_s": 38.25999999999877
+        }
+      }
+    },
+    {
+      "tag": "h57",
+      "scope": "complete-oven",
+      "program": "bf4fa318bff7abf53dfc31fe3583c38e7bea2db95e636182fd68b696ac3d0e09",
+      "archive": "de370732e4ca80a992e3ef2f8505af94b3f1ea4e163927b34ebdc7a32dce7cbc",
+      "full_s": 91.17406940599903,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 89.27270000000001,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.29049,
+          "breakdown_lower_s": {
+            "observe": 8.29049
+          },
+          "elapsed_sim_s": 5.200000000000564
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 51.31435,
+          "breakdown_lower_s": {
+            "observe": 24.03396,
+            "preview_bimanual": 1.78649,
+            "move_bimanual": 5.27449,
+            "hold": 2.0069600000000003,
+            "change_stance": 14.352979999999999,
+            "register_support_surface": 0.09698,
+            "generate_grasps": 3.76249
+          },
+          "elapsed_sim_s": 34.00000000000264
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 55.27484,
+          "breakdown_lower_s": {
+            "observe": 24.03396,
+            "preview_bimanual": 5.74698,
+            "move_bimanual": 5.27449,
+            "hold": 2.0069600000000003,
+            "change_stance": 14.352979999999999,
+            "register_support_surface": 0.09698,
+            "generate_grasps": 3.76249
+          },
+          "elapsed_sim_s": 36.60000000000028
+        }
+      }
+    },
+    {
+      "tag": "h58",
+      "scope": "complete-oven",
+      "program": "16436b71456a3663aeacff98ce0a1e52c540879579448a672711d72315a0590a",
+      "archive": "a53deb945a83ff9b5e8cba992433ff584a73d7338b4bd0d31e0aedcc31bb40be",
+      "full_s": 73.58939357400232,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 72.54981999999998,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.35949,
+          "breakdown_lower_s": {
+            "observe": 8.35949
+          },
+          "elapsed_sim_s": 5.5000000000005045
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 65.11583999999999,
+          "breakdown_lower_s": {
+            "observe": 36.22196,
+            "preview_bimanual": 1.83149,
+            "move_bimanual": 4.7964899999999995,
+            "hold": 2.49745,
+            "change_stance": 13.52698,
+            "register_support_surface": 0.04498,
+            "generate_grasps": 6.19649
+          },
+          "elapsed_sim_s": 43.97999999999357
+        },
+        "first_grasp_preview": {
+          "sequence": 17,
+          "services_lower_s": 70.96332999999998,
+          "breakdown_lower_s": {
+            "observe": 36.22196,
+            "preview_bimanual": 7.678979999999999,
+            "move_bimanual": 4.7964899999999995,
+            "hold": 2.49745,
+            "change_stance": 13.52698,
+            "register_support_surface": 0.04498,
+            "generate_grasps": 6.19649
+          },
+          "elapsed_sim_s": 48.059999999989856
+        }
+      }
+    },
+    {
+      "tag": "h59",
+      "scope": "complete-oven",
+      "program": "a754e9407f123a57b6270a65a40cc8a6fb8ab9c53aab30e2a44e22fe144ae2f8",
+      "archive": "a57fad4cd82e371e154ab839dfd6b047a57190618b41e684bed896ebda10f4aa",
+      "full_s": 29.909658061995287,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 29.197899999999997,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.9614899999999995,
+          "breakdown_lower_s": {
+            "observe": 7.9614899999999995
+          },
+          "elapsed_sim_s": 5.400000000000524
+        }
+      }
+    },
+    {
+      "tag": "h60",
+      "scope": "complete-oven",
+      "program": "b2b1961058450969bb3c4cc6b5db29bfc63ad0c3ba3f71923144833d4805f878",
+      "archive": "2a48d4bcedd7e0a69d98f3e58ae585ae9ebf736b38dcca7f31ee1ff976807161",
+      "full_s": 21.824773772998014,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 21.18243,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 9.61449,
+          "breakdown_lower_s": {
+            "observe": 9.61449
+          },
+          "elapsed_sim_s": 6.4400000000003175
+        }
+      }
+    },
+    {
+      "tag": "h61",
+      "scope": "complete-oven",
+      "program": "d5bef30d703d24fdc291ecd42b72e53a68c93223d4fa50445067141ab8e8b672",
+      "archive": "c05326daba8437387228e7606cf9712d403f6cbaf69b25fa751d098228abb3ee",
+      "full_s": 91.29761896500713,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 89.60720999999998,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.20749,
+          "breakdown_lower_s": {
+            "observe": 8.20749
+          },
+          "elapsed_sim_s": 5.740000000000457
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 49.01534999999999,
+          "breakdown_lower_s": {
+            "observe": 24.09996,
+            "preview_bimanual": 1.72449,
+            "move_bimanual": 4.93049,
+            "hold": 1.80896,
+            "change_stance": 13.44498,
+            "register_support_surface": 0.40098,
+            "generate_grasps": 2.60549
+          },
+          "elapsed_sim_s": 34.780000000001934
+        },
+        "first_grasp_preview": {
+          "sequence": 18,
+          "services_lower_s": 59.10981999999999,
+          "breakdown_lower_s": {
+            "observe": 24.09996,
+            "preview_bimanual": 5.14998,
+            "move_bimanual": 4.93049,
+            "hold": 1.80896,
+            "change_stance": 13.44498,
+            "register_support_surface": 0.40098,
+            "generate_grasps": 9.27447
+          },
+          "elapsed_sim_s": 41.81999999999553
+        }
+      }
+    },
+    {
+      "tag": "h63",
+      "scope": "complete-oven",
+      "program": "6d72b99ef73072b4d5dfc96e0f8a9d9516cd4033d44ec30569292f60f62bd196",
+      "archive": "5ccd1a640d787093d89076edf2b94934a9b441cee6869c29500a6cfc69a09d4a",
+      "full_s": 67.8835750129947,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 66.64531000000001,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.39249,
+          "breakdown_lower_s": {
+            "observe": 8.39249
+          },
+          "elapsed_sim_s": 5.740000000000457
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 52.939840000000004,
+          "breakdown_lower_s": {
+            "observe": 23.73796,
+            "preview_bimanual": 2.03749,
+            "move_bimanual": 5.006489999999999,
+            "hold": 2.40245,
+            "change_stance": 13.427979999999998,
+            "register_support_surface": 0.38398,
+            "generate_grasps": 5.94349
+          },
+          "elapsed_sim_s": 38.37999999999866
+        },
+        "first_grasp_preview": {
+          "sequence": 17,
+          "services_lower_s": 60.555330000000005,
+          "breakdown_lower_s": {
+            "observe": 23.73796,
+            "preview_bimanual": 9.65298,
+            "move_bimanual": 5.006489999999999,
+            "hold": 2.40245,
+            "change_stance": 13.427979999999998,
+            "register_support_surface": 0.38398,
+            "generate_grasps": 5.94349
+          },
+          "elapsed_sim_s": 43.55999999999395
+        }
+      }
+    },
+    {
+      "tag": "h66",
+      "scope": "complete-oven",
+      "program": "f7f06137add132ddba34342037a4361d8d5c7ae883c23eb465b1b35fa6f85bfe",
+      "archive": "2b58b62d4ed41ef9d60d05719aafbcdcc7385b1267bd1df3a720f759fdd2e59b",
+      "full_s": 30.158532079003635,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 29.4429,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.5784899999999995,
+          "breakdown_lower_s": {
+            "observe": 7.5784899999999995
+          },
+          "elapsed_sim_s": 5.060000000000592
+        }
+      }
+    },
+    {
+      "tag": "h67",
+      "scope": "complete-oven",
+      "program": "e123e490c8c7dd41cd171ce8982cdd5dcdfcf290ec91d49aae708bbb9f84bb92",
+      "archive": "c72df65a9dc7d4951be1d3e48b2df8d829046547403c512557a5da6488e3a5e9",
+      "full_s": 30.744205944996793,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 30.0269,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.42049,
+          "breakdown_lower_s": {
+            "observe": 8.42049
+          },
+          "elapsed_sim_s": 5.860000000000433
+        }
+      }
+    },
+    {
+      "tag": "h68",
+      "scope": "complete-oven",
+      "program": "e2090147d2496bcc05520e83e124eb724d932ccad3ffaa3daca79d77bb33db48",
+      "archive": "8173cf2987bb026f103fb614931cb0c6aea5c8ed108643f1a02ba6ddac772dfe",
+      "full_s": 32.19813299999805,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 31.492899999999995,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.62149,
+          "breakdown_lower_s": {
+            "observe": 7.62149
+          },
+          "elapsed_sim_s": 5.080000000000588
+        }
+      }
+    },
+    {
+      "tag": "h69",
+      "scope": "complete-oven",
+      "program": "f9b40bcbc74fdea29a4ca76d8fee165602414b630354869594a2f9e2b1cc213a",
+      "archive": "4a0ee10d3ff80a206be472032b86e999228df4f8fd6db1739c97806ca94c94b9",
+      "full_s": 45.9421551770065,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 45.009879999999995,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.29349,
+          "breakdown_lower_s": {
+            "observe": 8.29349
+          },
+          "elapsed_sim_s": 5.800000000000445
+        }
+      }
+    },
+    {
+      "tag": "h70",
+      "scope": "complete-oven",
+      "program": "51170e6e1e2592860e42dbba1cca03e621a4502953162f070c1cd471208132b6",
+      "archive": "d8415d02e69e1082a0215e9019fd553cb2196fad55b5484d485608a95fe71e7a",
+      "full_s": 62.406174855990685,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 61.150800000000004,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.24749,
+          "breakdown_lower_s": {
+            "observe": 7.24749
+          },
+          "elapsed_sim_s": 4.940000000000595
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 45.91084,
+          "breakdown_lower_s": {
+            "observe": 20.03596,
+            "preview_bimanual": 1.80549,
+            "move_bimanual": 5.006489999999999,
+            "hold": 2.3354500000000002,
+            "change_stance": 14.33198,
+            "register_support_surface": 0.03898,
+            "generate_grasps": 2.3564900000000004
+          },
+          "elapsed_sim_s": 32.680000000003844
+        },
+        "first_grasp_preview": {
+          "sequence": 18,
+          "services_lower_s": 55.91282,
+          "breakdown_lower_s": {
+            "observe": 20.03596,
+            "preview_bimanual": 5.44798,
+            "move_bimanual": 5.006489999999999,
+            "hold": 2.3354500000000002,
+            "change_stance": 14.33198,
+            "register_support_surface": 0.03898,
+            "generate_grasps": 8.71598
+          },
+          "elapsed_sim_s": 39.559999999997586
+        }
+      }
+    },
+    {
+      "tag": "h71",
+      "scope": "complete-oven",
+      "program": "107faa580e017bea32953d9a0b5fbada49df6ff6fc249564c8f9d5c6aca17e7e",
+      "archive": "ca3f99238fb4b2cd435d464edf5ec4ba9ec1c213fd6ff05a8bcc420f6b47aa21",
+      "full_s": 94.43028231999779,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 92.54719,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.2964899999999995,
+          "breakdown_lower_s": {
+            "observe": 7.2964899999999995
+          },
+          "elapsed_sim_s": 4.900000000000588
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 44.60635,
+          "breakdown_lower_s": {
+            "observe": 19.446959999999997,
+            "preview_bimanual": 2.0824900000000004,
+            "move_bimanual": 5.381489999999999,
+            "hold": 1.9599600000000001,
+            "change_stance": 13.90598,
+            "register_support_surface": 0.08898,
+            "generate_grasps": 1.74049
+          },
+          "elapsed_sim_s": 31.760000000004684
+        },
+        "first_grasp_preview": {
+          "sequence": 18,
+          "services_lower_s": 56.93682,
+          "breakdown_lower_s": {
+            "observe": 19.446959999999997,
+            "preview_bimanual": 6.0919799999999995,
+            "move_bimanual": 5.381489999999999,
+            "hold": 1.9599600000000001,
+            "change_stance": 13.90598,
+            "register_support_surface": 0.08898,
+            "generate_grasps": 10.06147
+          },
+          "elapsed_sim_s": 40.17999999999702
+        }
+      }
+    },
+    {
+      "tag": "h72",
+      "scope": "complete-oven",
+      "program": "5c22bec27e9d3333eef66257a3740b647d7cb174d8b473d0046f549fcbb87ec1",
+      "archive": "de297d19e123c96970490c5c0c1cf66c710f2fdabfa13e930750aa446a042bae",
+      "full_s": 69.96702955299406,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 68.74629000000002,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.69249,
+          "breakdown_lower_s": {
+            "observe": 8.69249
+          },
+          "elapsed_sim_s": 5.760000000000453
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 55.18435,
+          "breakdown_lower_s": {
+            "observe": 24.517959999999995,
+            "preview_bimanual": 1.8754899999999999,
+            "move_bimanual": 5.24649,
+            "hold": 2.06296,
+            "change_stance": 15.05598,
+            "register_support_surface": 0.14398,
+            "generate_grasps": 6.28149
+          },
+          "elapsed_sim_s": 37.27999999999966
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 59.887840000000004,
+          "breakdown_lower_s": {
+            "observe": 24.517959999999995,
+            "preview_bimanual": 6.57898,
+            "move_bimanual": 5.24649,
+            "hold": 2.06296,
+            "change_stance": 15.05598,
+            "register_support_surface": 0.14398,
+            "generate_grasps": 6.28149
+          },
+          "elapsed_sim_s": 40.319999999996895
+        }
+      }
+    },
+    {
+      "tag": "h74",
+      "scope": "complete-oven",
+      "program": "39f34c8a409369189f4d3449d0ba20705d2120933c98928363d5e7646e59b968",
+      "archive": "9598d947b6b6582dbf7af36bda5d6b409a9fa86044f6adfce23fd79cda4f6922",
+      "full_s": 92.74128932699386,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 90.8167,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.9854899999999995,
+          "breakdown_lower_s": {
+            "observe": 7.9854899999999995
+          },
+          "elapsed_sim_s": 5.280000000000548
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 48.33235,
+          "breakdown_lower_s": {
+            "observe": 21.826959999999996,
+            "preview_bimanual": 2.17449,
+            "move_bimanual": 5.28749,
+            "hold": 1.9259600000000001,
+            "change_stance": 13.63598,
+            "register_support_surface": 0.04198,
+            "generate_grasps": 3.43949
+          },
+          "elapsed_sim_s": 33.52000000000308
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 52.946839999999995,
+          "breakdown_lower_s": {
+            "observe": 21.826959999999996,
+            "preview_bimanual": 6.7889800000000005,
+            "move_bimanual": 5.28749,
+            "hold": 1.9259600000000001,
+            "change_stance": 13.63598,
+            "register_support_surface": 0.04198,
+            "generate_grasps": 3.43949
+          },
+          "elapsed_sim_s": 36.560000000000315
+        }
+      }
+    },
+    {
+      "tag": "h75",
+      "scope": "complete-oven",
+      "program": "18a8fb79d9fe7a6cd0bb3a9badf4d64bb9d3a2a889aa7d0a6f53aed84d5ccacb",
+      "archive": "6bf8d9e01d4b14700be004c9de7c54e4233e8d4448a71d1bac5cdc1886a0b763",
+      "full_s": 72.54539951100014,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 71.25478,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.73749,
+          "breakdown_lower_s": {
+            "observe": 7.73749
+          },
+          "elapsed_sim_s": 5.040000000000596
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 58.34584,
+          "breakdown_lower_s": {
+            "observe": 27.16796,
+            "preview_bimanual": 1.91649,
+            "move_bimanual": 5.33949,
+            "hold": 2.5824499999999997,
+            "change_stance": 14.351980000000001,
+            "register_support_surface": 0.38998,
+            "generate_grasps": 6.59749
+          },
+          "elapsed_sim_s": 39.71999999999744
+        },
+        "first_grasp_preview": {
+          "sequence": 17,
+          "services_lower_s": 63.354330000000004,
+          "breakdown_lower_s": {
+            "observe": 27.16796,
+            "preview_bimanual": 6.92498,
+            "move_bimanual": 5.33949,
+            "hold": 2.5824499999999997,
+            "change_stance": 14.351980000000001,
+            "register_support_surface": 0.38998,
+            "generate_grasps": 6.59749
+          },
+          "elapsed_sim_s": 42.959999999994494
+        }
+      }
+    },
+    {
+      "tag": "h76",
+      "scope": "complete-oven",
+      "program": "0302c39519dd053f1eabeaa625b3f24eabf24f693e925d71cb48e99a2a379a11",
+      "archive": "acd28961318c64b241ddd63fc6594efcfbcb13f9e87915f04c5d11ad1e7ccf93",
+      "full_s": 92.4546360319946,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 90.83123,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.39149,
+          "breakdown_lower_s": {
+            "observe": 8.39149
+          },
+          "elapsed_sim_s": 5.800000000000445
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 54.75934999999999,
+          "breakdown_lower_s": {
+            "observe": 24.788959999999996,
+            "preview_bimanual": 2.0914900000000003,
+            "move_bimanual": 5.58249,
+            "hold": 1.90196,
+            "change_stance": 14.02598,
+            "register_support_surface": 0.08798,
+            "generate_grasps": 6.2804899999999995
+          },
+          "elapsed_sim_s": 39.25999999999786
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 59.55483999999999,
+          "breakdown_lower_s": {
+            "observe": 24.788959999999996,
+            "preview_bimanual": 6.88698,
+            "move_bimanual": 5.58249,
+            "hold": 1.90196,
+            "change_stance": 14.02598,
+            "register_support_surface": 0.08798,
+            "generate_grasps": 6.2804899999999995
+          },
+          "elapsed_sim_s": 42.519999999994894
+        }
+      }
+    },
+    {
+      "tag": "h77",
+      "scope": "complete-oven",
+      "program": "52b5e9362193dcfeb106a08a57b7ac7d913f156b14ce0a2d48fd2e5dc3bd831b",
+      "archive": "b6c79817d0ca73595c687183cc5f0e8d915d9e75c21632a02daba1ed966dd9e6",
+      "full_s": 60.458412084000884,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 59.32081999999998,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.64949,
+          "breakdown_lower_s": {
+            "observe": 7.64949
+          },
+          "elapsed_sim_s": 5.200000000000564
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 49.09134999999999,
+          "breakdown_lower_s": {
+            "observe": 21.21296,
+            "preview_bimanual": 2.16249,
+            "move_bimanual": 5.2514899999999995,
+            "hold": 1.86696,
+            "change_stance": 13.88098,
+            "register_support_surface": 0.12998,
+            "generate_grasps": 4.5864899999999995
+          },
+          "elapsed_sim_s": 34.96000000000177
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 55.41283999999999,
+          "breakdown_lower_s": {
+            "observe": 21.21296,
+            "preview_bimanual": 8.483979999999999,
+            "move_bimanual": 5.2514899999999995,
+            "hold": 1.86696,
+            "change_stance": 13.88098,
+            "register_support_surface": 0.12998,
+            "generate_grasps": 4.5864899999999995
+          },
+          "elapsed_sim_s": 39.35999999999777
+        }
+      }
+    },
+    {
+      "tag": "h78",
+      "scope": "complete-oven",
+      "program": "16a2d0a11f521977444988b9d66a46e9b3e7b30dedde0b8129af2391b930b6b0",
+      "archive": "0adcaaaf719b11609037d5d93dc04b5cb35aee223fa6c53fb02f06f5dbc4c631",
+      "full_s": 64.80238942900905,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 63.549310000000006,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.40049,
+          "breakdown_lower_s": {
+            "observe": 7.40049
+          },
+          "elapsed_sim_s": 4.960000000000598
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 51.808840000000004,
+          "breakdown_lower_s": {
+            "observe": 20.05596,
+            "preview_bimanual": 2.27149,
+            "move_bimanual": 5.42549,
+            "hold": 2.4194500000000003,
+            "change_stance": 13.66198,
+            "register_support_surface": 0.37098,
+            "generate_grasps": 7.60349
+          },
+          "elapsed_sim_s": 36.120000000000715
+        },
+        "first_grasp_preview": {
+          "sequence": 17,
+          "services_lower_s": 55.543330000000005,
+          "breakdown_lower_s": {
+            "observe": 20.05596,
+            "preview_bimanual": 6.00598,
+            "move_bimanual": 5.42549,
+            "hold": 2.4194500000000003,
+            "change_stance": 13.66198,
+            "register_support_surface": 0.37098,
+            "generate_grasps": 7.60349
+          },
+          "elapsed_sim_s": 38.73999999999833
+        }
+      }
+    },
+    {
+      "tag": "h79",
+      "scope": "complete-oven",
+      "program": "35d28da07c9ea9520bc0d67a5552919294f132748dfe374ec6153670ffe1458f",
+      "archive": "f02167b0b4370a16cceb334f259a5b264cf3a776526b94a52634a3d907be36cc",
+      "full_s": 87.81371574199875,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 86.17122999999998,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.09149,
+          "breakdown_lower_s": {
+            "observe": 8.09149
+          },
+          "elapsed_sim_s": 5.260000000000552
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 48.60935,
+          "breakdown_lower_s": {
+            "observe": 21.66096,
+            "preview_bimanual": 1.37049,
+            "move_bimanual": 5.253489999999999,
+            "hold": 1.90096,
+            "change_stance": 13.52198,
+            "register_support_surface": 0.31998,
+            "generate_grasps": 4.58149
+          },
+          "elapsed_sim_s": 33.66000000000295
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 52.610839999999996,
+          "breakdown_lower_s": {
+            "observe": 21.66096,
+            "preview_bimanual": 5.37198,
+            "move_bimanual": 5.253489999999999,
+            "hold": 1.90096,
+            "change_stance": 13.52198,
+            "register_support_surface": 0.31998,
+            "generate_grasps": 4.58149
+          },
+          "elapsed_sim_s": 36.240000000000606
+        }
+      }
+    },
+    {
+      "tag": "h80",
+      "scope": "complete-oven",
+      "program": "38eeac0c2a23999a157a5f862aa2397dffe1d5467587d836405e060ff219bf3d",
+      "archive": "19a281e1817d0643fdac3eaaffb690e631c6b8709fc9229d86198c062a7663ee",
+      "full_s": 68.04788185599318,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 66.90481999999999,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 8.06149,
+          "breakdown_lower_s": {
+            "observe": 8.06149
+          },
+          "elapsed_sim_s": 5.42000000000052
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 52.35734999999999,
+          "breakdown_lower_s": {
+            "observe": 23.901959999999995,
+            "preview_bimanual": 2.0554900000000003,
+            "move_bimanual": 4.8764899999999995,
+            "hold": 1.99296,
+            "change_stance": 14.98598,
+            "register_support_surface": 0.033979999999999996,
+            "generate_grasps": 4.51049
+          },
+          "elapsed_sim_s": 35.900000000000915
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 62.25883999999999,
+          "breakdown_lower_s": {
+            "observe": 23.901959999999995,
+            "preview_bimanual": 11.95698,
+            "move_bimanual": 4.8764899999999995,
+            "hold": 1.99296,
+            "change_stance": 14.98598,
+            "register_support_surface": 0.033979999999999996,
+            "generate_grasps": 4.51049
+          },
+          "elapsed_sim_s": 42.87999999999457
+        }
+      }
+    },
+    {
+      "tag": "h82",
+      "scope": "complete-oven",
+      "program": "ef67338e71788f088252d0726809533ebb5bcbe8f04a42c64a12bd5b45c31a17",
+      "archive": "d59952595b88a0c56266e096ad52da4cc1dbb464044d30ac38846fef93322309",
+      "full_s": 69.34339842200279,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 68.10782,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 9.43949,
+          "breakdown_lower_s": {
+            "observe": 9.43949
+          },
+          "elapsed_sim_s": 6.660000000000274
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 57.48835,
+          "breakdown_lower_s": {
+            "observe": 28.18796,
+            "preview_bimanual": 2.1754900000000004,
+            "move_bimanual": 5.58549,
+            "hold": 2.00596,
+            "change_stance": 13.89698,
+            "register_support_surface": 0.08798,
+            "generate_grasps": 5.54849
+          },
+          "elapsed_sim_s": 39.93999999999724
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 62.90183999999999,
+          "breakdown_lower_s": {
+            "observe": 28.18796,
+            "preview_bimanual": 7.588979999999999,
+            "move_bimanual": 5.58549,
+            "hold": 2.00596,
+            "change_stance": 13.89698,
+            "register_support_surface": 0.08798,
+            "generate_grasps": 5.54849
+          },
+          "elapsed_sim_s": 43.47999999999402
+        }
+      }
+    },
+    {
+      "tag": "h85",
+      "scope": "complete-oven",
+      "program": "93e3bb44983cccf60d1aa6812197684b782a1ffdaa4649c314acaf9384d80d95",
+      "archive": "2f9eb70bf34cb5ecf33acbec46c1e64ca8afc234b1c1574009f9bb3008421340",
+      "full_s": 104.89054869199754,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 103.20772,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.769489999999999,
+          "breakdown_lower_s": {
+            "observe": 7.769489999999999
+          },
+          "elapsed_sim_s": 5.22000000000056
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 48.101839999999996,
+          "breakdown_lower_s": {
+            "observe": 19.781959999999998,
+            "preview_bimanual": 2.04549,
+            "move_bimanual": 5.14949,
+            "hold": 2.3794500000000003,
+            "change_stance": 13.784980000000001,
+            "register_support_surface": 0.13598000000000002,
+            "generate_grasps": 4.82449
+          },
+          "elapsed_sim_s": 34.30000000000237
+        },
+        "first_grasp_preview": {
+          "sequence": 17,
+          "services_lower_s": 52.514329999999994,
+          "breakdown_lower_s": {
+            "observe": 19.781959999999998,
+            "preview_bimanual": 6.45798,
+            "move_bimanual": 5.14949,
+            "hold": 2.3794500000000003,
+            "change_stance": 13.784980000000001,
+            "register_support_surface": 0.13598000000000002,
+            "generate_grasps": 4.82449
+          },
+          "elapsed_sim_s": 37.51999999999944
+        }
+      }
+    },
+    {
+      "tag": "h86",
+      "scope": "complete-oven",
+      "program": "d88fb20ba08ac8974d4ecfe3ca406ba64121f85ea316d949f98e62d9c5e572b1",
+      "archive": "9ae9d885d916f2bee87dcb302247edfc530e53a5782169a1cd78289e5bce9452",
+      "full_s": 67.11733109700435,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 65.90382,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.56649,
+          "breakdown_lower_s": {
+            "observe": 7.56649
+          },
+          "elapsed_sim_s": 5.100000000000584
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 49.86534999999999,
+          "breakdown_lower_s": {
+            "observe": 19.84196,
+            "preview_bimanual": 2.2074900000000004,
+            "move_bimanual": 5.29849,
+            "hold": 2.02596,
+            "change_stance": 13.752979999999999,
+            "register_support_surface": 0.09398000000000001,
+            "generate_grasps": 6.644489999999999
+          },
+          "elapsed_sim_s": 35.16000000000159
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 58.04283999999999,
+          "breakdown_lower_s": {
+            "observe": 19.84196,
+            "preview_bimanual": 10.38498,
+            "move_bimanual": 5.29849,
+            "hold": 2.02596,
+            "change_stance": 13.752979999999999,
+            "register_support_surface": 0.09398000000000001,
+            "generate_grasps": 6.644489999999999
+          },
+          "elapsed_sim_s": 40.81999999999644
+        }
+      }
+    },
+    {
+      "tag": "h87",
+      "scope": "complete-oven",
+      "program": "c9b24238c3f8577dfad679ed7628023f1f28c6ead0ab535025340a2c4ee86637",
+      "archive": "6d34eabed0dab3a3fec4d8fc870327dbfb4198380a68c1fa52e1af1496e674b7",
+      "full_s": 38.30544652600656,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 37.53239,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.46249,
+          "breakdown_lower_s": {
+            "observe": 7.46249
+          },
+          "elapsed_sim_s": 5.0200000000006
+        }
+      }
+    },
+    {
+      "tag": "h89",
+      "scope": "complete-oven",
+      "program": "1ddc5582131589e42f55dcec9485b8665710c11402f24985d33cebf0c703de0d",
+      "archive": "595d2211c8dc840f974b88858021ac2f785bf202d2bf2dc16c7d60ee04bd0eba",
+      "full_s": 86.40415827299876,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 84.84122999999998,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.98149,
+          "breakdown_lower_s": {
+            "observe": 7.98149
+          },
+          "elapsed_sim_s": 5.440000000000516
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 49.34635,
+          "breakdown_lower_s": {
+            "observe": 20.51396,
+            "preview_bimanual": 2.0914900000000003,
+            "move_bimanual": 5.33549,
+            "hold": 1.8109600000000001,
+            "change_stance": 14.040980000000001,
+            "register_support_surface": 0.03998,
+            "generate_grasps": 5.51349
+          },
+          "elapsed_sim_s": 35.28000000000148
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 56.73784,
+          "breakdown_lower_s": {
+            "observe": 20.51396,
+            "preview_bimanual": 9.482980000000001,
+            "move_bimanual": 5.33549,
+            "hold": 1.8109600000000001,
+            "change_stance": 14.040980000000001,
+            "register_support_surface": 0.03998,
+            "generate_grasps": 5.51349
+          },
+          "elapsed_sim_s": 40.439999999996786
+        }
+      }
+    },
+    {
+      "tag": "h91",
+      "scope": "complete-oven",
+      "program": "89f2ecb180a9dd7ec39ee2582aae429574eec57367188de9f6d668cd9c4acf90",
+      "archive": "3645d6834f5dfc6f310b1b3530ffb28368b327412802173ebe7286f4a517da95",
+      "full_s": 64.34985580301145,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 63.13982000000001,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.41749,
+          "breakdown_lower_s": {
+            "observe": 7.41749
+          },
+          "elapsed_sim_s": 5.040000000000596
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 48.82835,
+          "breakdown_lower_s": {
+            "observe": 19.80696,
+            "preview_bimanual": 1.68349,
+            "move_bimanual": 5.240489999999999,
+            "hold": 1.95296,
+            "change_stance": 13.852979999999999,
+            "register_support_surface": 0.13298,
+            "generate_grasps": 6.15849
+          },
+          "elapsed_sim_s": 34.6000000000021
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 55.70884,
+          "breakdown_lower_s": {
+            "observe": 19.80696,
+            "preview_bimanual": 8.56398,
+            "move_bimanual": 5.240489999999999,
+            "hold": 1.95296,
+            "change_stance": 13.852979999999999,
+            "register_support_surface": 0.13298,
+            "generate_grasps": 6.15849
+          },
+          "elapsed_sim_s": 39.59999999999755
+        }
+      }
+    },
+    {
+      "tag": "h94",
+      "scope": "complete-oven",
+      "program": "041c891d6b730eec7f67fbf251de8e86c9349bc0200852c875e1ad08b72d6464",
+      "archive": "c7e81af9112950659e422412884d4df0698a34b60acb058cb9cd6357fcef2fc8",
+      "full_s": 85.35724211299384,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 84.05629,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.87749,
+          "breakdown_lower_s": {
+            "observe": 7.87749
+          },
+          "elapsed_sim_s": 5.32000000000054
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 65.63435,
+          "breakdown_lower_s": {
+            "observe": 36.479960000000005,
+            "preview_bimanual": 2.1274900000000003,
+            "move_bimanual": 5.309489999999999,
+            "hold": 2.00296,
+            "change_stance": 14.07298,
+            "register_support_surface": 0.09298000000000001,
+            "generate_grasps": 5.54849
+          },
+          "elapsed_sim_s": 44.67999999999293
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 74.66984,
+          "breakdown_lower_s": {
+            "observe": 36.479960000000005,
+            "preview_bimanual": 11.16298,
+            "move_bimanual": 5.309489999999999,
+            "hold": 2.00296,
+            "change_stance": 14.07298,
+            "register_support_surface": 0.09298000000000001,
+            "generate_grasps": 5.54849
+          },
+          "elapsed_sim_s": 50.89999999998727
+        }
+      }
+    },
+    {
+      "tag": "h96",
+      "scope": "complete-oven",
+      "program": "6bd553bf24e9ebebb27604bc4c82d19fd568c4b533df8bcdf31652ac0abd3de8",
+      "archive": "711e8e2cd5743eff783f9c4a628a9bebaedbe6a8f03e556cff3124fec268a430",
+      "full_s": 94.74905574800505,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 92.83569999999997,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.70249,
+          "breakdown_lower_s": {
+            "observe": 7.70249
+          },
+          "elapsed_sim_s": 5.180000000000568
+        },
+        "first_solve": {
+          "sequence": 16,
+          "services_lower_s": 49.97483999999999,
+          "breakdown_lower_s": {
+            "observe": 20.03896,
+            "preview_bimanual": 2.08149,
+            "move_bimanual": 5.2644899999999994,
+            "hold": 2.4564500000000002,
+            "change_stance": 14.235979999999998,
+            "register_support_surface": 0.08498,
+            "generate_grasps": 5.8124899999999995
+          },
+          "elapsed_sim_s": 35.460000000001315
+        },
+        "first_grasp_preview": {
+          "sequence": 17,
+          "services_lower_s": 55.26232999999999,
+          "breakdown_lower_s": {
+            "observe": 20.03896,
+            "preview_bimanual": 7.3689800000000005,
+            "move_bimanual": 5.2644899999999994,
+            "hold": 2.4564500000000002,
+            "change_stance": 14.235979999999998,
+            "register_support_surface": 0.08498,
+            "generate_grasps": 5.8124899999999995
+          },
+          "elapsed_sim_s": 39.15999999999795
+        }
+      }
+    },
+    {
+      "tag": "h97",
+      "scope": "complete-oven",
+      "program": "f062c73e6970f118c9331d2aa97c32cb9d99b38b7c29d39eb7e185a25aa07974",
+      "archive": "71e69ca47f4b5eeaaf3a9061aa40925586626237d22b13882e4c906e9f62a4c6",
+      "full_s": 92.28564248599287,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 90.59123,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.66649,
+          "breakdown_lower_s": {
+            "observe": 7.66649
+          },
+          "elapsed_sim_s": 5.160000000000572
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 50.31935,
+          "breakdown_lower_s": {
+            "observe": 20.15296,
+            "preview_bimanual": 2.2474900000000004,
+            "move_bimanual": 5.29049,
+            "hold": 1.89696,
+            "change_stance": 13.922979999999999,
+            "register_support_surface": 0.08898,
+            "generate_grasps": 6.7194899999999995
+          },
+          "elapsed_sim_s": 35.580000000001206
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 55.75284,
+          "breakdown_lower_s": {
+            "observe": 20.15296,
+            "preview_bimanual": 7.68098,
+            "move_bimanual": 5.29049,
+            "hold": 1.89696,
+            "change_stance": 13.922979999999999,
+            "register_support_surface": 0.08898,
+            "generate_grasps": 6.7194899999999995
+          },
+          "elapsed_sim_s": 39.439999999997696
+        }
+      }
+    },
+    {
+      "tag": "h98",
+      "scope": "complete-oven",
+      "program": "2c88d7c0212efef9c695a9fa3d0c304f948d5341f48aca5827b7b91a6b4f00a5",
+      "archive": "c3cfa39aa57103aeee960d326e44fa7acf8a225dfe7899011f1d165ad3951a4e",
+      "full_s": 64.21989686500456,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 62.962819999999994,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.6954899999999995,
+          "breakdown_lower_s": {
+            "observe": 7.6954899999999995
+          },
+          "elapsed_sim_s": 5.22000000000056
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 49.59135,
+          "breakdown_lower_s": {
+            "observe": 19.89396,
+            "preview_bimanual": 2.08849,
+            "move_bimanual": 4.833489999999999,
+            "hold": 1.8509600000000002,
+            "change_stance": 14.084979999999998,
+            "register_support_surface": 0.13698000000000002,
+            "generate_grasps": 6.70249
+          },
+          "elapsed_sim_s": 35.340000000001424
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 56.153839999999995,
+          "breakdown_lower_s": {
+            "observe": 19.89396,
+            "preview_bimanual": 8.65098,
+            "move_bimanual": 4.833489999999999,
+            "hold": 1.8509600000000002,
+            "change_stance": 14.084979999999998,
+            "register_support_surface": 0.13698000000000002,
+            "generate_grasps": 6.70249
+          },
+          "elapsed_sim_s": 39.999999999997186
+        }
+      }
+    },
+    {
+      "tag": "h99",
+      "scope": "complete-oven",
+      "program": "82d3e8babe8adc952f2694dcb0ef1111f5459346d6dca055785b6e38919a5276",
+      "archive": "cd0f5920872260788a97f6b5f83b4a98deaa175e81bd5c710b8455d810fc231c",
+      "full_s": 61.72647163798683,
+      "timed_accepted": false,
+      "demo_s": 16.767,
+      "service_floor_s": 60.55082000000001,
+      "events": {
+        "first_exposure": {
+          "sequence": 1,
+          "services_lower_s": 7.6474899999999995,
+          "breakdown_lower_s": {
+            "observe": 7.6474899999999995
+          },
+          "elapsed_sim_s": 5.160000000000572
+        },
+        "first_solve": {
+          "sequence": 15,
+          "services_lower_s": 49.89435,
+          "breakdown_lower_s": {
+            "observe": 20.40496,
+            "preview_bimanual": 2.13249,
+            "move_bimanual": 5.36249,
+            "hold": 2.05396,
+            "change_stance": 13.890979999999999,
+            "register_support_surface": 0.08898,
+            "generate_grasps": 5.96049
+          },
+          "elapsed_sim_s": 35.28000000000148
+        },
+        "first_grasp_preview": {
+          "sequence": 16,
+          "services_lower_s": 55.908840000000005,
+          "breakdown_lower_s": {
+            "observe": 20.40496,
+            "preview_bimanual": 8.14698,
+            "move_bimanual": 5.36249,
+            "hold": 2.05396,
+            "change_stance": 13.890979999999999,
+            "register_support_surface": 0.08898,
+            "generate_grasps": 5.96049
+          },
+          "elapsed_sim_s": 39.51999999999762
+        }
+      }
+    }
+  ]
+}

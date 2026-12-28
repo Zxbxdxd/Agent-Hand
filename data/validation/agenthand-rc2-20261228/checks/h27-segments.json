@@ -1,0 +1,1781 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "0da4e5e56fc95bb28bdba300",
+      "depth_points": 15339,
+      "shutter_ns": 33420000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 270659,
+        "native_points": 348160,
+        "additional_measurements": 77501,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "original_id": "agent_hand-406d09c10878e0473bc7be42be33923748c3e78aefea78440ec64627a62a0f58",
+    "evaluated_id": "agent_hand-406d09c10878e0473bc7be42be33923748c3e78aefea78440ec64627a62a0f58",
+    "matched_id": true,
+    "current_approval": false,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "original_sequence": 19,
+    "expected_samples": [
+      90,
+      74
+    ],
+    "expected_trajectory": [
+      "fa62d97ddba9ce395bd34cac48bf2368426d084c0d2ae0b68e52194b40bc2d1c",
+      "b1ea0e9094a6d51f6e53ab83a41fd04c0eb49184607b20a37a4a59e489748af7"
+    ],
+    "observed_samples": [
+      127,
+      170,
+      79
+    ],
+    "observed_trajectory": [
+      "4662175c408075e1965acf0574819fdd74b1ea6b5ef90d94056e55e319608bc0",
+      "a881dbe50251f39987dd94b9feafed6be07967a7b930bc71cd50a71aaaef18e0",
+      "41a51a576c2dba4a3fac80f2e392591fec9f8744355e251b4b83e92c54f6cd65"
+    ],
+    "same_trajectory": false,
+    "scope": "current_exposure_kinematic_comparison_only",
+    "samples": [
+      {
+        "fraction": 0.6,
+        "direction": [
+          0.65,
+          -0.9,
+          0.15
+        ],
+        "delta_m": [
+          -0.006129410671278361,
+          -0.0025550158340375702,
+          0.005076069149144868
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "6678a548ce2f43bc5da25d9ff08586276cd5457f47d5cacd5ac04e2c2e5a167a",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.206,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "db2e8a3fb63f5628a1aeb207bc4235e5bc9f477e2b4ca82b28aac7022b7733d2",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.206,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "d971a18de3db911ecb8d1f84a3c8b69f26d82851f813817d48f4ee3a4c687897",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.349,
+            "same_prefix": false
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "b1cee50e0f84cfb994b4e5628882e629635655706d96e828aeeec058180e907c",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.248,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "2c37266646528131831bc69d72a3681c084b7cd24eb9abbca904a47112344689",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.214,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "25d0216001c3b99268452c083b3267bd8c869026bfb50e90523eaf3a4225fad9",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.219,
+            "same_prefix": true
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 1071,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1071
+        }
+      },
+      {
+        "fraction": 0.6,
+        "direction": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "delta_m": [
+          -0.006129410671278361,
+          -0.0025550158340375702,
+          0.005076069149144868
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "6678a548ce2f43bc5da25d9ff08586276cd5457f47d5cacd5ac04e2c2e5a167a",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.167,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2618,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2618
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1275,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1275
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "db2e8a3fb63f5628a1aeb207bc4235e5bc9f477e2b4ca82b28aac7022b7733d2",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.256,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 3094,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 3094
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1377,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1377
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "d971a18de3db911ecb8d1f84a3c8b69f26d82851f813817d48f4ee3a4c687897",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.162,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2856,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2856
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 986,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 986
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "b1cee50e0f84cfb994b4e5628882e629635655706d96e828aeeec058180e907c",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.187,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "2c37266646528131831bc69d72a3681c084b7cd24eb9abbca904a47112344689",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.165,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 3009,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 3009
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1275,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1275
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "25d0216001c3b99268452c083b3267bd8c869026bfb50e90523eaf3a4225fad9",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.154,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2805,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2805
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1156,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1156
+              }
+            ]
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 1275,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1275
+        }
+      },
+      {
+        "fraction": 0.6,
+        "direction": [
+          0.5,
+          0.95,
+          -0.1
+        ],
+        "delta_m": [
+          -0.006129410671278361,
+          -0.0025550158340375702,
+          0.005076069149144868
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "6678a548ce2f43bc5da25d9ff08586276cd5457f47d5cacd5ac04e2c2e5a167a",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.131,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "db2e8a3fb63f5628a1aeb207bc4235e5bc9f477e2b4ca82b28aac7022b7733d2",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.161,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "d971a18de3db911ecb8d1f84a3c8b69f26d82851f813817d48f4ee3a4c687897",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.134,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "b1cee50e0f84cfb994b4e5628882e629635655706d96e828aeeec058180e907c",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.207,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "2c37266646528131831bc69d72a3681c084b7cd24eb9abbca904a47112344689",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.14,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "25d0216001c3b99268452c083b3267bd8c869026bfb50e90523eaf3a4225fad9",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.125,
+            "same_prefix": true
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 1241,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1241
+        }
+      },
+      {
+        "fraction": 0.6,
+        "direction": [
+          1.0,
+          -0.2,
+          -0.25
+        ],
+        "delta_m": [
+          -0.006129410671278361,
+          -0.0025550158340375702,
+          0.005076069149144868
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "6678a548ce2f43bc5da25d9ff08586276cd5457f47d5cacd5ac04e2c2e5a167a",
+            "whole": false,
+            "whole_issues": [
+              "bent_wrist",
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.121,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "db2e8a3fb63f5628a1aeb207bc4235e5bc9f477e2b4ca82b28aac7022b7733d2",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.152,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "d971a18de3db911ecb8d1f84a3c8b69f26d82851f813817d48f4ee3a4c687897",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.117,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "b1cee50e0f84cfb994b4e5628882e629635655706d96e828aeeec058180e907c",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.161,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "2c37266646528131831bc69d72a3681c084b7cd24eb9abbca904a47112344689",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.126,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "25d0216001c3b99268452c083b3267bd8c869026bfb50e90523eaf3a4225fad9",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.117,
+            "same_prefix": true
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 1122,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1122
+        }
+      },
+      {
+        "fraction": 1.0,
+        "direction": [
+          0.65,
+          -0.9,
+          0.15
+        ],
+        "delta_m": [
+          -0.006432666183031363,
+          -0.002681426459111006,
+          0.005327210087494901
+        ],
+        "samples": [],
+        "qualifies_for_dispatch": false,
+        "failure": "no_entry"
+      },
+      {
+        "fraction": 1.0,
+        "direction": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "delta_m": [
+          -0.006432666183031363,
+          -0.002681426459111006,
+          0.005327210087494901
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "6678a548ce2f43bc5da25d9ff08586276cd5457f47d5cacd5ac04e2c2e5a167a",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.175,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 3247,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 3247
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 986,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 986
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "db2e8a3fb63f5628a1aeb207bc4235e5bc9f477e2b4ca82b28aac7022b7733d2",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.184,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2788,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2788
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1241,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1241
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "d971a18de3db911ecb8d1f84a3c8b69f26d82851f813817d48f4ee3a4c687897",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.175,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2873,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2873
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1105,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1105
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "b1cee50e0f84cfb994b4e5628882e629635655706d96e828aeeec058180e907c",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.185,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "2c37266646528131831bc69d72a3681c084b7cd24eb9abbca904a47112344689",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.174,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 3179,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 3179
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1190,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1190
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "25d0216001c3b99268452c083b3267bd8c869026bfb50e90523eaf3a4225fad9",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.16,
+            "same_prefix": true
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 1190,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1190
+        }
+      },
+      {
+        "fraction": 1.0,
+        "direction": [
+          0.5,
+          0.95,
+          -0.1
+        ],
+        "delta_m": [
+          -0.006432666183031363,
+          -0.002681426459111006,
+          0.005327210087494901
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "6678a548ce2f43bc5da25d9ff08586276cd5457f47d5cacd5ac04e2c2e5a167a",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.132,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "db2e8a3fb63f5628a1aeb207bc4235e5bc9f477e2b4ca82b28aac7022b7733d2",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.164,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "d971a18de3db911ecb8d1f84a3c8b69f26d82851f813817d48f4ee3a4c687897",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.149,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "b1cee50e0f84cfb994b4e5628882e629635655706d96e828aeeec058180e907c",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.168,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "2c37266646528131831bc69d72a3681c084b7cd24eb9abbca904a47112344689",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.162,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "25d0216001c3b99268452c083b3267bd8c869026bfb50e90523eaf3a4225fad9",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.136,
+            "same_prefix": true
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 1224,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1224
+        }
+      },
+      {
+        "fraction": 1.0,
+        "direction": [
+          1.0,
+          -0.2,
+          -0.25
+        ],
+        "delta_m": [
+          -0.006432666183031363,
+          -0.002681426459111006,
+          0.005327210087494901
+        ],
+        "samples": [],
+        "qualifies_for_dispatch": false,
+        "failure": "no_entry"
+      },
+      {
+        "fraction": 0.3,
+        "direction": [
+          0.65,
+          -0.9,
+          0.15
+        ],
+        "delta_m": [
+          -0.005682435843010754,
+          -0.0023686964919527997,
+          0.004705907112712038
+        ],
+        "samples": [],
+        "qualifies_for_dispatch": false,
+        "failure": "no_entry"
+      },
+      {
+        "fraction": 0.3,
+        "direction": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "delta_m": [
+          -0.005682435843010754,
+          -0.0023686964919527997,
+          0.004705907112712038
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "6678a548ce2f43bc5da25d9ff08586276cd5457f47d5cacd5ac04e2c2e5a167a",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.16,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2720,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2720
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1258,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1258
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "db2e8a3fb63f5628a1aeb207bc4235e5bc9f477e2b4ca82b28aac7022b7733d2",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.192,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2924,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2924
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1292,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1292
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "d971a18de3db911ecb8d1f84a3c8b69f26d82851f813817d48f4ee3a4c687897",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.175,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "b1cee50e0f84cfb994b4e5628882e629635655706d96e828aeeec058180e907c",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.189,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "2c37266646528131831bc69d72a3681c084b7cd24eb9abbca904a47112344689",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.182,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2074,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2074
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1020,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1020
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "25d0216001c3b99268452c083b3267bd8c869026bfb50e90523eaf3a4225fad9",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.251,
+            "same_prefix": true
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 1207,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1207
+        }
+      },
+      {
+        "fraction": 0.3,
+        "direction": [
+          0.5,
+          0.95,
+          -0.1
+        ],
+        "delta_m": [
+          -0.005682435843010754,
+          -0.0023686964919527997,
+          0.004705907112712038
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "6678a548ce2f43bc5da25d9ff08586276cd5457f47d5cacd5ac04e2c2e5a167a",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.157,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2550,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2550
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1292,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1292
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "db2e8a3fb63f5628a1aeb207bc4235e5bc9f477e2b4ca82b28aac7022b7733d2",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.178,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 3077,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 3077
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1292,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1292
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "d971a18de3db911ecb8d1f84a3c8b69f26d82851f813817d48f4ee3a4c687897",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.143,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2652,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2652
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1037,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1037
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "b1cee50e0f84cfb994b4e5628882e629635655706d96e828aeeec058180e907c",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.164,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2788,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2788
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1037,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1037
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "2c37266646528131831bc69d72a3681c084b7cd24eb9abbca904a47112344689",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.152,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 2720,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 2720
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1258,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1258
+              }
+            ]
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "25d0216001c3b99268452c083b3267bd8c869026bfb50e90523eaf3a4225fad9",
+            "whole": false,
+            "whole_issues": [
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.144,
+            "same_prefix": true,
+            "after_withdrawal": [
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1615,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1615
+              },
+              {
+                "version": "full_native_rays/2",
+                "certified": true,
+                "checked": 1156,
+                "unknown_is_obstacle": true,
+                "candidate_exemption": false,
+                "self_exemption": false,
+                "reserve_m": 1e-05,
+                "motion_authorized": false,
+                "total": 1156
+              }
+            ]
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 1394,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1394
+        }
+      },
+      {
+        "fraction": 0.3,
+        "direction": [
+          1.0,
+          -0.2,
+          -0.25
+        ],
+        "delta_m": [
+          -0.005682435843010754,
+          -0.0023686964919527997,
+          0.004705907112712038
+        ],
+        "samples": [
+          {
+            "movement": [
+              -0.021,
+              0.038,
+              0.067
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "6678a548ce2f43bc5da25d9ff08586276cd5457f47d5cacd5ac04e2c2e5a167a",
+            "whole": false,
+            "whole_issues": [
+              "bent_wrist",
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.122,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.036,
+              0.051,
+              0.045
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "db2e8a3fb63f5628a1aeb207bc4235e5bc9f477e2b4ca82b28aac7022b7733d2",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.359,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.022,
+              0.057,
+              0.049
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "d971a18de3db911ecb8d1f84a3c8b69f26d82851f813817d48f4ee3a4c687897",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.118,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.025,
+              0.057,
+              0.023
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "b1cee50e0f84cfb994b4e5628882e629635655706d96e828aeeec058180e907c",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.155,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.029,
+              0.048,
+              0.063
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "2c37266646528131831bc69d72a3681c084b7cd24eb9abbca904a47112344689",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.127,
+            "same_prefix": true
+          },
+          {
+            "movement": [
+              -0.015,
+              0.064,
+              0.039
+            ],
+            "single": true,
+            "role": "inward",
+            "issues": [],
+            "source": "25d0216001c3b99268452c083b3267bd8c869026bfb50e90523eaf3a4225fad9",
+            "whole": false,
+            "whole_issues": [
+              "environment_clearance",
+              "view_coverage_insufficient"
+            ],
+            "wrist_mm": 0.135,
+            "same_prefix": true
+          }
+        ],
+        "qualifies_for_dispatch": false,
+        "control_issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "end_visible": true,
+        "original_end_details": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 1139,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1139
+        }
+      }
+    ],
+    "elapsed_s": 130.19635260209907,
+    "approval": false,
+    "physics_advanced": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38763398856704,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6440807,
+  "source_sha256": "906aeeffdea475dd31143bb663707ef122739ae06b0acda5d5c548932819fc8f",
+  "scratch_removed": true
+}

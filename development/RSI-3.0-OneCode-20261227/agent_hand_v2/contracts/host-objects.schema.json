@@ -1,0 +1,1790 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "Binding": {
+      "additionalProperties": false,
+      "properties": {
+        "feedback": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "frame": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "generation": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "left_calibration": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "left_model": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "observation": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "program": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "right_calibration": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "right_model": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "scene": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "session": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "solver": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "state": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "tools": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "world": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "session",
+        "program",
+        "tools",
+        "solver",
+        "scene",
+        "left_model",
+        "right_model",
+        "left_calibration",
+        "right_calibration",
+        "feedback",
+        "frame",
+        "observation",
+        "world",
+        "state",
+        "generation"
+      ],
+      "type": "object"
+    },
+    "Command": {
+      "additionalProperties": false,
+      "properties": {
+        "clock": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "delivered": {
+          "type": "boolean"
+        },
+        "direction": {
+          "enum": [
+            "opening",
+            "closing"
+          ]
+        },
+        "drive_names": {
+          "items": {
+            "maxLength": 192,
+            "minLength": 1,
+            "pattern": "^[^\\s\\x00-\\x1f]+$",
+            "type": "string"
+          },
+          "maxItems": 6,
+          "minItems": 6,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "grasp_epoch": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "sent_ns": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "sent_rad": {
+          "items": {
+            "maximum": 10000,
+            "minimum": -10000,
+            "type": "number"
+          },
+          "maxItems": 6,
+          "minItems": 6,
+          "type": "array",
+          "uniqueItems": false
+        },
+        "side": {
+          "enum": [
+            "left",
+            "right"
+          ]
+        },
+        "speed_rad_s": {
+          "items": {
+            "maximum": 10000,
+            "minimum": -10000,
+            "type": "number"
+          },
+          "maxItems": 6,
+          "minItems": 6,
+          "type": "array",
+          "uniqueItems": false
+        },
+        "submit_seq": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "submitted": {
+          "type": "boolean"
+        },
+        "write": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "side",
+        "drive_names",
+        "grasp_epoch",
+        "submitted",
+        "submit_seq",
+        "write",
+        "delivered",
+        "clock",
+        "sent_ns",
+        "sent_rad",
+        "speed_rad_s",
+        "direction"
+      ],
+      "type": "object"
+    },
+    "Continuation": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "axis_ref": {
+            "maxLength": 192,
+            "minLength": 1,
+            "pattern": "^[^\\s\\x00-\\x1f]+$",
+            "type": "string"
+          },
+          "direction": {
+            "items": {
+              "maximum": 10000,
+              "minimum": -10000,
+              "type": "number"
+            },
+            "maxItems": 3,
+            "minItems": 3,
+            "type": "array",
+            "uniqueItems": false
+          },
+          "distance_m": {
+            "maximum": 10000,
+            "minimum": 0,
+            "type": "number"
+          },
+          "duration_s": {
+            "maximum": 10000,
+            "minimum": 0,
+            "type": "number"
+          },
+          "frame": {
+            "enum": [
+              "object",
+              "world",
+              "palm"
+            ]
+          },
+          "object_ref": {
+            "additionalProperties": false,
+            "properties": {
+              "object_id": {
+                "maxLength": 192,
+                "minLength": 1,
+                "pattern": "^[^\\s\\x00-\\x1f]+$",
+                "type": "string"
+              },
+              "observation_id": {
+                "maxLength": 192,
+                "minLength": 1,
+                "pattern": "^[^\\s\\x00-\\x1f]+$",
+                "type": "string"
+              },
+              "region": {
+                "maxLength": 192,
+                "minLength": 1,
+                "pattern": "^[^\\s\\x00-\\x1f]+$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "object_id",
+              "observation_id",
+              "region"
+            ],
+            "type": "object"
+          },
+          "path_ref": {
+            "maxLength": 192,
+            "minLength": 1,
+            "pattern": "^[^\\s\\x00-\\x1f]+$",
+            "type": "string"
+          },
+          "phase": {
+            "enum": [
+              "approach",
+              "pregrasp",
+              "grasp",
+              "squeeze",
+              "lift",
+              "carry",
+              "hold",
+              "pull",
+              "rotate",
+              "push",
+              "insert",
+              "place",
+              "release",
+              "withdraw",
+              "transfer",
+              "adjust"
+            ]
+          },
+          "rotation_rad": {
+            "maximum": 10000,
+            "minimum": -10000,
+            "type": "number"
+          },
+          "side": {
+            "enum": [
+              "left",
+              "right"
+            ]
+          },
+          "support_ref": {
+            "maxLength": 192,
+            "minLength": 1,
+            "pattern": "^[^\\s\\x00-\\x1f]+$",
+            "type": "string"
+          },
+          "tolerance_m": {
+            "maximum": 10000,
+            "minimum": 0,
+            "type": "number"
+          },
+          "tolerance_rad": {
+            "maximum": 10000,
+            "minimum": 0,
+            "type": "number"
+          }
+        },
+        "required": [
+          "phase"
+        ],
+        "type": "object"
+      },
+      "maxItems": 32,
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "FeedbackWindow": {
+      "additionalProperties": false,
+      "properties": {
+        "angle_error_rad": {
+          "maximum": 10000,
+          "minimum": 0,
+          "type": "number"
+        },
+        "bar_captured": {
+          "type": "boolean"
+        },
+        "baseline_ref": {
+          "anyOf": [
+            {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "candidate_id": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "commands": {
+          "additionalProperties": false,
+          "patternProperties": {
+            "^[A-Za-z0-9_\\-.:/]+$": {
+              "additionalProperties": false,
+              "properties": {
+                "clock": {
+                  "maxLength": 192,
+                  "minLength": 1,
+                  "pattern": "^[^\\s\\x00-\\x1f]+$",
+                  "type": "string"
+                },
+                "delivered": {
+                  "type": "boolean"
+                },
+                "direction": {
+                  "enum": [
+                    "opening",
+                    "closing"
+                  ]
+                },
+                "drive_names": {
+                  "items": {
+                    "maxLength": 192,
+                    "minLength": 1,
+                    "pattern": "^[^\\s\\x00-\\x1f]+$",
+                    "type": "string"
+                  },
+                  "maxItems": 6,
+                  "minItems": 6,
+                  "type": "array",
+                  "uniqueItems": true
+                },
+                "grasp_epoch": {
+                  "maxLength": 192,
+                  "minLength": 1,
+                  "pattern": "^[^\\s\\x00-\\x1f]+$",
+                  "type": "string"
+                },
+                "sent_ns": {
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "sent_rad": {
+                  "items": {
+                    "maximum": 10000,
+                    "minimum": -10000,
+                    "type": "number"
+                  },
+                  "maxItems": 6,
+                  "minItems": 6,
+                  "type": "array",
+                  "uniqueItems": false
+                },
+                "side": {
+                  "enum": [
+                    "left",
+                    "right"
+                  ]
+                },
+                "speed_rad_s": {
+                  "items": {
+                    "maximum": 10000,
+                    "minimum": -10000,
+                    "type": "number"
+                  },
+                  "maxItems": 6,
+                  "minItems": 6,
+                  "type": "array",
+                  "uniqueItems": false
+                },
+                "submit_seq": {
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "submitted": {
+                  "type": "boolean"
+                },
+                "write": {
+                  "maxLength": 192,
+                  "minLength": 1,
+                  "pattern": "^[^\\s\\x00-\\x1f]+$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "side",
+                "drive_names",
+                "grasp_epoch",
+                "submitted",
+                "submit_seq",
+                "write",
+                "delivered",
+                "clock",
+                "sent_ns",
+                "sent_rad",
+                "speed_rad_s",
+                "direction"
+              ],
+              "type": "object"
+            }
+          },
+          "type": "object"
+        },
+        "contact_mode": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "device": {
+          "additionalProperties": false,
+          "properties": {
+            "device_id": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            "device_order": {
+              "items": {
+                "maxLength": 192,
+                "minLength": 1,
+                "pattern": "^[^\\s\\x00-\\x1f]+$",
+                "type": "string"
+              },
+              "maxItems": 6,
+              "minItems": 6,
+              "type": "array",
+              "uniqueItems": true
+            },
+            "drive_names": {
+              "items": {
+                "maxLength": 192,
+                "minLength": 1,
+                "pattern": "^[^\\s\\x00-\\x1f]+$",
+                "type": "string"
+              },
+              "maxItems": 6,
+              "minItems": 6,
+              "type": "array",
+              "uniqueItems": true
+            },
+            "firmware": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            "hardware": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            "maintenance_epoch": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "model_sha256": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            "profile_sha256": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            "side": {
+              "enum": [
+                "left",
+                "right"
+              ]
+            }
+          },
+          "required": [
+            "side",
+            "device_id",
+            "hardware",
+            "firmware",
+            "maintenance_epoch",
+            "model_sha256",
+            "profile_sha256",
+            "drive_names",
+            "device_order"
+          ],
+          "type": "object"
+        },
+        "digit_gaps_m": {
+          "additionalProperties": false,
+          "patternProperties": {
+            "^[A-Za-z0-9_\\-.:/]+$": {
+              "anyOf": [
+                {
+                  "maximum": 10000,
+                  "minimum": -10000,
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "type": "object"
+        },
+        "dispatch": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "domain": {
+          "enum": [
+            "fixture",
+            "simulation"
+          ]
+        },
+        "drive_names": {
+          "items": {
+            "maxLength": 192,
+            "minLength": 1,
+            "pattern": "^[^\\s\\x00-\\x1f]+$",
+            "type": "string"
+          },
+          "maxItems": 6,
+          "minItems": 6,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "empty_closure_observed": {
+          "type": "boolean"
+        },
+        "expected_digits": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 4096,
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": false
+        },
+        "fault": {
+          "anyOf": [
+            {
+              "type": [
+                "boolean",
+                "string"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "fk_source": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "frame_id": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "grasp_epoch": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "grasp_type": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "hand_profile_ref": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "history": {
+          "items": {
+            "maxLength": 192,
+            "minLength": 1,
+            "pattern": "^[^\\s\\x00-\\x1f]+$",
+            "type": "string"
+          },
+          "maxItems": 63,
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "instance_id": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "load_test": {
+          "additionalProperties": false,
+          "properties": {
+            "clear_of_support": {
+              "type": "boolean"
+            },
+            "criterion_ref": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            "epoch": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            "instance_id": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            "minimum_lift_m": {
+              "maximum": 10000,
+              "minimum": 0,
+              "type": "number"
+            },
+            "unassisted": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "criterion_ref",
+            "unassisted",
+            "clear_of_support",
+            "minimum_lift_m",
+            "epoch",
+            "instance_id"
+          ],
+          "type": "object"
+        },
+        "now_ns": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "object_ref": {
+          "additionalProperties": false,
+          "properties": {
+            "object_id": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            "observation_id": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            "region": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "object_id",
+            "observation_id",
+            "region"
+          ],
+          "type": "object"
+        },
+        "opposing_geometry": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "other_hand": {
+          "additionalProperties": false,
+          "properties": {
+            "grip_ref": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            "role": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            "verified": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "role",
+            "verified"
+          ],
+          "type": "object"
+        },
+        "palm_clock": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "palm_contact_observed": {
+          "type": "boolean"
+        },
+        "palm_fk": {
+          "anyOf": [
+            {
+              "items": {
+                "items": {
+                  "maximum": 10000,
+                  "minimum": -10000,
+                  "type": "number"
+                },
+                "maxItems": 4,
+                "minItems": 4,
+                "type": "array",
+                "uniqueItems": false
+              },
+              "maxItems": 4,
+              "minItems": 4,
+              "type": "array",
+              "uniqueItems": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "palm_in_region": {
+          "type": "boolean"
+        },
+        "palm_ns": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "phase": {
+          "enum": [
+            "open",
+            "approaching",
+            "closing",
+            "holding",
+            "releasing",
+            "released",
+            "unknown"
+          ]
+        },
+        "position_error_m": {
+          "maximum": 10000,
+          "minimum": 0,
+          "type": "number"
+        },
+        "relative_mode": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "samples": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "command_ref": {
+                "anyOf": [
+                  {
+                    "maxLength": 192,
+                    "minLength": 1,
+                    "pattern": "^[^\\s\\x00-\\x1f]+$",
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "drive_names": {
+                "items": {
+                  "maxLength": 192,
+                  "minLength": 1,
+                  "pattern": "^[^\\s\\x00-\\x1f]+$",
+                  "type": "string"
+                },
+                "maxItems": 6,
+                "minItems": 6,
+                "type": "array",
+                "uniqueItems": true
+              },
+              "grasp_epoch": {
+                "maxLength": 192,
+                "minLength": 1,
+                "pattern": "^[^\\s\\x00-\\x1f]+$",
+                "type": "string"
+              },
+              "hand_profile_ref": {
+                "maxLength": 192,
+                "minLength": 1,
+                "pattern": "^[^\\s\\x00-\\x1f]+$",
+                "type": "string"
+              },
+              "measured_rad": {
+                "anyOf": [
+                  {
+                    "items": {
+                      "anyOf": [
+                        {
+                          "maximum": 10000,
+                          "minimum": -10000,
+                          "type": "number"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "maxItems": 6,
+                    "minItems": 6,
+                    "type": "array",
+                    "uniqueItems": false
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "paired_ns": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "received_ns": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "sample_seq": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "side": {
+                "enum": [
+                  "left",
+                  "right"
+                ]
+              },
+              "source": {
+                "maxLength": 192,
+                "minLength": 1,
+                "pattern": "^[^\\s\\x00-\\x1f]+$",
+                "type": "string"
+              },
+              "source_clock": {
+                "maxLength": 192,
+                "minLength": 1,
+                "pattern": "^[^\\s\\x00-\\x1f]+$",
+                "type": "string"
+              },
+              "source_ns": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "validity": {
+                "maxLength": 192,
+                "minLength": 1,
+                "pattern": "^[^\\s\\x00-\\x1f]+$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "side",
+              "drive_names",
+              "grasp_epoch",
+              "hand_profile_ref",
+              "sample_seq",
+              "command_ref",
+              "measured_rad",
+              "validity",
+              "source",
+              "source_clock",
+              "source_ns",
+              "paired_ns",
+              "received_ns"
+            ],
+            "type": "object"
+          },
+          "maxItems": 512,
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": false
+        },
+        "separation_measured": {
+          "type": "boolean"
+        },
+        "side": {
+          "enum": [
+            "left",
+            "right"
+          ]
+        },
+        "source": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "source_clock": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "state": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "sync": {
+          "additionalProperties": false,
+          "properties": {
+            "max_age_ns": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "max_gap_ns": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "max_pair_skew_ns": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "paired_clock": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "paired_clock",
+            "max_gap_ns",
+            "max_age_ns",
+            "max_pair_skew_ns"
+          ],
+          "type": "object"
+        },
+        "tactile": {
+          "additionalProperties": false,
+          "properties": {
+            "calibration_sha256": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            "clock": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            "device_id": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            "force_N": {
+              "minimum": 0,
+              "type": "number"
+            },
+            "paired_ns": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "side": {
+              "enum": [
+                "left",
+                "right"
+              ]
+            },
+            "valid": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "valid",
+            "calibration_sha256",
+            "side",
+            "device_id",
+            "clock",
+            "paired_ns",
+            "force_N"
+          ],
+          "type": "object"
+        },
+        "terminal_known": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "side",
+        "drive_names",
+        "grasp_epoch",
+        "samples",
+        "commands",
+        "device",
+        "hand_profile_ref",
+        "baseline_ref",
+        "domain",
+        "now_ns",
+        "frame_id",
+        "object_ref",
+        "state",
+        "instance_id",
+        "source_clock",
+        "source",
+        "history",
+        "candidate_id",
+        "sync",
+        "grasp_type",
+        "phase",
+        "dispatch",
+        "terminal_known",
+        "fault",
+        "contact_mode",
+        "expected_digits",
+        "relative_mode"
+      ],
+      "type": "object"
+    },
+    "HandIdentity": {
+      "additionalProperties": false,
+      "properties": {
+        "device_id": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "device_order": {
+          "items": {
+            "maxLength": 192,
+            "minLength": 1,
+            "pattern": "^[^\\s\\x00-\\x1f]+$",
+            "type": "string"
+          },
+          "maxItems": 6,
+          "minItems": 6,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "drive_names": {
+          "items": {
+            "maxLength": 192,
+            "minLength": 1,
+            "pattern": "^[^\\s\\x00-\\x1f]+$",
+            "type": "string"
+          },
+          "maxItems": 6,
+          "minItems": 6,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "firmware": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "hardware": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "maintenance_epoch": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "model_sha256": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "profile_sha256": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "side": {
+          "enum": [
+            "left",
+            "right"
+          ]
+        }
+      },
+      "required": [
+        "side",
+        "device_id",
+        "hardware",
+        "firmware",
+        "maintenance_epoch",
+        "model_sha256",
+        "profile_sha256",
+        "drive_names",
+        "device_order"
+      ],
+      "type": "object"
+    },
+    "ObjectRef": {
+      "additionalProperties": false,
+      "properties": {
+        "object_id": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "observation_id": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "region": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "object_id",
+        "observation_id",
+        "region"
+      ],
+      "type": "object"
+    },
+    "PreviewCheck": {
+      "additionalProperties": false,
+      "properties": {
+        "adjustable": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 4096,
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": false
+        },
+        "at_rotation_rad": {
+          "maximum": 10000,
+          "minimum": -10000,
+          "type": "number"
+        },
+        "at_time_s": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "axis": {
+          "type": "string"
+        },
+        "candidate_id": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "direction": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "domain": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "evidence_refs": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 4096,
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": false
+        },
+        "interval": {
+          "items": {
+            "maximum": 10000,
+            "minimum": -10000,
+            "type": "number"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array",
+          "uniqueItems": false
+        },
+        "limit": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "link": {
+          "type": "string"
+        },
+        "margin": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "measured": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "obstacle": {
+          "type": "string"
+        },
+        "phase": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "raw_code": {
+          "type": "string"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "segment_index": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "segment_label": {
+          "type": "string"
+        },
+        "side": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "pass",
+            "fail",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "tick": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "domain",
+        "status",
+        "side",
+        "source",
+        "segment_index",
+        "reason",
+        "measured",
+        "limit",
+        "unit",
+        "margin",
+        "direction",
+        "evidence_refs"
+      ],
+      "type": "object"
+    },
+    "PreviewInput": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "effector_frame": {
+          "const": "hand_base"
+        },
+        "evaluated_state": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "forbidden_contacts": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 4096,
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": false
+        },
+        "object_ref": {
+          "additionalProperties": false,
+          "properties": {
+            "object_id": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            "observation_id": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            "region": {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "object_id",
+            "observation_id",
+            "region"
+          ],
+          "type": "object"
+        },
+        "preserved_contacts": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 4096,
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": false
+        },
+        "reference_frame": {
+          "const": "object"
+        },
+        "required_contacts": {
+          "items": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 4096,
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": false
+          },
+          "maxItems": 32,
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": false
+        },
+        "side": {
+          "enum": [
+            "left",
+            "right"
+          ]
+        },
+        "trajectory_digest": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "waypoints": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "drive_names": {
+                "items": {
+                  "maxLength": 192,
+                  "minLength": 1,
+                  "pattern": "^[^\\s\\x00-\\x1f]+$",
+                  "type": "string"
+                },
+                "maxItems": 6,
+                "minItems": 6,
+                "type": "array",
+                "uniqueItems": true
+              },
+              "joints_rad": {
+                "items": {
+                  "maximum": 10000,
+                  "minimum": -10000,
+                  "type": "number"
+                },
+                "maxItems": 6,
+                "minItems": 6,
+                "type": "array",
+                "uniqueItems": false
+              },
+              "orientation_xyzw": {
+                "items": {
+                  "maximum": 10000,
+                  "minimum": -10000,
+                  "type": "number"
+                },
+                "maxItems": 4,
+                "minItems": 4,
+                "type": "array",
+                "uniqueItems": false
+              },
+              "stage": {
+                "enum": [
+                  "pregrasp",
+                  "grasp",
+                  "squeeze"
+                ]
+              },
+              "time_s": {
+                "maximum": 10000,
+                "minimum": 0,
+                "type": "number"
+              },
+              "xyz_m": {
+                "items": {
+                  "maximum": 10000,
+                  "minimum": -10000,
+                  "type": "number"
+                },
+                "maxItems": 3,
+                "minItems": 3,
+                "type": "array",
+                "uniqueItems": false
+              }
+            },
+            "required": [
+              "stage",
+              "time_s",
+              "xyz_m",
+              "orientation_xyzw",
+              "drive_names",
+              "joints_rad"
+            ],
+            "type": "object"
+          },
+          "maxItems": 96,
+          "minItems": 3,
+          "type": "array",
+          "uniqueItems": false
+        }
+      },
+      "required": [
+        "candidate_id",
+        "side",
+        "effector_frame",
+        "reference_frame",
+        "waypoints",
+        "required_contacts",
+        "forbidden_contacts",
+        "preserved_contacts",
+        "object_ref",
+        "evaluated_state",
+        "trajectory_digest"
+      ],
+      "type": "object"
+    },
+    "Sample": {
+      "additionalProperties": false,
+      "properties": {
+        "command_ref": {
+          "anyOf": [
+            {
+              "maxLength": 192,
+              "minLength": 1,
+              "pattern": "^[^\\s\\x00-\\x1f]+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "drive_names": {
+          "items": {
+            "maxLength": 192,
+            "minLength": 1,
+            "pattern": "^[^\\s\\x00-\\x1f]+$",
+            "type": "string"
+          },
+          "maxItems": 6,
+          "minItems": 6,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "grasp_epoch": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "hand_profile_ref": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "measured_rad": {
+          "anyOf": [
+            {
+              "items": {
+                "anyOf": [
+                  {
+                    "maximum": 10000,
+                    "minimum": -10000,
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "maxItems": 6,
+              "minItems": 6,
+              "type": "array",
+              "uniqueItems": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "paired_ns": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "received_ns": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "sample_seq": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "side": {
+          "enum": [
+            "left",
+            "right"
+          ]
+        },
+        "source": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "source_clock": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        },
+        "source_ns": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "validity": {
+          "maxLength": 192,
+          "minLength": 1,
+          "pattern": "^[^\\s\\x00-\\x1f]+$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "side",
+        "drive_names",
+        "grasp_epoch",
+        "hand_profile_ref",
+        "sample_seq",
+        "command_ref",
+        "measured_rad",
+        "validity",
+        "source",
+        "source_clock",
+        "source_ns",
+        "paired_ns",
+        "received_ns"
+      ],
+      "type": "object"
+    },
+    "Waypoint": {
+      "additionalProperties": false,
+      "properties": {
+        "drive_names": {
+          "items": {
+            "maxLength": 192,
+            "minLength": 1,
+            "pattern": "^[^\\s\\x00-\\x1f]+$",
+            "type": "string"
+          },
+          "maxItems": 6,
+          "minItems": 6,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "joints_rad": {
+          "items": {
+            "maximum": 10000,
+            "minimum": -10000,
+            "type": "number"
+          },
+          "maxItems": 6,
+          "minItems": 6,
+          "type": "array",
+          "uniqueItems": false
+        },
+        "orientation_xyzw": {
+          "items": {
+            "maximum": 10000,
+            "minimum": -10000,
+            "type": "number"
+          },
+          "maxItems": 4,
+          "minItems": 4,
+          "type": "array",
+          "uniqueItems": false
+        },
+        "stage": {
+          "enum": [
+            "pregrasp",
+            "grasp",
+            "squeeze"
+          ]
+        },
+        "time_s": {
+          "maximum": 10000,
+          "minimum": 0,
+          "type": "number"
+        },
+        "xyz_m": {
+          "items": {
+            "maximum": 10000,
+            "minimum": -10000,
+            "type": "number"
+          },
+          "maxItems": 3,
+          "minItems": 3,
+          "type": "array",
+          "uniqueItems": false
+        }
+      },
+      "required": [
+        "stage",
+        "time_s",
+        "xyz_m",
+        "orientation_xyzw",
+        "drive_names",
+        "joints_rad"
+      ],
+      "type": "object"
+    }
+  },
+  "title": "Host-only data objects"
+}

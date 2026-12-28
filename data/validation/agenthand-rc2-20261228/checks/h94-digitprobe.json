@@ -1,0 +1,146 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "66ab7f3c54dda396e5b6677b",
+      "depth_points": 15296,
+      "shutter_ns": 31080000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271081,
+        "native_points": 348160,
+        "additional_measurements": 77079,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "reported": [
+      "environment_clearance",
+      "view_coverage_insufficient"
+    ],
+    "candidate_verified": true,
+    "callbacks": [
+      {
+        "command_mismatch_rad": 0.0,
+        "max_shape_shift_mm": 0.5164668459654768,
+        "estimates": [
+          {
+            "request": [
+              -0.026,
+              0.087,
+              0.016,
+              -0.45,
+              -0.17,
+              0.245
+            ],
+            "bent": false,
+            "original": {
+              "samples": 37,
+              "hit": null,
+              "clear": true
+            },
+            "revised": {
+              "samples": 37,
+              "measured_origins": 1,
+              "clear": true,
+              "role": "advice",
+              "hit": null,
+              "permission": false
+            }
+          },
+          {
+            "request": [
+              -0.026,
+              0.087,
+              0.016,
+              -0.48,
+              -0.15,
+              0.25
+            ],
+            "bent": false,
+            "original": {
+              "samples": 37,
+              "hit": null,
+              "clear": true
+            },
+            "revised": {
+              "samples": 37,
+              "measured_origins": 1,
+              "clear": true,
+              "role": "advice",
+              "hit": null,
+              "permission": false
+            }
+          },
+          {
+            "request": [
+              -0.03,
+              0.072,
+              0.057,
+              -0.49,
+              -0.12,
+              0.065
+            ],
+            "bent": false,
+            "original": {
+              "samples": 37,
+              "hit": null,
+              "clear": true
+            },
+            "revised": {
+              "samples": 37,
+              "measured_origins": 1,
+              "clear": true,
+              "role": "advice",
+              "hit": null,
+              "permission": false
+            }
+          },
+          {
+            "request": [
+              -0.03,
+              0.072,
+              0.057,
+              -0.49,
+              -0.12,
+              0.065
+            ],
+            "bent": true,
+            "original": {
+              "samples": 37,
+              "hit": null,
+              "clear": true
+            },
+            "revised": {
+              "samples": 37,
+              "measured_origins": 1,
+              "clear": true,
+              "role": "advice",
+              "hit": null,
+              "permission": false
+            }
+          }
+        ]
+      }
+    ],
+    "elapsed_s": 2.1575895349960774,
+    "physics_steps": 0,
+    "robot_output": false,
+    "motion_authorized": false,
+    "exposure_calls": 0,
+    "scope": "new callback on closed preview only",
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38437050675200,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6641400,
+  "source_sha256": "8a356a8d51a1a9f4bf1fd45a56db1dc3b98a5b1ccea0d90035871607debe583b",
+  "scratch_removed": true
+}

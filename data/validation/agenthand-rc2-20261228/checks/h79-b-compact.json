@@ -1,0 +1,297 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "3f9f52576ac7adda2672a23e",
+      "depth_points": 15243,
+      "shutter_ns": 43960000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 270792,
+        "native_points": 348160,
+        "additional_measurements": 77368,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "recorded": {
+      "file": "robot-sweep-0002.npz",
+      "candidate": "agent_hand-93aed5df6ed6bfdf97a8ef1d0c28e286fd836c3a88cfb25fd705f0d0c331200d",
+      "call": 25,
+      "offset_m": [
+        -0.005545776730607261,
+        -0.0010300846995852239,
+        0.004443810891468107
+      ],
+      "original_issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "nominal_end": {
+        "self_shadow": 0,
+        "target_shadow": 0,
+        "other": 0,
+        "behind": 0,
+        "visible_contact": 0,
+        "missing": 0,
+        "outside": 0,
+        "parts": []
+      },
+      "actual_preflight_end": {
+        "self_shadow": 0,
+        "target_shadow": 0,
+        "other": 0,
+        "behind": 0,
+        "visible_contact": 0,
+        "missing": 0,
+        "outside": 0,
+        "parts": []
+      },
+      "actual_preflight_start": {
+        "self_shadow": 199,
+        "target_shadow": 0,
+        "other": 0,
+        "behind": 0,
+        "visible_contact": 0,
+        "missing": 0,
+        "outside": 0,
+        "parts": [
+          [
+            "right_hand_base_link",
+            135,
+            0,
+            0
+          ],
+          [
+            "right_pinky_proximal_link",
+            49,
+            0,
+            0
+          ],
+          [
+            "right_pinky_distal_link",
+            15,
+            0,
+            0
+          ]
+        ]
+      },
+      "max_corner_error_mm": 0.06497432688540249,
+      "sweep": {
+        "version": "full_native_rays/2",
+        "certified": false,
+        "checked": 0,
+        "unknown_is_obstacle": true,
+        "candidate_exemption": false,
+        "self_exemption": false,
+        "reserve_m": 1e-05,
+        "motion_authorized": false,
+        "total": 1105,
+        "reason": "foreground_depth",
+        "tick": 1,
+        "link": "right_hand_base_link",
+        "early_conflict": true
+      }
+    },
+    "variants": [
+      {
+        "seed": [
+          0.012,
+          0.0,
+          0.25
+        ],
+        "permission": false,
+        "search_ms": 135.49170806072652,
+        "error": "no_entry"
+      },
+      {
+        "seed": [
+          0.012,
+          -0.025,
+          0.18
+        ],
+        "permission": false,
+        "search_ms": 109.30929600726813,
+        "error": "no_entry"
+      },
+      {
+        "seed": [
+          0.012,
+          0.025,
+          0.18
+        ],
+        "permission": false,
+        "search_ms": 108.80672291386873,
+        "error": "no_entry"
+      },
+      {
+        "seed": [
+          0.012,
+          0.0,
+          0.0
+        ],
+        "permission": false,
+        "search_ms": 109.2741850297898,
+        "error": "no_entry"
+      },
+      {
+        "seed": [
+          0.012,
+          0.03,
+          0.5
+        ],
+        "permission": false,
+        "search_ms": 100.53831699769944,
+        "error": "no_entry"
+      },
+      {
+        "seed": [
+          0.012,
+          -0.03,
+          0.5
+        ],
+        "permission": false,
+        "search_ms": 117.16195906046778,
+        "error": "no_entry"
+      },
+      {
+        "seed": [
+          0.035,
+          0.0,
+          0.25
+        ],
+        "permission": false,
+        "search_ms": 108.84189000353217,
+        "error": "no_entry"
+      },
+      {
+        "seed": [
+          0.035,
+          -0.025,
+          0.18
+        ],
+        "permission": false,
+        "search_ms": 100.32215807586908,
+        "error": "no_entry"
+      },
+      {
+        "seed": [
+          0.035,
+          0.025,
+          0.18
+        ],
+        "permission": false,
+        "search_ms": 108.7590380338952,
+        "error": "no_entry"
+      },
+      {
+        "seed": [
+          0.035,
+          0.0,
+          0.0
+        ],
+        "permission": false,
+        "search_ms": 100.4161509918049,
+        "error": "no_entry"
+      },
+      {
+        "seed": [
+          0.035,
+          0.03,
+          0.5
+        ],
+        "permission": false,
+        "search_ms": 107.27618704549968,
+        "error": "no_entry"
+      },
+      {
+        "seed": [
+          0.035,
+          -0.03,
+          0.5
+        ],
+        "permission": false,
+        "search_ms": 124.98918001074344,
+        "error": "no_entry"
+      },
+      {
+        "seed": [
+          0.055,
+          0.0,
+          0.25
+        ],
+        "permission": false,
+        "search_ms": 116.97855102829635,
+        "error": "no_entry"
+      },
+      {
+        "seed": [
+          0.055,
+          -0.025,
+          0.18
+        ],
+        "permission": false,
+        "search_ms": 100.35436891485006,
+        "error": "no_entry"
+      },
+      {
+        "seed": [
+          0.055,
+          0.025,
+          0.18
+        ],
+        "permission": false,
+        "search_ms": 91.96967096067965,
+        "error": "no_entry"
+      },
+      {
+        "seed": [
+          0.055,
+          0.0,
+          0.0
+        ],
+        "permission": false,
+        "search_ms": 117.03730002045631,
+        "error": "no_entry"
+      },
+      {
+        "seed": [
+          0.055,
+          0.03,
+          0.5
+        ],
+        "permission": false,
+        "search_ms": 108.2899619359523,
+        "error": "no_entry"
+      },
+      {
+        "seed": [
+          0.055,
+          -0.03,
+          0.5
+        ],
+        "permission": false,
+        "search_ms": 100.23451305460185,
+        "error": "no_entry"
+      }
+    ],
+    "planner_recomputed": true,
+    "physics_steps": 0,
+    "robot_output": false,
+    "motion_authorized": false,
+    "elapsed_s": 2.223436033935286,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38464468451328,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6597205,
+  "source_sha256": "859e570343d113058a190a5e70bffdbe07c004ca38b606f6fe9ccbb80a450d20",
+  "scratch_removed": true
+}

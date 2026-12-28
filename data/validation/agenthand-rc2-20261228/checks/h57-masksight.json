@@ -1,0 +1,559 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "2b490f58224cc10715248beb",
+      "depth_points": 15282,
+      "shutter_ns": 29700000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271214,
+        "native_points": 348160,
+        "additional_measurements": 76946,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "mask_measured": 2003,
+    "first": [
+      {
+        "delta": [
+          -0.042,
+          0.069,
+          0.063
+        ],
+        "rotation_world": [
+          0.5186246473722858,
+          0.08229128038078742,
+          0.06250296241989337
+        ],
+        "scale": 0.21685235606956121,
+        "goal_gap": 1.2790792200395582,
+        "predicted_reduction_rad": 0.2773713424651949,
+        "rotation_option": 1,
+        "task_rotation": [
+          0.52,
+          -0.085,
+          0.045
+        ],
+        "image_margin": 45.77408256731496,
+        "contact_overlap": 154,
+        "entry_overlap": 393,
+        "cost": 841.1037089816928,
+        "arm_margin_m": 0.037599999999999995,
+        "early_depth": {
+          "sampled_inside": 6,
+          "sampled_3mm": 20,
+          "arm_risk": 0,
+          "arm_near": 0,
+          "index": 24,
+          "soft_cost": 1384.5620417678604,
+          "samples": 30,
+          "approval": false
+        },
+        "target_risk": {
+          "center": 0,
+          "worst_nearby": 0,
+          "available": 2003,
+          "early_risk_only": true,
+          "measured_next_view": false,
+          "approval": false
+        }
+      }
+    ],
+    "initial": 192,
+    "ranked": 179,
+    "support_time_s": 0.11255681503098458,
+    "results": [
+      {
+        "delta": [
+          -0.042,
+          0.069,
+          0.063
+        ],
+        "rotation_world": [
+          0.5186246473722858,
+          0.08229128038078742,
+          0.06250296241989337
+        ],
+        "scale": 0.21685235606956121,
+        "goal_gap": 1.2790792200395582,
+        "predicted_reduction_rad": 0.2773713424651949,
+        "rotation_option": 1,
+        "task_rotation": [
+          0.52,
+          -0.085,
+          0.045
+        ],
+        "image_margin": 45.77408256731496,
+        "contact_overlap": 154,
+        "entry_overlap": 393,
+        "cost": 841.1037089816928,
+        "arm_margin_m": 0.037599999999999995,
+        "target_risk": {
+          "center": 0,
+          "worst_nearby": 0,
+          "available": 2003,
+          "early_risk_only": true,
+          "measured_next_view": false,
+          "approval": false
+        },
+        "early_depth": {
+          "sampled_inside": 6,
+          "sampled_3mm": 20,
+          "arm_risk": 0,
+          "arm_near": 0,
+          "index": 19,
+          "soft_cost": 1384.5620417678604,
+          "samples": 30,
+          "approval": false
+        },
+        "issues": [],
+        "single": true
+      },
+      {
+        "delta": [
+          -0.027,
+          0.069,
+          0.069
+        ],
+        "rotation_world": [
+          0.4881711296421619,
+          0.05213659116900588,
+          0.020511558818657367
+        ],
+        "scale": 0.22337558475631777,
+        "goal_gap": 1.2790792200395582,
+        "predicted_reduction_rad": 0.2857150687259912,
+        "rotation_option": 3,
+        "task_rotation": [
+          0.48,
+          -0.105,
+          0.005
+        ],
+        "image_margin": 71.23719296749141,
+        "contact_overlap": 296,
+        "entry_overlap": 531,
+        "cost": 1284.952773618221,
+        "arm_margin_m": 0.027499999999999997,
+        "target_risk": {
+          "center": 0,
+          "worst_nearby": 0,
+          "available": 2003,
+          "early_risk_only": true,
+          "measured_next_view": false,
+          "approval": false
+        },
+        "early_depth": {
+          "sampled_inside": 14,
+          "sampled_3mm": 25,
+          "arm_risk": 0,
+          "arm_near": 0,
+          "index": 36,
+          "soft_cost": 1943.9178480267215,
+          "samples": 30,
+          "approval": false
+        },
+        "issues": [
+          "environment_clearance"
+        ],
+        "single": false
+      },
+      {
+        "delta": [
+          -0.042,
+          0.069,
+          0.034
+        ],
+        "rotation_world": [
+          0.5278125497734371,
+          0.060233575022656506,
+          0.016906470407888768
+        ],
+        "scale": 0.24106895920671434,
+        "goal_gap": 1.2790792200395582,
+        "predicted_reduction_rad": 0.30834629631787225,
+        "rotation_option": 4,
+        "task_rotation": [
+          0.52,
+          -0.11,
+          0.0
+        ],
+        "image_margin": 27.161651034109696,
+        "contact_overlap": 67,
+        "entry_overlap": 201,
+        "cost": 437.36596313495176,
+        "arm_margin_m": 0.0645,
+        "target_risk": {
+          "center": 0,
+          "worst_nearby": 0,
+          "available": 2003,
+          "early_risk_only": true,
+          "measured_next_view": false,
+          "approval": false
+        },
+        "early_depth": {
+          "sampled_inside": 15,
+          "sampled_3mm": 19,
+          "arm_risk": 0,
+          "arm_near": 0,
+          "index": 0,
+          "soft_cost": 957.1468380113596,
+          "samples": 30,
+          "approval": false
+        },
+        "issues": [
+          "environment_clearance"
+        ],
+        "single": false
+      },
+      {
+        "delta": [
+          -0.042,
+          0.085,
+          0.034
+        ],
+        "rotation_world": [
+          0.5278125497734371,
+          0.060233575022656506,
+          0.016906470407888768
+        ],
+        "scale": 0.24106895920671434,
+        "goal_gap": 1.2790792200395582,
+        "predicted_reduction_rad": 0.30834629631787225,
+        "rotation_option": 4,
+        "task_rotation": [
+          0.52,
+          -0.11,
+          0.0
+        ],
+        "image_margin": 27.058855103373958,
+        "contact_overlap": 184,
+        "entry_overlap": 347,
+        "cost": 817.3659631349517,
+        "arm_margin_m": 0.0644,
+        "target_risk": {
+          "center": 0,
+          "worst_nearby": 12,
+          "available": 2003,
+          "early_risk_only": true,
+          "measured_next_view": false,
+          "approval": false
+        },
+        "early_depth": {
+          "sampled_inside": 16,
+          "sampled_3mm": 19,
+          "arm_risk": 0,
+          "arm_near": 0,
+          "index": 39,
+          "soft_cost": 1337.1468380113595,
+          "samples": 30,
+          "approval": false
+        },
+        "issues": [
+          "environment_clearance"
+        ],
+        "single": false
+      },
+      {
+        "delta": [
+          -0.027,
+          0.069,
+          0.052
+        ],
+        "rotation_world": [
+          0.4881711296421619,
+          0.05213659116900588,
+          0.020511558818657367
+        ],
+        "scale": 0.22337558475631777,
+        "goal_gap": 1.2790792200395582,
+        "predicted_reduction_rad": 0.2857150687259912,
+        "rotation_option": 3,
+        "task_rotation": [
+          0.48,
+          -0.105,
+          0.005
+        ],
+        "image_margin": 63.71544686371658,
+        "contact_overlap": 200,
+        "entry_overlap": 439,
+        "cost": 965.2527736182211,
+        "arm_margin_m": 0.043399999999999994,
+        "target_risk": {
+          "center": 0,
+          "worst_nearby": 0,
+          "available": 2003,
+          "early_risk_only": true,
+          "measured_next_view": false,
+          "approval": false
+        },
+        "early_depth": {
+          "sampled_inside": 25,
+          "sampled_3mm": 32,
+          "arm_risk": 0,
+          "arm_near": 0,
+          "index": 23,
+          "soft_cost": 1792.2178480267214,
+          "samples": 30,
+          "approval": false
+        },
+        "issues": [
+          "environment_clearance"
+        ],
+        "single": false
+      },
+      {
+        "delta": [
+          -0.037,
+          0.069,
+          0.069
+        ],
+        "rotation_world": [
+          0.48070946152246796,
+          0.06963691037523209,
+          0.060984541616466215
+        ],
+        "scale": 0.20168871873974997,
+        "goal_gap": 1.2790792200395582,
+        "predicted_reduction_rad": 0.25797584905641724,
+        "rotation_option": 0,
+        "task_rotation": [
+          0.48,
+          -0.085,
+          0.045
+        ],
+        "image_margin": 57.879483813525894,
+        "contact_overlap": 223,
+        "entry_overlap": 457,
+        "cost": 1057.4493033884828,
+        "arm_margin_m": 0.0315,
+        "target_risk": {
+          "center": 0,
+          "worst_nearby": 0,
+          "available": 2003,
+          "early_risk_only": true,
+          "measured_next_view": false,
+          "approval": false
+        },
+        "early_depth": {
+          "sampled_inside": 6,
+          "sampled_3mm": 20,
+          "arm_risk": 0,
+          "arm_near": 0,
+          "index": 29,
+          "soft_cost": 1596.1941755051193,
+          "samples": 30,
+          "approval": false
+        },
+        "issues": [
+          "environment_clearance"
+        ],
+        "single": false
+      },
+      {
+        "delta": [
+          -0.042,
+          0.069,
+          0.063
+        ],
+        "rotation_world": [
+          0.5278125497734371,
+          0.060233575022656506,
+          0.016906470407888768
+        ],
+        "scale": 0.24106895920671434,
+        "goal_gap": 1.2790792200395582,
+        "predicted_reduction_rad": 0.30834629631787225,
+        "rotation_option": 4,
+        "task_rotation": [
+          0.52,
+          -0.11,
+          0.0
+        ],
+        "image_margin": 45.1605445916839,
+        "contact_overlap": 111,
+        "entry_overlap": 345,
+        "cost": 715.5659631349517,
+        "arm_margin_m": 0.0378,
+        "target_risk": {
+          "center": 0,
+          "worst_nearby": 0,
+          "available": 2003,
+          "early_risk_only": true,
+          "measured_next_view": false,
+          "approval": false
+        },
+        "early_depth": {
+          "sampled_inside": 7,
+          "sampled_3mm": 18,
+          "arm_risk": 0,
+          "arm_near": 0,
+          "index": 12,
+          "soft_cost": 1211.3468380113595,
+          "samples": 30,
+          "approval": false
+        },
+        "issues": [],
+        "single": true
+      },
+      {
+        "delta": [
+          -0.042,
+          0.069,
+          0.063
+        ],
+        "rotation_world": [
+          0.4881711296421619,
+          0.05213659116900588,
+          0.020511558818657367
+        ],
+        "scale": 0.22337558475631777,
+        "goal_gap": 1.2790792200395582,
+        "predicted_reduction_rad": 0.2857150687259912,
+        "rotation_option": 3,
+        "task_rotation": [
+          0.48,
+          -0.105,
+          0.005
+        ],
+        "image_margin": 45.30797680315334,
+        "contact_overlap": 124,
+        "entry_overlap": 358,
+        "cost": 755.3527736182211,
+        "arm_margin_m": 0.038900000000000004,
+        "target_risk": {
+          "center": 0,
+          "worst_nearby": 0,
+          "available": 2003,
+          "early_risk_only": true,
+          "measured_next_view": false,
+          "approval": false
+        },
+        "early_depth": {
+          "sampled_inside": 7,
+          "sampled_3mm": 19,
+          "arm_risk": 0,
+          "arm_near": 0,
+          "index": 15,
+          "soft_cost": 1270.3178480267215,
+          "samples": 30,
+          "approval": false
+        },
+        "issues": [],
+        "single": true
+      },
+      {
+        "delta": [
+          -0.042,
+          0.069,
+          0.063
+        ],
+        "rotation_world": [
+          0.48070946152246796,
+          0.06963691037523209,
+          0.060984541616466215
+        ],
+        "scale": 0.20168871873974997,
+        "goal_gap": 1.2790792200395582,
+        "predicted_reduction_rad": 0.25797584905641724,
+        "rotation_option": 0,
+        "task_rotation": [
+          0.48,
+          -0.085,
+          0.045
+        ],
+        "image_margin": 45.68547325850261,
+        "contact_overlap": 152,
+        "entry_overlap": 380,
+        "cost": 825.8493033884828,
+        "arm_margin_m": 0.03900000000000001,
+        "target_risk": {
+          "center": 0,
+          "worst_nearby": 0,
+          "available": 2003,
+          "early_risk_only": true,
+          "measured_next_view": false,
+          "approval": false
+        },
+        "early_depth": {
+          "sampled_inside": 7,
+          "sampled_3mm": 19,
+          "arm_risk": 0,
+          "arm_near": 0,
+          "index": 18,
+          "soft_cost": 1340.5941755051194,
+          "samples": 30,
+          "approval": false
+        },
+        "issues": [],
+        "single": true
+      },
+      {
+        "delta": [
+          -0.037,
+          0.069,
+          0.063
+        ],
+        "rotation_world": [
+          0.5278125497734371,
+          0.060233575022656506,
+          0.016906470407888768
+        ],
+        "scale": 0.24106895920671434,
+        "goal_gap": 1.2790792200395582,
+        "predicted_reduction_rad": 0.30834629631787225,
+        "rotation_option": 4,
+        "task_rotation": [
+          0.52,
+          -0.11,
+          0.0
+        ],
+        "image_margin": 54.07906847999459,
+        "contact_overlap": 159,
+        "entry_overlap": 399,
+        "cost": 865.5659631349517,
+        "arm_margin_m": 0.0358,
+        "target_risk": {
+          "center": 0,
+          "worst_nearby": 0,
+          "available": 2003,
+          "early_risk_only": true,
+          "measured_next_view": false,
+          "approval": false
+        },
+        "early_depth": {
+          "sampled_inside": 7,
+          "sampled_3mm": 22,
+          "arm_risk": 0,
+          "arm_near": 0,
+          "index": 21,
+          "soft_cost": 1457.3468380113595,
+          "samples": 30,
+          "approval": false
+        },
+        "issues": [
+          "environment_clearance"
+        ],
+        "single": false
+      }
+    ],
+    "total_s": 4.170135864056647,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38641590411264,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6528744,
+  "source_sha256": "78951feaab6e424bb3c37d5d0c9457d9cfd31d41ecb3cb7dcbd3619e2ed80756",
+  "scratch_removed": true
+}

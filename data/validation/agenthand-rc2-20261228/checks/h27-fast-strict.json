@@ -1,0 +1,472 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "0da4e5e56fc95bb28bdba300",
+      "depth_points": 15339,
+      "shutter_ns": 33420000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 270659,
+        "native_points": 348160,
+        "additional_measurements": 77501,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "source_file": "robot-sweep-0001.npz",
+    "sequence": 19,
+    "sensor_offset": {
+      "frame_id": "0da4e5e56fc95bb28bdba300",
+      "observation_id": "0da4e5e56fc95bb28bdba300",
+      "instance_id": "cup",
+      "object_id": "cup",
+      "delta_m": [
+        -0.005235461014743149,
+        -0.0021823771498680287,
+        0.004335745076279207
+      ],
+      "offset_m": 0.007139433628564174,
+      "residual_m": 0.004373069172620515,
+      "reference": "support_clearance",
+      "spread_reserve_m": 0.0,
+      "spread_fraction": 0.0,
+      "support_p90_m": 0.0012444952074134987,
+      "motion_authorized": false,
+      "pose_changed": false,
+      "original_preview_required": true
+    },
+    "scale_m": 0.0020317517477251895,
+    "unchanged_offset": [
+      -0.005235461014743145,
+      -0.0021823771498680274,
+      0.004335745076279207
+    ],
+    "tests": [
+      {
+        "shift_m": [
+          -0.005235461014743145,
+          -0.0021823771498680274,
+          0.004335745076279207
+        ],
+        "extra_p90": null,
+        "certificate": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 292,
+          "groups": [
+            {
+              "link": "right_hand_base_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_metacarpal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_proximal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_distal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_touch_link",
+              "reason": "foreground_depth",
+              "tick": 73,
+              "checked": 0,
+              "checks": 8,
+              "exact": 1
+            }
+          ],
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1241,
+          "link": "right_thumb_touch_link",
+          "reason": "foreground_depth",
+          "elapsed_ms": 144.08879296388477
+        }
+      },
+      {
+        "shift_m": [
+          -0.005235461014743149,
+          -0.0021823771498680287,
+          0.004335745076279207
+        ],
+        "extra_p90": 0.0,
+        "certificate": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 292,
+          "groups": [
+            {
+              "link": "right_hand_base_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_metacarpal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_proximal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_distal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_touch_link",
+              "reason": "foreground_depth",
+              "tick": 73,
+              "checked": 0,
+              "checks": 8,
+              "exact": 1
+            }
+          ],
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1241,
+          "link": "right_thumb_touch_link",
+          "reason": "foreground_depth",
+          "elapsed_ms": 142.5624639960006
+        }
+      },
+      {
+        "shift_m": [
+          -0.005682435843010755,
+          -0.0023686964919527997,
+          0.004705907112712038
+        ],
+        "extra_p90": 0.3,
+        "certificate": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 1241,
+          "groups": [
+            {
+              "link": "right_hand_base_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_metacarpal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_proximal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_distal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_touch_link",
+              "checked": 73,
+              "checks": 43,
+              "exact": 19,
+              "subdivisions": 21
+            },
+            {
+              "link": "right_index_proximal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_index_distal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_index_touch_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_middle_proximal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_middle_distal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_middle_touch_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_ring_proximal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_ring_distal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_ring_touch_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_pinky_proximal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_pinky_distal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_pinky_touch_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            }
+          ],
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1241,
+          "elapsed_ms": 522.0260969363153
+        }
+      },
+      {
+        "shift_m": [
+          -0.006129410671278361,
+          -0.0025550158340375702,
+          0.005076069149144868
+        ],
+        "extra_p90": 0.6,
+        "certificate": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 1241,
+          "groups": [
+            {
+              "link": "right_hand_base_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_metacarpal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_proximal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_distal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_touch_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_index_proximal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_index_distal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_index_touch_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_middle_proximal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_middle_distal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_middle_touch_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_ring_proximal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_ring_distal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_ring_touch_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_pinky_proximal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_pinky_distal_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_pinky_touch_link",
+              "checked": 73,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            }
+          ],
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1241,
+          "elapsed_ms": 416.3095949916169
+        }
+      }
+    ],
+    "negative_controls": [
+      "rgb_boundary",
+      "rgb_boundary",
+      "near"
+    ],
+    "elapsed_s": 1.32335913204588,
+    "physics_steps": 0,
+    "approved": false,
+    "scope": "recorded_closing_sweep_at_hypothetical_wrist_offsets",
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38767391465472,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6438235,
+  "source_sha256": "1740c4f0d0c32d5e16dfd393322ea7982d57863dd4234016625f87b6ee41a52d",
+  "scratch_removed": true
+}

@@ -1,0 +1,983 @@
+{
+  "result": {
+    "scope": "isolated_public_post_run_geometry",
+    "reach_objective": true,
+    "sensor_capture_count": 0,
+    "receipt": "68ea12d7b29df64de976754ff6d64db7f04b25ff8dc4776ec2e567aeccffa86c",
+    "frame_id": "643c0a531e5410cd0ea6dd06",
+    "prior_requests": [],
+    "limited_replan": [
+      {
+        "request": {
+          "object_id": "cup",
+          "side": "right",
+          "object_region": "upper",
+          "intent": "grasp",
+          "observation_id": "643c0a531e5410cd0ea6dd06",
+          "grasp_type": "tip_pinch",
+          "grip_reference": {
+            "frame": "world",
+            "palm_normal": [
+              -0.16397349678348344,
+              0.8268514867011498,
+              -0.537986348611835
+            ],
+            "wrist_to_knuckles": [
+              0.9782957302751614,
+              0.06626361059087438,
+              -0.19633287558850065
+            ]
+          },
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ]
+          },
+          "budget": {
+            "starts": 12,
+            "iterations": 42,
+            "max_candidates": 5,
+            "timeout_ms": 10000
+          }
+        },
+        "status": "completed",
+        "reason": null,
+        "solve_ms": 477.122848,
+        "failures": {
+          "outside_requested_patch": 11
+        },
+        "candidates": [
+          {
+            "id": "agent_hand-7e66f92ca1490b113ff404af841aa7d5b5c9a1c5f8b7a94b855452249dfc2ff1",
+            "fit": {
+              "wrist_reach_fraction": 0.995,
+              "straight_wrist_error_m": 0.0604,
+              "axial_roll_deg": -91.4,
+              "wrist_relative_z_m": -0.1168,
+              "flags": []
+            },
+            "contacts": [
+              "thumb",
+              "index"
+            ],
+            "range_m": {
+              "margins_m": [
+                0.001939756063446041,
+                0.01620965155149323
+              ],
+              "minimum_m": 0.001939756063446041,
+              "pose_count": 2,
+              "check": "necessary_only",
+              "body_checked": false
+            },
+            "generator": "reach-aware-revo2/2"
+          }
+        ]
+      },
+      {
+        "request": {
+          "object_id": "cup",
+          "side": "right",
+          "object_region": "upper",
+          "intent": "grasp",
+          "observation_id": "643c0a531e5410cd0ea6dd06",
+          "grasp_type": "tripod",
+          "grip_reference": {
+            "frame": "world",
+            "palm_normal": [
+              0.06337395438358018,
+              0.820184120104151,
+              -0.568578711380199
+            ],
+            "wrist_to_knuckles": [
+              0.9899159486682707,
+              -0.12398490342546029,
+              -0.06851392774302953
+            ]
+          },
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ]
+          },
+          "budget": {
+            "starts": 12,
+            "iterations": 42,
+            "max_candidates": 5,
+            "timeout_ms": 10000
+          }
+        },
+        "status": "completed",
+        "reason": null,
+        "solve_ms": 689.612364,
+        "failures": {
+          "outside_requested_patch": 10
+        },
+        "candidates": [
+          {
+            "id": "agent_hand-6dfeb0b8b4b06d06d9a6432c2560e53c29894f8cbdf33ee19591e42924966b5f",
+            "fit": {
+              "wrist_reach_fraction": 0.995,
+              "straight_wrist_error_m": 0.0197,
+              "axial_roll_deg": 89.4,
+              "wrist_relative_z_m": -0.1384,
+              "flags": []
+            },
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "range_m": {
+              "margins_m": [
+                0.0020003815121883983,
+                0.020126710929216918
+              ],
+              "minimum_m": 0.0020003815121883983,
+              "pose_count": 2,
+              "check": "necessary_only",
+              "body_checked": false
+            },
+            "generator": "reach-aware-revo2/2"
+          },
+          {
+            "id": "agent_hand-9cc33227e8cd7ab3d4e4d01144068f475ba935355450c0e7497806f27ea646f9",
+            "fit": {
+              "wrist_reach_fraction": 0.995,
+              "straight_wrist_error_m": 0.0648,
+              "axial_roll_deg": -90.4,
+              "wrist_relative_z_m": -0.1169,
+              "flags": []
+            },
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "range_m": {
+              "margins_m": [
+                0.001902889532374441,
+                0.01618055525186618
+              ],
+              "minimum_m": 0.001902889532374441,
+              "pose_count": 2,
+              "check": "necessary_only",
+              "body_checked": false
+            },
+            "generator": "reach-aware-revo2/2"
+          }
+        ]
+      },
+      {
+        "request": {
+          "object_id": "cup",
+          "side": "right",
+          "object_region": "upper",
+          "intent": "grasp",
+          "observation_id": "643c0a531e5410cd0ea6dd06",
+          "grasp_type": "tripod",
+          "grip_reference": {
+            "frame": "world",
+            "palm_normal": [
+              0.2873836761872746,
+              0.770319944223778,
+              -0.5692256197608845
+            ],
+            "wrist_to_knuckles": [
+              0.9494000559211602,
+              -0.30770347849758933,
+              0.06291345752207214
+            ]
+          },
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ]
+          },
+          "budget": {
+            "starts": 12,
+            "iterations": 42,
+            "max_candidates": 5,
+            "timeout_ms": 10000
+          }
+        },
+        "status": "completed",
+        "reason": null,
+        "solve_ms": 552.824529,
+        "failures": {
+          "outside_requested_patch": 10
+        },
+        "candidates": [
+          {
+            "id": "agent_hand-5b64ff553b8beaf65303433d1b0069a135e1aee201dfe369b83f204814162b02",
+            "fit": {
+              "wrist_reach_fraction": 0.995,
+              "straight_wrist_error_m": 0.0197,
+              "axial_roll_deg": 89.4,
+              "wrist_relative_z_m": -0.1384,
+              "flags": []
+            },
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "range_m": {
+              "margins_m": [
+                0.0020003815121883983,
+                0.020126710929216918
+              ],
+              "minimum_m": 0.0020003815121883983,
+              "pose_count": 2,
+              "check": "necessary_only",
+              "body_checked": false
+            },
+            "generator": "reach-aware-revo2/2"
+          },
+          {
+            "id": "agent_hand-0e4d8be323f7480af44ad4b838f94b45f5f0b32f2da3d3edd402babf1eb2c503",
+            "fit": {
+              "wrist_reach_fraction": 0.995,
+              "straight_wrist_error_m": 0.0648,
+              "axial_roll_deg": -90.4,
+              "wrist_relative_z_m": -0.1169,
+              "flags": []
+            },
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "range_m": {
+              "margins_m": [
+                0.001902889532374441,
+                0.01618055525186618
+              ],
+              "minimum_m": 0.001902889532374441,
+              "pose_count": 2,
+              "check": "necessary_only",
+              "body_checked": false
+            },
+            "generator": "reach-aware-revo2/2"
+          }
+        ]
+      },
+      {
+        "request": {
+          "object_id": "cup",
+          "side": "right",
+          "object_region": "upper",
+          "intent": "grasp",
+          "observation_id": "643c0a531e5410cd0ea6dd06",
+          "grasp_type": "tip_pinch",
+          "grip_reference": {
+            "frame": "world",
+            "palm_normal": [
+              -0.053538153628086255,
+              0.9977227416363208,
+              -0.0410243455499145
+            ],
+            "wrist_to_knuckles": [
+              0.9616050606060278,
+              0.0404389462163528,
+              -0.27144133628795114
+            ]
+          },
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ]
+          },
+          "budget": {
+            "starts": 12,
+            "iterations": 42,
+            "max_candidates": 5,
+            "timeout_ms": 10000
+          }
+        },
+        "status": "completed",
+        "reason": null,
+        "solve_ms": 423.249223,
+        "failures": {
+          "outside_requested_patch": 11
+        },
+        "candidates": [
+          {
+            "id": "agent_hand-b5bcc27cb149ddffb4f07348cf98034687ab9ee002a5e0cc63437359c415a5f4",
+            "fit": {
+              "wrist_reach_fraction": 0.995,
+              "straight_wrist_error_m": 0.0604,
+              "axial_roll_deg": -91.4,
+              "wrist_relative_z_m": -0.1168,
+              "flags": []
+            },
+            "contacts": [
+              "thumb",
+              "index"
+            ],
+            "range_m": {
+              "margins_m": [
+                0.001939756063446041,
+                0.01620965155149323
+              ],
+              "minimum_m": 0.001939756063446041,
+              "pose_count": 2,
+              "check": "necessary_only",
+              "body_checked": false
+            },
+            "generator": "reach-aware-revo2/2"
+          }
+        ]
+      },
+      {
+        "request": {
+          "object_id": "cup",
+          "side": "right",
+          "object_region": "upper",
+          "intent": "grasp",
+          "observation_id": "643c0a531e5410cd0ea6dd06",
+          "grasp_type": "tripod",
+          "grip_reference": {
+            "frame": "world",
+            "palm_normal": [
+              0.1670960392975643,
+              0.9806682758766924,
+              -0.10182655027104942
+            ],
+            "wrist_to_knuckles": [
+              0.9484880284579736,
+              -0.18808431683269458,
+              -0.2549406786558097
+            ]
+          },
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ]
+          },
+          "budget": {
+            "starts": 12,
+            "iterations": 42,
+            "max_candidates": 5,
+            "timeout_ms": 10000
+          }
+        },
+        "status": "completed",
+        "reason": null,
+        "solve_ms": 531.712017,
+        "failures": {
+          "outside_requested_patch": 10
+        },
+        "candidates": [
+          {
+            "id": "agent_hand-99afd7a21714157132e8f034c4b0a799049304c1e322cf6072c242418f999de8",
+            "fit": {
+              "wrist_reach_fraction": 0.995,
+              "straight_wrist_error_m": 0.0197,
+              "axial_roll_deg": 89.4,
+              "wrist_relative_z_m": -0.1384,
+              "flags": []
+            },
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "range_m": {
+              "margins_m": [
+                0.0020003815121883983,
+                0.020126710929216918
+              ],
+              "minimum_m": 0.0020003815121883983,
+              "pose_count": 2,
+              "check": "necessary_only",
+              "body_checked": false
+            },
+            "generator": "reach-aware-revo2/2"
+          },
+          {
+            "id": "agent_hand-c673013aa26ad91fad3d187552ce3e5290c06d734d1ce728471c4a7cc8f5a259",
+            "fit": {
+              "wrist_reach_fraction": 0.995,
+              "straight_wrist_error_m": 0.0648,
+              "axial_roll_deg": -90.4,
+              "wrist_relative_z_m": -0.1169,
+              "flags": []
+            },
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "range_m": {
+              "margins_m": [
+                0.001902889532374441,
+                0.01618055525186618
+              ],
+              "minimum_m": 0.001902889532374441,
+              "pose_count": 2,
+              "check": "necessary_only",
+              "body_checked": false
+            },
+            "generator": "reach-aware-revo2/2"
+          }
+        ]
+      },
+      {
+        "request": {
+          "object_id": "cup",
+          "side": "right",
+          "object_region": "upper",
+          "intent": "grasp",
+          "observation_id": "643c0a531e5410cd0ea6dd06",
+          "grasp_type": "tripod",
+          "grip_reference": {
+            "frame": "world",
+            "palm_normal": [
+              0.378929750033158,
+              0.9119647481016699,
+              -0.157265834686578
+            ],
+            "wrist_to_knuckles": [
+              0.8854167781428333,
+              -0.40670170367142977,
+              -0.22501300676610073
+            ]
+          },
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ]
+          },
+          "budget": {
+            "starts": 12,
+            "iterations": 42,
+            "max_candidates": 5,
+            "timeout_ms": 10000
+          }
+        },
+        "status": "completed",
+        "reason": null,
+        "solve_ms": 531.539151,
+        "failures": {
+          "outside_requested_patch": 10
+        },
+        "candidates": [
+          {
+            "id": "agent_hand-6a1d6af82fd16ea532284c5f39e95bb1671287c6dfa4651a9f7230b6f6bf1070",
+            "fit": {
+              "wrist_reach_fraction": 0.995,
+              "straight_wrist_error_m": 0.0197,
+              "axial_roll_deg": 89.4,
+              "wrist_relative_z_m": -0.1384,
+              "flags": []
+            },
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "range_m": {
+              "margins_m": [
+                0.0020003815121883983,
+                0.020126710929216918
+              ],
+              "minimum_m": 0.0020003815121883983,
+              "pose_count": 2,
+              "check": "necessary_only",
+              "body_checked": false
+            },
+            "generator": "reach-aware-revo2/2"
+          },
+          {
+            "id": "agent_hand-3804af25ea531b9d0c72859c7f26009d1142f17b92675ede6f48221417c15d21",
+            "fit": {
+              "wrist_reach_fraction": 0.995,
+              "straight_wrist_error_m": 0.0648,
+              "axial_roll_deg": -90.4,
+              "wrist_relative_z_m": -0.1169,
+              "flags": []
+            },
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "range_m": {
+              "margins_m": [
+                0.001902889532374441,
+                0.01618055525186618
+              ],
+              "minimum_m": 0.001902889532374441,
+              "pose_count": 2,
+              "check": "necessary_only",
+              "body_checked": false
+            },
+            "generator": "reach-aware-revo2/2"
+          }
+        ]
+      },
+      {
+        "request": {
+          "object_id": "cup",
+          "side": "right",
+          "object_region": "upper",
+          "intent": "grasp",
+          "observation_id": "643c0a531e5410cd0ea6dd06",
+          "grasp_type": "tip_pinch",
+          "grip_reference": {
+            "frame": "world",
+            "palm_normal": [
+              0.11424433156688162,
+              0.8826489025469305,
+              0.45593765751200604
+            ],
+            "wrist_to_knuckles": [
+              0.9362472181197237,
+              0.05783065597993295,
+              -0.3465497969874016
+            ]
+          },
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ]
+          },
+          "budget": {
+            "starts": 12,
+            "iterations": 42,
+            "max_candidates": 5,
+            "timeout_ms": 10000
+          }
+        },
+        "status": "completed",
+        "reason": null,
+        "solve_ms": 442.641775,
+        "failures": {
+          "outside_requested_patch": 11
+        },
+        "candidates": [
+          {
+            "id": "agent_hand-44e69c5b841e32d7f496776911f11298ea7ea66605ea84d62ca43674d2074722",
+            "fit": {
+              "wrist_reach_fraction": 0.995,
+              "straight_wrist_error_m": 0.0604,
+              "axial_roll_deg": -91.4,
+              "wrist_relative_z_m": -0.1168,
+              "flags": []
+            },
+            "contacts": [
+              "thumb",
+              "index"
+            ],
+            "range_m": {
+              "margins_m": [
+                0.001939756063446041,
+                0.01620965155149323
+              ],
+              "minimum_m": 0.001939756063446041,
+              "pose_count": 2,
+              "check": "necessary_only",
+              "body_checked": false
+            },
+            "generator": "reach-aware-revo2/2"
+          }
+        ]
+      },
+      {
+        "request": {
+          "object_id": "cup",
+          "side": "right",
+          "object_region": "upper",
+          "intent": "grasp",
+          "observation_id": "643c0a531e5410cd0ea6dd06",
+          "grasp_type": "tripod",
+          "grip_reference": {
+            "frame": "world",
+            "palm_normal": [
+              0.3246791886701684,
+              0.8725896647330409,
+              0.3649256108381001
+            ],
+            "wrist_to_knuckles": [
+              0.8855473139118916,
+              -0.14491634462492373,
+              -0.4413674295685899
+            ]
+          },
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ]
+          },
+          "budget": {
+            "starts": 12,
+            "iterations": 42,
+            "max_candidates": 5,
+            "timeout_ms": 10000
+          }
+        },
+        "status": "completed",
+        "reason": null,
+        "solve_ms": 562.847329,
+        "failures": {
+          "object_penetration": 2,
+          "outside_requested_patch": 8
+        },
+        "candidates": [
+          {
+            "id": "agent_hand-87842aad4d3e2779285103a5f87a9f374440860c5809c484f97eb24e116720bd",
+            "fit": {
+              "wrist_reach_fraction": 0.995,
+              "straight_wrist_error_m": 0.0197,
+              "axial_roll_deg": 89.4,
+              "wrist_relative_z_m": -0.1384,
+              "flags": []
+            },
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "range_m": {
+              "margins_m": [
+                0.0020003815121883983,
+                0.020126710929216918
+              ],
+              "minimum_m": 0.0020003815121883983,
+              "pose_count": 2,
+              "check": "necessary_only",
+              "body_checked": false
+            },
+            "generator": "reach-aware-revo2/2"
+          },
+          {
+            "id": "agent_hand-3def9a7efe282ce5b46dfeddcbb4d6100f96808d9704ba119c5c8e2878b64e1b",
+            "fit": {
+              "wrist_reach_fraction": 0.995,
+              "straight_wrist_error_m": 0.0648,
+              "axial_roll_deg": -90.4,
+              "wrist_relative_z_m": -0.1169,
+              "flags": []
+            },
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "range_m": {
+              "margins_m": [
+                0.001902889532374441,
+                0.01618055525186618
+              ],
+              "minimum_m": 0.001902889532374441,
+              "pose_count": 2,
+              "check": "necessary_only",
+              "body_checked": false
+            },
+            "generator": "reach-aware-revo2/2"
+          }
+        ]
+      },
+      {
+        "request": {
+          "object_id": "cup",
+          "side": "right",
+          "object_region": "upper",
+          "intent": "grasp",
+          "observation_id": "643c0a531e5410cd0ea6dd06",
+          "grasp_type": "tripod",
+          "grip_reference": {
+            "frame": "world",
+            "palm_normal": [
+              0.5180140987646239,
+              0.8165735638122065,
+              0.25469395038772846
+            ],
+            "wrist_to_knuckles": [
+              0.7882081033668452,
+              -0.34003100567654504,
+              -0.5129394710542736
+            ]
+          },
+          "contact_intent": {
+            "role": "lift",
+            "loads": [
+              "gravity"
+            ]
+          },
+          "budget": {
+            "starts": 12,
+            "iterations": 42,
+            "max_candidates": 5,
+            "timeout_ms": 10000
+          }
+        },
+        "status": "completed",
+        "reason": null,
+        "solve_ms": 511.238283,
+        "failures": {
+          "outside_requested_patch": 10
+        },
+        "candidates": [
+          {
+            "id": "agent_hand-c3ffbb5c89fe844018bcf9318d9b3ad90c57e9048d22e4ffd2d27ac1362bd1d5",
+            "fit": {
+              "wrist_reach_fraction": 0.995,
+              "straight_wrist_error_m": 0.0197,
+              "axial_roll_deg": 89.4,
+              "wrist_relative_z_m": -0.1384,
+              "flags": []
+            },
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "range_m": {
+              "margins_m": [
+                0.0020003815121883983,
+                0.020126710929216918
+              ],
+              "minimum_m": 0.0020003815121883983,
+              "pose_count": 2,
+              "check": "necessary_only",
+              "body_checked": false
+            },
+            "generator": "reach-aware-revo2/2"
+          },
+          {
+            "id": "agent_hand-3e8967f5f66734271a31560d13417b14e565abfd9f824eba07a8cafad3cc8b4c",
+            "fit": {
+              "wrist_reach_fraction": 0.995,
+              "straight_wrist_error_m": 0.0648,
+              "axial_roll_deg": -90.4,
+              "wrist_relative_z_m": -0.1169,
+              "flags": []
+            },
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "range_m": {
+              "margins_m": [
+                0.001902889532374441,
+                0.01618055525186618
+              ],
+              "minimum_m": 0.001902889532374441,
+              "pose_count": 2,
+              "check": "necessary_only",
+              "body_checked": false
+            },
+            "generator": "reach-aware-revo2/2"
+          }
+        ]
+      }
+    ],
+    "reach_pass": 15,
+    "solve_and_screen_ms": 6031.955831,
+    "nominal_paths": [
+      {
+        "candidate_ids": [
+          "agent_hand-99afd7a21714157132e8f034c4b0a799049304c1e322cf6072c242418f999de8"
+        ],
+        "trajectory_sha256": "37fac3fd89d99edd6cd875067a826bcace619e2b3416387389917317402a18c4",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze",
+          "lift"
+        ],
+        "elapsed_ms": 401.515561,
+        "body_preview": {
+          "feasible": false,
+          "issues": [
+            "body_clearance"
+          ],
+          "score": 8.0462,
+          "max_tilt_deg": 10.612,
+          "tilt_margin_deg": 9.388,
+          "pelvis_to_feet_yaw_deg": 19.151,
+          "torso_to_pelvis_yaw_deg": 3.605,
+          "wrist_mm": 0.066,
+          "wrist_deg": 0.034,
+          "ankle_mm": 0.039,
+          "com_margin_mm": 64.486,
+          "capture_margin_mm": 62.02,
+          "robot_gap_under_5mm": 0.0,
+          "table_link_z_mm": 18.16,
+          "first_pair": {
+            "segment": 4,
+            "tick": 31,
+            "gap_mm": 0.0,
+            "links": [
+              "left_shoulder_yaw_link",
+              "torso_link"
+            ]
+          },
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          57,
+          37,
+          19,
+          32
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "candidate_ids": [
+          "agent_hand-6a1d6af82fd16ea532284c5f39e95bb1671287c6dfa4651a9f7230b6f6bf1070"
+        ],
+        "trajectory_sha256": "756fca97095dbc21bfc64e78fc1570939c800518f660d5b9b94b9d366812aa8c",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze",
+          "lift"
+        ],
+        "elapsed_ms": 401.592757,
+        "body_preview": {
+          "feasible": false,
+          "issues": [
+            "body_clearance"
+          ],
+          "score": 8.0462,
+          "max_tilt_deg": 10.612,
+          "tilt_margin_deg": 9.388,
+          "pelvis_to_feet_yaw_deg": 19.151,
+          "torso_to_pelvis_yaw_deg": 3.605,
+          "wrist_mm": 0.066,
+          "wrist_deg": 0.034,
+          "ankle_mm": 0.039,
+          "com_margin_mm": 64.486,
+          "capture_margin_mm": 62.02,
+          "robot_gap_under_5mm": 0.0,
+          "table_link_z_mm": 18.16,
+          "first_pair": {
+            "segment": 4,
+            "tick": 31,
+            "gap_mm": 0.0,
+            "links": [
+              "left_shoulder_yaw_link",
+              "torso_link"
+            ]
+          },
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          57,
+          37,
+          19,
+          32
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "candidate_ids": [
+          "agent_hand-6dfeb0b8b4b06d06d9a6432c2560e53c29894f8cbdf33ee19591e42924966b5f"
+        ],
+        "trajectory_sha256": "51aeef74559289d43ff95d9fda05e2efc0dcef6af67d6cad01122eacc0632cc1",
+        "stages": [
+          "pregrasp",
+          "grasp",
+          "squeeze",
+          "lift"
+        ],
+        "elapsed_ms": 400.590558,
+        "body_preview": {
+          "feasible": false,
+          "issues": [
+            "body_clearance"
+          ],
+          "score": 8.0462,
+          "max_tilt_deg": 10.612,
+          "tilt_margin_deg": 9.388,
+          "pelvis_to_feet_yaw_deg": 19.151,
+          "torso_to_pelvis_yaw_deg": 3.605,
+          "wrist_mm": 0.066,
+          "wrist_deg": 0.034,
+          "ankle_mm": 0.039,
+          "com_margin_mm": 64.486,
+          "capture_margin_mm": 62.02,
+          "robot_gap_under_5mm": 0.0,
+          "table_link_z_mm": 18.16,
+          "first_pair": {
+            "segment": 4,
+            "tick": 31,
+            "gap_mm": 0.0,
+            "links": [
+              "left_shoulder_yaw_link",
+              "torso_link"
+            ]
+          },
+          "commands_dispatched": 0,
+          "motion_authorized": false,
+          "scope": "nominal_robot_only",
+          "workspace_verified": false
+        },
+        "knots": [
+          57,
+          37,
+          19,
+          32
+        ],
+        "missing": [
+          "registered_environment",
+          "visibility",
+          "active_grip",
+          "physical_support"
+        ],
+        "motion_authorized": false
+      }
+    ],
+    "full_approvals": 0,
+    "physics_steps": 0,
+    "robot_output": false,
+    "motion_authorized": false,
+    "hypothetical_only": true,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38839956873216,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    },
+    "server": "A4",
+    "gpu": false
+  },
+  "input_bytes": 6198256,
+  "source_sha256": "47fa5c1401b824552c6f6461154f9e3cfd0ae102e71c34ebfdad668c391b4f32",
+  "scratch_removed": true
+}

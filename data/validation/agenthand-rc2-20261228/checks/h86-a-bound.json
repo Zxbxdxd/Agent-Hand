@@ -1,0 +1,100 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "9ab992d72497f3f8645c744e",
+      "depth_points": 15291,
+      "shutter_ns": 30340000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271746,
+        "native_points": 348160,
+        "additional_measurements": 76414,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "call": 16,
+    "reference": "robot-sweep-0001.npz",
+    "proof": {
+      "positive_pixel_link_pairs": 96,
+      "checked_foreground": 96,
+      "found": 96,
+      "unique_rays": 62,
+      "unresolved_native_after_diagnostic": 4,
+      "in_original_mask": false,
+      "example": {
+        "point": [
+          0.09430515281008038,
+          0.19362103126818295,
+          0.3411603325837775
+        ],
+        "z_m": 0.3411603325837775,
+        "radius_m": 0.01209374329080653,
+        "observed_m": 0.3231001359776711,
+        "link": "right_hand_base_link",
+        "geometry_index": 0,
+        "pixel": [
+          357,
+          499
+        ],
+        "matched_native_shell": false,
+        "objects": [],
+        "native_only": false,
+        "optical_ray": [
+          0.2764247299674625,
+          0.567536764317804,
+          1.0
+        ]
+      },
+      "unresolved_example": {
+        "point": [
+          0.09430515281008038,
+          0.19362103126818295,
+          0.3411603325837775
+        ],
+        "z_m": 0.3411603325837775,
+        "radius_m": 0.01209374329080653,
+        "observed_m": 0.3231001359776711,
+        "link": "right_hand_base_link",
+        "geometry_index": 0,
+        "pixel": [
+          357,
+          499
+        ],
+        "matched_native_shell": false,
+        "objects": [],
+        "native_only": false,
+        "optical_ray": [
+          0.2764247299674625,
+          0.567536764317804,
+          1.0
+        ]
+      },
+      "outside_links": 0,
+      "complete": true,
+      "required_original_view_blocked": true,
+      "applies_only_at_frozen_start": true,
+      "physical_contact": null,
+      "action_allowed": false
+    },
+    "scope": "current measured opening only; no self or target waiver",
+    "elapsed_s": 0.5332780620083213,
+    "physics_steps": 0,
+    "robot_output": false,
+    "motion_authorized": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38458931974144,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6605751,
+  "source_sha256": "c9eb0a26c4ee9cece451ae3a9cfb8ef515b11641507fe71ee372192edd28720e",
+  "scratch_removed": true
+}

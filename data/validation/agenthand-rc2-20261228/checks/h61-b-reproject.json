@@ -1,0 +1,54 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "13c2ea6b74d9d46ad5981c86",
+      "depth_points": 15291,
+      "shutter_ns": 50120000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271935,
+        "native_points": 348160,
+        "additional_measurements": 76225,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "scope": "mask_geometry_only",
+    "model": {
+      "target_overlap": null,
+      "across_all": 11,
+      "visible_hand": 10934,
+      "fov_loss": 0,
+      "self_occlusion": 3,
+      "grazing_01": 57,
+      "grazing_02": 215,
+      "test_pairs": 1037310
+    },
+    "observed_native_missing": 3,
+    "unassigned": 7,
+    "registered_but_unassigned": 4,
+    "compared": 10609,
+    "near_hand_estimate": 1,
+    "exact_pixel_hits": 1,
+    "independent_forward_conflicts": 3,
+    "repeated_source": 3,
+    "elapsed_s": 0.5958821950480342,
+    "physics_steps": 0,
+    "motion_authorized": false,
+    "additional_exposures": 0,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38575591526400,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6554238,
+  "source_sha256": "37bd01177bb13c6fde97084488d7350acaf50423a9ab156c05c69fd3a6e9e78e",
+  "scratch_removed": true
+}

@@ -1,0 +1,584 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "0da168aa98f2f2a62fbfbcf0",
+      "depth_points": 15435,
+      "shutter_ns": 29580000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 270686,
+        "native_points": 348160,
+        "additional_measurements": 77474,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "initial": {
+      "displacement": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "angle": 0.0,
+      "turn": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "depth_margin": 62.33483580634936,
+      "rgb_margin": 1.0059985847888129,
+      "self_overlap": 0.9143192488262911,
+      "silhouette_bins": 852,
+      "palm_to_lens_cosine": 0.36795881530652086,
+      "intersection_end": 0,
+      "intersection_pre": 0
+    },
+    "proposals": 1050,
+    "inside": 119,
+    "top": [
+      {
+        "displacement": [
+          -0.064,
+          0.055,
+          0.035
+        ],
+        "angle": 0.0,
+        "turn": [
+          0.0,
+          -0.05,
+          0.13749999999999998
+        ],
+        "depth_margin": 1.7229797908584032,
+        "rgb_margin": 20.216219557425347,
+        "self_overlap": 0.9139953088350273,
+        "silhouette_bins": 1279,
+        "palm_to_lens_cosine": 0.3599958235128682,
+        "intersection_end": 0,
+        "intersection_pre": 78,
+        "cost": 172.47663462238697
+      },
+      {
+        "displacement": [
+          -0.038,
+          0.055,
+          0.079
+        ],
+        "angle": 0.0,
+        "turn": [
+          0.0,
+          -0.05,
+          0.13749999999999998
+        ],
+        "depth_margin": 61.831084070000315,
+        "rgb_margin": 18.27323288576531,
+        "self_overlap": 0.926829268292683,
+        "silhouette_bins": 1230,
+        "palm_to_lens_cosine": 0.36716895645370695,
+        "intersection_end": 0,
+        "intersection_pre": 138,
+        "cost": 223.33954770019415
+      },
+      {
+        "displacement": [
+          -0.016,
+          0.055,
+          0.096
+        ],
+        "angle": 0.0,
+        "turn": [
+          0.0,
+          -0.05,
+          0.13749999999999998
+        ],
+        "depth_margin": 95.23326625734262,
+        "rgb_margin": 39.38938246713701,
+        "self_overlap": 0.9324932493249325,
+        "silhouette_bins": 1111,
+        "palm_to_lens_cosine": 0.3618762856482194,
+        "intersection_end": 0,
+        "intersection_pre": 146,
+        "cost": 232.01179921952888
+      },
+      {
+        "displacement": [
+          0.0,
+          0.055,
+          0.096
+        ],
+        "angle": 0.0,
+        "turn": [
+          0.0,
+          -0.05,
+          0.13749999999999998
+        ],
+        "depth_margin": 111.6719131172681,
+        "rgb_margin": 65.80346455497727,
+        "self_overlap": 0.9362549800796812,
+        "silhouette_bins": 1004,
+        "palm_to_lens_cosine": 0.35224593345128136,
+        "intersection_end": 1,
+        "intersection_pre": 161,
+        "cost": 249.5805793389425
+      },
+      {
+        "displacement": [
+          -0.016,
+          0.055,
+          0.079
+        ],
+        "angle": 0.0,
+        "turn": [
+          0.0,
+          -0.05,
+          0.13749999999999998
+        ],
+        "depth_margin": 86.80413773256589,
+        "rgb_margin": 57.09942909151869,
+        "self_overlap": 0.9618320610687023,
+        "silhouette_bins": 1048,
+        "palm_to_lens_cosine": 0.35539705820974665,
+        "intersection_end": 2,
+        "intersection_pre": 159,
+        "cost": 252.0752649426753
+      },
+      {
+        "displacement": [
+          0.0,
+          0.055,
+          0.079
+        ],
+        "angle": 0.0,
+        "turn": [
+          0.0,
+          -0.05,
+          0.13749999999999998
+        ],
+        "depth_margin": 103.1890357897264,
+        "rgb_margin": 81.72410365153121,
+        "self_overlap": 0.9586864406779662,
+        "silhouette_bins": 944,
+        "palm_to_lens_cosine": 0.34655788006859695,
+        "intersection_end": 3,
+        "intersection_pre": 171,
+        "cost": 265.9374864664247
+      },
+      {
+        "displacement": [
+          0.0,
+          0.055,
+          0.096
+        ],
+        "angle": 0.2,
+        "turn": [
+          0.0,
+          -0.05,
+          0.13749999999999998
+        ],
+        "depth_margin": 112.58199147015898,
+        "rgb_margin": 5.760060903983231,
+        "self_overlap": 0.7120331950207469,
+        "silhouette_bins": 1205,
+        "palm_to_lens_cosine": 0.517370182776858,
+        "intersection_end": 7,
+        "intersection_pre": 205,
+        "cost": 279.8559158465375
+      },
+      {
+        "displacement": [
+          0.0,
+          0.055,
+          0.079
+        ],
+        "angle": 0.2,
+        "turn": [
+          0.0,
+          -0.05,
+          0.13749999999999998
+        ],
+        "depth_margin": 104.11261147925575,
+        "rgb_margin": 23.432183800354323,
+        "self_overlap": 0.7041884816753927,
+        "silhouette_bins": 1146,
+        "palm_to_lens_cosine": 0.5139314867011535,
+        "intersection_end": 13,
+        "intersection_pre": 212,
+        "cost": 298.1402184335162
+      },
+      {
+        "displacement": [
+          -0.038,
+          0.081,
+          -0.03
+        ],
+        "angle": 0.0,
+        "turn": [
+          0.0,
+          -0.05,
+          0.18
+        ],
+        "depth_margin": 15.753838540471065,
+        "rgb_margin": 196.70230134411395,
+        "self_overlap": 1.0147058823529411,
+        "silhouette_bins": 816,
+        "palm_to_lens_cosine": 0.2862669936876827,
+        "intersection_end": 31,
+        "intersection_pre": 142,
+        "cost": 299.74524836154046
+      },
+      {
+        "displacement": [
+          -0.038,
+          0.081,
+          -0.03
+        ],
+        "angle": 0.84,
+        "turn": [
+          0.0,
+          -0.05,
+          0.18
+        ],
+        "depth_margin": 11.026433139446908,
+        "rgb_margin": 44.817518242278084,
+        "self_overlap": 0.4074349442379182,
+        "silhouette_bins": 1345,
+        "palm_to_lens_cosine": 0.8968398001700696,
+        "intersection_end": 44,
+        "intersection_pre": 191,
+        "cost": 302.7802652809435
+      },
+      {
+        "displacement": [
+          -0.038,
+          0.081,
+          -0.03
+        ],
+        "angle": 0.2,
+        "turn": [
+          0.0,
+          -0.05,
+          0.18
+        ],
+        "depth_margin": 14.519415770991145,
+        "rgb_margin": 142.77476684650935,
+        "self_overlap": 0.7485436893203884,
+        "silhouette_bins": 1030,
+        "palm_to_lens_cosine": 0.4688580303899509,
+        "intersection_end": 37,
+        "intersection_pre": 169,
+        "cost": 308.4772083242398
+      },
+      {
+        "displacement": [
+          -0.038,
+          0.081,
+          -0.03
+        ],
+        "angle": 0.62,
+        "turn": [
+          0.0,
+          -0.05,
+          0.18
+        ],
+        "depth_margin": 12.093550147033625,
+        "rgb_margin": 63.808524933328385,
+        "self_overlap": 0.48009188361408883,
+        "silhouette_bins": 1306,
+        "palm_to_lens_cosine": 0.7836873527064278,
+        "intersection_end": 44,
+        "intersection_pre": 193,
+        "cost": 313.3354413072803
+      },
+      {
+        "displacement": [
+          -0.038,
+          0.081,
+          -0.03
+        ],
+        "angle": 0.4,
+        "turn": [
+          0.0,
+          -0.05,
+          0.18
+        ],
+        "depth_margin": 13.317766670082051,
+        "rgb_margin": 98.5514016597416,
+        "self_overlap": 0.5738115095913261,
+        "silhouette_bins": 1199,
+        "palm_to_lens_cosine": 0.6327571769876453,
+        "intersection_end": 42,
+        "intersection_pre": 187,
+        "cost": 315.7260074193797
+      },
+      {
+        "displacement": [
+          -0.038,
+          0.1,
+          -0.03
+        ],
+        "angle": 0.0,
+        "turn": [
+          0.0,
+          -0.05,
+          0.18
+        ],
+        "depth_margin": 16.732885458527562,
+        "rgb_margin": 207.0873307168065,
+        "self_overlap": 1.0941176470588236,
+        "silhouette_bins": 765,
+        "palm_to_lens_cosine": 0.24587101854766033,
+        "intersection_end": 71,
+        "intersection_pre": 142,
+        "cost": 388.49434433492917
+      },
+      {
+        "displacement": [
+          -0.038,
+          0.1,
+          -0.03
+        ],
+        "angle": 0.84,
+        "turn": [
+          0.0,
+          -0.05,
+          0.18
+        ],
+        "depth_margin": 11.963618502028567,
+        "rgb_margin": 92.26299069279048,
+        "self_overlap": 0.42609351432880843,
+        "silhouette_bins": 1326,
+        "palm_to_lens_cosine": 0.8783540748636036,
+        "intersection_end": 89,
+        "intersection_pre": 198,
+        "cost": 401.0786514335802
+      },
+      {
+        "displacement": [
+          -0.038,
+          0.1,
+          -0.03
+        ],
+        "angle": 0.2,
+        "turn": [
+          0.0,
+          -0.05,
+          0.18
+        ],
+        "depth_margin": 15.48996182437213,
+        "rgb_margin": 194.47353316137435,
+        "self_overlap": 0.7881269191402251,
+        "silhouette_bins": 977,
+        "palm_to_lens_cosine": 0.43152895538285946,
+        "intersection_end": 85,
+        "intersection_pre": 166,
+        "cost": 406.1821128063653
+      },
+      {
+        "displacement": [
+          -0.016,
+          0.081,
+          -0.03
+        ],
+        "angle": 0.0,
+        "turn": [
+          0.0,
+          -0.05,
+          0.18
+        ],
+        "depth_margin": 43.028044193852224,
+        "rgb_margin": 217.09415419237132,
+        "self_overlap": 1.0602240896358543,
+        "silhouette_bins": 714,
+        "palm_to_lens_cosine": 0.2816915945673413,
+        "intersection_end": 63,
+        "intersection_pre": 184,
+        "cost": 410.38857707223866
+      },
+      {
+        "displacement": [
+          -0.064,
+          0.081,
+          0.035
+        ],
+        "angle": 0.0,
+        "turn": [
+          0.0,
+          -0.05,
+          0.18
+        ],
+        "depth_margin": 5.088654170870996,
+        "rgb_margin": 113.05772082944623,
+        "self_overlap": 0.9991445680068435,
+        "silhouette_bins": 1169,
+        "palm_to_lens_cosine": 0.30874374997853243,
+        "intersection_end": 58,
+        "intersection_pre": 203,
+        "cost": 419.6509276302427
+      },
+      {
+        "displacement": [
+          -0.038,
+          0.1,
+          -0.03
+        ],
+        "angle": 0.4,
+        "turn": [
+          0.0,
+          -0.05,
+          0.18
+        ],
+        "depth_margin": 14.27855900881434,
+        "rgb_margin": 149.2912666461889,
+        "self_overlap": 0.5796726959517657,
+        "silhouette_bins": 1161,
+        "palm_to_lens_cosine": 0.5999831945353095,
+        "intersection_end": 95,
+        "intersection_pre": 186,
+        "cost": 421.9676057044704
+      },
+      {
+        "displacement": [
+          -0.038,
+          0.1,
+          -0.03
+        ],
+        "angle": 0.62,
+        "turn": [
+          0.0,
+          -0.05,
+          0.18
+        ],
+        "depth_margin": 13.042711393128116,
+        "rgb_margin": 113.05786177713469,
+        "self_overlap": 0.49765625,
+        "silhouette_bins": 1280,
+        "palm_to_lens_cosine": 0.7574244970170506,
+        "intersection_end": 97,
+        "intersection_pre": 198,
+        "cost": 426.617135059659
+      },
+      {
+        "displacement": [
+          -0.016,
+          0.081,
+          -0.03
+        ],
+        "angle": 0.84,
+        "turn": [
+          0.0,
+          -0.05,
+          0.18
+        ],
+        "depth_margin": 37.760035197594675,
+        "rgb_margin": 72.30801113984046,
+        "self_overlap": 0.4071246819338422,
+        "silhouette_bins": 1179,
+        "palm_to_lens_cosine": 0.8890147720029417,
+        "intersection_end": 79,
+        "intersection_pre": 260,
+        "cost": 440.9321727533254
+      },
+      {
+        "displacement": [
+          -0.064,
+          0.081,
+          0.035
+        ],
+        "angle": 0.2,
+        "turn": [
+          0.0,
+          -0.05,
+          0.18
+        ],
+        "depth_margin": 3.7236276782655295,
+        "rgb_margin": 47.464193217967704,
+        "self_overlap": 0.7136054421768707,
+        "silhouette_bins": 1470,
+        "palm_to_lens_cosine": 0.48983567598770633,
+        "intersection_end": 65,
+        "intersection_pre": 243,
+        "cost": 442.84020301966746
+      },
+      {
+        "displacement": [
+          -0.016,
+          0.081,
+          -0.03
+        ],
+        "angle": 0.2,
+        "turn": [
+          0.0,
+          -0.05,
+          0.18
+        ],
+        "depth_margin": 42.064243928159726,
+        "rgb_margin": 166.39713676179372,
+        "self_overlap": 0.7563676633444075,
+        "silhouette_bins": 903,
+        "palm_to_lens_cosine": 0.4631009093053366,
+        "intersection_end": 79,
+        "intersection_pre": 221,
+        "cost": 445.374748148334
+      },
+      {
+        "displacement": [
+          -0.016,
+          0.081,
+          -0.03
+        ],
+        "angle": 0.4,
+        "turn": [
+          0.0,
+          -0.05,
+          0.18
+        ],
+        "depth_margin": 40.63088322483486,
+        "rgb_margin": 124.50585813752889,
+        "self_overlap": 0.5764818355640535,
+        "silhouette_bins": 1046,
+        "palm_to_lens_cosine": 0.6260478521887555,
+        "intersection_end": 85,
+        "intersection_pre": 247,
+        "cost": 462.1272265126302
+      },
+      {
+        "displacement": [
+          -0.038,
+          0.081,
+          0.01
+        ],
+        "angle": 0.0,
+        "turn": [
+          0.0,
+          -0.05,
+          0.18
+        ],
+        "depth_margin": 32.89585663706589,
+        "rgb_margin": 169.1170843104518,
+        "self_overlap": 1.0254988913525498,
+        "silhouette_bins": 902,
+        "palm_to_lens_cosine": 0.2955106260499421,
+        "intersection_end": 76,
+        "intersection_pre": 216,
+        "cost": 464.6396766142561
+      }
+    ],
+    "elapsed_s": 0.2963714710203931,
+    "scope": "frozen_camera_silhouette_forecast_only",
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38840286674944,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6393717,
+  "source_sha256": "7b4b6753bb722ca903564bcdd9774819c6f00cef599a200fc9eadfebae3a5c61",
+  "scratch_removed": true
+}

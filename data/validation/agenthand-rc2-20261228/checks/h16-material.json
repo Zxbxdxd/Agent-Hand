@@ -1,0 +1,1626 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "efb7c930dbe24bc49b9dda12",
+      "depth_points": 15620,
+      "shutter_ns": 33640000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271015,
+        "native_points": 348160,
+        "additional_measurements": 77145,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "diagnostic": "recorded lens versus declared solids",
+    "rows": [
+      {
+        "params": [
+          72,
+          0.72,
+          0.1,
+          1.0,
+          -21.0
+        ],
+        "id": "agent_hand-f3285b4be4dde4c3d68697cd998dea98c9da953e959e76a4c50f6a0784c91d2c",
+        "stages": [
+          {
+            "name": "pregrasp",
+            "parts": []
+          },
+          {
+            "name": "grasp",
+            "parts": [
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 17,
+                "target": 17,
+                "behind": 4,
+                "inside_nominal": 0,
+                "nominal_front": 13,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -10.777,
+                  -9.002
+                ],
+                "max_overrun_mm": 14.4431,
+                "max_occluded_lead_mm": 5.4115,
+                "beyond_back": 0
+              }
+            ]
+          },
+          {
+            "name": "squeeze",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 6,
+                "target": 6,
+                "behind": 0,
+                "inside_nominal": 0,
+                "nominal_front": 5,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -15.118,
+                  -10.53,
+                  -9.002
+                ],
+                "max_overrun_mm": 3.8356,
+                "max_occluded_lead_mm": -0.2494,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 26,
+                "target": 26,
+                "behind": 6,
+                "inside_nominal": 0,
+                "nominal_front": 20,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -9.938,
+                  -7.671
+                ],
+                "max_overrun_mm": 17.5172,
+                "max_occluded_lead_mm": 6.6812,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_index_touch_link",
+                "declared_contact": true,
+                "count": 1,
+                "target": 0,
+                "behind": 1,
+                "inside_nominal": 1,
+                "nominal_front": 1,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -1.499,
+                  -1.499,
+                  -1.499
+                ],
+                "max_overrun_mm": 25.7628,
+                "max_occluded_lead_mm": 22.9149,
+                "beyond_back": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "params": [
+          72,
+          0.72,
+          0.1,
+          1.0,
+          -21.0
+        ],
+        "id": "agent_hand-dd332ec1821a9d010e922fdf78dcb509bf2710aaf51f97d8ec8d94798af6089c",
+        "stages": [
+          {
+            "name": "pregrasp",
+            "parts": []
+          },
+          {
+            "name": "grasp",
+            "parts": [
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 21,
+                "target": 21,
+                "behind": 5,
+                "inside_nominal": 0,
+                "nominal_front": 17,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -10.287,
+                  -7.946
+                ],
+                "max_overrun_mm": 13.3491,
+                "max_occluded_lead_mm": 5.9237,
+                "beyond_back": 0
+              }
+            ]
+          },
+          {
+            "name": "squeeze",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 6,
+                "target": 6,
+                "behind": 1,
+                "inside_nominal": 0,
+                "nominal_front": 5,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -10.53,
+                  -9.146
+                ],
+                "max_overrun_mm": 10.3174,
+                "max_occluded_lead_mm": 7.2219,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 34,
+                "target": 34,
+                "behind": 10,
+                "inside_nominal": 2,
+                "nominal_front": 30,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -9.312,
+                  -7.437
+                ],
+                "max_overrun_mm": 17.1399,
+                "max_occluded_lead_mm": 9.7059,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_index_touch_link",
+                "declared_contact": true,
+                "count": 1,
+                "target": 0,
+                "behind": 1,
+                "inside_nominal": 1,
+                "nominal_front": 1,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -1.499,
+                  -1.499,
+                  -1.499
+                ],
+                "max_overrun_mm": 28.3075,
+                "max_occluded_lead_mm": 21.1722,
+                "beyond_back": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "params": [
+          72,
+          0.72,
+          0.1,
+          1.0,
+          -21.0
+        ],
+        "id": "agent_hand-0ff6583817b255a68024f0e2bdbd8b24dcbd30f591b24a3cd958066de6c623aa",
+        "stages": [
+          {
+            "name": "pregrasp",
+            "parts": []
+          },
+          {
+            "name": "grasp",
+            "parts": [
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 19,
+                "target": 19,
+                "behind": 4,
+                "inside_nominal": 0,
+                "nominal_front": 15,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -10.53,
+                  -8.057
+                ],
+                "max_overrun_mm": 13.9223,
+                "max_occluded_lead_mm": 7.5757,
+                "beyond_back": 0
+              }
+            ]
+          },
+          {
+            "name": "squeeze",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 7,
+                "target": 7,
+                "behind": 1,
+                "inside_nominal": 0,
+                "nominal_front": 6,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -10.654,
+                  -9.146
+                ],
+                "max_overrun_mm": 10.6479,
+                "max_occluded_lead_mm": 7.4085,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 31,
+                "target": 31,
+                "behind": 9,
+                "inside_nominal": 3,
+                "nominal_front": 26,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -9.514,
+                  -7.437
+                ],
+                "max_overrun_mm": 17.7704,
+                "max_occluded_lead_mm": 11.3552,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_index_touch_link",
+                "declared_contact": true,
+                "count": 1,
+                "target": 0,
+                "behind": 1,
+                "inside_nominal": 1,
+                "nominal_front": 1,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -1.499,
+                  -1.499,
+                  -1.499
+                ],
+                "max_overrun_mm": 27.4316,
+                "max_occluded_lead_mm": 21.7896,
+                "beyond_back": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "params": [
+          63,
+          0.72,
+          0.13,
+          1.0,
+          -21.0
+        ],
+        "id": "agent_hand-8b59a6e9cf0126a1c32d95290863c6d6cf241fcdbe2ca002a9729104f1cd981f",
+        "stages": [
+          {
+            "name": "pregrasp",
+            "parts": []
+          },
+          {
+            "name": "grasp",
+            "parts": [
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 19,
+                "target": 19,
+                "behind": 3,
+                "inside_nominal": 0,
+                "nominal_front": 18,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -9.863,
+                  -7.671
+                ],
+                "max_overrun_mm": 11.2578,
+                "max_occluded_lead_mm": 5.0426,
+                "beyond_back": 0
+              }
+            ]
+          },
+          {
+            "name": "squeeze",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 6,
+                "target": 6,
+                "behind": 3,
+                "inside_nominal": 0,
+                "nominal_front": 6,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -14.169,
+                  -9.002
+                ],
+                "max_overrun_mm": 7.9231,
+                "max_occluded_lead_mm": 3.3544,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 30,
+                "target": 30,
+                "behind": 7,
+                "inside_nominal": 2,
+                "nominal_front": 28,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -9.074,
+                  -7.437
+                ],
+                "max_overrun_mm": 14.6591,
+                "max_occluded_lead_mm": 8.987,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_index_touch_link",
+                "declared_contact": true,
+                "count": 2,
+                "target": 0,
+                "behind": 2,
+                "inside_nominal": 2,
+                "nominal_front": 2,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  0.611,
+                  0.804,
+                  0.997
+                ],
+                "max_overrun_mm": 10.3375,
+                "max_occluded_lead_mm": 7.3764,
+                "beyond_back": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "params": [
+          63,
+          0.72,
+          0.13,
+          1.0,
+          -21.0
+        ],
+        "id": "agent_hand-1a6eafae29be19d6f8c8de561871529d661132b257eed6ddaa8b7c816cb161ee",
+        "stages": [
+          {
+            "name": "pregrasp",
+            "parts": []
+          },
+          {
+            "name": "grasp",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 2,
+                "target": 2,
+                "behind": 0,
+                "inside_nominal": 0,
+                "nominal_front": 2,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -17.972,
+                  -15.25
+                ],
+                "max_overrun_mm": 0.6928,
+                "max_occluded_lead_mm": -1.4019,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 14,
+                "target": 14,
+                "behind": 2,
+                "inside_nominal": 0,
+                "nominal_front": 14,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -9.074,
+                  -7.437
+                ],
+                "max_overrun_mm": 7.7089,
+                "max_occluded_lead_mm": 0.3079,
+                "beyond_back": 0
+              }
+            ]
+          },
+          {
+            "name": "squeeze",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 5,
+                "target": 5,
+                "behind": 3,
+                "inside_nominal": 0,
+                "nominal_front": 5,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -13.22,
+                  -7.671
+                ],
+                "max_overrun_mm": 5.4194,
+                "max_occluded_lead_mm": 3.0128,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 25,
+                "target": 25,
+                "behind": 7,
+                "inside_nominal": 0,
+                "nominal_front": 25,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -8.057,
+                  -6.86
+                ],
+                "max_overrun_mm": 11.4059,
+                "max_occluded_lead_mm": 3.8697,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_index_touch_link",
+                "declared_contact": true,
+                "count": 2,
+                "target": 0,
+                "behind": 2,
+                "inside_nominal": 2,
+                "nominal_front": 2,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  0.611,
+                  0.804,
+                  0.997
+                ],
+                "max_overrun_mm": 10.7997,
+                "max_occluded_lead_mm": 6.1555,
+                "beyond_back": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "params": [
+          81,
+          0.72,
+          0.1,
+          1.0,
+          -21.0
+        ],
+        "id": "agent_hand-deae3b98bcebc924eed101a394c7e182e7f7fbb77d762509c098525719ca25dd",
+        "stages": [
+          {
+            "name": "pregrasp",
+            "parts": []
+          },
+          {
+            "name": "grasp",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 5,
+                "target": 5,
+                "behind": 2,
+                "inside_nominal": 0,
+                "nominal_front": 4,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -15.184,
+                  -10.287
+                ],
+                "max_overrun_mm": 7.5085,
+                "max_occluded_lead_mm": 4.6337,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 16,
+                "target": 16,
+                "behind": 7,
+                "inside_nominal": 1,
+                "nominal_front": 8,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -10.654,
+                  -8.545
+                ],
+                "max_overrun_mm": 19.1461,
+                "max_occluded_lead_mm": 12.1677,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_index_touch_link",
+                "declared_contact": true,
+                "count": 1,
+                "target": 1,
+                "behind": 1,
+                "inside_nominal": 0,
+                "nominal_front": 1,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -0.665,
+                  -0.665,
+                  -0.665
+                ],
+                "max_overrun_mm": 29.5745,
+                "max_occluded_lead_mm": 20.598,
+                "beyond_back": 1
+              }
+            ]
+          },
+          {
+            "name": "squeeze",
+            "parts": [
+              {
+                "link": "right_thumb_proximal_link",
+                "declared_contact": false,
+                "count": 2,
+                "target": 2,
+                "behind": 0,
+                "inside_nominal": 0,
+                "nominal_front": 2,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -17.972,
+                  -15.25
+                ],
+                "max_overrun_mm": 2.2226,
+                "max_occluded_lead_mm": -0.5114,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 11,
+                "target": 11,
+                "behind": 5,
+                "inside_nominal": 0,
+                "nominal_front": 8,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -11.875,
+                  -8.545
+                ],
+                "max_overrun_mm": 13.3667,
+                "max_occluded_lead_mm": 6.6276,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 26,
+                "target": 26,
+                "behind": 14,
+                "inside_nominal": 3,
+                "nominal_front": 16,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -10.408,
+                  -7.671
+                ],
+                "max_overrun_mm": 22.9526,
+                "max_occluded_lead_mm": 11.6385,
+                "beyond_back": 1
+              },
+              {
+                "link": "right_index_distal_link",
+                "declared_contact": false,
+                "count": 2,
+                "target": 1,
+                "behind": 2,
+                "inside_nominal": 0,
+                "nominal_front": 2,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -3.702,
+                  -2.184,
+                  -0.665
+                ],
+                "max_overrun_mm": 31.3052,
+                "max_occluded_lead_mm": 25.14,
+                "beyond_back": 2
+              },
+              {
+                "link": "right_index_touch_link",
+                "declared_contact": true,
+                "count": 3,
+                "target": 2,
+                "behind": 3,
+                "inside_nominal": 0,
+                "nominal_front": 3,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -3.722,
+                  -3.477,
+                  -1.499
+                ],
+                "max_overrun_mm": 36.6037,
+                "max_occluded_lead_mm": 28.1004,
+                "beyond_back": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "params": [
+          81,
+          0.72,
+          0.1,
+          1.0,
+          -21.0
+        ],
+        "id": "agent_hand-de814e2cf429315b6a4b13c189ceaa1d4806bc95edfc0ad56618252bde0f055c",
+        "stages": [
+          {
+            "name": "pregrasp",
+            "parts": []
+          },
+          {
+            "name": "grasp",
+            "parts": [
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 9,
+                "target": 9,
+                "behind": 6,
+                "inside_nominal": 0,
+                "nominal_front": 4,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -13.217,
+                  -9.332
+                ],
+                "max_overrun_mm": 12.4317,
+                "max_occluded_lead_mm": 7.2038,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_index_touch_link",
+                "declared_contact": true,
+                "count": 1,
+                "target": 1,
+                "behind": 1,
+                "inside_nominal": 0,
+                "nominal_front": 1,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -0.665,
+                  -0.665,
+                  -0.665
+                ],
+                "max_overrun_mm": 28.747,
+                "max_occluded_lead_mm": 21.6321,
+                "beyond_back": 1
+              }
+            ]
+          },
+          {
+            "name": "squeeze",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 4,
+                "target": 4,
+                "behind": 2,
+                "inside_nominal": 0,
+                "nominal_front": 1,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -20.694,
+                  -20.694
+                ],
+                "max_overrun_mm": 5.9837,
+                "max_occluded_lead_mm": 3.1037,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 19,
+                "target": 19,
+                "behind": 13,
+                "inside_nominal": 2,
+                "nominal_front": 11,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -9.332,
+                  -7.76
+                ],
+                "max_overrun_mm": 16.6442,
+                "max_occluded_lead_mm": 9.0256,
+                "beyond_back": 2
+              },
+              {
+                "link": "right_index_distal_link",
+                "declared_contact": false,
+                "count": 2,
+                "target": 1,
+                "behind": 2,
+                "inside_nominal": 0,
+                "nominal_front": 2,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -3.702,
+                  -2.184,
+                  -0.665
+                ],
+                "max_overrun_mm": 31.633,
+                "max_occluded_lead_mm": 25.2124,
+                "beyond_back": 2
+              },
+              {
+                "link": "right_index_touch_link",
+                "declared_contact": true,
+                "count": 4,
+                "target": 3,
+                "behind": 4,
+                "inside_nominal": 0,
+                "nominal_front": 4,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -3.722,
+                  -2.488,
+                  -0.665
+                ],
+                "max_overrun_mm": 36.1961,
+                "max_occluded_lead_mm": 31.0601,
+                "beyond_back": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "params": [
+          81,
+          0.72,
+          0.1,
+          1.0,
+          -21.0
+        ],
+        "id": "agent_hand-2ba1b45dee99e83aafa58712a64d4c6ad8573863e92931a7f7bc3688a8d5ad9e",
+        "stages": [
+          {
+            "name": "pregrasp",
+            "parts": []
+          },
+          {
+            "name": "grasp",
+            "parts": [
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 18,
+                "target": 18,
+                "behind": 6,
+                "inside_nominal": 1,
+                "nominal_front": 12,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -10.408,
+                  -8.545
+                ],
+                "max_overrun_mm": 14.2371,
+                "max_occluded_lead_mm": 11.0031,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_index_touch_link",
+                "declared_contact": true,
+                "count": 2,
+                "target": 1,
+                "behind": 2,
+                "inside_nominal": 0,
+                "nominal_front": 2,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -3.702,
+                  -2.184,
+                  -0.665
+                ],
+                "max_overrun_mm": 30.7212,
+                "max_occluded_lead_mm": 23.8344,
+                "beyond_back": 2
+              }
+            ]
+          },
+          {
+            "name": "squeeze",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 8,
+                "target": 8,
+                "behind": 2,
+                "inside_nominal": 0,
+                "nominal_front": 6,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -10.408,
+                  -9.002
+                ],
+                "max_overrun_mm": 9.359,
+                "max_occluded_lead_mm": 5.9908,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 29,
+                "target": 29,
+                "behind": 11,
+                "inside_nominal": 3,
+                "nominal_front": 22,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -20.694,
+                  -9.386,
+                  -7.671
+                ],
+                "max_overrun_mm": 18.7927,
+                "max_occluded_lead_mm": 11.4822,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_index_distal_link",
+                "declared_contact": false,
+                "count": 3,
+                "target": 2,
+                "behind": 3,
+                "inside_nominal": 0,
+                "nominal_front": 3,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -3.702,
+                  -3.045,
+                  -0.665
+                ],
+                "max_overrun_mm": 32.6646,
+                "max_occluded_lead_mm": 23.3293,
+                "beyond_back": 3
+              },
+              {
+                "link": "right_index_touch_link",
+                "declared_contact": true,
+                "count": 6,
+                "target": 5,
+                "behind": 6,
+                "inside_nominal": 2,
+                "nominal_front": 6,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -3.872,
+                  -3.607,
+                  -1.499
+                ],
+                "max_overrun_mm": 35.6374,
+                "max_occluded_lead_mm": 32.1662,
+                "beyond_back": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "params": [
+          58,
+          0.53,
+          0.06,
+          1.0,
+          -21.0
+        ],
+        "id": "agent_hand-26763d1118b77ccc4a9a2df13f2ded2215a6a0e0b04c2aa9ea03854830baee28",
+        "stages": [
+          {
+            "name": "pregrasp",
+            "parts": []
+          },
+          {
+            "name": "grasp",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 1,
+                "target": 1,
+                "behind": 0,
+                "inside_nominal": 0,
+                "nominal_front": 1,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -9.589,
+                  -9.589,
+                  -9.589
+                ],
+                "max_overrun_mm": 0.8197,
+                "max_occluded_lead_mm": -8.0863,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 27,
+                "target": 27,
+                "behind": 1,
+                "inside_nominal": 0,
+                "nominal_front": 27,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -11.791,
+                  -8.273,
+                  -7.227
+                ],
+                "max_overrun_mm": 7.804,
+                "max_occluded_lead_mm": 2.7836,
+                "beyond_back": 0
+              }
+            ]
+          },
+          {
+            "name": "squeeze",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 10,
+                "target": 10,
+                "behind": 0,
+                "inside_nominal": 0,
+                "nominal_front": 10,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -11.533,
+                  -8.925,
+                  -7.957
+                ],
+                "max_overrun_mm": 5.0358,
+                "max_occluded_lead_mm": -1.5246,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 35,
+                "target": 35,
+                "behind": 3,
+                "inside_nominal": 0,
+                "nominal_front": 35,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -11.791,
+                  -8.057,
+                  -6.723
+                ],
+                "max_overrun_mm": 10.7647,
+                "max_occluded_lead_mm": 2.4223,
+                "beyond_back": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "params": [
+          58,
+          0.53,
+          0.06,
+          1.0,
+          -21.0
+        ],
+        "id": "agent_hand-076a7126e33831f2cbc97786127dc1d535f46e30c8d7a8c80539af1990822f76",
+        "stages": [
+          {
+            "name": "pregrasp",
+            "parts": []
+          },
+          {
+            "name": "grasp",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 2,
+                "target": 2,
+                "behind": 0,
+                "inside_nominal": 0,
+                "nominal_front": 2,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -9.589,
+                  -9.514,
+                  -9.44
+                ],
+                "max_overrun_mm": 2.3628,
+                "max_occluded_lead_mm": -2.8494,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 27,
+                "target": 27,
+                "behind": 2,
+                "inside_nominal": 0,
+                "nominal_front": 27,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -11.533,
+                  -8.273,
+                  -7.227
+                ],
+                "max_overrun_mm": 7.6774,
+                "max_occluded_lead_mm": 5.0251,
+                "beyond_back": 0
+              }
+            ]
+          },
+          {
+            "name": "squeeze",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 10,
+                "target": 10,
+                "behind": 2,
+                "inside_nominal": 0,
+                "nominal_front": 10,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -9.739,
+                  -8.34,
+                  -7.957
+                ],
+                "max_overrun_mm": 5.5121,
+                "max_occluded_lead_mm": 1.8372,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 33,
+                "target": 33,
+                "behind": 5,
+                "inside_nominal": 0,
+                "nominal_front": 33,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -9.739,
+                  -8.057,
+                  -7.123
+                ],
+                "max_overrun_mm": 10.3857,
+                "max_occluded_lead_mm": 3.5042,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_index_touch_link",
+                "declared_contact": true,
+                "count": 1,
+                "target": 0,
+                "behind": 1,
+                "inside_nominal": 1,
+                "nominal_front": 1,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  1.988,
+                  1.988,
+                  1.988
+                ],
+                "max_overrun_mm": 7.4787,
+                "max_occluded_lead_mm": 2.4501,
+                "beyond_back": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "params": [
+          77,
+          0.45,
+          0.18,
+          1.0,
+          -21.0
+        ],
+        "id": "agent_hand-351791726e342c8e6ae839176faa816ee472ee6766d8695508a9f4c6f4e7bd14",
+        "stages": [
+          {
+            "name": "pregrasp",
+            "parts": []
+          },
+          {
+            "name": "grasp",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 4,
+                "target": 4,
+                "behind": 0,
+                "inside_nominal": 0,
+                "nominal_front": 4,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -11.026,
+                  -10.108,
+                  -9.292
+                ],
+                "max_overrun_mm": 0.7566,
+                "max_occluded_lead_mm": -3.446,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 15,
+                "target": 15,
+                "behind": 0,
+                "inside_nominal": 0,
+                "nominal_front": 9,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -11.533,
+                  -10.53,
+                  -9.292
+                ],
+                "max_overrun_mm": 9.9366,
+                "max_occluded_lead_mm": -0.7894,
+                "beyond_back": 0
+              }
+            ]
+          },
+          {
+            "name": "squeeze",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 12,
+                "target": 12,
+                "behind": 0,
+                "inside_nominal": 0,
+                "nominal_front": 9,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -11.278,
+                  -9.44,
+                  -8.057
+                ],
+                "max_overrun_mm": 4.2221,
+                "max_occluded_lead_mm": -0.4507,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 25,
+                "target": 25,
+                "behind": 7,
+                "inside_nominal": 0,
+                "nominal_front": 17,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -15.118,
+                  -9.739,
+                  -8.001
+                ],
+                "max_overrun_mm": 14.3483,
+                "max_occluded_lead_mm": 4.7893,
+                "beyond_back": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "params": [
+          77,
+          0.45,
+          0.18,
+          1.0,
+          -21.0
+        ],
+        "id": "agent_hand-c94929e0fad1ceac7be207f9ae591714859a97d3adc5ca83fce2992347687241",
+        "stages": [
+          {
+            "name": "pregrasp",
+            "parts": []
+          },
+          {
+            "name": "grasp",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 4,
+                "target": 4,
+                "behind": 0,
+                "inside_nominal": 0,
+                "nominal_front": 4,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -10.777,
+                  -9.911,
+                  -9.146
+                ],
+                "max_overrun_mm": 0.7461,
+                "max_occluded_lead_mm": -5.4311,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 20,
+                "target": 20,
+                "behind": 1,
+                "inside_nominal": 0,
+                "nominal_front": 16,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -15.118,
+                  -9.664,
+                  -8.001
+                ],
+                "max_overrun_mm": 10.0455,
+                "max_occluded_lead_mm": 0.6914,
+                "beyond_back": 0
+              }
+            ]
+          },
+          {
+            "name": "squeeze",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 14,
+                "target": 14,
+                "behind": 0,
+                "inside_nominal": 0,
+                "nominal_front": 12,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -11.026,
+                  -9.074,
+                  -7.75
+                ],
+                "max_overrun_mm": 4.9047,
+                "max_occluded_lead_mm": -0.6875,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 32,
+                "target": 32,
+                "behind": 6,
+                "inside_nominal": 0,
+                "nominal_front": 26,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -15.25,
+                  -9.514,
+                  -7.75
+                ],
+                "max_overrun_mm": 18.59,
+                "max_occluded_lead_mm": 10.1303,
+                "beyond_back": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "params": [
+          77,
+          0.45,
+          0.18,
+          1.0,
+          -21.0
+        ],
+        "id": "agent_hand-bf2f660eb7fd980fea0f191a8f0864d1101e8699659ba056fdf514c43bdc2ee8",
+        "stages": [
+          {
+            "name": "pregrasp",
+            "parts": []
+          },
+          {
+            "name": "grasp",
+            "parts": [
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 18,
+                "target": 18,
+                "behind": 4,
+                "inside_nominal": 0,
+                "nominal_front": 13,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -15.118,
+                  -10.53,
+                  -9.146
+                ],
+                "max_overrun_mm": 9.6365,
+                "max_occluded_lead_mm": 6.031,
+                "beyond_back": 0
+              }
+            ]
+          },
+          {
+            "name": "squeeze",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 8,
+                "target": 8,
+                "behind": 1,
+                "inside_nominal": 0,
+                "nominal_front": 5,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -11.278,
+                  -10.777,
+                  -9.44
+                ],
+                "max_overrun_mm": 3.2756,
+                "max_occluded_lead_mm": 1.3486,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 32,
+                "target": 32,
+                "behind": 8,
+                "inside_nominal": 1,
+                "nominal_front": 24,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -15.25,
+                  -9.637,
+                  -8.001
+                ],
+                "max_overrun_mm": 17.4488,
+                "max_occluded_lead_mm": 15.4174,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_index_touch_link",
+                "declared_contact": true,
+                "count": 1,
+                "target": 0,
+                "behind": 1,
+                "inside_nominal": 1,
+                "nominal_front": 1,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  1.988,
+                  1.988,
+                  1.988
+                ],
+                "max_overrun_mm": 23.6384,
+                "max_occluded_lead_mm": 17.0847,
+                "beyond_back": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "params": [
+          68,
+          0.75,
+          -0.1,
+          1.0,
+          -21.0
+        ],
+        "id": "agent_hand-b3cccc4004e3943e21ae9c06f05e4473d7b45b2d72866c9f8cd3ab64bed25e9a",
+        "stages": [
+          {
+            "name": "pregrasp",
+            "parts": []
+          },
+          {
+            "name": "grasp",
+            "parts": [
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 21,
+                "target": 21,
+                "behind": 1,
+                "inside_nominal": 0,
+                "nominal_front": 17,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -11.791,
+                  -9.44,
+                  -8.001
+                ],
+                "max_overrun_mm": 8.7667,
+                "max_occluded_lead_mm": 3.9843,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_index_touch_link",
+                "declared_contact": true,
+                "count": 1,
+                "target": 1,
+                "behind": 1,
+                "inside_nominal": 0,
+                "nominal_front": 1,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -0.665,
+                  -0.665,
+                  -0.665
+                ],
+                "max_overrun_mm": 17.859,
+                "max_occluded_lead_mm": 13.0482,
+                "beyond_back": 1
+              }
+            ]
+          },
+          {
+            "name": "squeeze",
+            "parts": [
+              {
+                "link": "right_thumb_distal_link",
+                "declared_contact": false,
+                "count": 7,
+                "target": 7,
+                "behind": 0,
+                "inside_nominal": 0,
+                "nominal_front": 5,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -11.278,
+                  -10.777,
+                  -9.292
+                ],
+                "max_overrun_mm": 3.0775,
+                "max_occluded_lead_mm": -8.995,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_thumb_touch_link",
+                "declared_contact": true,
+                "count": 32,
+                "target": 32,
+                "behind": 4,
+                "inside_nominal": 0,
+                "nominal_front": 27,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -12.086,
+                  -9.146,
+                  -7.648
+                ],
+                "max_overrun_mm": 14.7408,
+                "max_occluded_lead_mm": 11.9666,
+                "beyond_back": 0
+              },
+              {
+                "link": "right_index_distal_link",
+                "declared_contact": false,
+                "count": 1,
+                "target": 0,
+                "behind": 1,
+                "inside_nominal": 0,
+                "nominal_front": 1,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -3.702,
+                  -3.702,
+                  -3.702
+                ],
+                "max_overrun_mm": 21.9577,
+                "max_occluded_lead_mm": 14.5208,
+                "beyond_back": 1
+              },
+              {
+                "link": "right_index_touch_link",
+                "declared_contact": true,
+                "count": 2,
+                "target": 2,
+                "behind": 2,
+                "inside_nominal": 1,
+                "nominal_front": 2,
+                "agrees_3mm": 0,
+                "depth_residual_mm": [
+                  -3.477,
+                  -2.071,
+                  -0.665
+                ],
+                "max_overrun_mm": 23.8557,
+                "max_occluded_lead_mm": 19.3937,
+                "beyond_back": 1
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elapsed_s": 9.517334330943413,
+    "robot_output": false,
+    "physics_steps": 0,
+    "motion_authorized": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38881291407360,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6390723,
+  "source_sha256": "6a4f54982d816547ace1748c989f781c1506d0e9ff8ea06f960d071a65aab2a3",
+  "scratch_removed": true
+}

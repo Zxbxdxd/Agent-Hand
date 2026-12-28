@@ -1,0 +1,120 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "770a0ec15f7017790a4cdfc5",
+      "depth_points": 15501,
+      "shutter_ns": 49100000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 272098,
+        "native_points": 348160,
+        "additional_measurements": 76062,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "public_call": 28,
+    "sample_count": 17,
+    "fast": {
+      "schema": "measured-opening-obstruction/1",
+      "frame_id": "770a0ec15f7017790a4cdfc5",
+      "side": "right",
+      "link": "right_hand_base_link",
+      "hull": 0,
+      "pixel": [
+        289,
+        501
+      ],
+      "optical_z_m": 0.3523485064506531,
+      "point_z_m": 0.3580380617064019,
+      "interior_m": 0.006567723763404193,
+      "kind": "unassigned_return",
+      "negative_only": true,
+      "at_measured_origin": true,
+      "physical_collision": null,
+      "grasp_permission": false,
+      "elapsed_ms": 17.469831043854356
+    },
+    "fast_s": 0.017479320988059044,
+    "full_s": 0.2839314410230145,
+    "full": {
+      "positive_pixel_link_pairs": 3,
+      "checked_foreground": 3,
+      "found": 3,
+      "unique_rays": 2,
+      "unresolved_native_after_diagnostic": 2,
+      "in_original_mask": false,
+      "example": {
+        "point": [
+          0.019524853788124647,
+          0.20553640188867964,
+          0.3580380617064019
+        ],
+        "z_m": 0.3580380617064019,
+        "radius_m": 0.006567723763404193,
+        "observed_m": 0.3523485064506531,
+        "link": "right_hand_base_link",
+        "geometry_index": 0,
+        "pixel": [
+          289,
+          501
+        ],
+        "matched_native_shell": false,
+        "objects": [],
+        "native_only": true,
+        "optical_ray": [
+          0.05453289992429744,
+          0.5740629946131912,
+          1.0
+        ]
+      },
+      "unresolved_example": {
+        "point": [
+          0.019524853788124647,
+          0.20553640188867964,
+          0.3580380617064019
+        ],
+        "z_m": 0.3580380617064019,
+        "radius_m": 0.006567723763404193,
+        "observed_m": 0.3523485064506531,
+        "link": "right_hand_base_link",
+        "geometry_index": 0,
+        "pixel": [
+          289,
+          501
+        ],
+        "matched_native_shell": false,
+        "objects": [],
+        "native_only": true,
+        "optical_ray": [
+          0.05453289992429744,
+          0.5740629946131912,
+          1.0
+        ]
+      },
+      "outside_links": 0,
+      "complete": true,
+      "required_original_view_blocked": true,
+      "applies_only_at_frozen_start": true,
+      "physical_contact": null,
+      "action_allowed": false
+    },
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38696034312192,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6501961,
+  "source_sha256": "3d5e9066e7f8103212f029d702905e12129d9428b5f4c343232cb77736a11609",
+  "scratch_removed": true
+}

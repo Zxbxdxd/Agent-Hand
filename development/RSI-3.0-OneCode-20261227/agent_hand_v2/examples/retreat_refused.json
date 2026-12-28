@@ -1,0 +1,34 @@
+{
+  "input": {
+    "grip_ref": "grip-6e1fb6a694e60311beaa4c7e501f522a255046ac7a7ebfa737e7c0c66e9e7f3f",
+    "operation": "evaluate_release",
+    "release_mode": "place",
+    "request_id": "r-evaluate_release",
+    "schema": "agent-hand/2",
+    "support_ref": "surface",
+    "target_ref": "dest",
+    "withdrawal": "return"
+  },
+  "output": {
+    "budget_ms": 1000.0,
+    "budget_remaining_ms": 999.866057,
+    "deadline_exceeded": false,
+    "details": {
+      "limit": 0.005,
+      "margin": -0.006,
+      "measured": -0.001,
+      "unit": "m"
+    },
+    "elapsed_ms": 0.133943,
+    "missing": [],
+    "motion_authorized": false,
+    "operation": "evaluate_release",
+    "physics_advanced": false,
+    "reason": "retreat_blocked",
+    "request_id": "r-evaluate_release",
+    "schema": "agent-hand/2",
+    "status": "blocked",
+    "unchecked": []
+  },
+  "scope": "synthetic_counterexample"
+}

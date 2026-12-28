@@ -1,0 +1,113 @@
+{
+  "counts_as_physical_validation": false,
+  "invalid": {
+    "input": {
+      "adjustment_bounds": [
+        {
+          "drive": "right_middle_proximal_joint",
+          "lower_rad": 0.0,
+          "upper_rad": 0.008
+        }
+      ],
+      "allowed_drives": [
+        "right_middle_proximal_joint"
+      ],
+      "candidate_id": "cup-R",
+      "grip_ref": "grip-3c9ce32291f085d71830e75f6dca0c3c7df4f00c3e92ea31fed9627acaf8af95",
+      "motion_authorized": true,
+      "operation": "refine_grasp",
+      "request_id": "r-refine_grasp",
+      "schema": "agent-hand/2"
+    },
+    "output": {
+      "budget_ms": 1000.0,
+      "budget_remaining_ms": 999.935015,
+      "deadline_exceeded": false,
+      "details": {
+        "path": [],
+        "rule": "additionalProperties"
+      },
+      "elapsed_ms": 0.064985,
+      "missing": [],
+      "motion_authorized": false,
+      "operation": "refine_grasp",
+      "physics_advanced": false,
+      "reason": "schema_mismatch",
+      "request_id": "r-refine_grasp",
+      "schema": "agent-hand/2",
+      "status": "invalid_request",
+      "unchecked": []
+    }
+  },
+  "scope": "synthetic_contract_example",
+  "valid": {
+    "input": {
+      "adjustment_bounds": [
+        {
+          "drive": "right_middle_proximal_joint",
+          "lower_rad": 0.0,
+          "upper_rad": 0.008
+        }
+      ],
+      "allowed_drives": [
+        "right_middle_proximal_joint"
+      ],
+      "candidate_id": "cup-R",
+      "grip_ref": "grip-3c9ce32291f085d71830e75f6dca0c3c7df4f00c3e92ea31fed9627acaf8af95",
+      "operation": "refine_grasp",
+      "request_id": "r-refine_grasp",
+      "schema": "agent-hand/2"
+    },
+    "output": {
+      "budget_ms": 1000.0,
+      "budget_remaining_ms": 999.649607,
+      "candidate_id": "revision-4045db12b136603e23e62a65380dbd936ccf85c9509bb0706611532b3406120f",
+      "coupling_delta_rad": {
+        "right_middle_distal_joint": 0.006930000000000047,
+        "right_middle_proximal_joint": 0.006000000000000005
+      },
+      "deadline_exceeded": false,
+      "delta_rad": {
+        "right_middle_proximal_joint": 0.006
+      },
+      "duration_delta_s": 0.020000000000000018,
+      "elapsed_ms": 0.350393,
+      "evidence_refs": [
+        "grip-3c9ce32291f085d71830e75f6dca0c3c7df4f00c3e92ea31fed9627acaf8af95"
+      ],
+      "minimum_margin_rad": 0.4,
+      "missing": [],
+      "motion_authorized": false,
+      "operation": "refine_grasp",
+      "other_hand": {
+        "role": "free",
+        "verified": true
+      },
+      "parent_id": "cup-R",
+      "physics_advanced": false,
+      "preserved_digits": [
+        "index",
+        "thumb"
+      ],
+      "preview_required": true,
+      "request_id": "r-refine_grasp",
+      "requirements": [
+        "new_local_geometry",
+        "preserve_contacts",
+        "full_bimanual_preview",
+        "new_host_approval",
+        "verify_readback"
+      ],
+      "schema": "agent-hand/2",
+      "status": "completed",
+      "unchanged_drives": [
+        "right_index_proximal_joint",
+        "right_pinky_proximal_joint",
+        "right_ring_proximal_joint",
+        "right_thumb_metacarpal_joint",
+        "right_thumb_proximal_joint"
+      ],
+      "unchecked": []
+    }
+  }
+}

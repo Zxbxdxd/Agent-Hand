@@ -1,0 +1,446 @@
+{
+  "input": {
+    "candidate_id": "door-L",
+    "constraints": {
+      "forbidden_contacts": [
+        "forearm"
+      ],
+      "left": {
+        "role": "manipulate"
+      },
+      "preserved_contacts": [
+        "thumb",
+        "index"
+      ],
+      "right": {
+        "grip_ref": "grip-6e1fb6a694e60311beaa4c7e501f522a255046ac7a7ebfa737e7c0c66e9e7f3f",
+        "keep_upright": true,
+        "role": "carry"
+      }
+    },
+    "continuation": [
+      {
+        "axis_ref": "door.hinge",
+        "object_ref": {
+          "object_id": "door",
+          "observation_id": "O1",
+          "region": "vertical_handle"
+        },
+        "phase": "pull",
+        "rotation_rad": -1.46
+      },
+      {
+        "phase": "release",
+        "side": "left"
+      },
+      {
+        "path_ref": "withdraw",
+        "phase": "withdraw",
+        "side": "left"
+      }
+    ],
+    "operation": "evaluate_grasp",
+    "request_id": "r-evaluate_grasp",
+    "schema": "agent-hand/2"
+  },
+  "output": {
+    "budget_ms": 1000.0,
+    "budget_remaining_ms": 999.034645,
+    "candidate_id": "door-L",
+    "deadline_exceeded": false,
+    "elapsed_ms": 0.965355,
+    "failures": [
+      {
+        "at_rotation_rad": -0.87,
+        "candidate_id": "door-L",
+        "direction": "maximum",
+        "domain": "wrist",
+        "evidence_refs": [],
+        "limit": 1.3,
+        "margin": -0.03499999999999992,
+        "measured": 1.335,
+        "phase": "pull",
+        "reason": "wrist_limit",
+        "segment_index": 0,
+        "side": "left",
+        "source": "synthetic_kinematics",
+        "status": "fail",
+        "unit": "rad"
+      }
+    ],
+    "feasibility": {
+      "approach": "pass",
+      "body_preview": "fail",
+      "continuation": "fail",
+      "first_failure": {
+        "at_rotation_rad": -0.87,
+        "candidate_id": "door-L",
+        "direction": "maximum",
+        "domain": "wrist",
+        "evidence_refs": [],
+        "limit": 1.3,
+        "margin": -0.03499999999999992,
+        "measured": 1.335,
+        "phase": "pull",
+        "reason": "wrist_limit",
+        "segment_index": 0,
+        "side": "left",
+        "source": "synthetic_kinematics",
+        "status": "fail",
+        "unit": "rad"
+      },
+      "local_contact": "pass",
+      "not_applicable": {},
+      "other_hand": "pass",
+      "overall": "fail",
+      "release": "unknown",
+      "unchecked": [
+        "release",
+        "withdraw"
+      ]
+    },
+    "full_previews": 1,
+    "minimum_margins": {
+      "held_object_m": 0.153,
+      "wrist_rad": -0.03499999999999992
+    },
+    "missing": [],
+    "motion_authorized": false,
+    "operation": "evaluate_grasp",
+    "physics_advanced": false,
+    "preview_ref": "preview-6d177ca7edce32d964267dc3ef4f6335b5d2a737b4c3f98035645d06b6387577",
+    "ranking": {
+      "terms": {
+        "local": {
+          "contribution": 0.62,
+          "normalization": "raw / scale",
+          "raw": 0.62,
+          "scale": 1.0,
+          "source": "b74.rank_score",
+          "weight": 1.0
+        },
+        "margin": {
+          "contribution": 0.08,
+          "normalization": "raw / scale",
+          "raw": 0.04,
+          "scale": 0.1,
+          "source": "minimum_drive_and_coupling_margin_rad",
+          "weight": 0.2
+        }
+      },
+      "total": 0.7,
+      "version": "agent-hand/2-local-ranking/1"
+    },
+    "reach_hints": [],
+    "request_id": "r-evaluate_grasp",
+    "schema": "agent-hand/2",
+    "search_complete": false,
+    "stages": [
+      {
+        "checks": [
+          {
+            "direction": null,
+            "domain": "approach",
+            "evidence_refs": [],
+            "limit": null,
+            "margin": null,
+            "measured": null,
+            "reason": null,
+            "segment_index": 0,
+            "side": "both",
+            "source": "synthetic_kinematics",
+            "status": "pass",
+            "unit": null
+          },
+          {
+            "direction": null,
+            "domain": "arms",
+            "evidence_refs": [],
+            "limit": null,
+            "margin": null,
+            "measured": null,
+            "reason": null,
+            "segment_index": 0,
+            "side": "both",
+            "source": "synthetic_kinematics",
+            "status": "pass",
+            "unit": null
+          },
+          {
+            "direction": null,
+            "domain": "body",
+            "evidence_refs": [],
+            "limit": null,
+            "margin": null,
+            "measured": null,
+            "reason": null,
+            "segment_index": 0,
+            "side": "both",
+            "source": "synthetic_kinematics",
+            "status": "pass",
+            "unit": null
+          },
+          {
+            "direction": null,
+            "domain": "contact",
+            "evidence_refs": [],
+            "limit": null,
+            "margin": null,
+            "measured": null,
+            "reason": null,
+            "segment_index": 0,
+            "side": "both",
+            "source": "synthetic_kinematics",
+            "status": "pass",
+            "unit": null
+          },
+          {
+            "direction": null,
+            "domain": "environment",
+            "evidence_refs": [],
+            "limit": null,
+            "margin": null,
+            "measured": null,
+            "reason": null,
+            "segment_index": 0,
+            "side": "both",
+            "source": "synthetic_kinematics",
+            "status": "pass",
+            "unit": null
+          },
+          {
+            "direction": null,
+            "domain": "hand_path",
+            "evidence_refs": [],
+            "limit": null,
+            "margin": null,
+            "measured": null,
+            "reason": null,
+            "segment_index": 0,
+            "side": "both",
+            "source": "synthetic_kinematics",
+            "status": "pass",
+            "unit": null
+          },
+          {
+            "direction": null,
+            "domain": "held_object",
+            "evidence_refs": [],
+            "limit": null,
+            "margin": null,
+            "measured": null,
+            "reason": null,
+            "segment_index": 0,
+            "side": "both",
+            "source": "synthetic_kinematics",
+            "status": "pass",
+            "unit": null
+          },
+          {
+            "direction": null,
+            "domain": "joint_pair",
+            "evidence_refs": [],
+            "limit": null,
+            "margin": null,
+            "measured": null,
+            "reason": null,
+            "segment_index": 0,
+            "side": "both",
+            "source": "synthetic_kinematics",
+            "status": "pass",
+            "unit": null
+          },
+          {
+            "direction": null,
+            "domain": "object_sweep",
+            "evidence_refs": [],
+            "limit": null,
+            "margin": null,
+            "measured": null,
+            "reason": null,
+            "segment_index": 0,
+            "side": "both",
+            "source": "synthetic_kinematics",
+            "status": "pass",
+            "unit": null
+          },
+          {
+            "direction": null,
+            "domain": "orientation",
+            "evidence_refs": [],
+            "limit": null,
+            "margin": null,
+            "measured": null,
+            "reason": null,
+            "segment_index": 0,
+            "side": "both",
+            "source": "synthetic_kinematics",
+            "status": "pass",
+            "unit": null
+          },
+          {
+            "direction": null,
+            "domain": "other_hand",
+            "evidence_refs": [],
+            "limit": null,
+            "margin": null,
+            "measured": null,
+            "reason": null,
+            "segment_index": 0,
+            "side": "both",
+            "source": "synthetic_kinematics",
+            "status": "pass",
+            "unit": null
+          },
+          {
+            "direction": null,
+            "domain": "self_collision",
+            "evidence_refs": [],
+            "limit": null,
+            "margin": null,
+            "measured": null,
+            "reason": null,
+            "segment_index": 0,
+            "side": "both",
+            "source": "synthetic_kinematics",
+            "status": "pass",
+            "unit": null
+          },
+          {
+            "direction": null,
+            "domain": "support_geometry",
+            "evidence_refs": [],
+            "limit": null,
+            "margin": null,
+            "measured": null,
+            "reason": null,
+            "segment_index": 0,
+            "side": "both",
+            "source": "synthetic_kinematics",
+            "status": "pass",
+            "unit": null
+          },
+          {
+            "direction": null,
+            "domain": "visibility",
+            "evidence_refs": [],
+            "limit": null,
+            "margin": null,
+            "measured": null,
+            "reason": null,
+            "segment_index": 0,
+            "side": "both",
+            "source": "synthetic_kinematics",
+            "status": "pass",
+            "unit": null
+          },
+          {
+            "direction": null,
+            "domain": "wrist",
+            "evidence_refs": [],
+            "limit": null,
+            "margin": null,
+            "measured": null,
+            "reason": null,
+            "segment_index": 0,
+            "side": "both",
+            "source": "synthetic_kinematics",
+            "status": "pass",
+            "unit": null
+          },
+          {
+            "at_rotation_rad": -0.87,
+            "direction": "maximum",
+            "domain": "wrist",
+            "evidence_refs": [],
+            "limit": 1.3,
+            "margin": -0.03499999999999992,
+            "measured": 1.335,
+            "reason": "wrist_limit",
+            "segment_index": 0,
+            "side": "left",
+            "source": "synthetic_kinematics",
+            "status": "fail",
+            "unit": "rad"
+          },
+          {
+            "direction": null,
+            "domain": "other_hand",
+            "evidence_refs": [
+              "grip-6e1fb6a694e60311beaa4c7e501f522a255046ac7a7ebfa737e7c0c66e9e7f3f"
+            ],
+            "limit": null,
+            "margin": null,
+            "measured": null,
+            "reason": null,
+            "segment_index": 0,
+            "side": "right",
+            "source": "grip_evidence",
+            "status": "pass",
+            "unit": null
+          },
+          {
+            "at_rotation_rad": 0.0,
+            "direction": "minimum",
+            "domain": "held_object",
+            "evidence_refs": [],
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "limit": 0.002,
+            "margin": 0.153,
+            "measured": 0.155,
+            "obstacle": "held_cup",
+            "reason": null,
+            "segment_index": 0,
+            "side": "right",
+            "source": "registered_arc_envelope",
+            "status": "pass",
+            "unit": "m"
+          }
+        ],
+        "missing": [],
+        "phase": "pull",
+        "segment_index": 0,
+        "status": "fail",
+        "world_T_palm_hypothesis": [
+          [
+            0.11056977982006955,
+            0.9938683634116449,
+            0.0,
+            0.13808625927818882
+          ],
+          [
+            -0.9938683634116449,
+            0.11056977982006955,
+            0.0,
+            -0.33679694921206876
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    ],
+    "status": "completed",
+    "suggestions": [
+      "evaluate_other_candidate",
+      "change_approach_direction"
+    ],
+    "unchecked": [
+      "release",
+      "withdraw"
+    ]
+  },
+  "scope": "synthetic_counterexample"
+}

@@ -1,0 +1,99 @@
+{
+  "counts_as_physical_validation": false,
+  "invalid": {
+    "input": {
+      "evidence_refs": [
+        "grip-a2d6a6789b92c0ad10cb96e6c7901fb11aea0d4d4250d71bbcf2245dfd375120",
+        "grip-6e1fb6a694e60311beaa4c7e501f522a255046ac7a7ebfa737e7c0c66e9e7f3f"
+      ],
+      "grasp_epoch": "right-grip",
+      "motion_authorized": true,
+      "object_ref": {
+        "object_id": "cup",
+        "observation_id": "O1",
+        "region": "body"
+      },
+      "operation": "inspect_slip",
+      "request_id": "r-inspect_slip",
+      "schema": "agent-hand/2",
+      "side": "right"
+    },
+    "output": {
+      "budget_ms": 1000.0,
+      "budget_remaining_ms": 999.930842,
+      "deadline_exceeded": false,
+      "details": {
+        "path": [],
+        "rule": "additionalProperties"
+      },
+      "elapsed_ms": 0.069158,
+      "missing": [],
+      "motion_authorized": false,
+      "operation": "inspect_slip",
+      "physics_advanced": false,
+      "reason": "schema_mismatch",
+      "request_id": "r-inspect_slip",
+      "schema": "agent-hand/2",
+      "status": "invalid_request",
+      "unchecked": []
+    }
+  },
+  "scope": "synthetic_contract_example",
+  "valid": {
+    "input": {
+      "evidence_refs": [
+        "grip-a2d6a6789b92c0ad10cb96e6c7901fb11aea0d4d4250d71bbcf2245dfd375120",
+        "grip-6e1fb6a694e60311beaa4c7e501f522a255046ac7a7ebfa737e7c0c66e9e7f3f"
+      ],
+      "grasp_epoch": "right-grip",
+      "object_ref": {
+        "object_id": "cup",
+        "observation_id": "O1",
+        "region": "body"
+      },
+      "operation": "inspect_slip",
+      "request_id": "r-inspect_slip",
+      "schema": "agent-hand/2",
+      "side": "right"
+    },
+    "output": {
+      "budget_ms": 1000.0,
+      "budget_remaining_ms": 999.605859,
+      "contact_lost": false,
+      "deadline_exceeded": false,
+      "delta_palm_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "detection_span_ns": null,
+      "elapsed_ms": 0.394141,
+      "evidence_refs": [
+        "grip-a2d6a6789b92c0ad10cb96e6c7901fb11aea0d4d4250d71bbcf2245dfd375120",
+        "grip-6e1fb6a694e60311beaa4c7e501f522a255046ac7a7ebfa737e7c0c66e9e7f3f"
+      ],
+      "first_excess": null,
+      "grasp_epoch": "right-grip",
+      "measured_lift_m": 0.07,
+      "missing": [],
+      "motion_authorized": false,
+      "object_following": true,
+      "operation": "inspect_slip",
+      "peak_rotation_rad": 0.0,
+      "peak_translation_m": 0.0,
+      "physics_advanced": false,
+      "request_id": "r-inspect_slip",
+      "rotation_limit_rad": 0.029,
+      "rotation_rad": 0.0,
+      "schema": "agent-hand/2",
+      "side": "right",
+      "span_ns": 100000000,
+      "stability": "stable_hold",
+      "status": "completed",
+      "translation_limit_m": 0.005,
+      "translation_m": 0.0,
+      "unchecked": [],
+      "unobservable": []
+    }
+  }
+}

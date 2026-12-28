@@ -1,0 +1,580 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "d45a7e88ce26eb1d007308b9",
+      "depth_points": 15295,
+      "shutter_ns": 30380000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271716,
+        "native_points": 348160,
+        "additional_measurements": 76444,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "call": 17,
+    "scope": "recorded_close_only",
+    "unchanged": [
+      -0.006111150281982938,
+      -0.0015474491707830782,
+      0.0056053447366840045
+    ],
+    "elapsed_s": 2.462630092049949,
+    "forecast": [
+      {
+        "delta": [
+          -0.006234554460992719,
+          -0.001062917638920437,
+          0.005604568055434426
+        ],
+        "basis": [
+          -0.5,
+          0
+        ],
+        "horizontal_epsilon_m": 0.001,
+        "change": [
+          -0.0001234041790097829,
+          0.00048453153186264156,
+          -7.766812495788555e-07
+        ],
+        "total_mm": 8.450482017151945,
+        "diagnostic": {
+          "self_shadow": 0,
+          "target_shadow": 0,
+          "other": 0,
+          "behind": 0,
+          "visible_contact": 0,
+          "missing": 0,
+          "outside": 0,
+          "parts": []
+        },
+        "cost": 0,
+        "closing": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 2057,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 2057
+        }
+      },
+      {
+        "delta": [
+          -0.006719075059724958,
+          -0.001186324254023777,
+          0.005601311174795634
+        ],
+        "basis": [
+          -0.5,
+          0.5
+        ],
+        "horizontal_epsilon_m": 0.001,
+        "change": [
+          -0.0006079247777420225,
+          0.0003611249167593015,
+          -4.033561888370277e-06
+        ],
+        "total_mm": 8.827684961007243,
+        "diagnostic": {
+          "self_shadow": 0,
+          "target_shadow": 0,
+          "other": 0,
+          "behind": 0,
+          "visible_contact": 0,
+          "missing": 0,
+          "outside": 0,
+          "parts": []
+        },
+        "cost": 0,
+        "closing": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 2057,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 2057
+        }
+      },
+      {
+        "delta": [
+          -0.006111150281982935,
+          -0.0015474491707830784,
+          0.0056053447366840045
+        ],
+        "basis": [
+          0,
+          0
+        ],
+        "horizontal_epsilon_m": 0.001,
+        "change": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "total_mm": 8.435676992524572,
+        "diagnostic": {
+          "self_shadow": 0,
+          "target_shadow": 2,
+          "other": 0,
+          "behind": 0,
+          "visible_contact": 2,
+          "missing": 0,
+          "outside": 0,
+          "parts": [
+            [
+              "right_thumb_touch_link",
+              2,
+              0,
+              0
+            ]
+          ]
+        },
+        "cost": 2,
+        "closing": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 0,
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 2057,
+          "reason": "foreground_depth",
+          "tick": 121,
+          "link": "right_thumb_touch_link",
+          "early_conflict": true
+        }
+      },
+      {
+        "delta": [
+          -0.006357958640002501,
+          -0.0005783861070577953,
+          0.005603791374184847
+        ],
+        "basis": [
+          -1,
+          0
+        ],
+        "horizontal_epsilon_m": 0.001,
+        "change": [
+          -0.0002468083580195658,
+          0.0009690630637252831,
+          -1.553362499157711e-06
+        ],
+        "total_mm": 8.494742275208143,
+        "diagnostic": {
+          "self_shadow": 0,
+          "target_shadow": 0,
+          "other": 2,
+          "behind": 0,
+          "visible_contact": 0,
+          "missing": 0,
+          "outside": 0,
+          "parts": [
+            [
+              "right_index_touch_link",
+              2,
+              0,
+              2
+            ]
+          ]
+        },
+        "cost": 2
+      },
+      {
+        "delta": [
+          -0.006481362819012284,
+          -9.385457519515386e-05,
+          0.005603014692935268
+        ],
+        "basis": [
+          -1.5,
+          0
+        ],
+        "horizontal_epsilon_m": 0.001,
+        "change": [
+          -0.0003702125370293487,
+          0.0014535945955879246,
+          -2.3300437487365667e-06
+        ],
+        "total_mm": 8.568001302649787,
+        "diagnostic": {
+          "self_shadow": 0,
+          "target_shadow": 0,
+          "other": 2,
+          "behind": 0,
+          "visible_contact": 0,
+          "missing": 0,
+          "outside": 0,
+          "parts": [
+            [
+              "right_index_touch_link",
+              2,
+              0,
+              2
+            ]
+          ]
+        },
+        "cost": 2
+      },
+      {
+        "delta": [
+          -0.006604766998022067,
+          0.0003906769566674878,
+          0.005602238011685689
+        ],
+        "basis": [
+          -2,
+          0
+        ],
+        "horizontal_epsilon_m": 0.001,
+        "change": [
+          -0.0004936167160391316,
+          0.0019381261274505662,
+          -3.106724998315422e-06
+        ],
+        "total_mm": 8.669523996287708,
+        "diagnostic": {
+          "self_shadow": 0,
+          "target_shadow": 0,
+          "other": 2,
+          "behind": 0,
+          "visible_contact": 0,
+          "missing": 0,
+          "outside": 0,
+          "parts": [
+            [
+              "right_index_touch_link",
+              2,
+              0,
+              2
+            ]
+          ]
+        },
+        "cost": 2
+      },
+      {
+        "delta": [
+          -0.006472266701705392,
+          -0.00215538731774906,
+          0.005602864537294792
+        ],
+        "basis": [
+          0.5,
+          0.5
+        ],
+        "horizontal_epsilon_m": 0.001,
+        "change": [
+          -0.0003611164197224567,
+          -0.0006079381469659816,
+          -2.4801993892125652e-06
+        ],
+        "total_mm": 8.827684961007243,
+        "diagnostic": {
+          "self_shadow": 0,
+          "target_shadow": 3,
+          "other": 0,
+          "behind": 0,
+          "visible_contact": 3,
+          "missing": 0,
+          "outside": 0,
+          "parts": [
+            [
+              "right_thumb_touch_link",
+              3,
+              0,
+              0
+            ]
+          ]
+        },
+        "cost": 3
+      },
+      {
+        "delta": [
+          -0.005388917442538022,
+          -0.0003315728768511152,
+          0.00561030513546243
+        ],
+        "basis": [
+          -1,
+          -1
+        ],
+        "horizontal_epsilon_m": 0.001,
+        "change": [
+          0.0007222328394449134,
+          0.0012158762939319633,
+          4.9603987784251305e-06
+        ],
+        "total_mm": 7.786263255769739,
+        "diagnostic": {
+          "self_shadow": 0,
+          "target_shadow": 1,
+          "other": 2,
+          "behind": 0,
+          "visible_contact": 1,
+          "missing": 0,
+          "outside": 0,
+          "parts": [
+            [
+              "right_thumb_touch_link",
+              1,
+              0,
+              0
+            ],
+            [
+              "right_index_touch_link",
+              2,
+              0,
+              2
+            ]
+          ]
+        },
+        "cost": 3
+      },
+      {
+        "delta": [
+          -0.005987746102973152,
+          -0.00203198070264572,
+          0.005606121417933583
+        ],
+        "basis": [
+          0.5,
+          0
+        ],
+        "horizontal_epsilon_m": 0.001,
+        "change": [
+          0.0001234041790097829,
+          -0.00048453153186264156,
+          7.766812495788555e-07
+        ],
+        "total_mm": 8.450482017151945,
+        "diagnostic": {
+          "self_shadow": 0,
+          "target_shadow": 4,
+          "other": 0,
+          "behind": 0,
+          "visible_contact": 4,
+          "missing": 0,
+          "outside": 0,
+          "parts": [
+            [
+              "right_thumb_touch_link",
+              4,
+              0,
+              0
+            ]
+          ]
+        },
+        "cost": 4
+      },
+      {
+        "delta": [
+          -0.005142109084518456,
+          -0.0013006359405763983,
+          0.005611858497961588
+        ],
+        "basis": [
+          0,
+          -1
+        ],
+        "horizontal_epsilon_m": 0.001,
+        "change": [
+          0.0009690411974644791,
+          0.0002468132302066801,
+          6.513761277582841e-06
+        ],
+        "total_mm": 7.7217805905212025,
+        "diagnostic": {
+          "self_shadow": 0,
+          "target_shadow": 5,
+          "other": 0,
+          "behind": 0,
+          "visible_contact": 5,
+          "missing": 0,
+          "outside": 0,
+          "parts": [
+            [
+              "right_thumb_touch_link",
+              5,
+              0,
+              0
+            ]
+          ]
+        },
+        "cost": 5
+      },
+      {
+        "delta": [
+          -0.00586434192396337,
+          -0.0025165122345083618,
+          0.0056068980991831625
+        ],
+        "basis": [
+          1,
+          0
+        ],
+        "horizontal_epsilon_m": 0.001,
+        "change": [
+          0.0002468083580195658,
+          -0.0009690630637252831,
+          1.553362499157711e-06
+        ],
+        "total_mm": 8.494742275208145,
+        "diagnostic": {
+          "self_shadow": 0,
+          "target_shadow": 6,
+          "other": 0,
+          "behind": 0,
+          "visible_contact": 6,
+          "missing": 0,
+          "outside": 0,
+          "parts": [
+            [
+              "right_thumb_touch_link",
+              6,
+              0,
+              0
+            ]
+          ]
+        },
+        "cost": 6
+      },
+      {
+        "delta": [
+          -0.0057409377449535864,
+          -0.0030010437663710032,
+          0.005607674780432741
+        ],
+        "basis": [
+          1.5,
+          0
+        ],
+        "horizontal_epsilon_m": 0.001,
+        "change": [
+          0.0003702125370293487,
+          -0.0014535945955879246,
+          2.3300437487365667e-06
+        ],
+        "total_mm": 8.568001302649787,
+        "diagnostic": {
+          "self_shadow": 0,
+          "target_shadow": 7,
+          "other": 0,
+          "behind": 0,
+          "visible_contact": 7,
+          "missing": 0,
+          "outside": 0,
+          "parts": [
+            [
+              "right_thumb_touch_link",
+              7,
+              0,
+              0
+            ]
+          ]
+        },
+        "cost": 7
+      },
+      {
+        "delta": [
+          -0.005617533565943804,
+          -0.0034855752982336447,
+          0.00560845146168232
+        ],
+        "basis": [
+          2,
+          0
+        ],
+        "horizontal_epsilon_m": 0.001,
+        "change": [
+          0.0004936167160391316,
+          -0.0019381261274505662,
+          3.106724998315422e-06
+        ],
+        "total_mm": 8.66952399628771,
+        "diagnostic": {
+          "self_shadow": 0,
+          "target_shadow": 9,
+          "other": 0,
+          "behind": 0,
+          "visible_contact": 9,
+          "missing": 0,
+          "outside": 0,
+          "parts": [
+            [
+              "right_thumb_touch_link",
+              9,
+              0,
+              0
+            ]
+          ]
+        },
+        "cost": 9
+      },
+      {
+        "delta": [
+          -0.0048953007264988906,
+          -0.0022696990043016814,
+          0.005613411860460745
+        ],
+        "basis": [
+          1,
+          -1
+        ],
+        "horizontal_epsilon_m": 0.001,
+        "change": [
+          0.001215849555484045,
+          -0.000722249833518603,
+          8.067123776740553e-06
+        ],
+        "total_mm": 7.786263255769739,
+        "diagnostic": {
+          "self_shadow": 0,
+          "target_shadow": 10,
+          "other": 0,
+          "behind": 0,
+          "visible_contact": 10,
+          "missing": 0,
+          "outside": 0,
+          "parts": [
+            [
+              "right_thumb_touch_link",
+              10,
+              0,
+              0
+            ]
+          ]
+        },
+        "cost": 10
+      }
+    ],
+    "passed": 2,
+    "tested": 3,
+    "full_recheck_required": true,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38704514764800,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6487141,
+  "source_sha256": "44802616715211ecae161b63220e81e57af72d93dc3d93417326e190dee981e2",
+  "scratch_removed": true
+}

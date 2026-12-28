@@ -1,0 +1,1210 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "efb7c930dbe24bc49b9dda12",
+      "depth_points": 15620,
+      "shutter_ns": 33640000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271015,
+        "native_points": 348160,
+        "additional_measurements": 77145,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "offers": [
+      {
+        "rule": [
+          58,
+          0.55,
+          0.05,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "required_contact_gap": 5,
+          "contact_position": 3,
+          "outside_requested_patch": 4
+        },
+        "ms": 577.917945,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.55,
+          0.05,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "contact_position": 2,
+          "outside_requested_patch": 4,
+          "required_contact_gap": 6
+        },
+        "ms": 574.970144,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.55,
+          0.05,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "required_contact_gap": 8,
+          "outside_requested_patch": 4
+        },
+        "ms": 531.858215,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.73,
+          0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "outside_requested_patch": 3,
+          "required_contact_gap": 4,
+          "contact_position": 1
+        },
+        "ms": 712.374621,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-e4a42de3ebcd239395790684501a461788d7d24124f440e46e02d05d8d47f722",
+            "pose": {
+              "wrist_turn_deg": 49.59444762933259,
+              "margins_m": [
+                0.04400162494748516,
+                0.0640668019171044
+              ],
+              "minimum_m": 0.04400162494748516,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 10,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 10,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_touch_link",
+                  10,
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "id": "agent_hand-9e9d919068586bb47bd7174ab7ac2a473a0532248f02314c2d5e2cc8978c8fce",
+            "pose": {
+              "wrist_turn_deg": 51.87389196487905,
+              "margins_m": [
+                0.04470167653516455,
+                0.06407468341186989
+              ],
+              "minimum_m": 0.04470167653516455,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 12,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 12,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_touch_link",
+                  12,
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "id": "agent_hand-0f89f832defcb698a93532da8251e5788e72fafed37c54a1648f2664d9d743f9",
+            "pose": {
+              "wrist_turn_deg": 50.51683116462901,
+              "margins_m": [
+                0.044805962088506124,
+                0.06168742008257305
+              ],
+              "minimum_m": 0.044805962088506124,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 10,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 10,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_touch_link",
+                  10,
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "id": "agent_hand-7251563a0af2d2ecde0b388c1015519359c61786e68e69ad9a7da37bdedfbe0e",
+            "pose": {
+              "wrist_turn_deg": 50.78355192120084,
+              "margins_m": [
+                0.04237751096373754,
+                0.058338033577526816
+              ],
+              "minimum_m": 0.04237751096373754,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 12,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 12,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_touch_link",
+                  12,
+                  0,
+                  0
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          58,
+          0.73,
+          0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "contact_position": 1,
+          "outside_requested_patch": 2,
+          "required_contact_gap": 6,
+          "finger_side_instead_of_pad": 1
+        },
+        "ms": 766.573896,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-b0476e9787fa2edb178911ba2fa006e4456a0d857e3c0cac01ef4be9d8cb17f9",
+            "pose": {
+              "wrist_turn_deg": 46.00384122732861,
+              "margins_m": [
+                0.04232643806743708,
+                0.06577676300595559
+              ],
+              "minimum_m": 0.04232643806743708,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 11,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 11,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_touch_link",
+                  11,
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "id": "agent_hand-c1ae26f5a25c12a992da017b80eab763ffba1645fd2509d632dd74eb4cc27bbd",
+            "pose": {
+              "wrist_turn_deg": 48.86373370760619,
+              "margins_m": [
+                0.04468394128503822,
+                0.06277860700496474
+              ],
+              "minimum_m": 0.04468394128503822,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 10,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 10,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_touch_link",
+                  10,
+                  0,
+                  0
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          58,
+          0.73,
+          0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "required_contact_gap": 6,
+          "finger_side_instead_of_pad": 1,
+          "contact_position": 1,
+          "outside_requested_patch": 3
+        },
+        "ms": 648.264815,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-4fb4e59ca091124bbb2337e615cff54253ff7ca418e71b77e68b1ab321599f1b",
+            "pose": {
+              "wrist_turn_deg": 44.397454153885455,
+              "margins_m": [
+                0.043680076684192215,
+                0.06495942922140874
+              ],
+              "minimum_m": 0.043680076684192215,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 10,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 10,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_touch_link",
+                  10,
+                  0,
+                  0
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          58,
+          0.49,
+          -0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "required_contact_gap": 8,
+          "outside_requested_patch": 4
+        },
+        "ms": 543.873055,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.49,
+          -0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "required_contact_gap": 8,
+          "outside_requested_patch": 4
+        },
+        "ms": 562.382151,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.49,
+          -0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "required_contact_gap": 8,
+          "outside_requested_patch": 4
+        },
+        "ms": 549.669634,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.35,
+          0.08,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "required_contact_gap": 8,
+          "outside_requested_patch": 4
+        },
+        "ms": 544.733401,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.35,
+          0.08,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "required_contact_gap": 8,
+          "outside_requested_patch": 4
+        },
+        "ms": 552.139146,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          58,
+          0.35,
+          0.08,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "required_contact_gap": 8,
+          "outside_requested_patch": 4
+        },
+        "ms": 557.870224,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.55,
+          0.05,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "contact_position": 2,
+          "outside_requested_patch": 4,
+          "required_contact_gap": 6
+        },
+        "ms": 544.996117,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.55,
+          0.05,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "contact_position": 2,
+          "outside_requested_patch": 4,
+          "required_contact_gap": 6
+        },
+        "ms": 555.950519,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.55,
+          0.05,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "contact_position": 1,
+          "required_contact_gap": 7,
+          "outside_requested_patch": 4
+        },
+        "ms": 537.273405,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.73,
+          0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "finger_side_instead_of_pad": 1,
+          "required_contact_gap": 6,
+          "outside_requested_patch": 2
+        },
+        "ms": 704.859185,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-cae2fe9bef38fde3258b642186f4c4dd2d20fed977ff5072344c4053fbd2a517",
+            "pose": {
+              "wrist_turn_deg": 49.62275887496056,
+              "margins_m": [
+                0.04236916207706759,
+                0.062155311736711405
+              ],
+              "minimum_m": 0.04236916207706759,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 11,
+              "other": 0,
+              "behind": 1,
+              "visible_contact": 10,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_touch_link",
+                  11,
+                  1,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "id": "agent_hand-6684508ce1fe6b5b648dbd5249e98d304c9868b8f183f7dfb5a23e56421fd631",
+            "pose": {
+              "wrist_turn_deg": 50.2506871430805,
+              "margins_m": [
+                0.0429484520529283,
+                0.059842441511881284
+              ],
+              "minimum_m": 0.0429484520529283,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 11,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 11,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_touch_link",
+                  11,
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "id": "agent_hand-851ec734b35c9d5e970fe5b5564918d0f061bcbd6879a0afdc2e17bc5dd4a009",
+            "pose": {
+              "wrist_turn_deg": 51.03333967760344,
+              "margins_m": [
+                0.040675416691326016,
+                0.057543619138727575
+              ],
+              "minimum_m": 0.040675416691326016,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 11,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 11,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  10,
+                  0,
+                  0
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          67,
+          0.73,
+          0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "finger_side_instead_of_pad": 2,
+          "outside_requested_patch": 3,
+          "required_contact_gap": 5
+        },
+        "ms": 669.121896,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-fa1225c4b21b6ac7bc0c80106aa41467a2640b9d683200cf28b3d5519577e0f5",
+            "pose": {
+              "wrist_turn_deg": 55.27217880105286,
+              "margins_m": [
+                0.04176733786450859,
+                0.05796437784812536
+              ],
+              "minimum_m": 0.04176733786450859,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 11,
+              "other": 0,
+              "behind": 1,
+              "visible_contact": 10,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_touch_link",
+                  11,
+                  1,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "id": "agent_hand-93adf1ae6f23bfd95ee63ad2f02d826a72665fdbb63bc2a4db7198cdb6021ff3",
+            "pose": {
+              "wrist_turn_deg": 45.868477450532836,
+              "margins_m": [
+                0.04107476875732563,
+                0.06231289323482947
+              ],
+              "minimum_m": 0.04107476875732563,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 10,
+              "other": 0,
+              "behind": 1,
+              "visible_contact": 9,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_distal_link",
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  "right_thumb_touch_link",
+                  9,
+                  1,
+                  0
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          67,
+          0.73,
+          0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "outside_requested_patch": 6,
+          "required_contact_gap": 5
+        },
+        "ms": 674.303542,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-16efbccf8311e5ac4aa47760cdbba85924e641eb8df32a3d7a393e65c41b86da",
+            "pose": {
+              "wrist_turn_deg": 47.29258050966673,
+              "margins_m": [
+                0.040634998022099134,
+                0.05954335167255209
+              ],
+              "minimum_m": 0.040634998022099134,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 9,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 9,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_touch_link",
+                  9,
+                  0,
+                  0
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          67,
+          0.49,
+          -0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "contact_position": 2,
+          "outside_requested_patch": 4,
+          "required_contact_gap": 6
+        },
+        "ms": 539.040831,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.49,
+          -0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "contact_position": 1,
+          "required_contact_gap": 7,
+          "outside_requested_patch": 4
+        },
+        "ms": 542.035295,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.49,
+          -0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "required_contact_gap": 8,
+          "outside_requested_patch": 4
+        },
+        "ms": 521.688748,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.35,
+          0.08,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "required_contact_gap": 8,
+          "outside_requested_patch": 4
+        },
+        "ms": 506.736769,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.35,
+          0.08,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "required_contact_gap": 7,
+          "outside_requested_patch": 4,
+          "contact_position": 1
+        },
+        "ms": 535.306471,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          67,
+          0.35,
+          0.08,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "required_contact_gap": 7,
+          "outside_requested_patch": 4,
+          "contact_position": 1
+        },
+        "ms": 590.415802,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.55,
+          0.05,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "required_contact_gap": 6,
+          "outside_requested_patch": 4,
+          "contact_position": 2
+        },
+        "ms": 543.655029,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.55,
+          0.05,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "contact_position": 2,
+          "outside_requested_patch": 5,
+          "required_contact_gap": 5
+        },
+        "ms": 565.921289,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.55,
+          0.05,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "contact_position": 3,
+          "outside_requested_patch": 3,
+          "required_contact_gap": 6
+        },
+        "ms": 526.91676,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.73,
+          0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "outside_requested_patch": 3,
+          "required_contact_gap": 5,
+          "finger_side_instead_of_pad": 1,
+          "contact_position": 1
+        },
+        "ms": 630.679073,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-13c0f8bec455d50ecb5333766a50ab4fe6d5f724079391d51a09e9be9807d266",
+            "pose": {
+              "wrist_turn_deg": 52.42768800720302,
+              "margins_m": [
+                0.04157501341080394,
+                0.057033026904248496
+              ],
+              "minimum_m": 0.04157501341080394,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 8,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 8,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_touch_link",
+                  8,
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "id": "agent_hand-6350abd749a7066fd63192a8a0d83de8ac329a1174d0f4e7eb0bb9bf67ebe3e5",
+            "pose": {
+              "wrist_turn_deg": 46.883551863739896,
+              "margins_m": [
+                0.03981458043350106,
+                0.05999829966903414
+              ],
+              "minimum_m": 0.03981458043350106,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 10,
+              "other": 0,
+              "behind": 2,
+              "visible_contact": 8,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_touch_link",
+                  10,
+                  2,
+                  0
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          74,
+          0.73,
+          0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "outside_requested_patch": 3,
+          "required_contact_gap": 7
+        },
+        "ms": 708.168182,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-89e08c576da06d8d23ea959e6e49ed4f640b2e805be6e48ec3e60eb6d74a98d3",
+            "pose": {
+              "wrist_turn_deg": 46.963006680765204,
+              "margins_m": [
+                0.03966372387832817,
+                0.059082191171323295
+              ],
+              "minimum_m": 0.03966372387832817,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 9,
+              "other": 0,
+              "behind": 0,
+              "visible_contact": 9,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_touch_link",
+                  9,
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "id": "agent_hand-7b8d1c5bec0b7a60bccb39031677208bb0aefd93b28345c0772d96980ca3937c",
+            "pose": {
+              "wrist_turn_deg": 43.235787689865596,
+              "margins_m": [
+                0.037952568613565774,
+                0.06105349250432618
+              ],
+              "minimum_m": 0.037952568613565774,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 9,
+              "other": 0,
+              "behind": 1,
+              "visible_contact": 8,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_touch_link",
+                  9,
+                  1,
+                  0
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          74,
+          0.73,
+          0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "outside_requested_patch": 4,
+          "required_contact_gap": 6
+        },
+        "ms": 648.666096,
+        "status": "completed",
+        "candidates": [
+          {
+            "id": "agent_hand-9789c6766bd6cf030bd3ec50291904366d8b69a448885ca1e87f47443221fd3d",
+            "pose": {
+              "wrist_turn_deg": 40.22580955558398,
+              "margins_m": [
+                0.0360656322813922,
+                0.06230897112894246
+              ],
+              "minimum_m": 0.0360656322813922,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 12,
+              "other": 0,
+              "behind": 1,
+              "visible_contact": 11,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_touch_link",
+                  12,
+                  1,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "id": "agent_hand-4c07309ccd227f80d7602d1b7551aa1c49b1a8900d353048b6b403e9e76df15e",
+            "pose": {
+              "wrist_turn_deg": 44.42661041271442,
+              "margins_m": [
+                0.03733392043123385,
+                0.05864490937183969
+              ],
+              "minimum_m": 0.03733392043123385,
+              "flags": []
+            },
+            "ray": {
+              "self_shadow": 0,
+              "target_shadow": 8,
+              "other": 0,
+              "behind": 1,
+              "visible_contact": 7,
+              "missing": 0,
+              "outside": 0,
+              "parts": [
+                [
+                  "right_thumb_touch_link",
+                  8,
+                  1,
+                  0
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "rule": [
+          74,
+          0.49,
+          -0.1,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "required_contact_gap": 7,
+          "outside_requested_patch": 4,
+          "contact_position": 1
+        },
+        "ms": 508.850303,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.49,
+          -0.1,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "required_contact_gap": 7,
+          "outside_requested_patch": 4,
+          "contact_position": 1
+        },
+        "ms": 536.041541,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.49,
+          -0.1,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "contact_position": 2,
+          "required_contact_gap": 6,
+          "outside_requested_patch": 4
+        },
+        "ms": 579.111006,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.35,
+          0.08,
+          1.0,
+          -11.0
+        ],
+        "failures": {
+          "contact_position": 1,
+          "required_contact_gap": 7,
+          "outside_requested_patch": 4
+        },
+        "ms": 537.148535,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.35,
+          0.08,
+          1.0,
+          -18.0
+        ],
+        "failures": {
+          "required_contact_gap": 8,
+          "outside_requested_patch": 4
+        },
+        "ms": 577.326414,
+        "status": "no_solution",
+        "candidates": []
+      },
+      {
+        "rule": [
+          74,
+          0.35,
+          0.08,
+          1.0,
+          -26.0
+        ],
+        "failures": {
+          "required_contact_gap": 8,
+          "outside_requested_patch": 4
+        },
+        "ms": 553.391247,
+        "status": "no_solution",
+        "candidates": []
+      }
+    ],
+    "elapsed_s": 22.446154971024953,
+    "robot_output": false,
+    "physics_steps": 0,
+    "motion_authorized": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38829782118400,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6431155,
+  "source_sha256": "0b6da04fe62321d9e8acaa785b996df8fb826eaad31341cbafe1924be9ff777b",
+  "scratch_removed": true
+}

@@ -1,0 +1,860 @@
+{
+  "result": {
+    "scope": "public_recording_b74_geometry_and_v2_readback",
+    "physics_steps": 0,
+    "model_called": false,
+    "robot_output": false,
+    "solver": "/shared/zxb-1/runtime/rsi-code/checks/onecode-mc23-chair24a/runtime/rsi_agent_hand/provider.py",
+    "solver_sha256": "99f52d1ddd7d89afd6c4837e1e98a392b60aeba6cb1c8c4e45da2aed22fc4be8",
+    "setup_ms": 409.856432,
+    "comparisons": [
+      {
+        "input": "paired_view",
+        "frame_id": "2b5332e4be9f934785d26412",
+        "side": "right",
+        "object_id": "cup",
+        "grasp_type": "power_wrap",
+        "request_sha256": "80148782153765f94f41fb4917e18c0240e9ba746abe5df5954e722404baffe6",
+        "scene_sha256": "a03431939d0bdea6652fa5a520355289b8e0384a0b4e2ceb30cb0560e984fc22",
+        "prepare_ms": 85.251797,
+        "b74_wall_ms": 316.912528,
+        "solver_ms": 316.874,
+        "v2_checks_ms": 0.124881,
+        "status": "no_solution",
+        "reason": "object_penetration",
+        "starts": 12,
+        "timeout": false,
+        "count": 0,
+        "search_complete": null,
+        "rejection_count": 12,
+        "candidates": [],
+        "missing": [
+          "same_frame_optical_hand_registration",
+          "full_body_preview"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "paired_view",
+        "frame_id": "2b5332e4be9f934785d26412",
+        "side": "right",
+        "object_id": "cup",
+        "grasp_type": "tripod",
+        "request_sha256": "a3ca0918a07687d38fbd9c040ce9db1d5809890bb3df58da9b1976d7e856464a",
+        "scene_sha256": "a03431939d0bdea6652fa5a520355289b8e0384a0b4e2ceb30cb0560e984fc22",
+        "prepare_ms": 4.991077,
+        "b74_wall_ms": 439.921538,
+        "solver_ms": 412.195,
+        "v2_checks_ms": 6.423588,
+        "status": "completed",
+        "reason": null,
+        "starts": 12,
+        "timeout": false,
+        "count": 5,
+        "search_complete": null,
+        "rejection_count": 5,
+        "candidates": [
+          {
+            "id": "agent_hand-8882f2d8f8eb2498f2cb322006e6145550f4cb5b890b656449d04bbf43d2b076",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -0.6527188687473835,
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-0b883ff17f9efd263d69c73113620028bd0325ba93f61e6e44ab42d401c47379",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -0.7277613154540776,
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-abe501735528fabb707e87ef823d0465964b33c0d29a83fbbefc8a1d30fead59",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -1.021468954104809,
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-64c39b2b3572b15d4a5a32a7983ae65ec6ac94b49650cff103ad270cfb489810",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -1.145172137411339,
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-4936dc0b0bffc9fb2640f4ca4501621e047794a3b7156e7b0a5ab27505fd503d",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -1.3830786577523557,
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          }
+        ],
+        "missing": [
+          "same_frame_optical_hand_registration",
+          "full_body_preview"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "paired_view",
+        "frame_id": "2b5332e4be9f934785d26412",
+        "side": "right",
+        "object_id": "cup",
+        "grasp_type": "tip_pinch",
+        "request_sha256": "c120ba2bc4c2b755399bb712e522f803e4533289d7ad3c61cb7742bf45a5f235",
+        "scene_sha256": "a03431939d0bdea6652fa5a520355289b8e0384a0b4e2ceb30cb0560e984fc22",
+        "prepare_ms": 4.761826,
+        "b74_wall_ms": 426.988741,
+        "solver_ms": 376.241,
+        "v2_checks_ms": 12.449972,
+        "status": "completed",
+        "reason": null,
+        "starts": 12,
+        "timeout": false,
+        "count": 5,
+        "search_complete": null,
+        "rejection_count": 5,
+        "candidates": [
+          {
+            "id": "agent_hand-24d81ba6aecffd74d51e4a73962ad803ecf6ac0ef1ea2b0c4264d9013221f230",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -1.735404006966177,
+            "contacts": [
+              "thumb",
+              "index"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-abf083ee2266a245cdf49e38e55802a733457bfa534fd2deae586cb3388939ef",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -1.7485368444744425,
+            "contacts": [
+              "thumb",
+              "index"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-d29c7f589e3b7dca1ce6ec79af7c05d5d70c803260815ec4b53c923e747d108a",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -1.757034118799713,
+            "contacts": [
+              "thumb",
+              "index"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-6f24c9b5881b425210248d9f7cd295edf22ecbb2fede75ecabc1df88a30a0dde",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -1.8075525027276622,
+            "contacts": [
+              "thumb",
+              "index"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-478c0f08fd0ff2b735dd00d2e4e92f39b29c5d4e21905d772e7c39904daedd05",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -1.8787081759108306,
+            "contacts": [
+              "thumb",
+              "index"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          }
+        ],
+        "missing": [
+          "same_frame_optical_hand_registration",
+          "full_body_preview"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "paired_view",
+        "frame_id": "2b5332e4be9f934785d26412",
+        "side": "left",
+        "object_id": "door",
+        "grasp_type": "hook",
+        "request_sha256": "ca396a082363885c01956142fd61f84d0922bf75066a17704608328d466f2e73",
+        "scene_sha256": "29554347b426fc2917f79d5030b8c96676fc1f103454053d8cb4fe9302b571c2",
+        "prepare_ms": 5.4252,
+        "b74_wall_ms": 1.164409,
+        "solver_ms": 1.142,
+        "v2_checks_ms": 0.161341,
+        "status": "no_solution",
+        "reason": "hook_opening_too_small",
+        "starts": null,
+        "timeout": null,
+        "count": 0,
+        "search_complete": null,
+        "rejection_count": 0,
+        "candidates": [],
+        "missing": [
+          "same_frame_optical_hand_registration",
+          "full_body_preview"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "paired_view",
+        "frame_id": "2b5332e4be9f934785d26412",
+        "side": "left",
+        "object_id": "door",
+        "grasp_type": "tripod",
+        "request_sha256": "4d8585da28868ae4df0a0e46089bfa7e76fa66c6b433ea4ec594599594c02ee6",
+        "scene_sha256": "29554347b426fc2917f79d5030b8c96676fc1f103454053d8cb4fe9302b571c2",
+        "prepare_ms": 4.991977,
+        "b74_wall_ms": 851.543625,
+        "solver_ms": 824.4,
+        "v2_checks_ms": 2.451429,
+        "status": "completed",
+        "reason": null,
+        "starts": 12,
+        "timeout": false,
+        "count": 2,
+        "search_complete": null,
+        "rejection_count": 10,
+        "candidates": [
+          {
+            "id": "agent_hand-c1a0910182c82318c7daa0f32238a1cca951b3fb629e28706180904451a1d9e1",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -1.7596701180850034,
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-45fd0050654c7a5b4fa861bdaba8d23567e9c7df2ff4732a6419b3ccc304cd45",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -2.2120066874297053,
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          }
+        ],
+        "missing": [
+          "same_frame_optical_hand_registration",
+          "full_body_preview"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "paired_view",
+        "frame_id": "2b5332e4be9f934785d26412",
+        "side": "left",
+        "object_id": "door",
+        "grasp_type": "tip_pinch",
+        "request_sha256": "9741d2eaf45d9c9d2a55a54295c5906021543ab76774131d5d0d0d01db615d37",
+        "scene_sha256": "29554347b426fc2917f79d5030b8c96676fc1f103454053d8cb4fe9302b571c2",
+        "prepare_ms": 2.916981,
+        "b74_wall_ms": 817.837104,
+        "solver_ms": 734.327,
+        "v2_checks_ms": 1.497681,
+        "status": "completed",
+        "reason": null,
+        "starts": 12,
+        "timeout": false,
+        "count": 1,
+        "search_complete": null,
+        "rejection_count": 11,
+        "candidates": [
+          {
+            "id": "agent_hand-ddd2f1772c718cc767044aa82c42cb3a18b3be4435c82b6300a3813c53500594",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -1.9432435998056774,
+            "contacts": [
+              "thumb",
+              "index"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          }
+        ],
+        "missing": [
+          "same_frame_optical_hand_registration",
+          "full_body_preview"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "cup_view",
+        "frame_id": "da1ea42a43847b4af698db12",
+        "side": "right",
+        "object_id": "cup",
+        "grasp_type": "power_wrap",
+        "request_sha256": "4a0a3ba3dd59fb9e2d7769f6021cfb670cd94389c99fe5e0435a0cf4c54d2787",
+        "scene_sha256": "a3794ef2be61b8641d761ba6e7bb7f946a956ade8b28af02fcb8b8e5ac8b7ac0",
+        "prepare_ms": 5.028838,
+        "b74_wall_ms": 299.445579,
+        "solver_ms": 299.404,
+        "v2_checks_ms": 0.11176,
+        "status": "no_solution",
+        "reason": "object_penetration",
+        "starts": 12,
+        "timeout": false,
+        "count": 0,
+        "search_complete": null,
+        "rejection_count": 12,
+        "candidates": [],
+        "missing": [
+          "same_frame_optical_hand_registration",
+          "full_body_preview"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "cup_view",
+        "frame_id": "da1ea42a43847b4af698db12",
+        "side": "right",
+        "object_id": "cup",
+        "grasp_type": "tripod",
+        "request_sha256": "98cb6a34aced9a1f17c36309b04b1785d6e2fb98fe524a23d0c55271b42a17d3",
+        "scene_sha256": "a3794ef2be61b8641d761ba6e7bb7f946a956ade8b28af02fcb8b8e5ac8b7ac0",
+        "prepare_ms": 4.938837,
+        "b74_wall_ms": 444.799765,
+        "solver_ms": 394.673,
+        "v2_checks_ms": 12.198602,
+        "status": "completed",
+        "reason": null,
+        "starts": 12,
+        "timeout": false,
+        "count": 5,
+        "search_complete": null,
+        "rejection_count": 5,
+        "candidates": [
+          {
+            "id": "agent_hand-831c6786a341e8b7707636122cbae278fbf6774a44fca408a91e0f509e5b674d",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 1.0567601652414942,
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-7e8e21eaf241ab415a1a3cfb747e67b9fd6701caa0ea37c6fb2da28be84f798f",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 0.9714965254846628,
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-ba4610f917cecd5a96b1461d5be22eafdd3c19ba5a2f2f148cb2f81bb1e8fbc3",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 0.679008123381274,
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-a05de488690bd8d17392ba13fd9582c8749b7fe95f75c9ae2a455f8cc67ff376",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 0.5520617741608341,
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-864fda7a7d39644df4e3a82939bb63c64da970ff08cee088f04cbc0b1d909494",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 0.34473805124197554,
+            "contacts": [
+              "thumb",
+              "index",
+              "middle"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          }
+        ],
+        "missing": [
+          "same_frame_optical_hand_registration",
+          "full_body_preview"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "cup_view",
+        "frame_id": "da1ea42a43847b4af698db12",
+        "side": "right",
+        "object_id": "cup",
+        "grasp_type": "tip_pinch",
+        "request_sha256": "32bcb362ed34282c4e6aa6a5525fd8b062748cd7a7cc3e22b204ab71cdfe4d56",
+        "scene_sha256": "a3794ef2be61b8641d761ba6e7bb7f946a956ade8b28af02fcb8b8e5ac8b7ac0",
+        "prepare_ms": 8.974397,
+        "b74_wall_ms": 432.607164,
+        "solver_ms": 390.782,
+        "v2_checks_ms": 15.037133,
+        "status": "completed",
+        "reason": null,
+        "starts": 12,
+        "timeout": false,
+        "count": 5,
+        "search_complete": null,
+        "rejection_count": 5,
+        "candidates": [
+          {
+            "id": "agent_hand-88707de3378000f818c66de26cfdd493d74b7ee45da39a4661077deae346e4a8",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -0.07295808572853782,
+            "contacts": [
+              "thumb",
+              "index"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-a0b2b5cb2fe3ccccc823c51373e98318f1d116766144b945cea947840355df01",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -0.0843652280231741,
+            "contacts": [
+              "thumb",
+              "index"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-5a4d1b1313670f32a0837b92f67f7f9d846c33715e064049c14f0faf88e0cdb4",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -0.0955419086027693,
+            "contacts": [
+              "thumb",
+              "index"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-7485357586c76735712e14a12f2de6185116f52bdbcd3868517854b016ef49ea",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -0.14920636049725078,
+            "contacts": [
+              "thumb",
+              "index"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-239b54770e13206482fbd3c6217c14179e4e75c540b2582c5d8a82abdcc432ee",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": -0.22123023041429135,
+            "contacts": [
+              "thumb",
+              "index"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          }
+        ],
+        "missing": [
+          "same_frame_optical_hand_registration",
+          "full_body_preview"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "cup_view",
+        "frame_id": "da1ea42a43847b4af698db12",
+        "side": "right",
+        "object_id": "cup",
+        "grasp_type": "tripod",
+        "request_sha256": "258564a37a18eb1d66d8fc189036b3ab2f37cca716a471feb27f0f1fff76b1fc",
+        "scene_sha256": "a3794ef2be61b8641d761ba6e7bb7f946a956ade8b28af02fcb8b8e5ac8b7ac0",
+        "prepare_ms": 11.189154,
+        "b74_wall_ms": 296.92282,
+        "solver_ms": 292.29,
+        "v2_checks_ms": 1.446471,
+        "status": "completed",
+        "reason": null,
+        "starts": 12,
+        "timeout": false,
+        "count": 1,
+        "search_complete": null,
+        "rejection_count": 11,
+        "candidates": [
+          {
+            "id": "agent_hand-43020f9bfda03fe8e2259ee824eb966b4d30cdf80abff465a995e0ea46b9aabc",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 0.8654973897249216,
+            "contacts": [
+              "thumb",
+              "middle",
+              "ring"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          }
+        ],
+        "missing": [
+          "same_frame_optical_hand_registration",
+          "full_body_preview"
+        ],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "frame_id": "b40c06a150c609faa70aa01a9af204b02be531ee1f92756e47df465ba7df9673",
+        "side": "left",
+        "object_id": "chair_upper",
+        "grasp_type": "power_wrap",
+        "request_sha256": "73985b3559573d8ef0ad294c0d7121330cb8ad80cba64241e3d68dbce8279500",
+        "scene_sha256": "386bb2527ba860acd14a6b7e65353ab0c435dcecd0d20f36783523d2b4790ee4",
+        "prepare_ms": 33.781813,
+        "b74_wall_ms": 2154.172643,
+        "solver_ms": 1000.486,
+        "v2_checks_ms": 47.378154,
+        "status": "completed",
+        "reason": null,
+        "starts": 10,
+        "timeout": false,
+        "count": 6,
+        "search_complete": null,
+        "rejection_count": 2,
+        "candidates": [
+          {
+            "id": "agent_hand-722c22a5622a581428986403c340990375c5185a7925ea48613cacece8968fd3",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 1.0837499514420943,
+            "contacts": [
+              "thumb",
+              "middle",
+              "ring",
+              "index",
+              "pinky",
+              "palm"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-3c2a7c98458e62bd9b9d91c1f00a0a0b725ec6902a70725a1ca70a85042c5b48",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 1.063732655488071,
+            "contacts": [
+              "thumb",
+              "middle",
+              "ring",
+              "index",
+              "pinky",
+              "palm"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-f10a08bbd0d42611db3cfadfde510364db3f28d320dd32233983e4ae22c7c0ed",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 1.0592113123217375,
+            "contacts": [
+              "thumb",
+              "middle",
+              "ring",
+              "index",
+              "pinky",
+              "palm"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-e952dac6b176aed3e3c9e3bd1247b613bc8a05cf100329dcf8f50c5310964207",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 1.0512564891547542,
+            "contacts": [
+              "thumb",
+              "middle",
+              "ring",
+              "index",
+              "pinky",
+              "palm"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-9bb4ceafbf99976a62d58976dd2941d99aa40e7ffcdc4ca1b2d3fb9b9aaf1cb9",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 1.0412937728571057,
+            "contacts": [
+              "thumb",
+              "middle",
+              "ring",
+              "index",
+              "pinky",
+              "palm"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-0ab9701ca5a87e797f0679911596341565f1d8f5c63e8009dd69459ca374dcc3",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 1.0335254273023233,
+            "contacts": [
+              "thumb",
+              "middle",
+              "ring",
+              "index",
+              "pinky",
+              "palm"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          }
+        ],
+        "missing": [],
+        "motion_authorized": false
+      },
+      {
+        "input": "grip_view",
+        "frame_id": "b40c06a150c609faa70aa01a9af204b02be531ee1f92756e47df465ba7df9673",
+        "side": "right",
+        "object_id": "chair_upper",
+        "grasp_type": "power_wrap",
+        "request_sha256": "f7232f42a1b3c7be9b4e95a9dfded7d1b7414ea4c47614f921341b11c787a9ee",
+        "scene_sha256": "0cff1acb0f32d0a0c2716780cc5c63dc511162bb2d6e43cb6ceba986cc5921d7",
+        "prepare_ms": 32.216831,
+        "b74_wall_ms": 1856.530122,
+        "solver_ms": 912.024,
+        "v2_checks_ms": 47.353565,
+        "status": "completed",
+        "reason": null,
+        "starts": 10,
+        "timeout": false,
+        "count": 6,
+        "search_complete": null,
+        "rejection_count": 3,
+        "candidates": [
+          {
+            "id": "agent_hand-cadedd1cb8d3b8654ea158e2442b69fdf34e11dedcb3103563bc648a80776085",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 1.0371262459470554,
+            "contacts": [
+              "thumb",
+              "middle",
+              "ring",
+              "index",
+              "pinky",
+              "palm"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-dbfc82ddc32f99b94734383d908d5878e9f57dd4935a3f29713fefe41e405e92",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 1.0235073792175648,
+            "contacts": [
+              "thumb",
+              "middle",
+              "ring",
+              "index",
+              "pinky",
+              "palm"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-877a125bd185da72f806644ee32d6e0decae8233d8be731c1887e5b8bca05040",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 1.0147450900846162,
+            "contacts": [
+              "thumb",
+              "middle",
+              "ring",
+              "index",
+              "pinky",
+              "palm"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-ddf03e7750b555d72da94b13eaa8d23c06eed17cc52803468ff6f023d7930ae2",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 0.9934001463761462,
+            "contacts": [
+              "thumb",
+              "middle",
+              "ring",
+              "index",
+              "pinky",
+              "palm"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-425e203900277e63d7899f949d19dd2ba7621d6399f9d548977e855a716101eb",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 0.992492158547127,
+            "contacts": [
+              "thumb",
+              "middle",
+              "ring",
+              "index",
+              "pinky",
+              "palm"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          },
+          {
+            "id": "agent_hand-8231c8ea71604d326a6c501187e5c090515b2b462f14e442108e814cd220b134",
+            "knots": 3,
+            "min_margin_rad": 0.0,
+            "rank": 0.972355302177676,
+            "contacts": [
+              "thumb",
+              "middle",
+              "ring",
+              "index",
+              "pinky",
+              "palm"
+            ],
+            "body_checked": false,
+            "load_verified": false
+          }
+        ],
+        "missing": [],
+        "motion_authorized": false
+      }
+    ],
+    "calls": 12,
+    "total_candidates": 36,
+    "b74_ms": {
+      "n": 12,
+      "p50": 436.26435100000003,
+      "p95": 1990.4692564499996
+    },
+    "v2_ms": {
+      "n": 12,
+      "p50": 4.4375085,
+      "p95": 47.36463005
+    },
+    "pair": {
+      "searched": 36,
+      "screened": 36,
+      "rejected": 0,
+      "joint_preview_required": true,
+      "joint_verified": 0,
+      "elapsed_ms": 20.992117,
+      "source_release_allowed": false,
+      "thresholds": "review_only_0.09_to_0.65_m"
+    },
+    "physical_acceptance": null,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 39031612575744,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    },
+    "server": "A4",
+    "gpu": false
+  },
+  "input_bytes": 181087,
+  "source_sha256": "07d453906556feed9a56a1bf38bb244ea8dc9448317c79ba760a4e5b6594a87c",
+  "scratch_removed": true
+}

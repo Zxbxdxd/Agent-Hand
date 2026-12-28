@@ -1,0 +1,336 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "d45a7e88ce26eb1d007308b9",
+      "depth_points": 15295,
+      "shutter_ns": 30380000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271716,
+        "native_points": 348160,
+        "additional_measurements": 76444,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "candidate": "agent_hand-cef9a04179a3b720948dba1253d3eb39aee8b7f059d7d103396fd397dd165fc5",
+    "original": [
+      {
+        "seconds": 1.36,
+        "right": {
+          "candidate": "agent_hand-cef9a04179a3b720948dba1253d3eb39aee8b7f059d7d103396fd397dd165fc5",
+          "stage": "pregrasp",
+          "xyz": [
+            1.053825066122979,
+            -0.22569687284702447,
+            0.989331701406659
+          ],
+          "xyzw": [
+            0.6109751850485814,
+            0.5070064277946643,
+            0.216041313149829,
+            0.5683132555573935
+          ],
+          "express": "world",
+          "delta_m": [
+            -0.006111150281982938,
+            -0.0015474491707830782,
+            0.0056053447366840045
+          ]
+        }
+      },
+      {
+        "seconds": 0.88,
+        "settle_s": 0.28,
+        "right": {
+          "candidate": "agent_hand-cef9a04179a3b720948dba1253d3eb39aee8b7f059d7d103396fd397dd165fc5",
+          "stage": "squeeze",
+          "express": "world",
+          "delta_m": [
+            -0.006111150281982938,
+            -0.0015474491707830782,
+            0.0056053447366840045
+          ]
+        }
+      }
+    ],
+    "source": {
+      "frame_id": "d45a7e88ce26eb1d007308b9",
+      "observation_id": "d45a7e88ce26eb1d007308b9",
+      "instance_id": "cup",
+      "object_id": "cup",
+      "delta_m": [
+        -0.006111150281982935,
+        -0.0015474491707830784,
+        0.0056053447366840045
+      ],
+      "offset_m": 0.00843567683249573,
+      "residual_m": 0.0049329987782325,
+      "reference": "support_clearance",
+      "spread_reserve_m": 0.0007132960283901005,
+      "spread_fraction": 0.6,
+      "support_p90_m": 0.0011888267139835008,
+      "motion_authorized": false,
+      "pose_changed": false,
+      "original_preview_required": true
+    },
+    "results": [
+      {
+        "suggest": null,
+        "guard": null,
+        "elapsed_ms": 0.0005100155249238014,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "full_authorization": false,
+        "original_preview": false,
+        "relative_input": [
+          2.6020852139652106e-18,
+          -2.168404344971009e-19,
+          0.0
+        ],
+        "geometry": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 0,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 2125,
+            "reason": "foreground_depth",
+            "tick": 1,
+            "link": "right_hand_base_link",
+            "early_conflict": true
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 0,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 2057,
+            "reason": "foreground_depth",
+            "tick": 121,
+            "link": "right_thumb_touch_link",
+            "early_conflict": true
+          }
+        ]
+      },
+      {
+        "suggest": {
+          "schema": "support-tangent/1",
+          "nominal_m": [
+            -0.006111150281982935,
+            -0.0015474491707830784,
+            0.0056053447366840045
+          ],
+          "new_m": [
+            -0.006234554460992719,
+            -0.001062917638920437,
+            0.005604568055434426
+          ],
+          "relative_m": [
+            -0.00012340417900978288,
+            0.00048453153186264156,
+            -7.766812495788554e-07
+          ],
+          "basis": [
+            -0.5,
+            0.0
+          ],
+          "normal": [
+            -0.006695635876128578,
+            -0.00010237846917144586,
+            0.999977599775761
+          ],
+          "clearance_m": 5e-05,
+          "compared": [
+            [
+              0.0,
+              0.0,
+              2
+            ],
+            [
+              -0.5,
+              0.0,
+              0
+            ]
+          ],
+          "measured_p90_m": 0.0011888267139835008,
+          "active_contacts_changed": false,
+          "motion_authorized": false,
+          "preview_required": true,
+          "forecast": "nominal_endpoint_only",
+          "elapsed_ms": 85.75692190788686
+        },
+        "guard": 5e-05,
+        "elapsed_ms": 85.76857205480337,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "full_authorization": false,
+        "original_preview": false,
+        "relative_input": [
+          -0.00012340417900978066,
+          0.00048453153186264124,
+          -7.766812495785258e-07
+        ],
+        "geometry": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 0,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 2125,
+            "reason": "foreground_depth",
+            "tick": 1,
+            "link": "right_hand_base_link",
+            "early_conflict": true
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": true,
+            "checked": 1887,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1887
+          }
+        ]
+      },
+      {
+        "suggest": {
+          "schema": "support-tangent/1",
+          "nominal_m": [
+            -0.006111150281982935,
+            -0.0015474491707830784,
+            0.0056053447366840045
+          ],
+          "new_m": [
+            -0.006234554460992719,
+            -0.001062917638920437,
+            0.005604568055434426
+          ],
+          "relative_m": [
+            -0.00012340417900978288,
+            0.00048453153186264156,
+            -7.766812495788554e-07
+          ],
+          "basis": [
+            -0.5,
+            0.0
+          ],
+          "normal": [
+            -0.006695635876128578,
+            -0.00010237846917144586,
+            0.999977599775761
+          ],
+          "clearance_m": 0.0,
+          "compared": [
+            [
+              0.0,
+              0.0,
+              1
+            ],
+            [
+              -0.5,
+              0.0,
+              0
+            ]
+          ],
+          "measured_p90_m": 0.0011888267139835008,
+          "active_contacts_changed": false,
+          "motion_authorized": false,
+          "preview_required": true,
+          "forecast": "nominal_endpoint_only",
+          "elapsed_ms": 85.74823290109634
+        },
+        "guard": 0.0,
+        "elapsed_ms": 85.7614129781723,
+        "duplicate": true
+      },
+      {
+        "suggest": {
+          "schema": "support-tangent/1",
+          "nominal_m": [
+            -0.006111150281982935,
+            -0.0015474491707830784,
+            0.0056053447366840045
+          ],
+          "new_m": [
+            -0.006234554460992719,
+            -0.001062917638920437,
+            0.005604568055434426
+          ],
+          "relative_m": [
+            -0.00012340417900978288,
+            0.00048453153186264156,
+            -7.766812495788554e-07
+          ],
+          "basis": [
+            -0.5,
+            0.0
+          ],
+          "normal": [
+            -0.006695635876128578,
+            -0.00010237846917144586,
+            0.999977599775761
+          ],
+          "clearance_m": 0.00015,
+          "compared": [
+            [
+              0.0,
+              0.0,
+              4
+            ],
+            [
+              -0.5,
+              0.0,
+              0
+            ]
+          ],
+          "measured_p90_m": 0.0011888267139835008,
+          "active_contacts_changed": false,
+          "motion_authorized": false,
+          "preview_required": true,
+          "forecast": "nominal_endpoint_only",
+          "elapsed_ms": 85.20811691414565
+        },
+        "guard": 0.00015,
+        "elapsed_ms": 85.21981700323522,
+        "duplicate": true
+      }
+    ],
+    "elapsed_s": 4.1586307709803805,
+    "scope": "new_kinematic_previews_only",
+    "physics_steps": 0,
+    "motion_authorized": false,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38703246581760,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6490221,
+  "source_sha256": "4c2c014883d33f7446c0e92be7bc79762e98a7cea9f1c98bdff5196e967e491f",
+  "scratch_removed": true
+}

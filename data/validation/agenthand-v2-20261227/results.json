@@ -1,0 +1,546 @@
+{
+  "scope": "development_evidence_separated",
+  "pressure_input": false,
+  "historical_calls": 260,
+  "recordings": 6,
+  "compute_only": {
+    "inspect_grip": {
+      "n": 96,
+      "p50": 1.4214215000000001,
+      "p95": 1.4871545
+    },
+    "inspect_slip": {
+      "n": 96,
+      "p50": 0.503128,
+      "p95": 0.54778875
+    },
+    "plan_regrasp": {
+      "n": 96,
+      "p50": 0.157863,
+      "p95": 0.16934475
+    },
+    "refine_grasp": {
+      "n": 96,
+      "p50": 0.431087,
+      "p95": 0.44832075000000005
+    },
+    "evaluate_grasp": {
+      "n": 96,
+      "p50": 0.9569815,
+      "p95": 0.98358575
+    },
+    "generate_bimanual_grasps": {
+      "n": 96,
+      "p50": 1.183056,
+      "p95": 1.21158375
+    },
+    "evaluate_release": {
+      "n": 96,
+      "p50": 0.160549,
+      "p95": 0.1711375
+    },
+    "explain_grasp_failure": {
+      "n": 96,
+      "p50": 0.11590500000000001,
+      "p95": 0.127726
+    }
+  },
+  "simulated_digit_obstruction": {
+    "scope": "isolated_dynamic_metrology_not_whole_body",
+    "trials": 24,
+    "unit": "one_validation_finger_per_trial",
+    "train_unloaded": 6,
+    "counts": {
+      "fn": 0,
+      "fp": 0,
+      "intermittent": 0,
+      "tn": 100,
+      "tp": 20,
+      "unknown": 0
+    },
+    "sides": {
+      "left": {
+        "tn": 50,
+        "tp": 10
+      },
+      "right": {
+        "tn": 50,
+        "tp": 10
+      }
+    },
+    "window_ms": 100,
+    "elapsed_ms": {
+      "n": 24,
+      "p50": 2.1184075,
+      "p95": 2.2567985
+    },
+    "physics_steps": 15600,
+    "original_controller": "4d4ae1177e3d68cb0f7ece0e0351f63eeeda729db2d25f2a58232d8e3535b6f3",
+    "scope_closed": true,
+    "raw_windows_retained": false,
+    "grip_accuracy": null,
+    "release_accuracy": null,
+    "failed_examples": [],
+    "model_sha256": "73a5cf5f5a7226ebe063777721e59b54f2d50355fb6ba126bb984ec0225a4d0a",
+    "replayed": null,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.0
+  },
+  "terminal_challenge": {
+    "scope": "isolated_dynamic_metrology_not_whole_body",
+    "trials": 36,
+    "unit": "one_validation_finger_per_trial",
+    "train_unloaded": 0,
+    "counts": {
+      "fn": 2,
+      "fp": 0,
+      "intermittent": 0,
+      "tn": 156,
+      "tp": 22,
+      "unknown": 0
+    },
+    "sides": {
+      "left": {
+        "tn": 78,
+        "tp": 11,
+        "fn": 1
+      },
+      "right": {
+        "tn": 78,
+        "tp": 11,
+        "fn": 1
+      }
+    },
+    "window_ms": 100,
+    "elapsed_ms": {
+      "n": 36,
+      "p50": 0.660841,
+      "p95": 0.7402292500000001
+    },
+    "physics_steps": 18720,
+    "original_controller": "4d4ae1177e3d68cb0f7ece0e0351f63eeeda729db2d25f2a58232d8e3535b6f3",
+    "scope_closed": true,
+    "raw_windows_retained": true,
+    "grip_accuracy": null,
+    "release_accuracy": null,
+    "failed_examples": [
+      {
+        "digit": "pinky",
+        "outcome": "fn",
+        "series": "window-17"
+      },
+      {
+        "digit": "pinky",
+        "outcome": "fn",
+        "series": "window-35"
+      }
+    ],
+    "model_sha256": "73a5cf5f5a7226ebe063777721e59b54f2d50355fb6ba126bb984ec0225a4d0a",
+    "replayed": 36,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.08333333333333333
+  },
+  "door_views": [
+    {
+      "public_sequence": 13,
+      "registered_single_frame": true,
+      "candidate_count": 3,
+      "first_out_of_range": 3,
+      "minimum_optimistic_horizontal_shift_m": 0.6131718094079847
+    },
+    {
+      "public_sequence": 161,
+      "registered_single_frame": true,
+      "candidate_count": 2,
+      "first_out_of_range": 2,
+      "minimum_optimistic_horizontal_shift_m": 0.2185397753319837
+    }
+  ],
+  "geometry": {
+    "candidates": 36,
+    "calls": 12,
+    "cold_ms": 409.856432,
+    "b74_wall_ms": {
+      "n": 12,
+      "p50": 436.26435100000003,
+      "p95": 1990.4692564499996
+    },
+    "b74_internal_ms": {
+      "n": 12,
+      "p50": 392.72749999999996,
+      "p95": 951.8318999999999
+    },
+    "timeout": 0,
+    "reasons": {
+      "object_penetration": 2,
+      "hook_opening_too_small": 1
+    }
+  },
+  "arm_precheck": {
+    "scope": "robot_only_recorded_state_no_environment_screen",
+    "cases": {
+      "cup_view": {
+        "attempted": 11,
+        "robot_pass": 10,
+        "issues": {
+          "wrist_position": 1,
+          "wrist_rotation": 1,
+          "planted_ankles": 1,
+          "body_clearance": 1
+        },
+        "wrist_mm_all": {
+          "n": 11,
+          "p50": 0.12,
+          "p95": 15.657
+        },
+        "wrist_deg_all": {
+          "n": 11,
+          "p50": 0.029,
+          "p95": 5.9435
+        },
+        "wrist_mm_pass": {
+          "n": 10,
+          "p50": 0.1075,
+          "p95": 0.1837999999999999
+        },
+        "wrist_deg_pass": {
+          "n": 10,
+          "p50": 0.0275,
+          "p95": 0.09474999999999993
+        },
+        "compute_ms": {
+          "n": 11,
+          "p50": 434.717321,
+          "p95": 910.6511345
+        }
+      },
+      "paired_view": {
+        "attempted": 3,
+        "robot_pass": 0,
+        "issues": {
+          "tilt_headroom": 3,
+          "stance_twist": 3,
+          "wrist_position": 3,
+          "wrist_rotation": 3,
+          "support_margin": 3,
+          "body_clearance": 3,
+          "planted_ankles": 2
+        },
+        "wrist_mm_all": {
+          "n": 3,
+          "p50": 304.101,
+          "p95": 305.9964
+        },
+        "wrist_deg_all": {
+          "n": 3,
+          "p50": 58.475,
+          "p95": 73.81819999999999
+        },
+        "wrist_mm_pass": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "wrist_deg_pass": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "compute_ms": {
+          "n": 3,
+          "p50": 1421.21067,
+          "p95": 1512.6221859
+        }
+      },
+      "grip_view": {
+        "attempted": 36,
+        "robot_pass": 29,
+        "issues": {
+          "body_clearance": 7
+        },
+        "wrist_mm_all": {
+          "n": 36,
+          "p50": 0.4195,
+          "p95": 0.5085
+        },
+        "wrist_deg_all": {
+          "n": 36,
+          "p50": 0.066,
+          "p95": 0.08375
+        },
+        "wrist_mm_pass": {
+          "n": 29,
+          "p50": 0.405,
+          "p95": 0.5246
+        },
+        "wrist_deg_pass": {
+          "n": 29,
+          "p50": 0.062,
+          "p95": 0.08759999999999998
+        },
+        "compute_ms": {
+          "n": 36,
+          "p50": 321.8602475,
+          "p95": 335.26954225000003
+        }
+      }
+    },
+    "robot_screens": 50,
+    "active_candidate_ids": 26,
+    "full_previews": 0,
+    "physical_acceptance": null
+  },
+  "synthetic_revisions": {
+    "cases": 12,
+    "proposals": 12,
+    "local_checked": 12,
+    "dispatched": 0
+  },
+  "b74_replaced": false,
+  "robot_output": false,
+  "real_calibration": null,
+  "verified_grip_accuracy": null,
+  "task_improvement": null,
+  "shadow": {
+    "activated": true,
+    "runtime_scope": "read_only_shadow",
+    "run": "r3-m8202-17203",
+    "calls": 31,
+    "tool_counts": {
+      "observe": 4,
+      "preview_bimanual": 11,
+      "move_bimanual": 1,
+      "hold": 2,
+      "change_stance": 2,
+      "register_support_surface": 2,
+      "generate_grasps": 9
+    },
+    "v2_ms": {
+      "n": 31,
+      "p50": 0.660088,
+      "p95": 2.4588475
+    },
+    "diagnostic_status": {
+      "completed": 31
+    },
+    "candidate_link_count": 0,
+    "original_program": "7f5eab3810ca2b04e2da9cf0fbba7532cc893c0490ad7831039f5764354e7d43",
+    "original_acceptance": false,
+    "original_timed_accepted": false,
+    "gpu_idle_on_close": true,
+    "v2_selected_actions": 0,
+    "physical_result_attributable_to_v2": null
+  },
+  "v2_revisions": {
+    "evaluated": 12,
+    "proposed": 12,
+    "checked": 12,
+    "scope": "V2_geometry_synthetic_feedback_only",
+    "execution": null
+  },
+  "post_run": {
+    "source": {
+      "run": "r3-m8202-17203",
+      "program": "7f5eab3810ca2b04e2da9cf0fbba7532cc893c0490ad7831039f5764354e7d43",
+      "calls": 31,
+      "solver_requests": 9,
+      "returned": 29,
+      "local_pass": 0,
+      "minimum_reach_fraction": 1.054,
+      "flags": {
+        "needs_shoulder_shift": 29,
+        "bent_wrist": 13
+      },
+      "previews": 11,
+      "approved": 1,
+      "preview_issues": {
+        "environment_clearance": 4,
+        "body_clearance": 7
+      },
+      "original_feedback_version": "kinematic-feedback/1",
+      "candidate_motion_sent": false,
+      "outcome": {
+        "phase": "alternate_right_grasp",
+        "reason": "pregrasp_path_blocked",
+        "status": "blocked"
+      },
+      "task_accepted": false,
+      "timed_accepted": false,
+      "original_lift": false,
+      "elapsed_s": 83.23844088999613,
+      "simulated_s": 58.2,
+      "archive_verified": true,
+      "gpu_idle_on_close": true,
+      "v2_status": {
+        "completed": 31
+      }
+    },
+    "new_views": 0,
+    "prior_previews_matched": 10,
+    "baseline": {
+      "preflight_comparison": {
+        "other/no_conflict_predicted": 3,
+        "body/predicted_conflict": 7
+      },
+      "preflight_time_ms": {
+        "n": 10,
+        "p50": 581.4924454316497,
+        "p95": 1042.570823617279
+      },
+      "new_local_candidates": 37,
+      "new_requests": 9,
+      "best_reach_fraction": 1.032,
+      "reach_pass": 0,
+      "full_approvals": 0
+    },
+    "reach_objective": {
+      "preflight_comparison": {},
+      "preflight_time_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      },
+      "new_local_candidates": 15,
+      "new_requests": 9,
+      "best_reach_fraction": 0.995,
+      "reach_pass": 15,
+      "full_approvals": 0
+    },
+    "unique_trajectories": 3,
+    "robot_only": {
+      "checked": 3,
+      "passed": 0
+    },
+    "robot_only_with_partner": {
+      "checked": 9,
+      "passed": 9
+    },
+    "depth_checked": 6,
+    "depth_and_visibility_pass": 0,
+    "noncontact": {
+      "posture": {
+        "tested": 9,
+        "feasible": 0,
+        "contact_permission": false
+      },
+      "withdraw": {
+        "tested": 12,
+        "feasible": 0,
+        "contact_permission": false
+      },
+      "wrist": {
+        "tested": 15,
+        "feasible": 2,
+        "contact_permission": false
+      }
+    },
+    "solve_pair": {
+      "regular_ms": 6363.484787,
+      "reused_ms": 4004.412425,
+      "reused": 70,
+      "attempts": 108,
+      "wall_ratio": 1.5891182304979488,
+      "reduction": 0.37072020142475437,
+      "equivalent": true
+    }
+  },
+  "active_candidate": {
+    "simulation": {
+      "run": "r3-m8203-17203",
+      "program": "8ff2bdbaaa376fe496e0cee2d2a155cdcc69fa19603c8f84d8e6eacfc4d7a585",
+      "calls": 15,
+      "solver_requests": 1,
+      "returned": 5,
+      "local_pass": 0,
+      "minimum_reach_fraction": 1.091,
+      "flags": {
+        "needs_shoulder_shift": 5,
+        "bent_wrist": 3
+      },
+      "previews": 2,
+      "approved": 2,
+      "preview_issues": {},
+      "original_feedback_version": "kinematic-feedback/1",
+      "candidate_motion_sent": false,
+      "outcome": {
+        "phase": "pregrasp",
+        "reason": "host_motion_declined",
+        "status": "locked"
+      },
+      "task_accepted": false,
+      "timed_accepted": false,
+      "original_lift": false,
+      "elapsed_s": 49.34295887400367,
+      "simulated_s": 36.36,
+      "archive_verified": true,
+      "gpu_idle_on_close": true,
+      "v2_status": {
+        "completed": 15
+      }
+    },
+    "preview_sequence": 14,
+    "execution_sequence": 15,
+    "comparison": {
+      "protocol": "segments",
+      "exact_plan": true,
+      "preview_accepted": true,
+      "motion_authorized": false,
+      "automatic_retry": false,
+      "physics_advanced": true,
+      "physical_state_changed": false,
+      "raw_code": "ValueError: body_clearance",
+      "stage": "execution",
+      "executed": false,
+      "contact_verified": null,
+      "cause_identified": false,
+      "conflicting_link": null,
+      "preserve_prior_approval": false,
+      "missing": [
+        "recheck_witness",
+        "first_conflict_segment",
+        "conflicting_link"
+      ],
+      "reason": "preexecution_refused"
+    },
+    "preview_accepted": true,
+    "execution_status": "declined",
+    "execution_reason": "ValueError: body_clearance",
+    "state_changed": false,
+    "physical_clock_advanced": true,
+    "refusal": {
+      "physical_state_changed": false,
+      "reason": "ValueError: body_clearance",
+      "status": "declined",
+      "tool": "move_bimanual"
+    },
+    "elapsed_between_origins_s": 0.6599999999993997,
+    "peak_joint_change_rad": 2.082000677477991e-05,
+    "palm_drift": {
+      "left": {
+        "mm": 0.011619365681830758,
+        "deg": 0.0018220689810813345
+      },
+      "right": {
+        "mm": 0.00625448192545136,
+        "deg": 0.0019465013082206814
+      }
+    },
+    "left_goal_difference": {
+      "mm": 17.527376691687746,
+      "deg": 3.7821889922260428
+    },
+    "measured_recheck_feasible": [
+      true,
+      true
+    ],
+    "anchored_recheck_feasible": [
+      true,
+      true
+    ],
+    "cause_identified": false,
+    "conflicting_link": null,
+    "authoritative": "original_execution_refusal",
+    "control_and_task_shared": true,
+    "action_retry": false
+  }
+}

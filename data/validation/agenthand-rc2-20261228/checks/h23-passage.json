@@ -1,0 +1,2783 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "f3836c7dc4fe1addfdb925a3",
+      "depth_points": 15504,
+      "shutter_ns": 30200000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271926,
+        "native_points": 348160,
+        "additional_measurements": 76234,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "original_id": "agent_hand-a4a18c64b27fc96275299da506f254fc7e3dc35f237d8e5b5f34cda043a66cf3",
+    "evaluated_id": "agent_hand-a4a18c64b27fc96275299da506f254fc7e3dc35f237d8e5b5f34cda043a66cf3",
+    "matched_id": true,
+    "current_approval": false,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "original_sequence": 16,
+    "expected_samples": [
+      115,
+      59
+    ],
+    "expected_trajectory": [
+      "f1ba63dc6c1f5829598f87bcba3d16b7eaf0d2131cb21417432d27775686cc67",
+      "6a9da1b9f6746be78b2cb6ee4bd3bc66abf711aa2ae9d810c1bde409e259c8c6"
+    ],
+    "observed_samples": [
+      38,
+      122,
+      59
+    ],
+    "observed_trajectory": [
+      "963703892c9a5ac28c448efdd2218aac0b226109f3474fb5d0bdd52d0d10c5c3",
+      "f3507c79894a674413d34698995476f8b4e45011df35238b39b8788482fe558b",
+      "2f712da83f31cc93a70f533b738f5f6bef254a5db18e6c7815fee6e7b039f080"
+    ],
+    "same_trajectory": false,
+    "alternatives": [
+      {
+        "waypoint": null,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "visibility": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              356,
+              463,
+              416,
+              573
+            ],
+            "missing": 0,
+            "samples": 6771,
+            "self_returns": 4718,
+            "near_return_m": 0.3276772201061249,
+            "required_m": 0.45094,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              242,
+              401,
+              312,
+              492
+            ],
+            "missing": 0,
+            "samples": 6532,
+            "self_returns": 0,
+            "near_return_m": 0.5110241970188532,
+            "required_m": 0.51671,
+            "segment": 2,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "body_gap": null,
+        "wrist": 0.429,
+        "tilt_margin": 6.71,
+        "motion": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              14,
+              185,
+              0,
+              0,
+              0
+            ],
+            [
+              28,
+              396,
+              0,
+              0,
+              0
+            ],
+            [
+              43,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              57,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              71,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              86,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              100,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              115,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "waypoint": [
+          -0.025,
+          0.04,
+          0.015
+        ],
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "visibility": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              356,
+              463,
+              416,
+              573
+            ],
+            "missing": 0,
+            "samples": 6771,
+            "self_returns": 4718,
+            "near_return_m": 0.3276772201061249,
+            "required_m": 0.45094,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              326,
+              469,
+              386,
+              588
+            ],
+            "missing": 0,
+            "samples": 7320,
+            "self_returns": 2411,
+            "near_return_m": 0.3276772201061249,
+            "required_m": 0.4251,
+            "segment": 2,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              242,
+              401,
+              312,
+              492
+            ],
+            "missing": 0,
+            "samples": 6532,
+            "self_returns": 0,
+            "near_return_m": 0.5110241970188532,
+            "required_m": 0.51671,
+            "segment": 3,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "body_gap": 4.92,
+        "wrist": 0.42,
+        "tilt_margin": 6.267,
+        "motion": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              13,
+              268,
+              0,
+              0,
+              0
+            ],
+            [
+              19,
+              1152,
+              0,
+              0,
+              0
+            ],
+            [
+              26,
+              1110,
+              0,
+              0,
+              0
+            ],
+            [
+              33,
+              873,
+              0,
+              0,
+              0
+            ],
+            [
+              39,
+              746,
+              0,
+              0,
+              0
+            ],
+            [
+              46,
+              629,
+              0,
+              0,
+              0
+            ],
+            [
+              53,
+              588,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              601,
+              0,
+              0,
+              0
+            ],
+            [
+              17,
+              409,
+              0,
+              0,
+              0
+            ],
+            [
+              34,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              51,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              68,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              85,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              102,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              119,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              137,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "waypoint": [
+          -0.038,
+          0.042,
+          0.035
+        ],
+        "issues": [
+          "body_clearance",
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "visibility": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              356,
+              463,
+              416,
+              573
+            ],
+            "missing": 0,
+            "samples": 6771,
+            "self_returns": 4718,
+            "near_return_m": 0.3276772201061249,
+            "required_m": 0.45094,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "self_occluded",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              326,
+              467,
+              391,
+              594
+            ],
+            "missing": 0,
+            "samples": 8448,
+            "self_returns": 3256,
+            "near_return_m": 0.3062364406109996,
+            "required_m": 0.40459,
+            "segment": 2,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              242,
+              401,
+              312,
+              493
+            ],
+            "missing": 0,
+            "samples": 6603,
+            "self_returns": 0,
+            "near_return_m": 0.5091924261581572,
+            "required_m": 0.5165,
+            "segment": 3,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "body_gap": 0.1,
+        "wrist": 0.591,
+        "tilt_margin": 4.772,
+        "motion": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              14,
+              1026,
+              1,
+              0,
+              0
+            ],
+            [
+              21,
+              1634,
+              0,
+              0,
+              0
+            ],
+            [
+              28,
+              1185,
+              0,
+              0,
+              0
+            ],
+            [
+              35,
+              948,
+              0,
+              0,
+              0
+            ],
+            [
+              42,
+              753,
+              0,
+              0,
+              0
+            ],
+            [
+              49,
+              391,
+              0,
+              0,
+              0
+            ],
+            [
+              57,
+              323,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              323,
+              0,
+              0,
+              0
+            ],
+            [
+              27,
+              189,
+              0,
+              0,
+              0
+            ],
+            [
+              55,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              83,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              111,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              138,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              166,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              194,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              222,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "waypoint": [
+          -0.05,
+          0.023,
+          0.038
+        ],
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "visibility": [
+          {
+            "reason": "outside_fov",
+            "lens": "rgb",
+            "box": 3,
+            "first_tick": 27,
+            "last_tick": 36,
+            "full_loss_ticks": null,
+            "depth_checked": false,
+            "edges": [
+              "right"
+            ],
+            "size": [
+              1088,
+              1920
+            ],
+            "min_uv": [
+              821.63,
+              1217.16
+            ],
+            "max_uv": [
+              1093.31,
+              1675.17
+            ],
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "outside_fov",
+            "lens": "rgb",
+            "box": 3,
+            "first_tick": 1,
+            "last_tick": 14,
+            "full_loss_ticks": null,
+            "depth_checked": false,
+            "edges": [
+              "right"
+            ],
+            "size": [
+              1088,
+              1920
+            ],
+            "min_uv": [
+              519.05,
+              1100.8
+            ],
+            "max_uv": [
+              1093.31,
+              1675.17
+            ],
+            "segment": 2,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              242,
+              401,
+              312,
+              492
+            ],
+            "missing": 0,
+            "samples": 6532,
+            "self_returns": 0,
+            "near_return_m": 0.5110241970188532,
+            "required_m": 0.51669,
+            "segment": 3,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "body_gap": null,
+        "wrist": 0.447,
+        "tilt_margin": 5.421,
+        "motion": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              1213,
+              1,
+              0,
+              0
+            ],
+            [
+              13,
+              2100,
+              1,
+              0,
+              0
+            ],
+            [
+              18,
+              1997,
+              1,
+              0,
+              0
+            ],
+            [
+              23,
+              1959,
+              1,
+              0,
+              0
+            ],
+            [
+              27,
+              1878,
+              0,
+              0,
+              0
+            ],
+            [
+              32,
+              1804,
+              0,
+              0,
+              0
+            ],
+            [
+              37,
+              1764,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              2589,
+              0,
+              0,
+              0
+            ],
+            [
+              17,
+              2283,
+              0,
+              0,
+              0
+            ],
+            [
+              35,
+              910,
+              0,
+              0,
+              0
+            ],
+            [
+              52,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              70,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              88,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              105,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              123,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              141,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "waypoint": [
+          -0.036,
+          0.02,
+          0.056
+        ],
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "visibility": [
+          {
+            "reason": "outside_fov",
+            "lens": "rgb",
+            "box": 3,
+            "first_tick": 25,
+            "last_tick": 36,
+            "full_loss_ticks": null,
+            "depth_checked": false,
+            "edges": [
+              "right"
+            ],
+            "size": [
+              1088,
+              1920
+            ],
+            "min_uv": [
+              826.26,
+              1186.18
+            ],
+            "max_uv": [
+              1096.71,
+              1613.13
+            ],
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "outside_fov",
+            "lens": "rgb",
+            "box": 3,
+            "first_tick": 1,
+            "last_tick": 13,
+            "full_loss_ticks": null,
+            "depth_checked": false,
+            "edges": [
+              "right"
+            ],
+            "size": [
+              1088,
+              1920
+            ],
+            "min_uv": [
+              519.05,
+              1100.79
+            ],
+            "max_uv": [
+              1096.71,
+              1613.13
+            ],
+            "segment": 2,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              242,
+              401,
+              312,
+              492
+            ],
+            "missing": 0,
+            "samples": 6532,
+            "self_returns": 0,
+            "near_return_m": 0.5110241970188532,
+            "required_m": 0.51669,
+            "segment": 3,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "body_gap": null,
+        "wrist": 0.432,
+        "tilt_margin": 5.48,
+        "motion": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              1501,
+              3,
+              0,
+              0
+            ],
+            [
+              13,
+              2079,
+              2,
+              0,
+              0
+            ],
+            [
+              18,
+              1680,
+              0,
+              0,
+              0
+            ],
+            [
+              23,
+              1232,
+              0,
+              0,
+              0
+            ],
+            [
+              27,
+              806,
+              0,
+              0,
+              0
+            ],
+            [
+              32,
+              470,
+              0,
+              0,
+              0
+            ],
+            [
+              37,
+              407,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1000,
+              0,
+              0,
+              0
+            ],
+            [
+              14,
+              914,
+              0,
+              0,
+              0
+            ],
+            [
+              29,
+              149,
+              0,
+              0,
+              0
+            ],
+            [
+              44,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              59,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              74,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              89,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              104,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              119,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "waypoint": [
+          -0.035,
+          0.048,
+          -0.002
+        ],
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "visibility": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              356,
+              463,
+              416,
+              573
+            ],
+            "missing": 0,
+            "samples": 6771,
+            "self_returns": 4718,
+            "near_return_m": 0.3276772201061249,
+            "required_m": 0.45094,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "self_occluded",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              318,
+              486,
+              379,
+              606
+            ],
+            "missing": 0,
+            "samples": 7502,
+            "self_returns": 1666,
+            "near_return_m": 0.2988084618946469,
+            "required_m": 0.42461,
+            "segment": 2,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              242,
+              401,
+              312,
+              492
+            ],
+            "missing": 0,
+            "samples": 6532,
+            "self_returns": 0,
+            "near_return_m": 0.5110241970188532,
+            "required_m": 0.51671,
+            "segment": 3,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "body_gap": 3.31,
+        "wrist": 0.435,
+        "tilt_margin": 5.803,
+        "motion": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              13,
+              342,
+              0,
+              0,
+              0
+            ],
+            [
+              19,
+              806,
+              0,
+              0,
+              0
+            ],
+            [
+              26,
+              1006,
+              0,
+              0,
+              0
+            ],
+            [
+              32,
+              912,
+              0,
+              0,
+              0
+            ],
+            [
+              39,
+              687,
+              0,
+              0,
+              0
+            ],
+            [
+              45,
+              507,
+              0,
+              0,
+              0
+            ],
+            [
+              52,
+              480,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              480,
+              0,
+              0,
+              0
+            ],
+            [
+              17,
+              352,
+              0,
+              0,
+              0
+            ],
+            [
+              34,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              51,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              69,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              86,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              103,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              138,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "waypoint": [
+          -0.025,
+          0.057,
+          0.023
+        ],
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "visibility": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              356,
+              463,
+              416,
+              573
+            ],
+            "missing": 0,
+            "samples": 6771,
+            "self_returns": 4718,
+            "near_return_m": 0.3276772201061249,
+            "required_m": 0.45094,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 37,
+            "last_tick": 37,
+            "box": 0,
+            "roi": [
+              296,
+              447,
+              357,
+              561
+            ],
+            "missing": 0,
+            "samples": 7130,
+            "self_returns": 0,
+            "near_return_m": 0.40717754124372857,
+            "required_m": 0.44639,
+            "segment": 2,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              242,
+              401,
+              312,
+              492
+            ],
+            "missing": 0,
+            "samples": 6532,
+            "self_returns": 0,
+            "near_return_m": 0.5110241970188532,
+            "required_m": 0.5167,
+            "segment": 3,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "body_gap": null,
+        "wrist": 0.398,
+        "tilt_margin": 5.499,
+        "motion": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              13,
+              429,
+              0,
+              0,
+              0
+            ],
+            [
+              20,
+              1206,
+              0,
+              0,
+              0
+            ],
+            [
+              27,
+              699,
+              0,
+              0,
+              0
+            ],
+            [
+              33,
+              435,
+              0,
+              0,
+              0
+            ],
+            [
+              40,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              47,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              54,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              13,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              27,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              40,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              54,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              68,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              81,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              95,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              109,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "waypoint": [
+          -0.021,
+          0.038,
+          0.067
+        ],
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "visibility": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              356,
+              463,
+              416,
+              573
+            ],
+            "missing": 0,
+            "samples": 6771,
+            "self_returns": 4718,
+            "near_return_m": 0.3276772201061249,
+            "required_m": 0.45094,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 52,
+            "last_tick": 52,
+            "box": 0,
+            "roi": [
+              293,
+              419,
+              356,
+              529
+            ],
+            "missing": 0,
+            "samples": 7104,
+            "self_returns": 0,
+            "near_return_m": 0.4483550201915519,
+            "required_m": 0.4541,
+            "segment": 2,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              242,
+              401,
+              312,
+              492
+            ],
+            "missing": 0,
+            "samples": 6532,
+            "self_returns": 0,
+            "near_return_m": 0.5110241970188532,
+            "required_m": 0.51668,
+            "segment": 3,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "body_gap": null,
+        "wrist": 0.411,
+        "tilt_margin": 5.274,
+        "motion": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              12,
+              1634,
+              3,
+              0,
+              0
+            ],
+            [
+              18,
+              1382,
+              0,
+              0,
+              0
+            ],
+            [
+              24,
+              778,
+              0,
+              0,
+              0
+            ],
+            [
+              30,
+              228,
+              0,
+              0,
+              0
+            ],
+            [
+              36,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              42,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              48,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              14,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              29,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              43,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              58,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              72,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              87,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              101,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              116,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "waypoint": [
+          -0.052,
+          0.018,
+          0.02
+        ],
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "visibility": [
+          {
+            "reason": "outside_fov",
+            "lens": "rgb",
+            "box": 3,
+            "first_tick": 25,
+            "last_tick": 36,
+            "full_loss_ticks": null,
+            "depth_checked": false,
+            "edges": [
+              "right"
+            ],
+            "size": [
+              1088,
+              1920
+            ],
+            "min_uv": [
+              826.62,
+              1217.16
+            ],
+            "max_uv": [
+              1095.21,
+              1702.55
+            ],
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "outside_fov",
+            "lens": "rgb",
+            "box": 3,
+            "first_tick": 1,
+            "last_tick": 15,
+            "full_loss_ticks": null,
+            "depth_checked": false,
+            "edges": [
+              "right"
+            ],
+            "size": [
+              1088,
+              1920
+            ],
+            "min_uv": [
+              518.85,
+              1100.85
+            ],
+            "max_uv": [
+              1095.21,
+              1702.55
+            ],
+            "segment": 2,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              242,
+              401,
+              312,
+              493
+            ],
+            "missing": 0,
+            "samples": 6603,
+            "self_returns": 0,
+            "near_return_m": 0.5091924261581572,
+            "required_m": 0.5165,
+            "segment": 3,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "body_gap": 3.602,
+        "wrist": 0.447,
+        "tilt_margin": 5.961,
+        "motion": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              785,
+              0,
+              0,
+              0
+            ],
+            [
+              13,
+              1953,
+              2,
+              0,
+              0
+            ],
+            [
+              18,
+              2257,
+              1,
+              0,
+              0
+            ],
+            [
+              23,
+              2690,
+              1,
+              0,
+              0
+            ],
+            [
+              27,
+              2958,
+              1,
+              0,
+              0
+            ],
+            [
+              32,
+              3058,
+              1,
+              0,
+              0
+            ],
+            [
+              37,
+              3070,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              4430,
+              1,
+              0,
+              0
+            ],
+            [
+              17,
+              4019,
+              1,
+              0,
+              0
+            ],
+            [
+              34,
+              1905,
+              0,
+              0,
+              0
+            ],
+            [
+              51,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              69,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              86,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              103,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              138,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "waypoint": [
+          -0.028,
+          -0.012,
+          0.045
+        ],
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "visibility": [
+          {
+            "reason": "outside_fov",
+            "lens": "rgb",
+            "box": 3,
+            "first_tick": 15,
+            "last_tick": 36,
+            "full_loss_ticks": null,
+            "depth_checked": false,
+            "edges": [
+              "right"
+            ],
+            "size": [
+              1088,
+              1920
+            ],
+            "min_uv": [
+              830.73,
+              1194.57
+            ],
+            "max_uv": [
+              1171.46,
+              1610.61
+            ],
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "outside_fov",
+            "lens": "rgb",
+            "box": 0,
+            "first_tick": 1,
+            "last_tick": 29,
+            "full_loss_ticks": null,
+            "depth_checked": false,
+            "edges": [
+              "right"
+            ],
+            "size": [
+              1088,
+              1920
+            ],
+            "min_uv": [
+              519.06,
+              1100.8
+            ],
+            "max_uv": [
+              1171.46,
+              1610.61
+            ],
+            "segment": 2,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              242,
+              401,
+              312,
+              492
+            ],
+            "missing": 0,
+            "samples": 6532,
+            "self_returns": 0,
+            "near_return_m": 0.5110241970188532,
+            "required_m": 0.51671,
+            "segment": 3,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "body_gap": null,
+        "wrist": 0.445,
+        "tilt_margin": 5.912,
+        "motion": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              1416,
+              2,
+              0,
+              0
+            ],
+            [
+              13,
+              2447,
+              3,
+              0,
+              0
+            ],
+            [
+              18,
+              1920,
+              1,
+              0,
+              0
+            ],
+            [
+              23,
+              2400,
+              2,
+              0,
+              0
+            ],
+            [
+              27,
+              1906,
+              1,
+              0,
+              0
+            ],
+            [
+              32,
+              1773,
+              1,
+              0,
+              0
+            ],
+            [
+              37,
+              1731,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              3064,
+              1,
+              0,
+              0
+            ],
+            [
+              15,
+              3283,
+              1,
+              0,
+              0
+            ],
+            [
+              30,
+              3468,
+              2,
+              0,
+              0
+            ],
+            [
+              45,
+              169,
+              0,
+              0,
+              0
+            ],
+            [
+              60,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              75,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              90,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              105,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "waypoint": [
+          -0.053,
+          -0.021,
+          0.055
+        ],
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "visibility": [
+          {
+            "reason": "outside_fov",
+            "lens": "rgb",
+            "box": 3,
+            "first_tick": 15,
+            "last_tick": 45,
+            "full_loss_ticks": null,
+            "depth_checked": false,
+            "edges": [
+              "right"
+            ],
+            "size": [
+              1088,
+              1920
+            ],
+            "min_uv": [
+              830.73,
+              1217.15
+            ],
+            "max_uv": [
+              1266.83,
+              1675.82
+            ],
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "outside_fov",
+            "lens": "rgb",
+            "box": 0,
+            "first_tick": 1,
+            "last_tick": 54,
+            "full_loss_ticks": null,
+            "depth_checked": false,
+            "edges": [
+              "right"
+            ],
+            "size": [
+              1088,
+              1920
+            ],
+            "min_uv": [
+              518.88,
+              1101.14
+            ],
+            "max_uv": [
+              1266.83,
+              1675.82
+            ],
+            "segment": 2,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              242,
+              401,
+              312,
+              493
+            ],
+            "missing": 0,
+            "samples": 6603,
+            "self_returns": 0,
+            "near_return_m": 0.5091924261581572,
+            "required_m": 0.5165,
+            "segment": 3,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "body_gap": 1.002,
+        "wrist": 0.766,
+        "tilt_margin": 5.263,
+        "motion": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              11,
+              1844,
+              3,
+              0,
+              0
+            ],
+            [
+              17,
+              2841,
+              3,
+              0,
+              0
+            ],
+            [
+              23,
+              2546,
+              3,
+              0,
+              0
+            ],
+            [
+              28,
+              1768,
+              1,
+              0,
+              0
+            ],
+            [
+              34,
+              797,
+              0,
+              0,
+              0
+            ],
+            [
+              40,
+              658,
+              0,
+              0,
+              0
+            ],
+            [
+              46,
+              701,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1080,
+              1,
+              0,
+              0
+            ],
+            [
+              22,
+              1285,
+              1,
+              0,
+              0
+            ],
+            [
+              45,
+              2699,
+              2,
+              0,
+              0
+            ],
+            [
+              68,
+              973,
+              0,
+              0,
+              0
+            ],
+            [
+              91,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              114,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              137,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              160,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              183,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "waypoint": [
+          -0.051,
+          0.017,
+          -0.022
+        ],
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "visibility": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              356,
+              463,
+              416,
+              573
+            ],
+            "missing": 0,
+            "samples": 6771,
+            "self_returns": 4718,
+            "near_return_m": 0.3276772201061249,
+            "required_m": 0.45094,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              345,
+              511,
+              411,
+              637
+            ],
+            "missing": 0,
+            "samples": 8509,
+            "self_returns": 5727,
+            "near_return_m": 0.31547686141304654,
+            "required_m": 0.41711,
+            "segment": 2,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              242,
+              401,
+              312,
+              492
+            ],
+            "missing": 0,
+            "samples": 6532,
+            "self_returns": 0,
+            "near_return_m": 0.5110241970188532,
+            "required_m": 0.51671,
+            "segment": 3,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "body_gap": null,
+        "wrist": 0.482,
+        "tilt_margin": 6.185,
+        "motion": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              419,
+              0,
+              0,
+              0
+            ],
+            [
+              13,
+              1150,
+              1,
+              0,
+              0
+            ],
+            [
+              18,
+              1784,
+              1,
+              0,
+              0
+            ],
+            [
+              23,
+              2940,
+              1,
+              0,
+              0
+            ],
+            [
+              27,
+              3483,
+              1,
+              0,
+              0
+            ],
+            [
+              32,
+              3959,
+              1,
+              0,
+              0
+            ],
+            [
+              37,
+              4035,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              6371,
+              1,
+              0,
+              0
+            ],
+            [
+              18,
+              5795,
+              1,
+              0,
+              0
+            ],
+            [
+              36,
+              2730,
+              0,
+              0,
+              0
+            ],
+            [
+              54,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              73,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              91,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              109,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              127,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              146,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "waypoint": [
+          -0.04,
+          0.03,
+          0.002
+        ],
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "visibility": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              356,
+              463,
+              416,
+              573
+            ],
+            "missing": 0,
+            "samples": 6771,
+            "self_returns": 4718,
+            "near_return_m": 0.3276772201061249,
+            "required_m": 0.45094,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              335,
+              488,
+              398,
+              611
+            ],
+            "missing": 0,
+            "samples": 7936,
+            "self_returns": 4080,
+            "near_return_m": 0.3276772201061249,
+            "required_m": 0.41695,
+            "segment": 2,
+            "side": "right",
+            "link": "hand"
+          },
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              242,
+              401,
+              312,
+              492
+            ],
+            "missing": 0,
+            "samples": 6532,
+            "self_returns": 0,
+            "near_return_m": 0.5110241970188532,
+            "required_m": 0.51671,
+            "segment": 3,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "body_gap": null,
+        "wrist": 0.443,
+        "tilt_margin": 6.146,
+        "motion": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              176,
+              0,
+              0,
+              0
+            ],
+            [
+              14,
+              990,
+              1,
+              0,
+              0
+            ],
+            [
+              19,
+              1825,
+              0,
+              0,
+              0
+            ],
+            [
+              23,
+              1914,
+              0,
+              0,
+              0
+            ],
+            [
+              28,
+              1797,
+              0,
+              0,
+              0
+            ],
+            [
+              33,
+              1738,
+              0,
+              0,
+              0
+            ],
+            [
+              38,
+              1741,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              2214,
+              0,
+              0,
+              0
+            ],
+            [
+              15,
+              1946,
+              0,
+              0,
+              0
+            ],
+            [
+              30,
+              650,
+              0,
+              0,
+              0
+            ],
+            [
+              45,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              60,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              75,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              90,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              105,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              121,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      }
+    ],
+    "labels": [
+      "index",
+      "new_self",
+      "other_new",
+      "target",
+      "outside"
+    ],
+    "wall_s": 55.117781167966314,
+    "visibility_changed": false,
+    "physical_actions": 0,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38804680011776,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6411520,
+  "source_sha256": "3601748680e96d20278df23689887010530b246de3bd060446adb61883da1351",
+  "scratch_removed": true
+}

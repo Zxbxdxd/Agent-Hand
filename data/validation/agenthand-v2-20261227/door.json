@@ -1,0 +1,311 @@
+{
+  "result": {
+    "scope": "recorded_registered_poses_fixed_shoulder_no_new_capture",
+    "cases": [
+      {
+        "frame": "2b5332e4be9f934785d26412",
+        "sequence": 13,
+        "source": "oven2-25w",
+        "shoulder_to_handle_m": 1.1407149327414388,
+        "wrist_reach_m": 0.41039406453435195,
+        "candidates": [
+          {
+            "id": "agent_hand-c1a0910182c82318c7daa0f32238a1cca951b3fb629e28706180904451a1d9e1",
+            "family": "tripod",
+            "first_pose": {
+              "wrist_reach_fraction": 2.524,
+              "straight_wrist_error_m": 0.766,
+              "axial_roll_deg": -94.0,
+              "wrist_relative_z_m": -0.0855,
+              "flags": [
+                "needs_shoulder_shift",
+                "bent_wrist"
+              ]
+            },
+            "continuous": {
+              "scope": "fixed_shoulder_reach_necessary_condition",
+              "measured_start_m": 1.035992129593762,
+              "maximum_distance_m": 1.035992129593762,
+              "maximum_at_rad": -0.0,
+              "reach_m": 0.41039406453435195,
+              "margin_m": -0.62559806505941,
+              "first_unreachable_rad": 0.0,
+              "motion_authorized": false,
+              "arm_ik_checked": false,
+              "minimum_3d_shift_m": 0.62559806505941
+            },
+            "horizontal": {
+              "scope": "translation_only_lower_bound",
+              "no_yaw_or_height_change": true,
+              "tolerance_m": 1e-05,
+              "motion_authorized": false,
+              "unchecked": [
+                "IK",
+                "body",
+                "environment",
+                "other_objects",
+                "visibility",
+                "footprint",
+                "motion"
+              ],
+              "status": "bound_only",
+              "shift_world_xy_m": [
+                0.6507415289429538,
+                0.012677854002001082
+              ],
+              "lower_bound_m": 0.6508650132501432,
+              "worst_residual_m": 0.0,
+              "constraints": 2
+            },
+            "elapsed_ms": 1.157739
+          },
+          {
+            "id": "agent_hand-45fd0050654c7a5b4fa861bdaba8d23567e9c7df2ff4732a6419b3ccc304cd45",
+            "family": "tripod",
+            "first_pose": {
+              "wrist_reach_fraction": 2.438,
+              "straight_wrist_error_m": 0.6666,
+              "axial_roll_deg": 81.9,
+              "wrist_relative_z_m": -0.0602,
+              "flags": [
+                "needs_shoulder_shift",
+                "bent_wrist"
+              ]
+            },
+            "continuous": {
+              "scope": "fixed_shoulder_reach_necessary_condition",
+              "measured_start_m": 1.0005101114896786,
+              "maximum_distance_m": 1.0005101114896786,
+              "maximum_at_rad": -0.0,
+              "reach_m": 0.41039406453435195,
+              "margin_m": -0.5901160469553266,
+              "first_unreachable_rad": 0.0,
+              "motion_authorized": false,
+              "arm_ik_checked": false,
+              "minimum_3d_shift_m": 0.5901160469553266
+            },
+            "horizontal": {
+              "scope": "translation_only_lower_bound",
+              "no_yaw_or_height_change": true,
+              "tolerance_m": 1e-05,
+              "motion_authorized": false,
+              "unchecked": [
+                "IK",
+                "body",
+                "environment",
+                "other_objects",
+                "visibility",
+                "footprint",
+                "motion"
+              ],
+              "status": "bound_only",
+              "shift_world_xy_m": [
+                0.601748929940626,
+                0.11780447006787775
+              ],
+              "lower_bound_m": 0.6131718094079847,
+              "worst_residual_m": 0.0,
+              "constraints": 2
+            },
+            "elapsed_ms": 0.995678
+          },
+          {
+            "id": "agent_hand-ddd2f1772c718cc767044aa82c42cb3a18b3be4435c82b6300a3813c53500594",
+            "family": "tip_pinch",
+            "first_pose": {
+              "wrist_reach_fraction": 2.515,
+              "straight_wrist_error_m": 0.7575,
+              "axial_roll_deg": -93.2,
+              "wrist_relative_z_m": -0.0816,
+              "flags": [
+                "needs_shoulder_shift",
+                "bent_wrist"
+              ]
+            },
+            "continuous": {
+              "scope": "fixed_shoulder_reach_necessary_condition",
+              "measured_start_m": 1.0322190110137077,
+              "maximum_distance_m": 1.0322190110137077,
+              "maximum_at_rad": -0.0,
+              "reach_m": 0.41039406453435195,
+              "margin_m": -0.6218249464793557,
+              "first_unreachable_rad": 0.0,
+              "motion_authorized": false,
+              "arm_ik_checked": false,
+              "minimum_3d_shift_m": 0.6218249464793557
+            },
+            "horizontal": {
+              "scope": "translation_only_lower_bound",
+              "no_yaw_or_height_change": true,
+              "tolerance_m": 1e-05,
+              "motion_authorized": false,
+              "unchecked": [
+                "IK",
+                "body",
+                "environment",
+                "other_objects",
+                "visibility",
+                "footprint",
+                "motion"
+              ],
+              "status": "bound_only",
+              "shift_world_xy_m": [
+                0.6470618483855756,
+                0.015893191897444175
+              ],
+              "lower_bound_m": 0.6472570039673936,
+              "worst_residual_m": 5.551115123125783e-17,
+              "constraints": 2
+            },
+            "elapsed_ms": 0.521705
+          }
+        ],
+        "unsolved": [
+          {
+            "family": "hook",
+            "reason": "hook_opening_too_small"
+          }
+        ]
+      },
+      {
+        "frame": "774d5f10487eeabbd92703c3",
+        "sequence": 161,
+        "source": "oven2-25w",
+        "shoulder_to_handle_m": 0.77264467713487,
+        "wrist_reach_m": 0.41039406453435195,
+        "candidates": [
+          {
+            "id": "agent_hand-536206091bd7112b27c660e1d55783596fbac0f6dbfea68600a5d508e2219ac0",
+            "family": "tripod",
+            "first_pose": {
+              "wrist_reach_fraction": 1.534,
+              "straight_wrist_error_m": 0.2977,
+              "axial_roll_deg": 85.1,
+              "wrist_relative_z_m": -0.0536,
+              "flags": [
+                "needs_shoulder_shift",
+                "bent_wrist"
+              ]
+            },
+            "continuous": {
+              "scope": "fixed_shoulder_reach_necessary_condition",
+              "measured_start_m": 0.6295322800284583,
+              "maximum_distance_m": 0.6295322800284583,
+              "maximum_at_rad": -0.0,
+              "reach_m": 0.41039406453435195,
+              "margin_m": -0.21913821549410634,
+              "first_unreachable_rad": 0.0,
+              "motion_authorized": false,
+              "arm_ik_checked": false,
+              "minimum_3d_shift_m": 0.21913821549410634
+            },
+            "horizontal": {
+              "scope": "translation_only_lower_bound",
+              "no_yaw_or_height_change": true,
+              "tolerance_m": 1e-05,
+              "motion_authorized": false,
+              "unchecked": [
+                "IK",
+                "body",
+                "environment",
+                "other_objects",
+                "visibility",
+                "footprint",
+                "motion"
+              ],
+              "status": "bound_only",
+              "shift_world_xy_m": [
+                0.19812843910251215,
+                -0.09647285280638843
+              ],
+              "lower_bound_m": 0.22036762400543541,
+              "worst_residual_m": -5.551115123125783e-17,
+              "constraints": 1
+            },
+            "elapsed_ms": 0.458574
+          },
+          {
+            "id": "agent_hand-bf28934607fd904499dbdbd1857706a61f8b18bb4b25680aa87a88789c760b80",
+            "family": "tip_pinch",
+            "first_pose": {
+              "wrist_reach_fraction": 1.53,
+              "straight_wrist_error_m": 0.2909,
+              "axial_roll_deg": 89.1,
+              "wrist_relative_z_m": -0.0518,
+              "flags": [
+                "needs_shoulder_shift",
+                "bent_wrist"
+              ]
+            },
+            "continuous": {
+              "scope": "fixed_shoulder_reach_necessary_condition",
+              "measured_start_m": 0.6277921959358573,
+              "maximum_distance_m": 0.6277921959358573,
+              "maximum_at_rad": -0.0,
+              "reach_m": 0.41039406453435195,
+              "margin_m": -0.21739813140150538,
+              "first_unreachable_rad": 0.0,
+              "motion_authorized": false,
+              "arm_ik_checked": false,
+              "minimum_3d_shift_m": 0.21739813140150538
+            },
+            "horizontal": {
+              "scope": "translation_only_lower_bound",
+              "no_yaw_or_height_change": true,
+              "tolerance_m": 1e-05,
+              "motion_authorized": false,
+              "unchecked": [
+                "IK",
+                "body",
+                "environment",
+                "other_objects",
+                "visibility",
+                "footprint",
+                "motion"
+              ],
+              "status": "bound_only",
+              "shift_world_xy_m": [
+                0.19590142375927366,
+                -0.09686209563726882
+              ],
+              "lower_bound_m": 0.2185397753319837,
+              "worst_residual_m": 0.0,
+              "constraints": 1
+            },
+            "elapsed_ms": 0.458833
+          }
+        ],
+        "unsolved": [
+          {
+            "family": "hook",
+            "reason": "hook_opening_too_small"
+          }
+        ]
+      }
+    ],
+    "source": "CAM4 published door hinge and six requested turns up to -1.46 rad",
+    "no_multiframe_fusion": true,
+    "body_ik": false,
+    "right_hand_hold_evaluated": false,
+    "measured_field_clearance": null,
+    "robot_output": false,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38880477646848,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    },
+    "server": "A4",
+    "gpu": false
+  },
+  "input_bytes": 230726,
+  "source_sha256": "664c62e37a5539a863f8168c8b5c693b5254e887103d4c7c8419b7c908409087",
+  "scratch_removed": true
+}

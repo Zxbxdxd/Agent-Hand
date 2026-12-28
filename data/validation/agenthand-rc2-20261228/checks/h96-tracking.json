@@ -1,0 +1,466 @@
+{
+  "tag": "h96",
+  "source": "command_vs_encoder_fk",
+  "scope": "submitted_samples_only",
+  "method": "reference residual in the measured base immediately before execution",
+  "signed_archive": "711e8e2cd5743eff783f9c4a628a9bebaedbe6a8f03e556cff3124fec268a430",
+  "actions": [
+    {
+      "sequence": 3,
+      "execution": "completed",
+      "stop_reason": null,
+      "prefix": {
+        "completed_segments": 1,
+        "confirmed_ticks": 125,
+        "reconciled": true,
+        "prefix_status": "complete"
+      },
+      "stopped_side": null,
+      "sides": {
+        "left": {
+          "referenced": true,
+          "ticks": 125,
+          "terminal": {
+            "tick": 125,
+            "s": 2.4799999999995066,
+            "segment": 1,
+            "mm": 9.647782889549713,
+            "deg": 1.6567078892692206,
+            "position_error_base_mm": [
+              1.4202680904468665,
+              -2.451191989090164,
+              -9.22248399661213
+            ],
+            "rotation_vector_base_deg": [
+              0.22139448402355447,
+              -0.7131813683365074,
+              1.4788637018564244
+            ],
+            "position_bound": false,
+            "rotation_bound": false
+          },
+          "peak_position": {
+            "tick": 41,
+            "s": 0.7999999999998408,
+            "segment": 1,
+            "mm": 18.764682091595844,
+            "deg": 3.3591781067691575,
+            "position_error_base_mm": [
+              -14.250928664172921,
+              4.035710544920596,
+              11.521170366109908
+            ],
+            "rotation_vector_base_deg": [
+              -2.238600634489494,
+              -2.1633150873662594,
+              -1.2620667910352323
+            ],
+            "position_bound": false,
+            "rotation_bound": false
+          },
+          "peak_orientation": {
+            "tick": 93,
+            "s": 1.839999999999634,
+            "segment": 1,
+            "mm": 14.861250639169986,
+            "deg": 4.450887664032567,
+            "position_error_base_mm": [
+              2.1226710488400924,
+              1.1730509498534512,
+              -14.662025427876406
+            ],
+            "rotation_vector_base_deg": [
+              1.0629451801105252,
+              -3.792975706710797,
+              2.072168871066935
+            ],
+            "position_bound": false,
+            "rotation_bound": false
+          },
+          "position": {
+            "first": null,
+            "intervals": [],
+            "ticks": 0
+          },
+          "rotation": {
+            "first": null,
+            "intervals": [],
+            "ticks": 0
+          },
+          "effort_limited": {},
+          "joint_limited": {}
+        },
+        "right": {
+          "referenced": false
+        }
+      }
+    },
+    {
+      "sequence": 19,
+      "execution": "completed",
+      "stop_reason": null,
+      "prefix": {
+        "completed_segments": 1,
+        "confirmed_ticks": 97,
+        "reconciled": true,
+        "prefix_status": "complete"
+      },
+      "stopped_side": null,
+      "sides": {
+        "left": {
+          "referenced": true,
+          "ticks": 97,
+          "terminal": {
+            "tick": 97,
+            "s": 1.9199999999982538,
+            "segment": 1,
+            "mm": 6.325668201413535,
+            "deg": 3.04592065235648,
+            "position_error_base_mm": [
+              0.8341651136986693,
+              5.613356303409728,
+              2.794365360584172
+            ],
+            "rotation_vector_base_deg": [
+              -0.17059047138943004,
+              2.2678157291150085,
+              -2.0262140386201604
+            ],
+            "position_bound": false,
+            "rotation_bound": false
+          },
+          "peak_position": {
+            "tick": 51,
+            "s": 0.9999999999990905,
+            "segment": 1,
+            "mm": 12.29680219869141,
+            "deg": 3.0556694014321693,
+            "position_error_base_mm": [
+              -1.2563728125852363,
+              7.299310690043303,
+              9.815953092785138
+            ],
+            "rotation_vector_base_deg": [
+              -0.20356464358723475,
+              0.0038028779757125074,
+              -3.048878886549798
+            ],
+            "position_bound": false,
+            "rotation_bound": false
+          },
+          "peak_orientation": {
+            "tick": 49,
+            "s": 0.9599999999991269,
+            "segment": 1,
+            "mm": 11.933818271618142,
+            "deg": 3.140346616653959,
+            "position_error_base_mm": [
+              -0.674751066677717,
+              7.319742590625586,
+              9.401175349125563
+            ],
+            "rotation_vector_base_deg": [
+              0.03582460277677956,
+              0.16280744944923278,
+              -3.1359188772941318
+            ],
+            "position_bound": false,
+            "rotation_bound": false
+          },
+          "position": {
+            "first": null,
+            "intervals": [],
+            "ticks": 0
+          },
+          "rotation": {
+            "first": null,
+            "intervals": [],
+            "ticks": 0
+          },
+          "effort_limited": {},
+          "joint_limited": {}
+        },
+        "right": {
+          "referenced": true,
+          "ticks": 97,
+          "terminal": {
+            "tick": 97,
+            "s": 1.9199999999982538,
+            "segment": 1,
+            "mm": 9.369638886154075,
+            "deg": 3.50696331366686,
+            "position_error_base_mm": [
+              -1.4500639847620507,
+              7.613171897789187,
+              5.265649148181026
+            ],
+            "rotation_vector_base_deg": [
+              -1.2439824400165782,
+              1.6775033998207982,
+              -2.817318177970906
+            ],
+            "position_bound": false,
+            "rotation_bound": false
+          },
+          "peak_position": {
+            "tick": 69,
+            "s": 1.359999999998763,
+            "segment": 1,
+            "mm": 13.219119854789108,
+            "deg": 2.9014707090922953,
+            "position_error_base_mm": [
+              -5.011072249531135,
+              10.26216646053359,
+              6.65749383638904
+            ],
+            "rotation_vector_base_deg": [
+              -1.0939664210889097,
+              1.0169870579060674,
+              -2.4874700137493178
+            ],
+            "position_bound": false,
+            "rotation_bound": false
+          },
+          "peak_orientation": {
+            "tick": 97,
+            "s": 1.9199999999982538,
+            "segment": 1,
+            "mm": 9.369638886154075,
+            "deg": 3.50696331366686,
+            "position_error_base_mm": [
+              -1.4500639847620507,
+              7.613171897789187,
+              5.265649148181026
+            ],
+            "rotation_vector_base_deg": [
+              -1.2439824400165782,
+              1.6775033998207982,
+              -2.817318177970906
+            ],
+            "position_bound": false,
+            "rotation_bound": false
+          },
+          "position": {
+            "first": null,
+            "intervals": [],
+            "ticks": 0
+          },
+          "rotation": {
+            "first": null,
+            "intervals": [],
+            "ticks": 0
+          },
+          "effort_limited": {},
+          "joint_limited": {}
+        }
+      }
+    },
+    {
+      "sequence": 30,
+      "execution": "obstructed",
+      "stop_reason": "reference_limit",
+      "prefix": {
+        "completed_segments": 0,
+        "confirmed_ticks": 42,
+        "reconciled": true,
+        "prefix_status": "stopped_after_submit"
+      },
+      "stopped_side": "right",
+      "sides": {
+        "left": {
+          "referenced": true,
+          "ticks": 42,
+          "terminal": {
+            "tick": 42,
+            "s": 0.8199999999992542,
+            "segment": 1,
+            "mm": 6.635848095584455,
+            "deg": 2.5535841319686874,
+            "position_error_base_mm": [
+              -3.651769488020043,
+              5.505605384109445,
+              0.6223896757681378
+            ],
+            "rotation_vector_base_deg": [
+              -0.874643347805441,
+              1.3921434821754632,
+              -1.9539005753155252
+            ],
+            "position_bound": true,
+            "rotation_bound": false
+          },
+          "peak_position": {
+            "tick": 42,
+            "s": 0.8199999999992542,
+            "segment": 1,
+            "mm": 6.635848095584455,
+            "deg": 2.5535841319686874,
+            "position_error_base_mm": [
+              -3.651769488020043,
+              5.505605384109445,
+              0.6223896757681378
+            ],
+            "rotation_vector_base_deg": [
+              -0.874643347805441,
+              1.3921434821754632,
+              -1.9539005753155252
+            ],
+            "position_bound": true,
+            "rotation_bound": false
+          },
+          "peak_orientation": {
+            "tick": 42,
+            "s": 0.8199999999992542,
+            "segment": 1,
+            "mm": 6.635848095584455,
+            "deg": 2.5535841319686874,
+            "position_error_base_mm": [
+              -3.651769488020043,
+              5.505605384109445,
+              0.6223896757681378
+            ],
+            "rotation_vector_base_deg": [
+              -0.874643347805441,
+              1.3921434821754632,
+              -1.9539005753155252
+            ],
+            "position_bound": true,
+            "rotation_bound": false
+          },
+          "position": {
+            "first": {
+              "tick": 28,
+              "s": 0.5399999999995089,
+              "segment": 1,
+              "mm": 5.273053365956518,
+              "deg": 1.056394629588963,
+              "position_error_base_mm": [
+                -3.624035903990177,
+                3.7496050834427677,
+                -0.782251420603137
+              ],
+              "rotation_vector_base_deg": [
+                -0.6610182133650351,
+                0.710477514326169,
+                -0.4174281215502945
+              ],
+              "position_bound": true,
+              "rotation_bound": false
+            },
+            "intervals": [
+              [
+                28,
+                42
+              ]
+            ],
+            "ticks": 15
+          },
+          "rotation": {
+            "first": null,
+            "intervals": [],
+            "ticks": 0
+          },
+          "effort_limited": {},
+          "joint_limited": {}
+        },
+        "right": {
+          "referenced": true,
+          "ticks": 42,
+          "terminal": {
+            "tick": 42,
+            "s": 0.8199999999992542,
+            "segment": 1,
+            "mm": 14.388712241445731,
+            "deg": 5.919902310452256,
+            "position_error_base_mm": [
+              -3.276995082089066,
+              8.262560144772975,
+              11.314877067520598
+            ],
+            "rotation_vector_base_deg": [
+              -3.265615578118473,
+              4.549148105942037,
+              -1.919960877583679
+            ],
+            "position_bound": false,
+            "rotation_bound": true
+          },
+          "peak_position": {
+            "tick": 42,
+            "s": 0.8199999999992542,
+            "segment": 1,
+            "mm": 14.388712241445731,
+            "deg": 5.919902310452256,
+            "position_error_base_mm": [
+              -3.276995082089066,
+              8.262560144772975,
+              11.314877067520598
+            ],
+            "rotation_vector_base_deg": [
+              -3.265615578118473,
+              4.549148105942037,
+              -1.919960877583679
+            ],
+            "position_bound": false,
+            "rotation_bound": true
+          },
+          "peak_orientation": {
+            "tick": 42,
+            "s": 0.8199999999992542,
+            "segment": 1,
+            "mm": 14.388712241445731,
+            "deg": 5.919902310452256,
+            "position_error_base_mm": [
+              -3.276995082089066,
+              8.262560144772975,
+              11.314877067520598
+            ],
+            "rotation_vector_base_deg": [
+              -3.265615578118473,
+              4.549148105942037,
+              -1.919960877583679
+            ],
+            "position_bound": false,
+            "rotation_bound": true
+          },
+          "position": {
+            "first": null,
+            "intervals": [],
+            "ticks": 0
+          },
+          "rotation": {
+            "first": {
+              "tick": 24,
+              "s": 0.45999999999958163,
+              "segment": 1,
+              "mm": 4.912911247285156,
+              "deg": 2.0939932879680874,
+              "position_error_base_mm": [
+                -2.5456225006671125,
+                -0.024443287800877875,
+                4.201893089249153
+              ],
+              "rotation_vector_base_deg": [
+                -1.7751178051750156,
+                0.6517223301330395,
+                -0.8994568762380992
+              ],
+              "position_bound": false,
+              "rotation_bound": true
+            },
+            "intervals": [
+              [
+                24,
+                42
+              ]
+            ],
+            "ticks": 19
+          },
+          "effort_limited": {},
+          "joint_limited": {}
+        }
+      }
+    }
+  ],
+  "motion_authorized": false
+}

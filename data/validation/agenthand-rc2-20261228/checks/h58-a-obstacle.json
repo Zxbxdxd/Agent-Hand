@@ -1,0 +1,178 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "77e2c5bf440d8a8fa38a6694",
+      "depth_points": 15361,
+      "shutter_ns": 30100000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 272091,
+        "native_points": 348160,
+        "additional_measurements": 76069,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "observed": [
+      {
+        "point": [
+          0.8940913665625525,
+          -0.05234141348222071,
+          0.9616034940518425
+        ],
+        "pixel": [
+          59,
+          557
+        ],
+        "rgb": [
+          136.00000000000085,
+          1552.0000000000007
+        ],
+        "same": true,
+        "mask": false,
+        "z": 0.2964041960615939,
+        "original_own": false,
+        "registered": true,
+        "source_error_mm": 0.22675990247411973,
+        "poses": [
+          {
+            "index": 0,
+            "nearest": [
+              [
+                0.003847890224131774,
+                "left_wrist_yaw_link"
+              ],
+              [
+                0.003847890224131774,
+                "left_wrist_yaw_link"
+              ]
+            ],
+            "intersections": [
+              {
+                "z": 0.3063165262586353,
+                "label": "left_wrist_pitch_link",
+                "residual_mm": 14.216975406243346,
+                "front": true
+              },
+              {
+                "z": 0.3063165262586353,
+                "label": "left_wrist_pitch_link",
+                "residual_mm": 14.216975406243346,
+                "front": true
+              },
+              {
+                "z": 0.3135951769367327,
+                "label": "left_wrist_pitch_link",
+                "residual_mm": 24.656538619344712,
+                "front": false
+              },
+              {
+                "z": 0.3135951769367327,
+                "label": "left_wrist_pitch_link",
+                "residual_mm": 24.656538619344712,
+                "front": false
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "nearest": [
+              [
+                0.0034819789755080985,
+                "left_wrist_yaw_link"
+              ],
+              [
+                0.0034819789755080985,
+                "left_wrist_yaw_link"
+              ]
+            ],
+            "intersections": [
+              {
+                "z": 0.3064953624784137,
+                "label": "left_wrist_pitch_link",
+                "residual_mm": 14.473475148260977,
+                "front": true
+              },
+              {
+                "z": 0.3064953624784137,
+                "label": "left_wrist_pitch_link",
+                "residual_mm": 14.473475148260977,
+                "front": true
+              },
+              {
+                "z": 0.3127409086815884,
+                "label": "left_wrist_pitch_link",
+                "residual_mm": 23.431285774423692,
+                "front": false
+              },
+              {
+                "z": 0.3127409086815884,
+                "label": "left_wrist_pitch_link",
+                "residual_mm": 23.431285774423692,
+                "front": false
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "nearest": [
+              [
+                0.0034784023229510433,
+                "left_wrist_yaw_link"
+              ],
+              [
+                0.0034784023229510433,
+                "left_wrist_yaw_link"
+              ]
+            ],
+            "intersections": [
+              {
+                "z": 0.30652551815759016,
+                "label": "left_wrist_pitch_link",
+                "residual_mm": 14.516726587699347,
+                "front": true
+              },
+              {
+                "z": 0.30652551815759016,
+                "label": "left_wrist_pitch_link",
+                "residual_mm": 14.516726587699347,
+                "front": true
+              },
+              {
+                "z": 0.3127140410199938,
+                "label": "left_wrist_pitch_link",
+                "residual_mm": 23.392750245792126,
+                "front": false
+              },
+              {
+                "z": 0.3127140410199938,
+                "label": "left_wrist_pitch_link",
+                "residual_mm": 23.392750245792126,
+                "front": false
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "method": "current native ray plus two independent housing-fit hypotheses",
+    "review_size": 1,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38637838712832,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6521504,
+  "source_sha256": "8dd97cc9fd8df9483d3a57a7e6d7ccf3fb3512d73b9f09617cb2d24b2a789ffb",
+  "scratch_removed": true
+}

@@ -1,0 +1,4353 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "c695d8f701d77d797a817880",
+      "depth_points": 15133,
+      "shutter_ns": 29600000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271604,
+        "native_points": 348160,
+        "additional_measurements": 76556,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "scope": "sampled hull endpoints only, not continuous clearance",
+    "labels": "original+same shell diagnostic only",
+    "reports": [
+      {
+        "stage": "start",
+        "totals": {
+          "shadow": 8484,
+          "initial": 8484,
+          "unknown": 11,
+          "missing": 0,
+          "unidentified_new": 0,
+          "first_surface_new": 0,
+          "self_new": 0,
+          "target_new": 0,
+          "self_behind": 0,
+          "object_behind": 0
+        },
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "toward_lens",
+        "distance_m": 0.002,
+        "totals": {
+          "shadow": 8458,
+          "initial": 7218,
+          "unknown": 11,
+          "missing": 0,
+          "unidentified_new": 3,
+          "first_surface_new": 32,
+          "self_new": 1237,
+          "target_new": 0,
+          "self_behind": 1205,
+          "object_behind": 0
+        },
+        "unseen_by_part": {
+          "right_hand_base_link": {
+            "shadow": 3100,
+            "initial": 2906,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 29,
+            "self_new": 194,
+            "target_new": 0,
+            "self_behind": 165,
+            "object_behind": 0
+          },
+          "right_thumb_metacarpal_link": {
+            "shadow": 584,
+            "initial": 569,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 15,
+            "target_new": 0,
+            "self_behind": 15,
+            "object_behind": 0
+          },
+          "right_thumb_proximal_link": {
+            "shadow": 718,
+            "initial": 553,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 2,
+            "self_new": 165,
+            "target_new": 0,
+            "self_behind": 163,
+            "object_behind": 0
+          },
+          "right_index_touch_link": {
+            "shadow": 38,
+            "initial": 37,
+            "unknown": 2,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 0,
+            "self_behind": 0,
+            "object_behind": 0
+          },
+          "right_middle_proximal_link": {
+            "shadow": 519,
+            "initial": 283,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 236,
+            "target_new": 0,
+            "self_behind": 236,
+            "object_behind": 0
+          },
+          "right_middle_distal_link": {
+            "shadow": 388,
+            "initial": 218,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 1,
+            "self_new": 170,
+            "target_new": 0,
+            "self_behind": 169,
+            "object_behind": 0
+          },
+          "right_middle_touch_link": {
+            "shadow": 46,
+            "initial": 36,
+            "unknown": 2,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 10,
+            "target_new": 0,
+            "self_behind": 10,
+            "object_behind": 0
+          },
+          "right_ring_proximal_link": {
+            "shadow": 471,
+            "initial": 309,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 162,
+            "target_new": 0,
+            "self_behind": 162,
+            "object_behind": 0
+          },
+          "right_ring_distal_link": {
+            "shadow": 354,
+            "initial": 207,
+            "unknown": 3,
+            "missing": 0,
+            "unidentified_new": 2,
+            "first_surface_new": 0,
+            "self_new": 145,
+            "target_new": 0,
+            "self_behind": 145,
+            "object_behind": 0
+          },
+          "right_ring_touch_link": {
+            "shadow": 40,
+            "initial": 38,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 2,
+            "target_new": 0,
+            "self_behind": 2,
+            "object_behind": 0
+          },
+          "right_pinky_proximal_link": {
+            "shadow": 385,
+            "initial": 286,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 99,
+            "target_new": 0,
+            "self_behind": 99,
+            "object_behind": 0
+          },
+          "right_pinky_distal_link": {
+            "shadow": 288,
+            "initial": 249,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 39,
+            "target_new": 0,
+            "self_behind": 39,
+            "object_behind": 0
+          }
+        },
+        "example": {
+          "right_hand_base_link": {
+            "pixel": [
+              355,
+              458
+            ],
+            "lo": 0.30538089015935205,
+            "hi": 0.3685126339771943,
+            "z": 0.23717205739026728,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_metacarpal_link": {
+            "pixel": [
+              343,
+              489
+            ],
+            "lo": 0.28878183355016057,
+            "hi": 0.3009469513068025,
+            "z": 0.27060561459948906,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_proximal_link": {
+            "pixel": [
+              354,
+              476
+            ],
+            "lo": 0.24812509771591057,
+            "hi": 0.2820107151219235,
+            "z": 0.2478236303320491,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_index_touch_link": {
+            "pixel": [
+              328,
+              382
+            ],
+            "lo": 0.34686724387534984,
+            "hi": 0.3574141647012272,
+            "z": 0.3381350309388821,
+            "self_hit": false,
+            "target": false,
+            "unmatched": true
+          },
+          "right_middle_proximal_link": {
+            "pixel": [
+              346,
+              402
+            ],
+            "lo": 0.3521432278844809,
+            "hi": 0.36564429157123407,
+            "z": 0.33355702052794034,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_middle_distal_link": {
+            "pixel": [
+              330,
+              379
+            ],
+            "lo": 0.36972551524913333,
+            "hi": 0.38273937926585405,
+            "z": 0.34974031074709455,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_middle_touch_link": {
+            "pixel": [
+              327,
+              379
+            ],
+            "lo": 0.37143220304704916,
+            "hi": 0.38290624472826545,
+            "z": 0.3511800665933819,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_ring_proximal_link": {
+            "pixel": [
+              345,
+              408
+            ],
+            "lo": 0.37073083689586755,
+            "hi": 0.38404401719529957,
+            "z": 0.33115464176609444,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_ring_distal_link": {
+            "pixel": [
+              329,
+              385
+            ],
+            "lo": 0.38957577406093025,
+            "hi": 0.3997619674645585,
+            "z": 0.33730482826784797,
+            "self_hit": false,
+            "target": false,
+            "unmatched": true
+          },
+          "right_ring_touch_link": {
+            "pixel": [
+              327,
+              384
+            ],
+            "lo": 0.3913134227836663,
+            "hi": 0.39213328890078575,
+            "z": 0.3515461328401141,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_proximal_link": {
+            "pixel": [
+              347,
+              427
+            ],
+            "lo": 0.37832804548609184,
+            "hi": 0.390826753594965,
+            "z": 0.32226449882428604,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_distal_link": {
+            "pixel": [
+              343,
+              418
+            ],
+            "lo": 0.38694998290798743,
+            "hi": 0.3965325005437962,
+            "z": 0.3316203979510677,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "toward_lens",
+        "distance_m": 0.005,
+        "totals": {
+          "shadow": 8369,
+          "initial": 5868,
+          "unknown": 11,
+          "missing": 0,
+          "unidentified_new": 7,
+          "first_surface_new": 238,
+          "self_new": 2494,
+          "target_new": 0,
+          "self_behind": 2256,
+          "object_behind": 0
+        },
+        "unseen_by_part": {
+          "right_hand_base_link": {
+            "shadow": 3140,
+            "initial": 2187,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 194,
+            "self_new": 952,
+            "target_new": 0,
+            "self_behind": 758,
+            "object_behind": 0
+          },
+          "right_thumb_metacarpal_link": {
+            "shadow": 591,
+            "initial": 517,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 1,
+            "self_new": 74,
+            "target_new": 0,
+            "self_behind": 73,
+            "object_behind": 0
+          },
+          "right_thumb_proximal_link": {
+            "shadow": 725,
+            "initial": 568,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 42,
+            "self_new": 157,
+            "target_new": 0,
+            "self_behind": 115,
+            "object_behind": 0
+          },
+          "right_index_touch_link": {
+            "shadow": 32,
+            "initial": 30,
+            "unknown": 2,
+            "missing": 0,
+            "unidentified_new": 2,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 0,
+            "self_behind": 0,
+            "object_behind": 0
+          },
+          "right_middle_proximal_link": {
+            "shadow": 522,
+            "initial": 184,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 0,
+            "self_new": 337,
+            "target_new": 0,
+            "self_behind": 337,
+            "object_behind": 0
+          },
+          "right_middle_distal_link": {
+            "shadow": 381,
+            "initial": 85,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 1,
+            "self_new": 296,
+            "target_new": 0,
+            "self_behind": 295,
+            "object_behind": 0
+          },
+          "right_middle_touch_link": {
+            "shadow": 44,
+            "initial": 11,
+            "unknown": 2,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 0,
+            "self_new": 32,
+            "target_new": 0,
+            "self_behind": 32,
+            "object_behind": 0
+          },
+          "right_ring_proximal_link": {
+            "shadow": 478,
+            "initial": 238,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 240,
+            "target_new": 0,
+            "self_behind": 240,
+            "object_behind": 0
+          },
+          "right_ring_distal_link": {
+            "shadow": 357,
+            "initial": 112,
+            "unknown": 3,
+            "missing": 0,
+            "unidentified_new": 2,
+            "first_surface_new": 0,
+            "self_new": 243,
+            "target_new": 0,
+            "self_behind": 243,
+            "object_behind": 0
+          },
+          "right_ring_touch_link": {
+            "shadow": 26,
+            "initial": 19,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 7,
+            "target_new": 0,
+            "self_behind": 7,
+            "object_behind": 0
+          },
+          "right_pinky_proximal_link": {
+            "shadow": 386,
+            "initial": 318,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 68,
+            "target_new": 0,
+            "self_behind": 68,
+            "object_behind": 0
+          },
+          "right_pinky_distal_link": {
+            "shadow": 272,
+            "initial": 184,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 88,
+            "target_new": 0,
+            "self_behind": 88,
+            "object_behind": 0
+          }
+        },
+        "example": {
+          "right_hand_base_link": {
+            "pixel": [
+              353,
+              458
+            ],
+            "lo": 0.3034042571777724,
+            "hi": 0.36646709816440726,
+            "z": 0.23725911408273082,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_metacarpal_link": {
+            "pixel": [
+              348,
+              489
+            ],
+            "lo": 0.2857417003842088,
+            "hi": 0.3032171730628698,
+            "z": 0.2638643051165149,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_proximal_link": {
+            "pixel": [
+              354,
+              476
+            ],
+            "lo": 0.2455232610473551,
+            "hi": 0.27816500803029576,
+            "z": 0.2478236303320491,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_index_touch_link": {
+            "pixel": [
+              328,
+              382
+            ],
+            "lo": 0.34394846944936136,
+            "hi": 0.35445392203092363,
+            "z": 0.3381350309388821,
+            "self_hit": false,
+            "target": false,
+            "unmatched": true
+          },
+          "right_middle_proximal_link": {
+            "pixel": [
+              346,
+              402
+            ],
+            "lo": 0.34926183099378766,
+            "hi": 0.3627801729252336,
+            "z": 0.33355702052794034,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_middle_distal_link": {
+            "pixel": [
+              330,
+              379
+            ],
+            "lo": 0.3667467558942973,
+            "hi": 0.3797595378054131,
+            "z": 0.34974031074709455,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_middle_touch_link": {
+            "pixel": [
+              328,
+              382
+            ],
+            "lo": 0.36781420979650653,
+            "hi": 0.3774634466055248,
+            "z": 0.3381350309388821,
+            "self_hit": false,
+            "target": false,
+            "unmatched": true
+          },
+          "right_ring_proximal_link": {
+            "pixel": [
+              345,
+              408
+            ],
+            "lo": 0.36786385582448416,
+            "hi": 0.3812070150727118,
+            "z": 0.33115464176609444,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_ring_distal_link": {
+            "pixel": [
+              329,
+              385
+            ],
+            "lo": 0.386550394359226,
+            "hi": 0.39712329213576614,
+            "z": 0.33730482826784797,
+            "self_hit": false,
+            "target": false,
+            "unmatched": true
+          },
+          "right_ring_touch_link": {
+            "pixel": [
+              325,
+              382
+            ],
+            "lo": 0.3931651656234,
+            "hi": 0.39666761377612575,
+            "z": 0.35381865204883345,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_proximal_link": {
+            "pixel": [
+              347,
+              427
+            ],
+            "lo": 0.375560336995883,
+            "hi": 0.3880875890676958,
+            "z": 0.32226449882428604,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_distal_link": {
+            "pixel": [
+              346,
+              423
+            ],
+            "lo": 0.38137270413100954,
+            "hi": 0.390014358776875,
+            "z": 0.3245686765048805,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "toward_lens",
+        "distance_m": 0.01,
+        "totals": {
+          "shadow": 7782,
+          "initial": 4804,
+          "unknown": 11,
+          "missing": 0,
+          "unidentified_new": 8,
+          "first_surface_new": 541,
+          "self_new": 2970,
+          "target_new": 0,
+          "self_behind": 2429,
+          "object_behind": 0
+        },
+        "unseen_by_part": {
+          "right_hand_base_link": {
+            "shadow": 3192,
+            "initial": 1869,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 444,
+            "self_new": 1322,
+            "target_new": 0,
+            "self_behind": 878,
+            "object_behind": 0
+          },
+          "right_thumb_metacarpal_link": {
+            "shadow": 524,
+            "initial": 385,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 5,
+            "self_new": 139,
+            "target_new": 0,
+            "self_behind": 134,
+            "object_behind": 0
+          },
+          "right_thumb_proximal_link": {
+            "shadow": 699,
+            "initial": 591,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 88,
+            "self_new": 108,
+            "target_new": 0,
+            "self_behind": 20,
+            "object_behind": 0
+          },
+          "right_index_touch_link": {
+            "shadow": 4,
+            "initial": 2,
+            "unknown": 2,
+            "missing": 0,
+            "unidentified_new": 2,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 0,
+            "self_behind": 0,
+            "object_behind": 0
+          },
+          "right_middle_proximal_link": {
+            "shadow": 529,
+            "initial": 177,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 0,
+            "self_new": 351,
+            "target_new": 0,
+            "self_behind": 351,
+            "object_behind": 0
+          },
+          "right_middle_distal_link": {
+            "shadow": 341,
+            "initial": 10,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 1,
+            "self_new": 331,
+            "target_new": 0,
+            "self_behind": 330,
+            "object_behind": 0
+          },
+          "right_middle_touch_link": {
+            "shadow": 39,
+            "initial": 0,
+            "unknown": 2,
+            "missing": 0,
+            "unidentified_new": 2,
+            "first_surface_new": 0,
+            "self_new": 37,
+            "target_new": 0,
+            "self_behind": 37,
+            "object_behind": 0
+          },
+          "right_ring_proximal_link": {
+            "shadow": 477,
+            "initial": 234,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 2,
+            "self_new": 243,
+            "target_new": 0,
+            "self_behind": 241,
+            "object_behind": 0
+          },
+          "right_ring_distal_link": {
+            "shadow": 309,
+            "initial": 38,
+            "unknown": 3,
+            "missing": 0,
+            "unidentified_new": 2,
+            "first_surface_new": 0,
+            "self_new": 269,
+            "target_new": 0,
+            "self_behind": 269,
+            "object_behind": 0
+          },
+          "right_ring_touch_link": {
+            "shadow": 8,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 8,
+            "target_new": 0,
+            "self_behind": 8,
+            "object_behind": 0
+          },
+          "right_pinky_proximal_link": {
+            "shadow": 384,
+            "initial": 319,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 1,
+            "self_new": 65,
+            "target_new": 0,
+            "self_behind": 64,
+            "object_behind": 0
+          },
+          "right_pinky_distal_link": {
+            "shadow": 212,
+            "initial": 115,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 97,
+            "target_new": 0,
+            "self_behind": 97,
+            "object_behind": 0
+          }
+        },
+        "example": {
+          "right_hand_base_link": {
+            "pixel": [
+              352,
+              459
+            ],
+            "lo": 0.2991054308369128,
+            "hi": 0.36157144058051516,
+            "z": 0.23667672929533887,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_metacarpal_link": {
+            "pixel": [
+              349,
+              485
+            ],
+            "lo": 0.2862914853710907,
+            "hi": 0.30170605108339177,
+            "z": 0.2583449301256073,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_proximal_link": {
+            "pixel": [
+              354,
+              476
+            ],
+            "lo": 0.24118686660005706,
+            "hi": 0.27175549621187794,
+            "z": 0.2478236303320491,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_index_touch_link": {
+            "pixel": [
+              328,
+              382
+            ],
+            "lo": 0.339107997335559,
+            "hi": 0.34949704063569564,
+            "z": 0.3381350309388821,
+            "self_hit": false,
+            "target": false,
+            "unmatched": true
+          },
+          "right_middle_proximal_link": {
+            "pixel": [
+              346,
+              402
+            ],
+            "lo": 0.3444641432550023,
+            "hi": 0.3580030087858919,
+            "z": 0.33355702052794034,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_middle_distal_link": {
+            "pixel": [
+              331,
+              379
+            ],
+            "lo": 0.3614131259291069,
+            "hi": 0.3744909513102985,
+            "z": 0.3494187193078751,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_middle_touch_link": {
+            "pixel": [
+              328,
+              382
+            ],
+            "lo": 0.36314624223394404,
+            "hi": 0.3723098215543593,
+            "z": 0.3381350309388821,
+            "self_hit": false,
+            "target": false,
+            "unmatched": true
+          },
+          "right_ring_proximal_link": {
+            "pixel": [
+              345,
+              408
+            ],
+            "lo": 0.3630864338543566,
+            "hi": 0.3764750144892812,
+            "z": 0.33115464176609444,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_ring_distal_link": {
+            "pixel": [
+              329,
+              385
+            ],
+            "lo": 0.38151506191310935,
+            "hi": 0.3926893412536334,
+            "z": 0.33730482826784797,
+            "self_hit": false,
+            "target": false,
+            "unmatched": true
+          },
+          "right_ring_touch_link": {
+            "pixel": [
+              325,
+              382
+            ],
+            "lo": 0.38715525552261326,
+            "hi": 0.39272036490965334,
+            "z": 0.35381865204883345,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_proximal_link": {
+            "pixel": [
+              347,
+              427
+            ],
+            "lo": 0.3709474895136487,
+            "hi": 0.38352072472665044,
+            "z": 0.32226449882428604,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_distal_link": {
+            "pixel": [
+              346,
+              423
+            ],
+            "lo": 0.3767098668078926,
+            "hi": 0.38541444710335065,
+            "z": 0.3245686765048805,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "toward_lens",
+        "distance_m": 0.02,
+        "totals": {
+          "shadow": 6388,
+          "initial": 4061,
+          "unknown": 7,
+          "missing": 0,
+          "unidentified_new": 4,
+          "first_surface_new": 638,
+          "self_new": 2323,
+          "target_new": 0,
+          "self_behind": 1685,
+          "object_behind": 0
+        },
+        "unseen_by_part": {
+          "right_hand_base_link": {
+            "shadow": 3314,
+            "initial": 1812,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 569,
+            "self_new": 1501,
+            "target_new": 0,
+            "self_behind": 932,
+            "object_behind": 0
+          },
+          "right_thumb_proximal_link": {
+            "shadow": 529,
+            "initial": 515,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 14,
+            "self_new": 14,
+            "target_new": 0,
+            "self_behind": 0,
+            "object_behind": 0
+          },
+          "right_index_touch_link": {
+            "shadow": 1,
+            "initial": 0,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 0,
+            "self_behind": 0,
+            "object_behind": 0
+          },
+          "right_middle_proximal_link": {
+            "shadow": 534,
+            "initial": 309,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 31,
+            "self_new": 225,
+            "target_new": 0,
+            "self_behind": 194,
+            "object_behind": 0
+          },
+          "right_middle_distal_link": {
+            "shadow": 329,
+            "initial": 98,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 231,
+            "target_new": 0,
+            "self_behind": 231,
+            "object_behind": 0
+          },
+          "right_middle_touch_link": {
+            "shadow": 34,
+            "initial": 16,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 0,
+            "self_new": 17,
+            "target_new": 0,
+            "self_behind": 17,
+            "object_behind": 0
+          },
+          "right_ring_proximal_link": {
+            "shadow": 491,
+            "initial": 330,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 3,
+            "self_new": 161,
+            "target_new": 0,
+            "self_behind": 158,
+            "object_behind": 0
+          },
+          "right_ring_distal_link": {
+            "shadow": 295,
+            "initial": 151,
+            "unknown": 2,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 0,
+            "self_new": 143,
+            "target_new": 0,
+            "self_behind": 143,
+            "object_behind": 0
+          },
+          "right_pinky_proximal_link": {
+            "shadow": 355,
+            "initial": 336,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 11,
+            "self_new": 19,
+            "target_new": 0,
+            "self_behind": 8,
+            "object_behind": 0
+          },
+          "right_pinky_distal_link": {
+            "shadow": 109,
+            "initial": 97,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 10,
+            "self_new": 12,
+            "target_new": 0,
+            "self_behind": 2,
+            "object_behind": 0
+          }
+        },
+        "example": {
+          "right_hand_base_link": {
+            "pixel": [
+              352,
+              459
+            ],
+            "lo": 0.2903010776791491,
+            "hi": 0.3529455007045288,
+            "z": 0.23667672929533887,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_proximal_link": {
+            "pixel": [
+              354,
+              476
+            ],
+            "lo": 0.23251407770457783,
+            "hi": 0.258936472572157,
+            "z": 0.2478236303320491,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_index_touch_link": {
+            "pixel": [
+              328,
+              382
+            ],
+            "lo": 0.32952077432987525,
+            "hi": 0.3394747233881636,
+            "z": 0.3381350309388821,
+            "self_hit": false,
+            "target": false,
+            "unmatched": true
+          },
+          "right_middle_proximal_link": {
+            "pixel": [
+              347,
+              403
+            ],
+            "lo": 0.33409121047185625,
+            "hi": 0.3477444686946325,
+            "z": 0.3328406142118364,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_middle_distal_link": {
+            "pixel": [
+              331,
+              379
+            ],
+            "lo": 0.3514717274702511,
+            "hi": 0.36449635321883556,
+            "z": 0.3494187193078751,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_middle_touch_link": {
+            "pixel": [
+              328,
+              382
+            ],
+            "lo": 0.353971381853846,
+            "hi": 0.3618664227879506,
+            "z": 0.3381350309388821,
+            "self_hit": false,
+            "target": false,
+            "unmatched": true
+          },
+          "right_ring_proximal_link": {
+            "pixel": [
+              345,
+              407
+            ],
+            "lo": 0.3542431014821124,
+            "hi": 0.3674705409107932,
+            "z": 0.3315824531535311,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_ring_distal_link": {
+            "pixel": [
+              329,
+              385
+            ],
+            "lo": 0.3715410349690585,
+            "hi": 0.38357019291558375,
+            "z": 0.33730482826784797,
+            "self_hit": false,
+            "target": false,
+            "unmatched": true
+          },
+          "right_pinky_proximal_link": {
+            "pixel": [
+              346,
+              426
+            ],
+            "lo": 0.3624208212626537,
+            "hi": 0.37560416464125324,
+            "z": 0.324365792749416,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_distal_link": {
+            "pixel": [
+              343,
+              420
+            ],
+            "lo": 0.3687962452113158,
+            "hi": 0.37964580920637575,
+            "z": 0.3394215941974263,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "toward_lens",
+        "distance_m": 0.04,
+        "totals": {
+          "shadow": 4677,
+          "initial": 2497,
+          "unknown": 4,
+          "missing": 0,
+          "unidentified_new": 4,
+          "first_surface_new": 949,
+          "self_new": 2176,
+          "target_new": 0,
+          "self_behind": 1227,
+          "object_behind": 0
+        },
+        "unseen_by_part": {
+          "right_hand_base_link": {
+            "shadow": 3203,
+            "initial": 1523,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 917,
+            "self_new": 1679,
+            "target_new": 0,
+            "self_behind": 762,
+            "object_behind": 0
+          },
+          "right_middle_touch_link": {
+            "shadow": 1,
+            "initial": 0,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 0,
+            "self_behind": 0,
+            "object_behind": 0
+          },
+          "right_ring_proximal_link": {
+            "shadow": 549,
+            "initial": 360,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 12,
+            "self_new": 189,
+            "target_new": 0,
+            "self_behind": 177,
+            "object_behind": 0
+          },
+          "right_ring_distal_link": {
+            "shadow": 338,
+            "initial": 56,
+            "unknown": 2,
+            "missing": 0,
+            "unidentified_new": 2,
+            "first_surface_new": 13,
+            "self_new": 280,
+            "target_new": 0,
+            "self_behind": 267,
+            "object_behind": 0
+          },
+          "right_ring_touch_link": {
+            "shadow": 15,
+            "initial": 12,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 1,
+            "self_new": 3,
+            "target_new": 0,
+            "self_behind": 2,
+            "object_behind": 0
+          },
+          "right_pinky_proximal_link": {
+            "shadow": 358,
+            "initial": 350,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 3,
+            "self_new": 8,
+            "target_new": 0,
+            "self_behind": 5,
+            "object_behind": 0
+          },
+          "right_pinky_distal_link": {
+            "shadow": 68,
+            "initial": 51,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 3,
+            "self_new": 17,
+            "target_new": 0,
+            "self_behind": 14,
+            "object_behind": 0
+          }
+        },
+        "example": {
+          "right_hand_base_link": {
+            "pixel": [
+              352,
+              459
+            ],
+            "lo": 0.2727194006334727,
+            "hi": 0.33569362095255606,
+            "z": 0.23667672929533887,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_middle_touch_link": {
+            "pixel": [
+              328,
+              382
+            ],
+            "lo": 0.33712516150211397,
+            "hi": 0.3397248900656028,
+            "z": 0.3381350309388821,
+            "self_hit": false,
+            "target": false,
+            "unmatched": true
+          },
+          "right_ring_proximal_link": {
+            "pixel": [
+              346,
+              407
+            ],
+            "lo": 0.334961380887797,
+            "hi": 0.34824274469231375,
+            "z": 0.33123662931495357,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_ring_distal_link": {
+            "pixel": [
+              329,
+              385
+            ],
+            "lo": 0.351684696037985,
+            "hi": 0.36451583493157175,
+            "z": 0.33730482826784797,
+            "self_hit": false,
+            "target": false,
+            "unmatched": true
+          },
+          "right_ring_touch_link": {
+            "pixel": [
+              324,
+              380
+            ],
+            "lo": 0.35756838925520057,
+            "hi": 0.3646979434178362,
+            "z": 0.35501333391991463,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_proximal_link": {
+            "pixel": [
+              346,
+              423
+            ],
+            "lo": 0.3463420898778697,
+            "hi": 0.35743477850840033,
+            "z": 0.3245686765048805,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_distal_link": {
+            "pixel": [
+              346,
+              423
+            ],
+            "lo": 0.348736048438772,
+            "hi": 0.35775632789655476,
+            "z": 0.3245686765048805,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "toward_lens",
+        "distance_m": 0.07,
+        "totals": {
+          "shadow": 1644,
+          "initial": 995,
+          "unknown": 1,
+          "missing": 0,
+          "unidentified_new": 1,
+          "first_surface_new": 236,
+          "self_new": 648,
+          "target_new": 0,
+          "self_behind": 412,
+          "object_behind": 0
+        },
+        "unseen_by_part": {
+          "right_hand_base_link": {
+            "shadow": 1209,
+            "initial": 591,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 236,
+            "self_new": 617,
+            "target_new": 0,
+            "self_behind": 381,
+            "object_behind": 0
+          },
+          "right_pinky_proximal_link": {
+            "shadow": 366,
+            "initial": 335,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 31,
+            "target_new": 0,
+            "self_behind": 31,
+            "object_behind": 0
+          }
+        },
+        "example": {
+          "right_hand_base_link": {
+            "pixel": [
+              352,
+              459
+            ],
+            "lo": 0.24637158346386237,
+            "hi": 0.309815801323658,
+            "z": 0.23667672929533887,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_proximal_link": {
+            "pixel": [
+              352,
+              456
+            ],
+            "lo": 0.3042046411102783,
+            "hi": 0.31155855618177625,
+            "z": 0.23908166074315118,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "toward_lens",
+        "distance_m": 0.09,
+        "totals": {
+          "shadow": 965,
+          "initial": 418,
+          "unknown": 1,
+          "missing": 0,
+          "unidentified_new": 0,
+          "first_surface_new": 419,
+          "self_new": 547,
+          "target_new": 0,
+          "self_behind": 128,
+          "object_behind": 0
+        },
+        "unseen_by_part": {
+          "right_hand_base_link": {
+            "shadow": 891,
+            "initial": 418,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 419,
+            "self_new": 473,
+            "target_new": 0,
+            "self_behind": 54,
+            "object_behind": 0
+          },
+          "right_pinky_proximal_link": {
+            "shadow": 74,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 74,
+            "target_new": 0,
+            "self_behind": 74,
+            "object_behind": 0
+          }
+        },
+        "example": {
+          "right_hand_base_link": {
+            "pixel": [
+              353,
+              459
+            ],
+            "lo": 0.22840128128683668,
+            "hi": 0.2924037207245808,
+            "z": 0.2366325103431771,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_proximal_link": {
+            "pixel": [
+              352,
+              459
+            ],
+            "lo": 0.28703202968376856,
+            "hi": 0.2925375671479497,
+            "z": 0.23667672929533887,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 1,
+        "n": 153,
+        "id": "agent_hand-53f8e7e9f275e81c907c0be81dd306e2a7c85df3fb6ffb498b0e2361a1a4d33e",
+        "totals": {
+          "shadow": 8478,
+          "initial": 8478,
+          "unknown": 11,
+          "missing": 0,
+          "unidentified_new": 0,
+          "first_surface_new": 0,
+          "self_new": 0,
+          "target_new": 0,
+          "self_behind": 0,
+          "object_behind": 0
+        },
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 19,
+        "n": 153,
+        "id": "agent_hand-53f8e7e9f275e81c907c0be81dd306e2a7c85df3fb6ffb498b0e2361a1a4d33e",
+        "totals": {
+          "shadow": 8018,
+          "initial": 7192,
+          "unknown": 7,
+          "missing": 0,
+          "unidentified_new": 1,
+          "first_surface_new": 373,
+          "self_new": 825,
+          "target_new": 0,
+          "self_behind": 452,
+          "object_behind": 0
+        },
+        "unseen_by_part": {
+          "right_hand_base_link": {
+            "shadow": 3011,
+            "initial": 2963,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 41,
+            "self_new": 48,
+            "target_new": 0,
+            "self_behind": 7,
+            "object_behind": 0
+          },
+          "right_thumb_metacarpal_link": {
+            "shadow": 561,
+            "initial": 419,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 142,
+            "target_new": 0,
+            "self_behind": 142,
+            "object_behind": 0
+          },
+          "right_thumb_proximal_link": {
+            "shadow": 666,
+            "initial": 333,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 168,
+            "self_new": 333,
+            "target_new": 0,
+            "self_behind": 165,
+            "object_behind": 0
+          },
+          "right_thumb_distal_link": {
+            "shadow": 335,
+            "initial": 272,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 29,
+            "self_new": 63,
+            "target_new": 0,
+            "self_behind": 34,
+            "object_behind": 0
+          },
+          "right_thumb_touch_link": {
+            "shadow": 268,
+            "initial": 208,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 39,
+            "self_new": 60,
+            "target_new": 0,
+            "self_behind": 21,
+            "object_behind": 0
+          },
+          "right_index_distal_link": {
+            "shadow": 312,
+            "initial": 296,
+            "unknown": 2,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 16,
+            "self_new": 16,
+            "target_new": 0,
+            "self_behind": 0,
+            "object_behind": 0
+          },
+          "right_middle_proximal_link": {
+            "shadow": 501,
+            "initial": 499,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 2,
+            "target_new": 0,
+            "self_behind": 2,
+            "object_behind": 0
+          },
+          "right_middle_distal_link": {
+            "shadow": 360,
+            "initial": 321,
+            "unknown": 2,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 4,
+            "self_new": 38,
+            "target_new": 0,
+            "self_behind": 34,
+            "object_behind": 0
+          },
+          "right_ring_proximal_link": {
+            "shadow": 450,
+            "initial": 449,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 1,
+            "target_new": 0,
+            "self_behind": 1,
+            "object_behind": 0
+          },
+          "right_ring_distal_link": {
+            "shadow": 331,
+            "initial": 267,
+            "unknown": 2,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 50,
+            "self_new": 64,
+            "target_new": 0,
+            "self_behind": 14,
+            "object_behind": 0
+          },
+          "right_pinky_proximal_link": {
+            "shadow": 377,
+            "initial": 362,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 15,
+            "target_new": 0,
+            "self_behind": 15,
+            "object_behind": 0
+          },
+          "right_pinky_distal_link": {
+            "shadow": 285,
+            "initial": 243,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 25,
+            "self_new": 42,
+            "target_new": 0,
+            "self_behind": 17,
+            "object_behind": 0
+          },
+          "right_pinky_touch_link": {
+            "shadow": 41,
+            "initial": 40,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 1,
+            "self_new": 1,
+            "target_new": 0,
+            "self_behind": 0,
+            "object_behind": 0
+          }
+        },
+        "example": {
+          "right_hand_base_link": {
+            "pixel": [
+              351,
+              443
+            ],
+            "lo": 0.3141637593830652,
+            "hi": 0.38126370487909295,
+            "z": 0.3143867947347323,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_metacarpal_link": {
+            "pixel": [
+              347,
+              482
+            ],
+            "lo": 0.29703472674043246,
+            "hi": 0.3134019228868961,
+            "z": 0.25646549993989665,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_proximal_link": {
+            "pixel": [
+              348,
+              478
+            ],
+            "lo": 0.251564982095923,
+            "hi": 0.29319733122446856,
+            "z": 0.2505959221810657,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_distal_link": {
+            "pixel": [
+              351,
+              461
+            ],
+            "lo": 0.24057505216622657,
+            "hi": 0.26005826099146995,
+            "z": 0.2362547132890136,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_touch_link": {
+            "pixel": [
+              351,
+              459
+            ],
+            "lo": 0.2395548363595913,
+            "hi": 0.25825856587322926,
+            "z": 0.2369367416908403,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_index_distal_link": {
+            "pixel": [
+              329,
+              382
+            ],
+            "lo": 0.34822150609838165,
+            "hi": 0.36072198593802646,
+            "z": 0.3491955603005149,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_middle_proximal_link": {
+            "pixel": [
+              343,
+              419
+            ],
+            "lo": 0.3473011968936208,
+            "hi": 0.35883479291815595,
+            "z": 0.33158540080746884,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_middle_distal_link": {
+            "pixel": [
+              328,
+              382
+            ],
+            "lo": 0.37177924255749123,
+            "hi": 0.38408184203891294,
+            "z": 0.3381350309388821,
+            "self_hit": false,
+            "target": false,
+            "unmatched": true
+          },
+          "right_ring_proximal_link": {
+            "pixel": [
+              341,
+              406
+            ],
+            "lo": 0.37549514715754445,
+            "hi": 0.38854275047936637,
+            "z": 0.3347540061719472,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_ring_distal_link": {
+            "pixel": [
+              338,
+              402
+            ],
+            "lo": 0.37965932952900155,
+            "hi": 0.39168366595036685,
+            "z": 0.3403835906009512,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_proximal_link": {
+            "pixel": [
+              348,
+              448
+            ],
+            "lo": 0.3709786630603019,
+            "hi": 0.3791295029894862,
+            "z": 0.31415951645471135,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_distal_link": {
+            "pixel": [
+              330,
+              406
+            ],
+            "lo": 0.39946070746176787,
+            "hi": 0.41198857329555766,
+            "z": 0.39948993249684384,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_touch_link": {
+            "pixel": [
+              325,
+              401
+            ],
+            "lo": 0.40715633619139596,
+            "hi": 0.41222828148629814,
+            "z": 0.40733720861619616,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 38,
+        "n": 153,
+        "id": "agent_hand-53f8e7e9f275e81c907c0be81dd306e2a7c85df3fb6ffb498b0e2361a1a4d33e",
+        "totals": {
+          "shadow": 2494,
+          "initial": 1451,
+          "unknown": 1,
+          "missing": 0,
+          "unidentified_new": 1,
+          "first_surface_new": 257,
+          "self_new": 1042,
+          "target_new": 0,
+          "self_behind": 785,
+          "object_behind": 0
+        },
+        "unseen_by_part": {
+          "right_hand_base_link": {
+            "shadow": 1774,
+            "initial": 1263,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 125,
+            "self_new": 511,
+            "target_new": 0,
+            "self_behind": 386,
+            "object_behind": 0
+          },
+          "right_thumb_metacarpal_link": {
+            "shadow": 161,
+            "initial": 73,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 8,
+            "self_new": 88,
+            "target_new": 0,
+            "self_behind": 80,
+            "object_behind": 0
+          },
+          "right_thumb_proximal_link": {
+            "shadow": 32,
+            "initial": 12,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 2,
+            "self_new": 20,
+            "target_new": 0,
+            "self_behind": 18,
+            "object_behind": 0
+          },
+          "right_ring_proximal_link": {
+            "shadow": 91,
+            "initial": 28,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 37,
+            "self_new": 62,
+            "target_new": 0,
+            "self_behind": 25,
+            "object_behind": 0
+          },
+          "right_ring_distal_link": {
+            "shadow": 53,
+            "initial": 8,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 22,
+            "self_new": 45,
+            "target_new": 0,
+            "self_behind": 23,
+            "object_behind": 0
+          },
+          "right_pinky_proximal_link": {
+            "shadow": 238,
+            "initial": 50,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 54,
+            "self_new": 188,
+            "target_new": 0,
+            "self_behind": 134,
+            "object_behind": 0
+          },
+          "right_pinky_distal_link": {
+            "shadow": 145,
+            "initial": 17,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 9,
+            "self_new": 128,
+            "target_new": 0,
+            "self_behind": 119,
+            "object_behind": 0
+          }
+        },
+        "example": {
+          "right_hand_base_link": {
+            "pixel": [
+              350,
+              459
+            ],
+            "lo": 0.3168121919093581,
+            "hi": 0.37428105052997124,
+            "z": 0.23724936156430984,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_metacarpal_link": {
+            "pixel": [
+              337,
+              483
+            ],
+            "lo": 0.3060066111288352,
+            "hi": 0.32261688456710075,
+            "z": 0.2845223618063392,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_proximal_link": {
+            "pixel": [
+              337,
+              479
+            ],
+            "lo": 0.30165597828523244,
+            "hi": 0.31177782712329133,
+            "z": 0.2875085774768043,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_ring_proximal_link": {
+            "pixel": [
+              343,
+              419
+            ],
+            "lo": 0.37026756221320356,
+            "hi": 0.38037138600568926,
+            "z": 0.33158540080746884,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_ring_distal_link": {
+            "pixel": [
+              325,
+              387
+            ],
+            "lo": 0.39676431828911624,
+            "hi": 0.4067331332246591,
+            "z": 0.3943835146937902,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_proximal_link": {
+            "pixel": [
+              344,
+              430
+            ],
+            "lo": 0.3818593180858404,
+            "hi": 0.39412823024609456,
+            "z": 0.32333126989227146,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_distal_link": {
+            "pixel": [
+              328,
+              404
+            ],
+            "lo": 0.40569798187668216,
+            "hi": 0.41811878679926223,
+            "z": 0.4012970833910643,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 76,
+        "n": 153,
+        "id": "agent_hand-53f8e7e9f275e81c907c0be81dd306e2a7c85df3fb6ffb498b0e2361a1a4d33e",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 152,
+        "n": 153,
+        "id": "agent_hand-53f8e7e9f275e81c907c0be81dd306e2a7c85df3fb6ffb498b0e2361a1a4d33e",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 153,
+        "n": 153,
+        "id": "agent_hand-53f8e7e9f275e81c907c0be81dd306e2a7c85df3fb6ffb498b0e2361a1a4d33e",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 1,
+        "n": 101,
+        "id": "agent_hand-53f8e7e9f275e81c907c0be81dd306e2a7c85df3fb6ffb498b0e2361a1a4d33e",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 12,
+        "n": 101,
+        "id": "agent_hand-53f8e7e9f275e81c907c0be81dd306e2a7c85df3fb6ffb498b0e2361a1a4d33e",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 25,
+        "n": 101,
+        "id": "agent_hand-53f8e7e9f275e81c907c0be81dd306e2a7c85df3fb6ffb498b0e2361a1a4d33e",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 50,
+        "n": 101,
+        "id": "agent_hand-53f8e7e9f275e81c907c0be81dd306e2a7c85df3fb6ffb498b0e2361a1a4d33e",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 100,
+        "n": 101,
+        "id": "agent_hand-53f8e7e9f275e81c907c0be81dd306e2a7c85df3fb6ffb498b0e2361a1a4d33e",
+        "totals": {
+          "shadow": 59,
+          "initial": 0,
+          "unknown": 0,
+          "missing": 0,
+          "unidentified_new": 0,
+          "first_surface_new": 36,
+          "self_new": 0,
+          "target_new": 59,
+          "self_behind": 0,
+          "object_behind": 23
+        },
+        "unseen_by_part": {
+          "right_thumb_distal_link": {
+            "shadow": 10,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 9,
+            "self_new": 0,
+            "target_new": 10,
+            "self_behind": 0,
+            "object_behind": 1
+          },
+          "right_thumb_touch_link": {
+            "shadow": 27,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 27,
+            "self_new": 0,
+            "target_new": 27,
+            "self_behind": 0,
+            "object_behind": 0
+          },
+          "right_index_touch_link": {
+            "shadow": 5,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 5,
+            "self_behind": 0,
+            "object_behind": 5
+          },
+          "right_middle_distal_link": {
+            "shadow": 7,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 7,
+            "self_behind": 0,
+            "object_behind": 7
+          },
+          "right_middle_touch_link": {
+            "shadow": 10,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 10,
+            "self_behind": 0,
+            "object_behind": 10
+          }
+        },
+        "example": {
+          "right_thumb_distal_link": {
+            "pixel": [
+              316,
+              395
+            ],
+            "lo": 0.6140026902599337,
+            "hi": 0.6157151869387332,
+            "z": 0.609170589115851,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_thumb_touch_link": {
+            "pixel": [
+              315,
+              395
+            ],
+            "lo": 0.601603471972771,
+            "hi": 0.6172094303760481,
+            "z": 0.6074285970506744,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_index_touch_link": {
+            "pixel": [
+              291,
+              388
+            ],
+            "lo": 0.6348841871955653,
+            "hi": 0.6430394435446966,
+            "z": 0.6221825441218085,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_middle_distal_link": {
+            "pixel": [
+              290,
+              376
+            ],
+            "lo": 0.6415732712815807,
+            "hi": 0.6461202941516677,
+            "z": 0.6032379810100839,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_middle_touch_link": {
+            "pixel": [
+              291,
+              377
+            ],
+            "lo": 0.639226676251933,
+            "hi": 0.646340421539233,
+            "z": 0.6002071440052108,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 101,
+        "n": 101,
+        "id": "agent_hand-53f8e7e9f275e81c907c0be81dd306e2a7c85df3fb6ffb498b0e2361a1a4d33e",
+        "totals": {
+          "shadow": 59,
+          "initial": 0,
+          "unknown": 0,
+          "missing": 0,
+          "unidentified_new": 0,
+          "first_surface_new": 36,
+          "self_new": 0,
+          "target_new": 59,
+          "self_behind": 0,
+          "object_behind": 23
+        },
+        "unseen_by_part": {
+          "right_thumb_distal_link": {
+            "shadow": 10,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 9,
+            "self_new": 0,
+            "target_new": 10,
+            "self_behind": 0,
+            "object_behind": 1
+          },
+          "right_thumb_touch_link": {
+            "shadow": 27,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 27,
+            "self_new": 0,
+            "target_new": 27,
+            "self_behind": 0,
+            "object_behind": 0
+          },
+          "right_index_touch_link": {
+            "shadow": 5,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 5,
+            "self_behind": 0,
+            "object_behind": 5
+          },
+          "right_middle_distal_link": {
+            "shadow": 7,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 7,
+            "self_behind": 0,
+            "object_behind": 7
+          },
+          "right_middle_touch_link": {
+            "shadow": 10,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 10,
+            "self_behind": 0,
+            "object_behind": 10
+          }
+        },
+        "example": {
+          "right_thumb_distal_link": {
+            "pixel": [
+              316,
+              395
+            ],
+            "lo": 0.6140026902599337,
+            "hi": 0.6157151869387332,
+            "z": 0.609170589115851,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_thumb_touch_link": {
+            "pixel": [
+              315,
+              395
+            ],
+            "lo": 0.601603471972771,
+            "hi": 0.6172094303760481,
+            "z": 0.6074285970506744,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_index_touch_link": {
+            "pixel": [
+              291,
+              388
+            ],
+            "lo": 0.6348841871955653,
+            "hi": 0.6430394435446966,
+            "z": 0.6221825441218085,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_middle_distal_link": {
+            "pixel": [
+              290,
+              376
+            ],
+            "lo": 0.6415732712815807,
+            "hi": 0.6461202941516677,
+            "z": 0.6032379810100839,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_middle_touch_link": {
+            "pixel": [
+              291,
+              377
+            ],
+            "lo": 0.639226676251933,
+            "hi": 0.646340421539233,
+            "z": 0.6002071440052108,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 1,
+        "n": 152,
+        "id": "agent_hand-9f713639db5900a13ed6f32b3e96a3f45d28b357526717d39bc9b033c9063d6a",
+        "totals": {
+          "shadow": 8478,
+          "initial": 8478,
+          "unknown": 11,
+          "missing": 0,
+          "unidentified_new": 0,
+          "first_surface_new": 0,
+          "self_new": 0,
+          "target_new": 0,
+          "self_behind": 0,
+          "object_behind": 0
+        },
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 19,
+        "n": 152,
+        "id": "agent_hand-9f713639db5900a13ed6f32b3e96a3f45d28b357526717d39bc9b033c9063d6a",
+        "totals": {
+          "shadow": 8045,
+          "initial": 7368,
+          "unknown": 7,
+          "missing": 0,
+          "unidentified_new": 0,
+          "first_surface_new": 275,
+          "self_new": 677,
+          "target_new": 0,
+          "self_behind": 402,
+          "object_behind": 0
+        },
+        "unseen_by_part": {
+          "right_hand_base_link": {
+            "shadow": 3020,
+            "initial": 2984,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 25,
+            "self_new": 36,
+            "target_new": 0,
+            "self_behind": 11,
+            "object_behind": 0
+          },
+          "right_thumb_metacarpal_link": {
+            "shadow": 559,
+            "initial": 416,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 143,
+            "target_new": 0,
+            "self_behind": 143,
+            "object_behind": 0
+          },
+          "right_thumb_proximal_link": {
+            "shadow": 664,
+            "initial": 334,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 160,
+            "self_new": 330,
+            "target_new": 0,
+            "self_behind": 170,
+            "object_behind": 0
+          },
+          "right_thumb_distal_link": {
+            "shadow": 334,
+            "initial": 277,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 23,
+            "self_new": 57,
+            "target_new": 0,
+            "self_behind": 34,
+            "object_behind": 0
+          },
+          "right_thumb_touch_link": {
+            "shadow": 268,
+            "initial": 205,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 40,
+            "self_new": 63,
+            "target_new": 0,
+            "self_behind": 23,
+            "object_behind": 0
+          },
+          "right_index_distal_link": {
+            "shadow": 317,
+            "initial": 314,
+            "unknown": 2,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 3,
+            "self_new": 3,
+            "target_new": 0,
+            "self_behind": 0,
+            "object_behind": 0
+          },
+          "right_index_touch_link": {
+            "shadow": 13,
+            "initial": 12,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 1,
+            "target_new": 0,
+            "self_behind": 1,
+            "object_behind": 0
+          },
+          "right_middle_proximal_link": {
+            "shadow": 504,
+            "initial": 502,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 2,
+            "target_new": 0,
+            "self_behind": 2,
+            "object_behind": 0
+          },
+          "right_middle_distal_link": {
+            "shadow": 362,
+            "initial": 354,
+            "unknown": 2,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 4,
+            "self_new": 8,
+            "target_new": 0,
+            "self_behind": 4,
+            "object_behind": 0
+          },
+          "right_ring_distal_link": {
+            "shadow": 333,
+            "initial": 313,
+            "unknown": 2,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 14,
+            "self_new": 20,
+            "target_new": 0,
+            "self_behind": 6,
+            "object_behind": 0
+          },
+          "right_pinky_distal_link": {
+            "shadow": 283,
+            "initial": 270,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 5,
+            "self_new": 13,
+            "target_new": 0,
+            "self_behind": 8,
+            "object_behind": 0
+          },
+          "right_pinky_touch_link": {
+            "shadow": 43,
+            "initial": 42,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 1,
+            "self_new": 1,
+            "target_new": 0,
+            "self_behind": 0,
+            "object_behind": 0
+          }
+        },
+        "example": {
+          "right_hand_base_link": {
+            "pixel": [
+              351,
+              443
+            ],
+            "lo": 0.31400949724595817,
+            "hi": 0.38114871419802243,
+            "z": 0.3143867947347323,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_metacarpal_link": {
+            "pixel": [
+              347,
+              482
+            ],
+            "lo": 0.29674057500117007,
+            "hi": 0.3132455958524932,
+            "z": 0.25646549993989665,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_proximal_link": {
+            "pixel": [
+              348,
+              479
+            ],
+            "lo": 0.2512015578738369,
+            "hi": 0.2954884891179105,
+            "z": 0.25170416266527146,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_distal_link": {
+            "pixel": [
+              351,
+              461
+            ],
+            "lo": 0.24023248870998148,
+            "hi": 0.25999094716693455,
+            "z": 0.2362547132890136,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_touch_link": {
+            "pixel": [
+              351,
+              459
+            ],
+            "lo": 0.23926684567095274,
+            "hi": 0.258049537907688,
+            "z": 0.2369367416908403,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_index_distal_link": {
+            "pixel": [
+              325,
+              376
+            ],
+            "lo": 0.3530465363085968,
+            "hi": 0.3623489020666614,
+            "z": 0.35462089722034484,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_index_touch_link": {
+            "pixel": [
+              324,
+              377
+            ],
+            "lo": 0.36113650775059125,
+            "hi": 0.36240526547391017,
+            "z": 0.3555979725441927,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_middle_proximal_link": {
+            "pixel": [
+              343,
+              419
+            ],
+            "lo": 0.34724703715503785,
+            "hi": 0.35848035048238,
+            "z": 0.33158540080746884,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_middle_distal_link": {
+            "pixel": [
+              328,
+              379
+            ],
+            "lo": 0.3728126587508029,
+            "hi": 0.38589627733469495,
+            "z": 0.3505600205959485,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_ring_distal_link": {
+            "pixel": [
+              325,
+              382
+            ],
+            "lo": 0.39626997756511373,
+            "hi": 0.40484871830442226,
+            "z": 0.35381865204883345,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_distal_link": {
+            "pixel": [
+              329,
+              406
+            ],
+            "lo": 0.40121111208131716,
+            "hi": 0.4119461418732926,
+            "z": 0.39993898240745734,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_touch_link": {
+            "pixel": [
+              325,
+              401
+            ],
+            "lo": 0.40688625412569634,
+            "hi": 0.41205581942586395,
+            "z": 0.40733720861619616,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 38,
+        "n": 152,
+        "id": "agent_hand-9f713639db5900a13ed6f32b3e96a3f45d28b357526717d39bc9b033c9063d6a",
+        "totals": {
+          "shadow": 2618,
+          "initial": 1713,
+          "unknown": 2,
+          "missing": 0,
+          "unidentified_new": 1,
+          "first_surface_new": 337,
+          "self_new": 904,
+          "target_new": 0,
+          "self_behind": 567,
+          "object_behind": 0
+        },
+        "unseen_by_part": {
+          "right_hand_base_link": {
+            "shadow": 1802,
+            "initial": 1371,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 129,
+            "self_new": 431,
+            "target_new": 0,
+            "self_behind": 302,
+            "object_behind": 0
+          },
+          "right_thumb_metacarpal_link": {
+            "shadow": 162,
+            "initial": 76,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 7,
+            "self_new": 86,
+            "target_new": 0,
+            "self_behind": 79,
+            "object_behind": 0
+          },
+          "right_thumb_proximal_link": {
+            "shadow": 27,
+            "initial": 11,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 2,
+            "self_new": 16,
+            "target_new": 0,
+            "self_behind": 14,
+            "object_behind": 0
+          },
+          "right_ring_proximal_link": {
+            "shadow": 124,
+            "initial": 73,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 47,
+            "self_new": 50,
+            "target_new": 0,
+            "self_behind": 3,
+            "object_behind": 0
+          },
+          "right_ring_distal_link": {
+            "shadow": 78,
+            "initial": 35,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 34,
+            "self_new": 43,
+            "target_new": 0,
+            "self_behind": 9,
+            "object_behind": 0
+          },
+          "right_pinky_proximal_link": {
+            "shadow": 267,
+            "initial": 98,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 102,
+            "self_new": 169,
+            "target_new": 0,
+            "self_behind": 67,
+            "object_behind": 0
+          },
+          "right_pinky_distal_link": {
+            "shadow": 154,
+            "initial": 45,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 16,
+            "self_new": 109,
+            "target_new": 0,
+            "self_behind": 93,
+            "object_behind": 0
+          }
+        },
+        "example": {
+          "right_hand_base_link": {
+            "pixel": [
+              348,
+              458
+            ],
+            "lo": 0.31470589284067474,
+            "hi": 0.3743017796762637,
+            "z": 0.23885130413353622,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_metacarpal_link": {
+            "pixel": [
+              337,
+              483
+            ],
+            "lo": 0.30526437374859905,
+            "hi": 0.32193639701585175,
+            "z": 0.2845223618063392,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_proximal_link": {
+            "pixel": [
+              337,
+              479
+            ],
+            "lo": 0.3019158535791889,
+            "hi": 0.30982779989270554,
+            "z": 0.2875085774768043,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_ring_proximal_link": {
+            "pixel": [
+              335,
+              403
+            ],
+            "lo": 0.3795497480255019,
+            "hi": 0.39274110813085034,
+            "z": 0.3785205130357685,
+            "self_hit": false,
+            "target": false,
+            "unmatched": true
+          },
+          "right_ring_distal_link": {
+            "pixel": [
+              326,
+              387
+            ],
+            "lo": 0.3941405485264626,
+            "hi": 0.40511244597753515,
+            "z": 0.3931599268901086,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_proximal_link": {
+            "pixel": [
+              344,
+              432
+            ],
+            "lo": 0.37866230563442926,
+            "hi": 0.39182978833558235,
+            "z": 0.3225154125015358,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_distal_link": {
+            "pixel": [
+              328,
+              403
+            ],
+            "lo": 0.4046455800711098,
+            "hi": 0.41714435630153734,
+            "z": 0.40188701708630575,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 76,
+        "n": 152,
+        "id": "agent_hand-9f713639db5900a13ed6f32b3e96a3f45d28b357526717d39bc9b033c9063d6a",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 151,
+        "n": 152,
+        "id": "agent_hand-9f713639db5900a13ed6f32b3e96a3f45d28b357526717d39bc9b033c9063d6a",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 152,
+        "n": 152,
+        "id": "agent_hand-9f713639db5900a13ed6f32b3e96a3f45d28b357526717d39bc9b033c9063d6a",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 1,
+        "n": 98,
+        "id": "agent_hand-9f713639db5900a13ed6f32b3e96a3f45d28b357526717d39bc9b033c9063d6a",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 12,
+        "n": 98,
+        "id": "agent_hand-9f713639db5900a13ed6f32b3e96a3f45d28b357526717d39bc9b033c9063d6a",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 24,
+        "n": 98,
+        "id": "agent_hand-9f713639db5900a13ed6f32b3e96a3f45d28b357526717d39bc9b033c9063d6a",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 49,
+        "n": 98,
+        "id": "agent_hand-9f713639db5900a13ed6f32b3e96a3f45d28b357526717d39bc9b033c9063d6a",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 97,
+        "n": 98,
+        "id": "agent_hand-9f713639db5900a13ed6f32b3e96a3f45d28b357526717d39bc9b033c9063d6a",
+        "totals": {
+          "shadow": 59,
+          "initial": 0,
+          "unknown": 2,
+          "missing": 0,
+          "unidentified_new": 2,
+          "first_surface_new": 38,
+          "self_new": 0,
+          "target_new": 57,
+          "self_behind": 0,
+          "object_behind": 19
+        },
+        "unseen_by_part": {
+          "right_thumb_distal_link": {
+            "shadow": 9,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 9,
+            "self_new": 0,
+            "target_new": 9,
+            "self_behind": 0,
+            "object_behind": 0
+          },
+          "right_thumb_touch_link": {
+            "shadow": 29,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 29,
+            "self_new": 0,
+            "target_new": 29,
+            "self_behind": 0,
+            "object_behind": 0
+          },
+          "right_index_distal_link": {
+            "shadow": 3,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 3,
+            "self_behind": 0,
+            "object_behind": 3
+          },
+          "right_index_touch_link": {
+            "shadow": 7,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 7,
+            "self_behind": 0,
+            "object_behind": 7
+          },
+          "right_middle_distal_link": {
+            "shadow": 3,
+            "initial": 0,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 2,
+            "self_behind": 0,
+            "object_behind": 2
+          },
+          "right_middle_touch_link": {
+            "shadow": 8,
+            "initial": 0,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 7,
+            "self_behind": 0,
+            "object_behind": 7
+          }
+        },
+        "example": {
+          "right_thumb_distal_link": {
+            "pixel": [
+              318,
+              391
+            ],
+            "lo": 0.5881241253619094,
+            "hi": 0.6122808251762468,
+            "z": 0.6081951604761221,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_thumb_touch_link": {
+            "pixel": [
+              316,
+              389
+            ],
+            "lo": 0.59737072728422,
+            "hi": 0.6108195516479276,
+            "z": 0.6008476509664354,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_index_distal_link": {
+            "pixel": [
+              290,
+              378
+            ],
+            "lo": 0.6362715228928932,
+            "hi": 0.637021562583322,
+            "z": 0.6139716496686038,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_index_touch_link": {
+            "pixel": [
+              290,
+              377
+            ],
+            "lo": 0.6318252791500171,
+            "hi": 0.635371181045294,
+            "z": 0.6050077720473739,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_middle_distal_link": {
+            "pixel": [
+              289,
+              370
+            ],
+            "lo": 0.6369635071144014,
+            "hi": 0.6395094710608424,
+            "z": 0.6162363214479383,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_middle_touch_link": {
+            "pixel": [
+              290,
+              370
+            ],
+            "lo": 0.6303425776004127,
+            "hi": 0.6371268796442184,
+            "z": 0.6125518351957365,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 98,
+        "n": 98,
+        "id": "agent_hand-9f713639db5900a13ed6f32b3e96a3f45d28b357526717d39bc9b033c9063d6a",
+        "totals": {
+          "shadow": 59,
+          "initial": 0,
+          "unknown": 2,
+          "missing": 0,
+          "unidentified_new": 2,
+          "first_surface_new": 38,
+          "self_new": 0,
+          "target_new": 57,
+          "self_behind": 0,
+          "object_behind": 19
+        },
+        "unseen_by_part": {
+          "right_thumb_distal_link": {
+            "shadow": 9,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 9,
+            "self_new": 0,
+            "target_new": 9,
+            "self_behind": 0,
+            "object_behind": 0
+          },
+          "right_thumb_touch_link": {
+            "shadow": 29,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 29,
+            "self_new": 0,
+            "target_new": 29,
+            "self_behind": 0,
+            "object_behind": 0
+          },
+          "right_index_distal_link": {
+            "shadow": 3,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 3,
+            "self_behind": 0,
+            "object_behind": 3
+          },
+          "right_index_touch_link": {
+            "shadow": 7,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 7,
+            "self_behind": 0,
+            "object_behind": 7
+          },
+          "right_middle_distal_link": {
+            "shadow": 3,
+            "initial": 0,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 2,
+            "self_behind": 0,
+            "object_behind": 2
+          },
+          "right_middle_touch_link": {
+            "shadow": 8,
+            "initial": 0,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 7,
+            "self_behind": 0,
+            "object_behind": 7
+          }
+        },
+        "example": {
+          "right_thumb_distal_link": {
+            "pixel": [
+              318,
+              391
+            ],
+            "lo": 0.5881241253619094,
+            "hi": 0.6122808251762468,
+            "z": 0.6081951604761221,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_thumb_touch_link": {
+            "pixel": [
+              316,
+              389
+            ],
+            "lo": 0.59737072728422,
+            "hi": 0.6108195516479276,
+            "z": 0.6008476509664354,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_index_distal_link": {
+            "pixel": [
+              290,
+              378
+            ],
+            "lo": 0.6362715228928932,
+            "hi": 0.637021562583322,
+            "z": 0.6139716496686038,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_index_touch_link": {
+            "pixel": [
+              290,
+              377
+            ],
+            "lo": 0.6318252791500171,
+            "hi": 0.635371181045294,
+            "z": 0.6050077720473739,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_middle_distal_link": {
+            "pixel": [
+              289,
+              370
+            ],
+            "lo": 0.6369635071144014,
+            "hi": 0.6395094710608424,
+            "z": 0.6162363214479383,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_middle_touch_link": {
+            "pixel": [
+              290,
+              370
+            ],
+            "lo": 0.6303425776004127,
+            "hi": 0.6371268796442184,
+            "z": 0.6125518351957365,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 1,
+        "n": 153,
+        "id": "agent_hand-2bb0b2bcc4711431c6015b55e4b35788b159342889ee2bca46498f3465c84d20",
+        "totals": {
+          "shadow": 8478,
+          "initial": 8478,
+          "unknown": 11,
+          "missing": 0,
+          "unidentified_new": 0,
+          "first_surface_new": 0,
+          "self_new": 0,
+          "target_new": 0,
+          "self_behind": 0,
+          "object_behind": 0
+        },
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 19,
+        "n": 153,
+        "id": "agent_hand-2bb0b2bcc4711431c6015b55e4b35788b159342889ee2bca46498f3465c84d20",
+        "totals": {
+          "shadow": 8054,
+          "initial": 7357,
+          "unknown": 7,
+          "missing": 0,
+          "unidentified_new": 0,
+          "first_surface_new": 287,
+          "self_new": 697,
+          "target_new": 0,
+          "self_behind": 410,
+          "object_behind": 0
+        },
+        "unseen_by_part": {
+          "right_hand_base_link": {
+            "shadow": 3020,
+            "initial": 2985,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 26,
+            "self_new": 35,
+            "target_new": 0,
+            "self_behind": 9,
+            "object_behind": 0
+          },
+          "right_thumb_metacarpal_link": {
+            "shadow": 560,
+            "initial": 417,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 143,
+            "target_new": 0,
+            "self_behind": 143,
+            "object_behind": 0
+          },
+          "right_thumb_proximal_link": {
+            "shadow": 666,
+            "initial": 336,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 161,
+            "self_new": 330,
+            "target_new": 0,
+            "self_behind": 169,
+            "object_behind": 0
+          },
+          "right_thumb_distal_link": {
+            "shadow": 335,
+            "initial": 278,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 23,
+            "self_new": 57,
+            "target_new": 0,
+            "self_behind": 34,
+            "object_behind": 0
+          },
+          "right_thumb_touch_link": {
+            "shadow": 269,
+            "initial": 206,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 40,
+            "self_new": 63,
+            "target_new": 0,
+            "self_behind": 23,
+            "object_behind": 0
+          },
+          "right_index_distal_link": {
+            "shadow": 319,
+            "initial": 316,
+            "unknown": 2,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 3,
+            "self_new": 3,
+            "target_new": 0,
+            "self_behind": 0,
+            "object_behind": 0
+          },
+          "right_index_touch_link": {
+            "shadow": 13,
+            "initial": 12,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 1,
+            "target_new": 0,
+            "self_behind": 1,
+            "object_behind": 0
+          },
+          "right_middle_proximal_link": {
+            "shadow": 505,
+            "initial": 503,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 2,
+            "target_new": 0,
+            "self_behind": 2,
+            "object_behind": 0
+          },
+          "right_middle_distal_link": {
+            "shadow": 364,
+            "initial": 349,
+            "unknown": 2,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 4,
+            "self_new": 15,
+            "target_new": 0,
+            "self_behind": 11,
+            "object_behind": 0
+          },
+          "right_ring_distal_link": {
+            "shadow": 333,
+            "initial": 303,
+            "unknown": 2,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 22,
+            "self_new": 30,
+            "target_new": 0,
+            "self_behind": 8,
+            "object_behind": 0
+          },
+          "right_ring_touch_link": {
+            "shadow": 30,
+            "initial": 29,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 1,
+            "target_new": 0,
+            "self_behind": 1,
+            "object_behind": 0
+          },
+          "right_pinky_distal_link": {
+            "shadow": 284,
+            "initial": 268,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 7,
+            "self_new": 16,
+            "target_new": 0,
+            "self_behind": 9,
+            "object_behind": 0
+          },
+          "right_pinky_touch_link": {
+            "shadow": 43,
+            "initial": 42,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 1,
+            "self_new": 1,
+            "target_new": 0,
+            "self_behind": 0,
+            "object_behind": 0
+          }
+        },
+        "example": {
+          "right_hand_base_link": {
+            "pixel": [
+              351,
+              443
+            ],
+            "lo": 0.314034875907678,
+            "hi": 0.3811681061127759,
+            "z": 0.3143867947347323,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_metacarpal_link": {
+            "pixel": [
+              347,
+              482
+            ],
+            "lo": 0.2967852370874311,
+            "hi": 0.3132513256275637,
+            "z": 0.25646549993989665,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_proximal_link": {
+            "pixel": [
+              348,
+              479
+            ],
+            "lo": 0.2511980517114698,
+            "hi": 0.2953932874142132,
+            "z": 0.25170416266527146,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_distal_link": {
+            "pixel": [
+              351,
+              461
+            ],
+            "lo": 0.24016294150726233,
+            "hi": 0.259981810589854,
+            "z": 0.2362547132890136,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_touch_link": {
+            "pixel": [
+              351,
+              459
+            ],
+            "lo": 0.239227492173395,
+            "hi": 0.2580750912050369,
+            "z": 0.2369367416908403,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_index_distal_link": {
+            "pixel": [
+              325,
+              376
+            ],
+            "lo": 0.3531247579772756,
+            "hi": 0.3623529920722895,
+            "z": 0.35462089722034484,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_index_touch_link": {
+            "pixel": [
+              324,
+              377
+            ],
+            "lo": 0.3606060541176654,
+            "hi": 0.36240619212406844,
+            "z": 0.3555979725441927,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_middle_proximal_link": {
+            "pixel": [
+              343,
+              419
+            ],
+            "lo": 0.3473048311087968,
+            "hi": 0.3585041506282287,
+            "z": 0.33158540080746884,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_middle_distal_link": {
+            "pixel": [
+              328,
+              379
+            ],
+            "lo": 0.37286668948050966,
+            "hi": 0.3859525523201292,
+            "z": 0.3505600205959485,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_ring_distal_link": {
+            "pixel": [
+              325,
+              382
+            ],
+            "lo": 0.39636242341361666,
+            "hi": 0.4048268467444484,
+            "z": 0.35381865204883345,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_ring_touch_link": {
+            "pixel": [
+              324,
+              381
+            ],
+            "lo": 0.39896756810930245,
+            "hi": 0.3993292903802535,
+            "z": 0.35598305675175934,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_distal_link": {
+            "pixel": [
+              329,
+              406
+            ],
+            "lo": 0.401218381428778,
+            "hi": 0.4119914335438842,
+            "z": 0.39993898240745734,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_touch_link": {
+            "pixel": [
+              325,
+              401
+            ],
+            "lo": 0.40700131485910485,
+            "hi": 0.41201887998236975,
+            "z": 0.40733720861619616,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 38,
+        "n": 153,
+        "id": "agent_hand-2bb0b2bcc4711431c6015b55e4b35788b159342889ee2bca46498f3465c84d20",
+        "totals": {
+          "shadow": 2622,
+          "initial": 1672,
+          "unknown": 1,
+          "missing": 0,
+          "unidentified_new": 1,
+          "first_surface_new": 334,
+          "self_new": 949,
+          "target_new": 0,
+          "self_behind": 615,
+          "object_behind": 0
+        },
+        "unseen_by_part": {
+          "right_hand_base_link": {
+            "shadow": 1804,
+            "initial": 1360,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 130,
+            "self_new": 444,
+            "target_new": 0,
+            "self_behind": 314,
+            "object_behind": 0
+          },
+          "right_thumb_metacarpal_link": {
+            "shadow": 165,
+            "initial": 78,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 7,
+            "self_new": 87,
+            "target_new": 0,
+            "self_behind": 80,
+            "object_behind": 0
+          },
+          "right_thumb_proximal_link": {
+            "shadow": 28,
+            "initial": 12,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 2,
+            "self_new": 16,
+            "target_new": 0,
+            "self_behind": 14,
+            "object_behind": 0
+          },
+          "right_ring_proximal_link": {
+            "shadow": 124,
+            "initial": 61,
+            "unknown": 1,
+            "missing": 0,
+            "unidentified_new": 1,
+            "first_surface_new": 56,
+            "self_new": 62,
+            "target_new": 0,
+            "self_behind": 6,
+            "object_behind": 0
+          },
+          "right_ring_distal_link": {
+            "shadow": 78,
+            "initial": 29,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 34,
+            "self_new": 49,
+            "target_new": 0,
+            "self_behind": 15,
+            "object_behind": 0
+          },
+          "right_pinky_proximal_link": {
+            "shadow": 264,
+            "initial": 88,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 92,
+            "self_new": 176,
+            "target_new": 0,
+            "self_behind": 84,
+            "object_behind": 0
+          },
+          "right_pinky_distal_link": {
+            "shadow": 154,
+            "initial": 39,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 13,
+            "self_new": 115,
+            "target_new": 0,
+            "self_behind": 102,
+            "object_behind": 0
+          }
+        },
+        "example": {
+          "right_hand_base_link": {
+            "pixel": [
+              348,
+              459
+            ],
+            "lo": 0.31438856060581044,
+            "hi": 0.37385998701605544,
+            "z": 0.2381550981058745,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_metacarpal_link": {
+            "pixel": [
+              337,
+              483
+            ],
+            "lo": 0.3051318414633562,
+            "hi": 0.32196528815805503,
+            "z": 0.2845223618063392,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_thumb_proximal_link": {
+            "pixel": [
+              337,
+              479
+            ],
+            "lo": 0.30117400652864085,
+            "hi": 0.31026153142420915,
+            "z": 0.2875085774768043,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_ring_proximal_link": {
+            "pixel": [
+              344,
+              426
+            ],
+            "lo": 0.3743399457402827,
+            "hi": 0.3755375764034583,
+            "z": 0.32576724878805546,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_ring_distal_link": {
+            "pixel": [
+              326,
+              387
+            ],
+            "lo": 0.3945650834399355,
+            "hi": 0.40541542839618117,
+            "z": 0.3931599268901086,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_proximal_link": {
+            "pixel": [
+              344,
+              431
+            ],
+            "lo": 0.3793767529020041,
+            "hi": 0.392630725008939,
+            "z": 0.3228947282622785,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          },
+          "right_pinky_distal_link": {
+            "pixel": [
+              328,
+              403
+            ],
+            "lo": 0.4049616615805782,
+            "hi": 0.41747087441021125,
+            "z": 0.40188701708630575,
+            "self_hit": true,
+            "target": false,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 76,
+        "n": 153,
+        "id": "agent_hand-2bb0b2bcc4711431c6015b55e4b35788b159342889ee2bca46498f3465c84d20",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 152,
+        "n": 153,
+        "id": "agent_hand-2bb0b2bcc4711431c6015b55e4b35788b159342889ee2bca46498f3465c84d20",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 1,
+        "tick": 153,
+        "n": 153,
+        "id": "agent_hand-2bb0b2bcc4711431c6015b55e4b35788b159342889ee2bca46498f3465c84d20",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 1,
+        "n": 58,
+        "id": "agent_hand-2bb0b2bcc4711431c6015b55e4b35788b159342889ee2bca46498f3465c84d20",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 7,
+        "n": 58,
+        "id": "agent_hand-2bb0b2bcc4711431c6015b55e4b35788b159342889ee2bca46498f3465c84d20",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 14,
+        "n": 58,
+        "id": "agent_hand-2bb0b2bcc4711431c6015b55e4b35788b159342889ee2bca46498f3465c84d20",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 29,
+        "n": 58,
+        "id": "agent_hand-2bb0b2bcc4711431c6015b55e4b35788b159342889ee2bca46498f3465c84d20",
+        "totals": {},
+        "unseen_by_part": {},
+        "example": {}
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 57,
+        "n": 58,
+        "id": "agent_hand-2bb0b2bcc4711431c6015b55e4b35788b159342889ee2bca46498f3465c84d20",
+        "totals": {
+          "shadow": 55,
+          "initial": 0,
+          "unknown": 0,
+          "missing": 0,
+          "unidentified_new": 0,
+          "first_surface_new": 40,
+          "self_new": 0,
+          "target_new": 55,
+          "self_behind": 0,
+          "object_behind": 15
+        },
+        "unseen_by_part": {
+          "right_thumb_distal_link": {
+            "shadow": 10,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 10,
+            "self_new": 0,
+            "target_new": 10,
+            "self_behind": 0,
+            "object_behind": 0
+          },
+          "right_thumb_touch_link": {
+            "shadow": 32,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 30,
+            "self_new": 0,
+            "target_new": 32,
+            "self_behind": 0,
+            "object_behind": 2
+          },
+          "right_index_distal_link": {
+            "shadow": 5,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 5,
+            "self_behind": 0,
+            "object_behind": 5
+          },
+          "right_index_touch_link": {
+            "shadow": 8,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 8,
+            "self_behind": 0,
+            "object_behind": 8
+          }
+        },
+        "example": {
+          "right_thumb_distal_link": {
+            "pixel": [
+              318,
+              391
+            ],
+            "lo": 0.5894334471239496,
+            "hi": 0.6128613318660535,
+            "z": 0.6081951604761221,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_thumb_touch_link": {
+            "pixel": [
+              316,
+              390
+            ],
+            "lo": 0.5954534358129344,
+            "hi": 0.6123243804237111,
+            "z": 0.60220116819144,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_index_distal_link": {
+            "pixel": [
+              290,
+              378
+            ],
+            "lo": 0.634533884578493,
+            "hi": 0.6379381853639973,
+            "z": 0.6139716496686038,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_index_touch_link": {
+            "pixel": [
+              291,
+              379
+            ],
+            "lo": 0.6295114360077121,
+            "hi": 0.6363106312520403,
+            "z": 0.6083473994581572,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          }
+        }
+      },
+      {
+        "stage": "grasp",
+        "segment": 2,
+        "tick": 58,
+        "n": 58,
+        "id": "agent_hand-2bb0b2bcc4711431c6015b55e4b35788b159342889ee2bca46498f3465c84d20",
+        "totals": {
+          "shadow": 55,
+          "initial": 0,
+          "unknown": 0,
+          "missing": 0,
+          "unidentified_new": 0,
+          "first_surface_new": 40,
+          "self_new": 0,
+          "target_new": 55,
+          "self_behind": 0,
+          "object_behind": 15
+        },
+        "unseen_by_part": {
+          "right_thumb_distal_link": {
+            "shadow": 10,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 10,
+            "self_new": 0,
+            "target_new": 10,
+            "self_behind": 0,
+            "object_behind": 0
+          },
+          "right_thumb_touch_link": {
+            "shadow": 32,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 30,
+            "self_new": 0,
+            "target_new": 32,
+            "self_behind": 0,
+            "object_behind": 2
+          },
+          "right_index_distal_link": {
+            "shadow": 5,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 5,
+            "self_behind": 0,
+            "object_behind": 5
+          },
+          "right_index_touch_link": {
+            "shadow": 8,
+            "initial": 0,
+            "unknown": 0,
+            "missing": 0,
+            "unidentified_new": 0,
+            "first_surface_new": 0,
+            "self_new": 0,
+            "target_new": 8,
+            "self_behind": 0,
+            "object_behind": 8
+          }
+        },
+        "example": {
+          "right_thumb_distal_link": {
+            "pixel": [
+              318,
+              391
+            ],
+            "lo": 0.5894334471239496,
+            "hi": 0.6128613318660535,
+            "z": 0.6081951604761221,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_thumb_touch_link": {
+            "pixel": [
+              316,
+              390
+            ],
+            "lo": 0.5954534358129344,
+            "hi": 0.6123243804237111,
+            "z": 0.60220116819144,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_index_distal_link": {
+            "pixel": [
+              290,
+              378
+            ],
+            "lo": 0.634533884578493,
+            "hi": 0.6379381853639973,
+            "z": 0.6139716496686038,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          },
+          "right_index_touch_link": {
+            "pixel": [
+              291,
+              379
+            ],
+            "lo": 0.6295114360077121,
+            "hi": 0.6363106312520403,
+            "z": 0.6083473994581572,
+            "self_hit": false,
+            "target": true,
+            "unmatched": false
+          }
+        }
+      }
+    ],
+    "grips": [
+      {
+        "id": "agent_hand-53f8e7e9f275e81c907c0be81dd306e2a7c85df3fb6ffb498b0e2361a1a4d33e",
+        "turn": 167.39262691387134,
+        "issues": [
+          "observed_surface",
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "hits": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "side": "left",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 1,
+            "tick": 103,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 105
+          },
+          {
+            "segment": 2,
+            "tick": 1,
+            "side": "left",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 14,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          }
+        ]
+      },
+      {
+        "id": "agent_hand-9f713639db5900a13ed6f32b3e96a3f45d28b357526717d39bc9b033c9063d6a",
+        "turn": 167.45191934770304,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "hits": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "side": "left",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 1,
+            "tick": 125,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 1,
+            "side": "left",
+            "link": "forearm",
+            "obstacle": "depth"
+          }
+        ]
+      },
+      {
+        "id": "agent_hand-2bb0b2bcc4711431c6015b55e4b35788b159342889ee2bca46498f3465c84d20",
+        "turn": 167.79773960011948,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "hits": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "side": "left",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 1,
+            "tick": 126,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 1,
+            "side": "left",
+            "link": "forearm",
+            "obstacle": "depth"
+          }
+        ]
+      }
+    ],
+    "elapsed_s": 12.08129027695395,
+    "motion_authorized": false,
+    "robot_output": false,
+    "physics_steps": 0,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38924646137856,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6340508,
+  "source_sha256": "5b25578d78f44f4086e92f4c87d0763d3e2441f0763a77a6f78c8c837af9e496",
+  "scratch_removed": true
+}

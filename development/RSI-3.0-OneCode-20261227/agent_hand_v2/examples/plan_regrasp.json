@@ -1,0 +1,171 @@
+{
+  "counts_as_physical_validation": false,
+  "invalid": {
+    "input": {
+      "goal": {
+        "kind": "shift_contacts"
+      },
+      "grip_ref": "grip-6e1fb6a694e60311beaa4c7e501f522a255046ac7a7ebfa737e7c0c66e9e7f3f",
+      "motion_authorized": true,
+      "object_ref": {
+        "object_id": "cup",
+        "observation_id": "O1",
+        "region": "body"
+      },
+      "operation": "plan_regrasp",
+      "preserved_contacts": [
+        "thumb",
+        "index"
+      ],
+      "request_id": "r-plan_regrasp",
+      "schema": "agent-hand/2",
+      "support_ref": "surface"
+    },
+    "output": {
+      "budget_ms": 1000.0,
+      "budget_remaining_ms": 999.927285,
+      "deadline_exceeded": false,
+      "details": {
+        "path": [],
+        "rule": "additionalProperties"
+      },
+      "elapsed_ms": 0.072715,
+      "missing": [],
+      "motion_authorized": false,
+      "operation": "plan_regrasp",
+      "physics_advanced": false,
+      "reason": "schema_mismatch",
+      "request_id": "r-plan_regrasp",
+      "schema": "agent-hand/2",
+      "status": "invalid_request",
+      "unchecked": []
+    }
+  },
+  "scope": "synthetic_contract_example",
+  "valid": {
+    "input": {
+      "goal": {
+        "kind": "shift_contacts"
+      },
+      "grip_ref": "grip-6e1fb6a694e60311beaa4c7e501f522a255046ac7a7ebfa737e7c0c66e9e7f3f",
+      "object_ref": {
+        "object_id": "cup",
+        "observation_id": "O1",
+        "region": "body"
+      },
+      "operation": "plan_regrasp",
+      "preserved_contacts": [
+        "thumb",
+        "index"
+      ],
+      "request_id": "r-plan_regrasp",
+      "schema": "agent-hand/2",
+      "support_ref": "surface"
+    },
+    "output": {
+      "budget_ms": 1000.0,
+      "budget_remaining_ms": 999.859317,
+      "deadline_exceeded": false,
+      "elapsed_ms": 0.140683,
+      "evidence_refs": [
+        "grip-6e1fb6a694e60311beaa4c7e501f522a255046ac7a7ebfa737e7c0c66e9e7f3f",
+        "test-load"
+      ],
+      "kind": "shift_contacts",
+      "missing": [],
+      "motion_authorized": false,
+      "operation": "plan_regrasp",
+      "other_hand": {
+        "role": "free",
+        "verified": true
+      },
+      "physics_advanced": false,
+      "preserved_contacts": [
+        "index",
+        "thumb"
+      ],
+      "preview_required": true,
+      "proposed_contacts": [
+        "middle"
+      ],
+      "proposed_unload": [
+        "middle"
+      ],
+      "request_id": "r-plan_regrasp",
+      "rotation": null,
+      "schema": "agent-hand/2",
+      "status": "completed",
+      "steps": [
+        {
+          "completion": [
+            "measure_preserved_contacts",
+            "opposite_verified"
+          ],
+          "motion_authorized": false,
+          "on_failure": "stop_and_reconcile",
+          "preconditions": [
+            "verified_support",
+            "known_terminal_state"
+          ],
+          "step": "review"
+        },
+        {
+          "completion": [
+            "preserved_contacts_verified",
+            "subset_clear"
+          ],
+          "motion_authorized": false,
+          "on_failure": "stop_and_reconcile",
+          "preconditions": [
+            "new_preview",
+            "new_approval",
+            "verified_support"
+          ],
+          "step": "unload_subset"
+        },
+        {
+          "completion": [
+            "wrist_in_range",
+            "no_collision"
+          ],
+          "motion_authorized": false,
+          "on_failure": "stop_and_reconcile",
+          "preconditions": [
+            "observed_clearance",
+            "new_observation_and_binding"
+          ],
+          "step": "reposition"
+        },
+        {
+          "completion": [
+            "new_grasp_epoch",
+            "measured_group"
+          ],
+          "motion_authorized": false,
+          "on_failure": "stop_and_reconcile",
+          "preconditions": [
+            "fresh_candidates",
+            "new_full_preview",
+            "new_approval"
+          ],
+          "step": "recontact"
+        },
+        {
+          "completion": [
+            "object_follows",
+            "other_hand_verified",
+            "new_task_decision"
+          ],
+          "motion_authorized": false,
+          "on_failure": "stop_and_reconcile",
+          "preconditions": [
+            "group_and_support_confirmed"
+          ],
+          "step": "verify"
+        }
+      ],
+      "support": "verified_support",
+      "unchecked": []
+    }
+  }
+}

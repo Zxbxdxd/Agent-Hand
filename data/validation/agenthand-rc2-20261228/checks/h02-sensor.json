@@ -1,0 +1,416 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "c695d8f701d77d797a817880",
+      "depth_points": 15133,
+      "shutter_ns": 29600000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271604,
+        "native_points": 348160,
+        "additional_measurements": 76556,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "exposure_metrics": {
+      "shutter": {
+        "left": {
+          "hand": {
+            "visibility": {
+              "reason": "foreground_depth",
+              "lens": "depth",
+              "first_tick": 1,
+              "last_tick": 1,
+              "box": 0,
+              "roi": [
+                38,
+                412,
+                138,
+                520
+              ],
+              "missing": 0,
+              "samples": 11009,
+              "self_returns": 5856,
+              "near_return_m": 0.2324051088300035,
+              "required_m": 0.39795
+            },
+            "close": 0,
+            "closest": []
+          },
+          "forearm": {
+            "visibility": {
+              "reason": "outside_fov",
+              "lens": "rgb",
+              "box": 0,
+              "first_tick": 1,
+              "last_tick": 1,
+              "full_loss_ticks": null,
+              "depth_checked": false,
+              "edges": [
+                "left",
+                "bottom"
+              ],
+              "size": [
+                1088,
+                1920
+              ],
+              "min_uv": [
+                -130.76,
+                1419.89
+              ],
+              "max_uv": [
+                282.34,
+                2006.87
+              ]
+            },
+            "close": 0,
+            "closest": []
+          },
+          "elbow": {
+            "visibility": {
+              "reason": "outside_fov",
+              "lens": "rgb",
+              "box": 0,
+              "first_tick": 1,
+              "last_tick": 1,
+              "full_loss_ticks": null,
+              "depth_checked": false,
+              "edges": [
+                "left",
+                "bottom"
+              ],
+              "size": [
+                1088,
+                1920
+              ],
+              "min_uv": [
+                -710.08,
+                1787.99
+              ],
+              "max_uv": [
+                214.72,
+                3258.7
+              ]
+            },
+            "close": 0,
+            "closest": []
+          }
+        },
+        "right": {
+          "hand": {
+            "visibility": {
+              "reason": "foreground_depth",
+              "lens": "depth",
+              "first_tick": 1,
+              "last_tick": 1,
+              "box": 0,
+              "roi": [
+                328,
+                418,
+                384,
+                530
+              ],
+              "missing": 0,
+              "samples": 6441,
+              "self_returns": 3870,
+              "near_return_m": 0.24274523556232452,
+              "required_m": 0.39242
+            },
+            "close": 0,
+            "closest": []
+          },
+          "forearm": {
+            "visibility": {
+              "reason": "outside_fov",
+              "lens": "rgb",
+              "box": 0,
+              "first_tick": 1,
+              "last_tick": 1,
+              "full_loss_ticks": null,
+              "depth_checked": false,
+              "edges": [
+                "right",
+                "bottom"
+              ],
+              "size": [
+                1088,
+                1920
+              ],
+              "min_uv": [
+                764.13,
+                1435.69
+              ],
+              "max_uv": [
+                1153.65,
+                2022.88
+              ]
+            },
+            "close": 0,
+            "closest": []
+          },
+          "elbow": {
+            "visibility": {
+              "reason": "outside_fov",
+              "lens": "rgb",
+              "box": 0,
+              "first_tick": 1,
+              "last_tick": 1,
+              "full_loss_ticks": null,
+              "depth_checked": false,
+              "edges": [
+                "right",
+                "bottom"
+              ],
+              "size": [
+                1088,
+                1920
+              ],
+              "min_uv": [
+                831.76,
+                1829.71
+              ],
+              "max_uv": [
+                1801.71,
+                3493.57
+              ]
+            },
+            "close": 0,
+            "closest": []
+          }
+        }
+      },
+      "measurement": {
+        "left": {
+          "hand": {
+            "visibility": {
+              "reason": "foreground_depth",
+              "lens": "depth",
+              "first_tick": 1,
+              "last_tick": 1,
+              "box": 0,
+              "roi": [
+                38,
+                413,
+                138,
+                521
+              ],
+              "missing": 0,
+              "samples": 11009,
+              "self_returns": 5877,
+              "near_return_m": 0.2324051088300035,
+              "required_m": 0.39629
+            },
+            "close": 0,
+            "closest": []
+          },
+          "forearm": {
+            "visibility": {
+              "reason": "outside_fov",
+              "lens": "rgb",
+              "box": 0,
+              "first_tick": 1,
+              "last_tick": 1,
+              "full_loss_ticks": null,
+              "depth_checked": false,
+              "edges": [
+                "left",
+                "bottom"
+              ],
+              "size": [
+                1088,
+                1920
+              ],
+              "min_uv": [
+                -130.31,
+                1423.16
+              ],
+              "max_uv": [
+                284.21,
+                2015.47
+              ]
+            },
+            "close": 4,
+            "closest": [
+              {
+                "box": 4,
+                "point": [
+                  0.8170025100696349,
+                  -0.0025089878742911575,
+                  1.0019370405495254
+                ],
+                "mesh_axis_gap_mm": 2.940624886917432
+              },
+              {
+                "box": 5,
+                "point": [
+                  0.8170025100696349,
+                  -0.0025089878742911575,
+                  1.0019370405495254
+                ],
+                "mesh_axis_gap_mm": 2.940624886917432
+              },
+              {
+                "box": 2,
+                "point": [
+                  0.8170025100696349,
+                  -0.0025089878742911575,
+                  1.0019370405495254
+                ],
+                "mesh_axis_gap_mm": 3.9970081234043064
+              }
+            ]
+          },
+          "elbow": {
+            "visibility": {
+              "reason": "outside_fov",
+              "lens": "rgb",
+              "box": 0,
+              "first_tick": 1,
+              "last_tick": 1,
+              "full_loss_ticks": null,
+              "depth_checked": false,
+              "edges": [
+                "left",
+                "bottom"
+              ],
+              "size": [
+                1088,
+                1920
+              ],
+              "min_uv": [
+                -715.13,
+                1793.41
+              ],
+              "max_uv": [
+                217.51,
+                3288.07
+              ]
+            },
+            "close": 0,
+            "closest": []
+          }
+        },
+        "right": {
+          "hand": {
+            "visibility": {
+              "reason": "foreground_depth",
+              "lens": "depth",
+              "first_tick": 1,
+              "last_tick": 1,
+              "box": 0,
+              "roi": [
+                329,
+                420,
+                387,
+                533
+              ],
+              "missing": 0,
+              "samples": 6726,
+              "self_returns": 4010,
+              "near_return_m": 0.24274523556232452,
+              "required_m": 0.38979
+            },
+            "close": 2,
+            "closest": [
+              {
+                "box": 3,
+                "point": [
+                  0.8944276943689962,
+                  -0.27886935103149346,
+                  1.0654487103357577
+                ],
+                "mesh_axis_gap_mm": 3.2691189411645523
+              },
+              {
+                "box": 2,
+                "point": [
+                  0.8944276943689962,
+                  -0.27886935103149346,
+                  1.0654487103357577
+                ],
+                "mesh_axis_gap_mm": 3.3300210475782857
+              }
+            ]
+          },
+          "forearm": {
+            "visibility": {
+              "reason": "outside_fov",
+              "lens": "rgb",
+              "box": 0,
+              "first_tick": 1,
+              "last_tick": 1,
+              "full_loss_ticks": null,
+              "depth_checked": false,
+              "edges": [
+                "right",
+                "bottom"
+              ],
+              "size": [
+                1088,
+                1920
+              ],
+              "min_uv": [
+                769.58,
+                1443.17
+              ],
+              "max_uv": [
+                1166.39,
+                2040.47
+              ]
+            },
+            "close": 0,
+            "closest": []
+          },
+          "elbow": {
+            "visibility": {
+              "reason": "outside_fov",
+              "lens": "rgb",
+              "box": 0,
+              "first_tick": 1,
+              "last_tick": 1,
+              "full_loss_ticks": null,
+              "depth_checked": false,
+              "edges": [
+                "right",
+                "bottom"
+              ],
+              "size": [
+                1088,
+                1920
+              ],
+              "min_uv": [
+                838.48,
+                1841.16
+              ],
+              "max_uv": [
+                1833.44,
+                3555.01
+              ]
+            },
+            "close": 0,
+            "closest": []
+          }
+        }
+      }
+    },
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "new_frames": 0,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 39020318466048,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6308465,
+  "source_sha256": "069647e7e1b465822097510367a6ae71365241cdfb98ccd3330a724352c34b6e",
+  "scratch_removed": true
+}

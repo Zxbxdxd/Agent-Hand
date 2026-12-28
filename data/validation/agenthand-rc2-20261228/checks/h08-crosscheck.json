@@ -1,0 +1,153 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "8fe1859d34f41eaba12a04c6",
+      "depth_points": 15619,
+      "shutter_ns": 30140000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 272639,
+        "native_points": 348160,
+        "additional_measurements": 75521,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "observed": [
+      {
+        "point": [
+          0.9215579668563769,
+          -0.3937322580927383,
+          0.9365975344410375
+        ],
+        "pixel": [
+          433,
+          604
+        ],
+        "rgb": [
+          1083.9999999999986,
+          1664.0000000000005
+        ],
+        "same": true,
+        "mask": false,
+        "z": 0.2820189026858548,
+        "original_own": false,
+        "registered": true,
+        "source_error_mm": 0.19354034828249864,
+        "poses": [
+          {
+            "index": 0,
+            "nearest": [
+              [
+                0.0045799356454435305,
+                "right_wrist_yaw_link"
+              ],
+              [
+                0.0045799356454435305,
+                "right_wrist_yaw_link"
+              ]
+            ],
+            "intersections": []
+          },
+          {
+            "index": 1,
+            "nearest": [
+              [
+                0.00394609580049178,
+                "right_wrist_yaw_link"
+              ],
+              [
+                0.00394609580049178,
+                "right_wrist_yaw_link"
+              ]
+            ],
+            "intersections": [
+              {
+                "z": 0.2907172356328255,
+                "label": "right_wrist_yaw_link",
+                "residual_mm": 12.615330344902443,
+                "front": true
+              },
+              {
+                "z": 0.2907172356328255,
+                "label": "right_wrist_yaw_link",
+                "residual_mm": 12.615330344902443,
+                "front": true
+              },
+              {
+                "z": 0.29519253942399765,
+                "label": "right_wrist_yaw_link",
+                "residual_mm": 19.105934471419946,
+                "front": false
+              },
+              {
+                "z": 0.29519253942399765,
+                "label": "right_wrist_yaw_link",
+                "residual_mm": 19.105934471419946,
+                "front": false
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "nearest": [
+              [
+                0.003941576304630562,
+                "right_wrist_yaw_link"
+              ],
+              [
+                0.003941576304630562,
+                "right_wrist_yaw_link"
+              ]
+            ],
+            "intersections": [
+              {
+                "z": 0.2907014792919567,
+                "label": "right_wrist_yaw_link",
+                "residual_mm": 12.59247867363416,
+                "front": true
+              },
+              {
+                "z": 0.2907014792919567,
+                "label": "right_wrist_yaw_link",
+                "residual_mm": 12.59247867363416,
+                "front": true
+              },
+              {
+                "z": 0.2952075039617999,
+                "label": "right_wrist_yaw_link",
+                "residual_mm": 19.127637778132293,
+                "front": false
+              },
+              {
+                "z": 0.2952075039617999,
+                "label": "right_wrist_yaw_link",
+                "residual_mm": 19.127637778132293,
+                "front": false
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "method": "current native ray plus two independent housing-fit hypotheses",
+    "review_size": 1,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38906415267840,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6396206,
+  "source_sha256": "156406f3402b683e8d926de823fd140057bcf12da3932362ae229a76bec5250e",
+  "scratch_removed": true
+}

@@ -1,0 +1,102 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "0da168aa98f2f2a62fbfbcf0",
+      "depth_points": 15435,
+      "shutter_ns": 29580000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 270686,
+        "native_points": 348160,
+        "additional_measurements": 77474,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "checks": [
+      {
+        "seconds": 1.58,
+        "checks": [
+          {
+            "operation": "preview",
+            "issues": [],
+            "error": null,
+            "feasible": true,
+            "clearance": 3.382,
+            "wrist_mm": 0.605,
+            "sampling": {
+              "operation": "preview",
+              "request": "08879e6e35f4b98ae447d4b4bb25b8270f5793f5e85bb10e400c352af312593e",
+              "motion": [
+                190
+              ],
+              "identity": "80fa06935217260b85480fb16b3262a3895d112ae3139800f829c9881b63c6fb",
+              "segments": [
+                {
+                  "motion": 190,
+                  "settle": 18,
+                  "phase_sha256": "20044778c1dadb2f1b015b7ab7a2c5e7d3c5295a5e94aac7760b2840bc544ef9",
+                  "fingers_sha256": "0f51873496e9e3d2a941f9c19cc90abbeb6b0e770113c754fe6444d1ae095263",
+                  "selected_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+                  "translation_sha256": "897079360a0f8a21bb5e4e31b2077f1104758bceb9fc12861737577868ee048f"
+                }
+              ]
+            },
+            "zero": 14,
+            "supplemented": 6
+          },
+          {
+            "operation": "recheck",
+            "issues": [],
+            "error": null,
+            "feasible": true,
+            "clearance": 3.392,
+            "wrist_mm": 0.605,
+            "sampling": {
+              "operation": "recheck",
+              "request": "08879e6e35f4b98ae447d4b4bb25b8270f5793f5e85bb10e400c352af312593e",
+              "motion": [
+                190
+              ],
+              "identity": "80fa06935217260b85480fb16b3262a3895d112ae3139800f829c9881b63c6fb",
+              "segments": [
+                {
+                  "motion": 190,
+                  "settle": 18,
+                  "phase_sha256": "20044778c1dadb2f1b015b7ab7a2c5e7d3c5295a5e94aac7760b2840bc544ef9",
+                  "fingers_sha256": "0f51873496e9e3d2a941f9c19cc90abbeb6b0e770113c754fe6444d1ae095263",
+                  "selected_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+                  "translation_sha256": "897079360a0f8a21bb5e4e31b2077f1104758bceb9fc12861737577868ee048f"
+                }
+              ],
+              "matched": true,
+              "expected": "80fa06935217260b85480fb16b3262a3895d112ae3139800f829c9881b63c6fb"
+            },
+            "zero": 10,
+            "supplemented": 6
+          }
+        ]
+      }
+    ],
+    "elapsed_s": 1.7080570079851896,
+    "scope": "two_fresh_observed_robot_reconstructions",
+    "live_trajectory_reproduction": false,
+    "cleared_for_execution": false,
+    "physics_steps": 0,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38573623771136,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6555082,
+  "source_sha256": "d594a6d9eb1201df740603e2f803e81c7b97ba516322f2910ff6a350ed81729d",
+  "scratch_removed": true
+}

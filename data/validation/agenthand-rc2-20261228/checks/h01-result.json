@@ -1,0 +1,205 @@
+{
+  "run": "r3-m8601-17203",
+  "program": "044532ce9cf81530c0925fa82cdbe005960160a612adb4ef3da861408607dfad",
+  "stage": {
+    "gates": {
+      "native_and_protection": true,
+      "independent_lift": false,
+      "complete_grasp": false,
+      "bound_lift": false,
+      "opposition": false,
+      "stable_fk": false,
+      "held_2s": false,
+      "fresh_raised_cup": false,
+      "co_motion": false,
+      "door_not_started": false
+    },
+    "stage_accepted": false,
+    "independent_lift": false,
+    "full_accepted": false,
+    "timed_accepted": false,
+    "full_outcome": {
+      "phase": "alternate_right_grasp",
+      "reason": "pregrasp_path_blocked",
+      "status": "blocked"
+    },
+    "public_calls": 29,
+    "scope": "right_lift_hold_only",
+    "grasp_call": null
+  },
+  "profile": {
+    "provider": "B74",
+    "scope": "preflight-parity",
+    "seed": 17203,
+    "slot": "m8601"
+  },
+  "activation": false,
+  "calls": 29,
+  "counts": {
+    "preview": 9,
+    "recheck": 1
+  },
+  "dispatches": [
+    {
+      "call": 3,
+      "stamp": true,
+      "recheck_feasible": true,
+      "preflight_reason": [],
+      "recheck_hit": null,
+      "separation": null,
+      "status": "completed",
+      "reason": null,
+      "execution": "completed",
+      "changed": true,
+      "dt_s": 1.1599999999997692,
+      "peak_dq_rad": 2.7275988532068918e-05
+    }
+  ],
+  "accepted_rechecks": 1,
+  "unmatched_rechecks": 0,
+  "actual_s": 107.34050174499862,
+  "simulated_s": 71.08,
+  "candidates": 31,
+  "viable": 0,
+  "witness_counts": {
+    "outside": 54,
+    "near_disjoint": 30,
+    "original_retained": 2
+  },
+  "examples": [
+    {
+      "call": 16,
+      "kind": "outside",
+      "names": [
+        "robot_1/right_elbow_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 5.9793921480612475,
+      "upper_mm": 5.989392148061249
+    },
+    {
+      "call": 16,
+      "kind": "outside",
+      "names": [
+        "robot_1/right_elbow_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 5.973181001634079,
+      "upper_mm": 5.983181001634081
+    },
+    {
+      "call": 16,
+      "kind": "outside",
+      "names": [
+        "robot_1/right_elbow_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 5.984847728757795,
+      "upper_mm": 5.994847728757813
+    },
+    {
+      "call": 16,
+      "kind": "outside",
+      "names": [
+        "robot_1/right_elbow_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 5.985623288547102,
+      "upper_mm": 5.995623288547125
+    },
+    {
+      "call": 16,
+      "kind": "outside",
+      "names": [
+        "robot_1/right_elbow_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 5.9845346912435655,
+      "upper_mm": 5.994534691243561
+    },
+    {
+      "call": 16,
+      "kind": "outside",
+      "names": [
+        "robot_1/right_elbow_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 5.982777843912251,
+      "upper_mm": 5.992777843912305
+    },
+    {
+      "call": 17,
+      "kind": "outside",
+      "names": [
+        "robot_1/right_elbow_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 5.948410715694029,
+      "upper_mm": 5.958410715694037
+    },
+    {
+      "call": 17,
+      "kind": "outside",
+      "names": [
+        "robot_1/right_elbow_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 5.947844936320872,
+      "upper_mm": 5.957844936320875
+    },
+    {
+      "call": 17,
+      "kind": "outside",
+      "names": [
+        "robot_1/right_elbow_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 5.982209242238526,
+      "upper_mm": 5.992209242238529
+    },
+    {
+      "call": 18,
+      "kind": "outside",
+      "names": [
+        "robot_1/right_wrist_roll_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 5.9152848934356825,
+      "upper_mm": 5.925284893436085
+    }
+  ],
+  "controller": {
+    "actor_hz": 50,
+    "arm_servo": false,
+    "auxiliary_torque": false,
+    "body_dofs": 29,
+    "feedback": "five_point_only",
+    "fingers": "Revo2",
+    "gait": "FK11",
+    "graph": "8022fb53f9d73d35ec6f15d92d7d9f8046c30ff7e98a0df35ff38eb42e5b9344",
+    "history": "submitted",
+    "history_samples": 8,
+    "ik": "preview_only",
+    "owner": "Metatron",
+    "pd": "graph_native",
+    "planted": "R1-direct-pose",
+    "schema": "single-metatron-onecode/2",
+    "simulation_only": true
+  },
+  "model": "41bc8fbab37291f22610e2fbedb8091b4ee0d473a0d09620e0b03673949f8470",
+  "frames": 4,
+  "gpu_idle_on_close": true,
+  "archive": {
+    "binding": "cb97397ddb80e354984c1dfb6822cdbf9b933627eec9d9c42cc1d1871ac587b4",
+    "bytes_unpacked": 33685104,
+    "closed": "6a3bbaf06348d9a58962185cd8e642accd811db1a1052b37bb559aa0963ebc43",
+    "count": 338,
+    "file_digest": "a3eab788c4b44f5f0b178fda9c3a8a997d1d457ec11eedcad13670cb83148264",
+    "path": "/shared/zxb-1/runtime/rsi-code/checks/rsi3-oven-evidence-20261227/r3-m8601-17203.tar.gz",
+    "run": "r3-m8601-17203",
+    "schema": "rsi3-cam4-archive/1",
+    "sha256": "ae959c675f9cf84fd3b1e267644e1432ca2fdb605fcc08c88c6e9ed904e3815b",
+    "size": 26449205,
+    "verified": true
+  }
+}

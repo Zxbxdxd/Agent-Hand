@@ -1,0 +1,1391 @@
+{
+  "result": {
+    "scope": "single frozen exposure, whole original bimanual preview; first knots diagnostic only",
+    "candidates": [
+      {
+        "direction": "lens",
+        "distance_m": 0.07,
+        "local_m": [
+          -0.028931630671432125,
+          0.016184273677031152,
+          0.06165249412828976
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 8,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 40,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 65,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 1,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 49,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 54
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          101,
+          91
+        ],
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 2,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 11277,
+              "unassigned_initial": 2
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 3
+            }
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 54,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1700,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 0,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1530,
+            "reason": "foreground_depth",
+            "tick": 90,
+            "link": "right_thumb_touch_link",
+            "early_conflict": true
+          }
+        ]
+      },
+      {
+        "direction": "lens",
+        "distance_m": 0.076,
+        "local_m": [
+          -0.031411484728983446,
+          0.017571497135062397,
+          0.0669369936250003
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 9,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 42,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 66,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 1,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 34,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 38
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          65,
+          104,
+          68
+        ],
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 2,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 11277,
+              "unassigned_initial": 2
+            }
+          },
+          {
+            "tick": 33,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          },
+          {
+            "tick": 65,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 57,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1751,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 0,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1139,
+            "reason": "foreground_depth",
+            "tick": 67,
+            "link": "right_thumb_touch_link",
+            "early_conflict": true
+          }
+        ]
+      },
+      {
+        "direction": "lens",
+        "distance_m": 0.083,
+        "local_m": [
+          -0.03430464779612666,
+          0.01918992450276551,
+          0.07310224303782928
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 11,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 43,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 67,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 1,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 32,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 36
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          82,
+          107,
+          65
+        ],
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 2,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 11277,
+              "unassigned_initial": 2
+            }
+          },
+          {
+            "tick": 41,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          },
+          {
+            "tick": 82,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": true,
+            "checked": 1802,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1802
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 0,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1088,
+            "reason": "foreground_depth",
+            "tick": 64,
+            "link": "right_thumb_touch_link",
+            "early_conflict": true
+          }
+        ]
+      },
+      {
+        "direction": "normal",
+        "distance_m": 0.07,
+        "local_m": [
+          -0.02409727394478532,
+          0.0013713342464187653,
+          0.06570723575691319
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 8,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 39,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 65,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 1,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 46,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 51
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          99,
+          87
+        ],
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 2,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 11277,
+              "unassigned_initial": 2
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 26
+            }
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 48,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1666,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 0,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1462,
+            "reason": "foreground_depth",
+            "tick": 86,
+            "link": "right_thumb_touch_link",
+            "early_conflict": true
+          }
+        ]
+      },
+      {
+        "direction": "normal",
+        "distance_m": 0.076,
+        "local_m": [
+          -0.026162754568624054,
+          0.0014888771818260878,
+          0.07133928453607716
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 8,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 40,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 65,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 1,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 43,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 47
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          101,
+          81
+        ],
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 2,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 11277,
+              "unassigned_initial": 2
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 49,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1700,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 0,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1360,
+            "reason": "foreground_depth",
+            "tick": 80,
+            "link": "right_thumb_touch_link",
+            "early_conflict": true
+          }
+        ]
+      },
+      {
+        "direction": "normal",
+        "distance_m": 0.083,
+        "local_m": [
+          -0.028572481963102588,
+          0.0016260106064679644,
+          0.07791000811176849
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 8,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 42,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 65,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 1,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 45,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 50
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          104,
+          85
+        ],
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 2,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 11277,
+              "unassigned_initial": 2
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 51,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1751,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 0,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1428,
+            "reason": "foreground_depth",
+            "tick": 84,
+            "link": "right_thumb_touch_link",
+            "early_conflict": true
+          }
+        ]
+      },
+      {
+        "direction": "toward_thumb",
+        "distance_m": 0.07,
+        "local_m": [
+          -0.027814900702166787,
+          0.010071846123670299,
+          0.06344201458489247
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 8,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 40,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 67,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 1,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 41,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 45
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          101,
+          78
+        ],
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 2,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 11277,
+              "unassigned_initial": 2
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 6
+            }
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 52,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1700,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 0,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1309,
+            "reason": "foreground_depth",
+            "tick": 77,
+            "link": "right_thumb_touch_link",
+            "early_conflict": true
+          }
+        ]
+      },
+      {
+        "direction": "toward_thumb",
+        "distance_m": 0.076,
+        "local_m": [
+          -0.030199035048066793,
+          0.010935147219984896,
+          0.06887990154931181
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 8,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 41,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 66,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 1,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 46,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 51
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          103,
+          87
+        ],
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 2,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 11277,
+              "unassigned_initial": 2
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 53,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1734,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 0,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1462,
+            "reason": "foreground_depth",
+            "tick": 86,
+            "link": "right_thumb_touch_link",
+            "early_conflict": true
+          }
+        ]
+      },
+      {
+        "direction": "toward_thumb",
+        "distance_m": 0.083,
+        "local_m": [
+          -0.03298052511828346,
+          0.011942331832351926,
+          0.07522410300780108
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 9,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 43,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 66,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 1,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 33,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 36
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          67,
+          106,
+          66
+        ],
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 2,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 11277,
+              "unassigned_initial": 2
+            }
+          },
+          {
+            "tick": 34,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          },
+          {
+            "tick": 67,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 56,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1785,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 0,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1105,
+            "reason": "foreground_depth",
+            "tick": 65,
+            "link": "right_thumb_touch_link",
+            "early_conflict": true
+          }
+        ]
+      },
+      {
+        "direction": "toward_tip",
+        "distance_m": 0.07,
+        "local_m": [
+          -0.015653208361521457,
+          0.005627527166175305,
+          0.0679949116183318
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 8,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 37,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 65,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 1,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 48,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 52
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          100,
+          89
+        ],
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 2,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 11277,
+              "unassigned_initial": 2
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 26
+            }
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 49,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1683,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 0,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1496,
+            "reason": "foreground_depth",
+            "tick": 88,
+            "link": "right_thumb_touch_link",
+            "early_conflict": true
+          }
+        ]
+      },
+      {
+        "direction": "toward_tip",
+        "distance_m": 0.076,
+        "local_m": [
+          -0.01699491193536615,
+          0.006109886637561759,
+          0.0738230468999031
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 8,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 37,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 62,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 1,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 51,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 56
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          99,
+          94
+        ],
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 2,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 11277,
+              "unassigned_initial": 2
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 48,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1666,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 0,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1581,
+            "reason": "foreground_depth",
+            "tick": 93,
+            "link": "right_thumb_touch_link",
+            "early_conflict": true
+          }
+        ]
+      },
+      {
+        "direction": "toward_tip",
+        "distance_m": 0.083,
+        "local_m": [
+          -0.018560232771518297,
+          0.00667263935417929,
+          0.08062253806173628
+        ],
+        "motion_authorized": false,
+        "issues": [
+          "environment_clearance",
+          "view_coverage_insufficient"
+        ],
+        "clearance": [
+          {
+            "segment": 1,
+            "tick": 8,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 39,
+            "side": "right",
+            "link": "forearm",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 2,
+            "tick": 63,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 1,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          },
+          {
+            "segment": 3,
+            "tick": 41,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 45
+          }
+        ],
+        "original_feasible": false,
+        "role": "target",
+        "samples": [
+          58,
+          102,
+          79
+        ],
+        "endpoints": [
+          {
+            "tick": 0,
+            "blocked": 2,
+            "outside_opening": 0,
+            "counts": {
+              "occupied": 11277,
+              "unassigned_initial": 2
+            }
+          },
+          {
+            "tick": 29,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          },
+          {
+            "tick": 58,
+            "blocked": 0,
+            "outside_opening": 0,
+            "counts": {}
+          }
+        ],
+        "later": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 50,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1717,
+            "link": "right_hand_base_link",
+            "reason": "foreground_depth"
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 0,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1326,
+            "reason": "foreground_depth",
+            "tick": 78,
+            "link": "right_thumb_touch_link",
+            "early_conflict": true
+          }
+        ]
+      }
+    ],
+    "original_id": "agent_hand-3b353cf3b694d22f515f6ecd190a5274a8f668a84562b99db4a25f1f19f008d2",
+    "matched": true,
+    "frame": {
+      "frame_id": "f222cf4827273e8447fc2484",
+      "depth_points": 15216,
+      "shutter_ns": 44320000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271081,
+        "native_points": 348160,
+        "additional_measurements": 77079,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "elapsed_s": 34.585647349013016,
+    "physics_steps": 0,
+    "robot_output": false,
+    "motion_authorized": false,
+    "additional_exposures": 0,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38487510478848,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6612079,
+  "source_sha256": "272ec3f847980c4978c29359800c568716df916351e0c48dc6404edc61c40d45",
+  "scratch_removed": true
+}

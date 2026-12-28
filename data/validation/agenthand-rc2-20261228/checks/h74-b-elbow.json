@@ -1,0 +1,145 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "f222cf4827273e8447fc2484",
+      "depth_points": 15216,
+      "shutter_ns": 44320000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271081,
+        "native_points": 348160,
+        "additional_measurements": 77079,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "results": [
+      {
+        "side": "right",
+        "segment": 1,
+        "hits": [
+          {
+            "segment": 1,
+            "tick": 71,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          }
+        ],
+        "sampled_discrepancy_m": [
+          2.220446049250313e-16,
+          0.0,
+          0.0
+        ],
+        "proof": {
+          "separated": true,
+          "intervals": 93,
+          "links": 1,
+          "tests": 25,
+          "mesh_checks": 0,
+          "points": 15216,
+          "closest_reserve_mm": 32.263622444289936,
+          "maximum_joint_bow_mm": 0.28947072337035196,
+          "padding_mm": 3.0,
+          "motion_authorized": false
+        },
+        "reserve_pass": true
+      },
+      {
+        "side": "left",
+        "segment": 1,
+        "hits": [],
+        "sampled_discrepancy_m": [
+          2.220446049250313e-16,
+          0.0,
+          0.0
+        ],
+        "proof": {
+          "separated": true,
+          "intervals": 93,
+          "links": 1,
+          "tests": 0,
+          "mesh_checks": 0,
+          "points": 15216,
+          "closest_reserve_mm": null,
+          "maximum_joint_bow_mm": 0.09605221729391353,
+          "padding_mm": 3.0,
+          "motion_authorized": false
+        },
+        "reserve_pass": true
+      },
+      {
+        "side": "right",
+        "segment": 2,
+        "hits": [
+          {
+            "segment": 2,
+            "tick": 1,
+            "side": "right",
+            "link": "elbow",
+            "obstacle": "depth"
+          }
+        ],
+        "sampled_discrepancy_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "proof": {
+          "separated": true,
+          "intervals": 63,
+          "links": 1,
+          "tests": 63,
+          "mesh_checks": 0,
+          "points": 15216,
+          "closest_reserve_mm": 33.67823796116474,
+          "maximum_joint_bow_mm": 0.056386615689152465,
+          "padding_mm": 3.0,
+          "motion_authorized": false
+        },
+        "reserve_pass": true
+      },
+      {
+        "side": "left",
+        "segment": 2,
+        "hits": [],
+        "sampled_discrepancy_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "proof": {
+          "separated": true,
+          "intervals": 63,
+          "links": 1,
+          "tests": 0,
+          "mesh_checks": 0,
+          "points": 15216,
+          "closest_reserve_mm": null,
+          "maximum_joint_bow_mm": 0.04274264305630783,
+          "padding_mm": 3.0,
+          "motion_authorized": false
+        },
+        "reserve_pass": true
+      }
+    ],
+    "elapsed_s": 0.010282612056471407,
+    "physics_steps": 0,
+    "motion_authorized": false,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38495572221952,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6606757,
+  "source_sha256": "8a3f5cf04924c14a465b8d99a9661a48d2cf5ac62d14e06cea71cd59a92cbbd9",
+  "scratch_removed": true
+}

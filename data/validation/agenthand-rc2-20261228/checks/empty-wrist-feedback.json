@@ -1,0 +1,3781 @@
+{
+  "source": "closed_after_move_and_hold_only",
+  "scope": "measured_fk",
+  "motions": [
+    {
+      "tag": "h02",
+      "frame": "c695d8f701d77d797a817880",
+      "archive": "b17daf8e27b110787fda4be53d0d9c689318b87e785475bd2a3ee82962f60595",
+      "status": "obstructed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        0.0991581958333424,
+        0.18885094130587587,
+        0.049034780416052644
+      ],
+      "base_m": [
+        -0.019444537595161515,
+        0.07846196357480496,
+        0.034534183184299884
+      ],
+      "samples": [
+        {
+          "call": 19,
+          "time_s": 58.17999999998333,
+          "achieved_base_rotvec": [
+            0.048626362730219294,
+            -0.07029681688186695,
+            0.09202438899733718
+          ],
+          "achieved_base_m": [
+            -0.018269563496775536,
+            0.05386455205428202,
+            0.021763834548952126
+          ],
+          "attitude_error_deg": 15.320314727309047,
+          "remaining_mm": 27.739773285125487,
+          "projection_mm": 60.670778379736305,
+          "vertical": 0.044284402388832564
+        }
+      ]
+    },
+    {
+      "tag": "h07",
+      "frame": "d431b79b9b77967f2a5316d3",
+      "archive": "116a8647eb8c2798657afea565cc35904b2babffc3c6fff086f39741f11df1b7",
+      "status": "obstructed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        -0.0393988616054841,
+        0.044537232374703105,
+        0.21181162535751835
+      ],
+      "base_m": [
+        -0.034638825572235674,
+        0.05769223335378865,
+        0.05193031844335484
+      ],
+      "samples": [
+        {
+          "call": 16,
+          "time_s": 40.319999999999574,
+          "achieved_base_rotvec": [
+            -0.03995485048700801,
+            -0.11841148118585879,
+            0.19495881769425552
+          ],
+          "achieved_base_m": [
+            -0.03790952364771727,
+            0.054106607372408626,
+            0.033907076140495235
+          ],
+          "attitude_error_deg": 9.368898410107178,
+          "remaining_mm": 18.665246922741055,
+          "projection_mm": 72.88797243681924,
+          "vertical": 0.20102474163295483
+        }
+      ]
+    },
+    {
+      "tag": "h12",
+      "frame": "c133d45372a1806854648802",
+      "archive": "3c412d4ed6d3586b0f10ff3f89778593ee6d7c3dee6a721bbc977cddc9067920",
+      "status": "completed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "pregrasp_reach_blocked",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        -1.1973209479761854e-05,
+        -0.05995729397649821,
+        0.21073454205211917
+      ],
+      "base_m": [
+        -0.04699967095635722,
+        0.0846769442284935,
+        0.014994867325813838
+      ],
+      "samples": [
+        {
+          "call": 19,
+          "time_s": 43.23999999999692,
+          "achieved_base_rotvec": [
+            -0.009109914332293387,
+            -0.08401258055805368,
+            0.20708287351016486
+          ],
+          "achieved_base_m": [
+            -0.04754587053735029,
+            0.0836653600752366,
+            0.010265574193174323
+          ],
+          "attitude_error_deg": 1.4853943443348785,
+          "remaining_mm": 4.86701654156103,
+          "projection_mm": 96.66426757741424,
+          "vertical": 0.14487548672219525
+        }
+      ]
+    },
+    {
+      "tag": "h20",
+      "frame": "2b9f12c73a6047d91f923237",
+      "archive": "a7a4996b2cc7b476751723e30dd25d9a49db8016eedcdab65e0d3730c5d5acc9",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "repeat_uncovered_measured_opening",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        -6.3138061382680966e-06,
+        -0.06147627354398098,
+        0.21478262039099952
+      ],
+      "base_m": [
+        -0.04700073042799205,
+        0.08500053598899174,
+        0.014994673081443158
+      ],
+      "samples": [
+        {
+          "call": 19,
+          "time_s": 43.81999999999639,
+          "achieved_base_rotvec": [
+            -0.007865662459008427,
+            -0.07800815725361554,
+            0.20693587543718744
+          ],
+          "achieved_base_m": [
+            -0.04837473909799018,
+            0.08469486275930671,
+            0.00956378798036319
+          ],
+          "attitude_error_deg": 1.1387802996405687,
+          "remaining_mm": 5.610334119257823,
+          "projection_mm": 97.8443423721509,
+          "vertical": 0.14944245640474157
+        },
+        {
+          "call": 20,
+          "time_s": 44.23999999999601,
+          "achieved_base_rotvec": [
+            0.0013445021903933305,
+            -0.08235195800012735,
+            0.2121179568545193
+          ],
+          "achieved_base_m": [
+            -0.046734678221369334,
+            0.08622883908580531,
+            0.012746657275654353
+          ],
+          "attitude_error_deg": 1.205820690117893,
+          "remaining_mm": 2.575478079380002,
+          "projection_mm": 98.8723299360483,
+          "vertical": 0.14016190596753858
+        },
+        {
+          "call": 21,
+          "time_s": 44.65999999999563,
+          "achieved_base_rotvec": [
+            -0.004762022454461161,
+            -0.07179101556761547,
+            0.2091991614084146
+          ],
+          "achieved_base_m": [
+            -0.04727510305167714,
+            0.08598933556126412,
+            0.012238998961341861
+          ],
+          "attitude_error_deg": 0.7237141720246545,
+          "remaining_mm": 2.9405347790750436,
+          "projection_mm": 98.84618289577766,
+          "vertical": 0.1471258397446723
+        },
+        {
+          "call": 22,
+          "time_s": 45.079999999995245,
+          "achieved_base_rotvec": [
+            -0.006700624931223247,
+            -0.06710234494463647,
+            0.20494915311581635
+          ],
+          "achieved_base_m": [
+            -0.04732840217574004,
+            0.08513336863147643,
+            0.012824443947856229
+          ],
+          "attitude_error_deg": 0.752963351319484,
+          "remaining_mm": 2.198842372124743,
+          "projection_mm": 98.22068572953313,
+          "vertical": 0.14936524137626533
+        }
+      ]
+    },
+    {
+      "tag": "h21",
+      "frame": "3607c5e794bac0e72b91a0bb",
+      "archive": "0c0a24782197dd1d77e2e399ad59328b1c95705d8cd8ddab7c3d13896e1d6360",
+      "status": "completed",
+      "dwell": {
+        "holds": 2,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "repeat_uncovered_measured_opening",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        -1.1287161868579754e-05,
+        -0.05958735000234532,
+        0.2107511076463923
+      ],
+      "base_m": [
+        -0.046991480177292724,
+        0.08500644288029141,
+        0.014990178771010117
+      ],
+      "samples": [
+        {
+          "call": 20,
+          "time_s": 49.01999999999166,
+          "achieved_base_rotvec": [
+            -0.004160040167554328,
+            -0.08448993277905842,
+            0.20585177894896461
+          ],
+          "achieved_base_m": [
+            -0.04758285759168388,
+            0.08511964733119502,
+            0.01022683722903453
+          ],
+          "attitude_error_deg": 1.4705403634877765,
+          "remaining_mm": 4.801246206920324,
+          "projection_mm": 97.93435836027258,
+          "vertical": 0.14597953155280968
+        },
+        {
+          "call": 21,
+          "time_s": 49.43999999999128,
+          "achieved_base_rotvec": [
+            -0.005126605362828298,
+            -0.07643661357118793,
+            0.20419079459651293
+          ],
+          "achieved_base_m": [
+            -0.047513203248506324,
+            0.08591823644817008,
+            0.01131811141433809
+          ],
+          "attitude_error_deg": 1.0745129472833157,
+          "remaining_mm": 3.8193770624799224,
+          "projection_mm": 98.75823178550259,
+          "vertical": 0.14728223273630933
+        },
+        {
+          "call": 22,
+          "time_s": 49.8599999999909,
+          "achieved_base_rotvec": [
+            -0.002286521536693186,
+            -0.07166123218191449,
+            0.20375699580625545
+          ],
+          "achieved_base_m": [
+            -0.04728354933650039,
+            0.0859765040761845,
+            0.012263183005385592
+          ],
+          "attitude_error_deg": 0.8085053907392047,
+          "remaining_mm": 2.9090941929184617,
+          "projection_mm": 98.84297049842505,
+          "vertical": 0.14471309169794092
+        }
+      ]
+    },
+    {
+      "tag": "h22",
+      "frame": "0da168aa98f2f2a62fbfbcf0",
+      "archive": "6127d3effc623d3158e727adba6ee87e480da52a54458674654aa96998136f75",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "repeat_uncovered_measured_opening",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        5.8272149582889315e-05,
+        -0.057928716172868926,
+        0.20701558208448523
+      ],
+      "base_m": [
+        -0.04700474245317055,
+        0.08499433065120832,
+        0.015017254877779053
+      ],
+      "samples": [
+        {
+          "call": 16,
+          "time_s": 45.59999999999477,
+          "achieved_base_rotvec": [
+            -0.008193017214849715,
+            -0.08067913758997472,
+            0.19897395137836624
+          ],
+          "achieved_base_m": [
+            -0.04811763594775294,
+            0.08567003444036894,
+            0.012072739950624155
+          ],
+          "attitude_error_deg": 1.4583354211172428,
+          "remaining_mm": 3.2195148232626325,
+          "projection_mm": 98.94691484628478,
+          "vertical": -0.16747911920798067
+        },
+        {
+          "call": 17,
+          "time_s": 46.01999999999439,
+          "achieved_base_rotvec": [
+            -0.011147998146334326,
+            -0.06897958042690266,
+            0.19623845711247034
+          ],
+          "achieved_base_m": [
+            -0.0478057736638192,
+            0.08574392095680879,
+            0.011441098919728767
+          ],
+          "attitude_error_deg": 1.091120164211038,
+          "remaining_mm": 3.740645407276928,
+          "projection_mm": 98.76514289664891,
+          "vertical": -0.1637690657845984
+        },
+        {
+          "call": 18,
+          "time_s": 46.43999999999401,
+          "achieved_base_rotvec": [
+            -0.0022374608346659303,
+            -0.07238787330764092,
+            0.1977883727014274
+          ],
+          "achieved_base_m": [
+            -0.047141583184058956,
+            0.08586890130639417,
+            0.013265101360688817
+          ],
+          "attitude_error_deg": 0.9897805879722567,
+          "remaining_mm": 1.9630693222588862,
+          "projection_mm": 98.8342720545618,
+          "vertical": -0.17271800048301086
+        },
+        {
+          "call": 19,
+          "time_s": 46.859999999993626,
+          "achieved_base_rotvec": [
+            -0.00605189225480288,
+            -0.06558705320357153,
+            0.1982660520460352
+          ],
+          "achieved_base_m": [
+            -0.047737824846953616,
+            0.08609082941829543,
+            0.013395464860691892
+          ],
+          "attitude_error_deg": 0.7514943546396088,
+          "remaining_mm": 2.090435887996056,
+          "projection_mm": 99.3312848124625,
+          "vertical": -0.16842852363938898
+        }
+      ]
+    },
+    {
+      "tag": "h23",
+      "frame": "f3836c7dc4fe1addfdb925a3",
+      "archive": "37598a8137bf2de4b649387708817e8e9a7d15806e45863c5ba867d25cdb074d",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "repeat_uncovered_measured_opening",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        4.090621660293031e-05,
+        -0.05002016740798852,
+        0.13749265863731855
+      ],
+      "base_m": [
+        -0.06201373886549276,
+        0.054970393852518104,
+        0.0430180426288959
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 44.17999999999606,
+          "achieved_base_rotvec": [
+            -0.021718463089242905,
+            -0.12057105687717506,
+            0.11917036621130986
+          ],
+          "achieved_base_m": [
+            -0.06437615972906094,
+            0.057241257218440665,
+            0.03382200522367517
+          ],
+          "attitude_error_deg": 4.354620061313316,
+          "remaining_mm": 9.762425760103392,
+          "projection_mm": 92.03937059181165,
+          "vertical": -0.16873915251461122
+        },
+        {
+          "call": 19,
+          "time_s": 44.59999999999568,
+          "achieved_base_rotvec": [
+            -0.021824624761094553,
+            -0.15197006758793108,
+            0.12243566634749141
+          ],
+          "achieved_base_m": [
+            -0.06395858914259857,
+            0.05748844883141794,
+            0.042036227532639484
+          ],
+          "attitude_error_deg": 6.030928440001205,
+          "remaining_mm": 3.3297153572577107,
+          "projection_mm": 95.69206449153506,
+          "vertical": -0.16904193208506874
+        },
+        {
+          "call": 20,
+          "time_s": 45.0199999999953,
+          "achieved_base_rotvec": [
+            -0.02622500672455069,
+            -0.16085319928329384,
+            0.11496625571186393
+          ],
+          "achieved_base_m": [
+            -0.06282360404966131,
+            0.05469370964937854,
+            0.04360448444244475
+          ],
+          "attitude_error_deg": 6.64674535045004,
+          "remaining_mm": 1.037472778184477,
+          "projection_mm": 94.01541403476915,
+          "vertical": -0.16545238021564584
+        },
+        {
+          "call": 21,
+          "time_s": 45.43999999999492,
+          "achieved_base_rotvec": [
+            -0.026509631678329156,
+            -0.1557823771468227,
+            0.1150339452966211
+          ],
+          "achieved_base_m": [
+            -0.06149141764247902,
+            0.05455800998596118,
+            0.042925501413814585
+          ],
+          "attitude_error_deg": 6.37330896975377,
+          "remaining_mm": 0.6718956689068099,
+          "projection_mm": 92.73789930909761,
+          "vertical": -0.16507211980442338
+        }
+      ]
+    },
+    {
+      "tag": "h24",
+      "frame": "47800976e470791d1e5a79ab",
+      "archive": "68bcb8863938e6948c91225a59419f6c82e881fe66a2803bac23679e426d990e",
+      "status": "obstructed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        -3.68397470381851e-07,
+        -0.050000025093652034,
+        0.1374999908745391
+      ],
+      "base_m": [
+        -0.062023197173170404,
+        0.05497972522722615,
+        0.04299247406647695
+      ],
+      "samples": [
+        {
+          "call": 19,
+          "time_s": 42.67999999999743,
+          "achieved_base_rotvec": [
+            -0.03589531750165415,
+            -0.15544205786675336,
+            0.11325160975002077
+          ],
+          "achieved_base_m": [
+            -0.06495225573849803,
+            0.057453193784906244,
+            0.040201663059413514
+          ],
+          "attitude_error_deg": 6.525584140786909,
+          "remaining_mm": 4.741946526701634,
+          "projection_mm": 95.48735450444555,
+          "vertical": -0.2918665479077669
+        }
+      ]
+    },
+    {
+      "tag": "h25",
+      "frame": "9b32be684be79849c872272f",
+      "archive": "7e571e83336852f25d0b4878eb91774af129e88a0966160f830129ae985df028",
+      "status": "completed",
+      "dwell": {
+        "holds": 2,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "repeat_uncovered_measured_opening",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        3.826165377029955e-05,
+        -0.04999944498269358,
+        0.1375001964997448
+      ],
+      "base_m": [
+        -0.0620067394916422,
+        0.054983750335877095,
+        0.04301106202615262
+      ],
+      "samples": [
+        {
+          "call": 19,
+          "time_s": 42.91999999999721,
+          "achieved_base_rotvec": [
+            -0.02968103275027787,
+            -0.1275906888611371,
+            0.11381605956109221
+          ],
+          "achieved_base_m": [
+            -0.06417083548964121,
+            0.05858161406796829,
+            0.03453049940836756
+          ],
+          "attitude_error_deg": 4.9458241696943634,
+          "remaining_mm": 9.462974016524942,
+          "projection_mm": 93.0195255876322,
+          "vertical": -0.20861506027801655
+        },
+        {
+          "call": 20,
+          "time_s": 43.33999999999683,
+          "achieved_base_rotvec": [
+            -0.03175242263417043,
+            -0.1710523547483814,
+            0.10530579699663344
+          ],
+          "achieved_base_m": [
+            -0.06251827234545104,
+            0.055223410980541475,
+            0.04410824372554174
+          ],
+          "attitude_error_deg": 7.397898356429888,
+          "remaining_mm": 1.2340627077264583,
+          "projection_mm": 94.35648600117048,
+          "vertical": -0.21108785599116833
+        },
+        {
+          "call": 21,
+          "time_s": 43.759999999996445,
+          "achieved_base_rotvec": [
+            -0.03217648844524347,
+            -0.16632423940187716,
+            0.10398143243380167
+          ],
+          "achieved_base_m": [
+            -0.06180756742827385,
+            0.05444093451228523,
+            0.043182443152778915
+          ],
+          "attitude_error_deg": 7.171110290156148,
+          "remaining_mm": 0.6030671767985907,
+          "projection_mm": 92.9972556533592,
+          "vertical": -0.21037799634321155
+        }
+      ]
+    },
+    {
+      "tag": "h26",
+      "frame": "b892a6b50fd1501befe65132",
+      "archive": "8ebdced11a3c587efc8b9f8f732fc68741d5f97a424ba1c14de9f85c9a037491",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": false,
+        "stopped_at_dwell": true,
+        "terminal_reason": "incomplete_postgait_convergence",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        -3.9006337607557645e-05,
+        -0.05000082377070503,
+        0.13749969491150352
+      ],
+      "base_m": [
+        -0.06201383662322213,
+        0.05499830216236765,
+        0.04298221523520207
+      ],
+      "samples": [
+        {
+          "call": 22,
+          "time_s": 45.57999999999479,
+          "achieved_base_rotvec": [
+            -0.008103826386560539,
+            -0.10480783954348144,
+            0.12450489802530988
+          ],
+          "achieved_base_m": [
+            -0.06324588899146052,
+            0.056862390211675023,
+            0.03956892152264147
+          ],
+          "attitude_error_deg": 3.2573137974875004,
+          "remaining_mm": 4.079626363021276,
+          "projection_mm": 93.71525562166647,
+          "vertical": -0.09588984930279251
+        },
+        {
+          "call": 23,
+          "time_s": 45.99999999999441,
+          "achieved_base_rotvec": [
+            -0.008836543149187108,
+            -0.07055974968907205,
+            0.1251489058310375
+          ],
+          "achieved_base_m": [
+            -0.06302691708311271,
+            0.05599233777097879,
+            0.03581017379210677
+          ],
+          "attitude_error_deg": 1.4624259079201614,
+          "remaining_mm": 7.311129684999132,
+          "projection_mm": 91.32702120012311,
+          "vertical": -0.09368309736815594
+        },
+        {
+          "call": 24,
+          "time_s": 46.419999999994026,
+          "achieved_base_rotvec": [
+            -0.0165766217278879,
+            -0.06867679150126864,
+            0.13197361278761988
+          ],
+          "achieved_base_m": [
+            -0.05973213257160898,
+            0.055053849886645745,
+            0.03599480042960454
+          ],
+          "attitude_error_deg": 1.4626265916479226,
+          "remaining_mm": 7.35072952803352,
+          "projection_mm": 88.6709090255856,
+          "vertical": -0.085675577654468
+        },
+        {
+          "call": 25,
+          "time_s": 46.839999999993644,
+          "achieved_base_rotvec": [
+            -0.01875610021202575,
+            -0.08269636321951081,
+            0.1298143649993902
+          ],
+          "achieved_base_m": [
+            -0.05782993437005267,
+            0.05402749436471968,
+            0.03768839989320053
+          ],
+          "attitude_error_deg": 2.2010714381608443,
+          "remaining_mm": 6.817036505642418,
+          "projection_mm": 87.58259894990105,
+          "vertical": -0.08416349911185392
+        }
+      ]
+    },
+    {
+      "tag": "h27",
+      "frame": "0da4e5e56fc95bb28bdba300",
+      "archive": "e5e09356df37f162d87e2656bbd683599a30e7420646d0d58897f5542dfb706c",
+      "status": "obstructed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        -2.3202012488808543e-05,
+        -0.049992935878445485,
+        0.13750256660848265
+      ],
+      "base_m": [
+        -0.06199002448782927,
+        0.055017329514311104,
+        0.04299221228445942
+      ],
+      "samples": [
+        {
+          "call": 21,
+          "time_s": 55.699999999985586,
+          "achieved_base_rotvec": [
+            -0.02034708690555466,
+            -0.15159250013586917,
+            0.1162264662972698
+          ],
+          "achieved_base_m": [
+            -0.06541558853633027,
+            0.05788734283894689,
+            0.0397251635199728
+          ],
+          "attitude_error_deg": 6.055121563374033,
+          "remaining_mm": 5.535799234392723,
+          "projection_mm": 95.83133229049082,
+          "vertical": -0.2360265009552551
+        }
+      ]
+    },
+    {
+      "tag": "h29",
+      "frame": "5b1deef908af58238f59b3a9",
+      "archive": "93899eccc5df30883369cf3afee97ee9e99bbc7f9bd9262ac9f443676f92d34b",
+      "status": "completed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "raised_palm_not_reached",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        -5.475599113917776e-06,
+        -0.04998861887166616,
+        0.1375041379498127
+      ],
+      "base_m": [
+        -0.062008565503704385,
+        0.05499754258449084,
+        0.042990791035289466
+      ],
+      "samples": [
+        {
+          "call": 21,
+          "time_s": 47.53999999999301,
+          "achieved_base_rotvec": [
+            -0.0009351073123948471,
+            -0.09032074421735661,
+            0.1475985835966424
+          ],
+          "achieved_base_m": [
+            -0.062290417615190906,
+            0.05310468365203597,
+            0.03565034385115431
+          ],
+          "attitude_error_deg": 2.381275395445295,
+          "remaining_mm": 7.5858104652042,
+          "projection_mm": 89.06268039561752,
+          "vertical": 0.8904693438610948
+        }
+      ]
+    },
+    {
+      "tag": "h30",
+      "frame": "9a5fce893631af578907bc11",
+      "archive": "a618624ab8f42e2ea665eb23113eb84f954478b890ca024a944ee5b13c7a2ff4",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "repeat_uncovered_measured_opening",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        -2.3092327689026686e-05,
+        -0.04999578560398726,
+        0.1375015304954262
+      ],
+      "base_m": [
+        -0.06200780220501265,
+        0.05500080718255799,
+        0.042987715396042424
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 42.759999999997355,
+          "achieved_base_rotvec": [
+            0.00285679387289016,
+            -0.10247314633557837,
+            0.14810009335245247
+          ],
+          "achieved_base_m": [
+            -0.06399423183765536,
+            0.05184011903006733,
+            0.035428400558037934
+          ],
+          "attitude_error_deg": 3.0698776004408,
+          "remaining_mm": 8.430841779016523,
+          "projection_mm": 89.34727899484656,
+          "vertical": 0.8760701003366074
+        },
+        {
+          "call": 19,
+          "time_s": 43.17999999999697,
+          "achieved_base_rotvec": [
+            0.007307371354889799,
+            -0.08243884773947337,
+            0.1513222366927771
+          ],
+          "achieved_base_m": [
+            -0.06279882571130438,
+            0.052132327559990796,
+            0.035362560283680185
+          ],
+          "attitude_error_deg": 2.0626644344610217,
+          "remaining_mm": 8.185162430897323,
+          "projection_mm": 88.69521758213705,
+          "vertical": 0.8812675613718948
+        },
+        {
+          "call": 20,
+          "time_s": 43.59999999999659,
+          "achieved_base_rotvec": [
+            -0.0006515163989105855,
+            -0.06226941042838584,
+            0.13787889671119108
+          ],
+          "achieved_base_m": [
+            -0.06231954460542561,
+            0.051719347623318195,
+            0.031187698783383067
+          ],
+          "attitude_error_deg": 0.7039377950153093,
+          "remaining_mm": 12.251757107540849,
+          "projection_mm": 86.21154421127639,
+          "vertical": 0.890177258794313
+        },
+        {
+          "call": 21,
+          "time_s": 44.01999999999621,
+          "achieved_base_rotvec": [
+            -0.0030482658465637883,
+            -0.062747712140226,
+            0.13395787191123193
+          ],
+          "achieved_base_m": [
+            -0.06224767166211625,
+            0.051019276003958475,
+            0.030568025978815912
+          ],
+          "attitude_error_deg": 0.7771853853501961,
+          "remaining_mm": 13.044493593197815,
+          "projection_mm": 85.46612990773812,
+          "vertical": 0.8907860778338648
+        }
+      ]
+    },
+    {
+      "tag": "h31",
+      "frame": "e05497393fcb988b3c8c24c2",
+      "archive": "a79d95462d466e582526cf8586c19150d036ea1fb0fc67d3d1b4ee1906c252d1",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": false,
+        "stopped_at_dwell": true,
+        "terminal_reason": "incomplete_postgait_convergence",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        -4.01898223180118e-05,
+        -0.05000067848567921,
+        0.1374997474024948
+      ],
+      "base_m": [
+        -0.06201110444872859,
+        0.05500107068015341,
+        0.042982614498022625
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 44.5799999999957,
+          "achieved_base_rotvec": [
+            0.004893707487894252,
+            -0.09536260774957485,
+            0.15513381927065878
+          ],
+          "achieved_base_m": [
+            -0.06227725702723136,
+            0.05240012715977076,
+            0.03458586333071863
+          ],
+          "attitude_error_deg": 2.8013926062297396,
+          "remaining_mm": 8.794383125432121,
+          "projection_mm": 88.14945992741056,
+          "vertical": 0.883357121643083
+        },
+        {
+          "call": 19,
+          "time_s": 44.99999999999532,
+          "achieved_base_rotvec": [
+            0.00888142160084092,
+            -0.09662503663737317,
+            0.15441180119372724
+          ],
+          "achieved_base_m": [
+            -0.06354854337480087,
+            0.053537313695781394,
+            0.03697903719010017
+          ],
+          "attitude_error_deg": 2.8857527125711253,
+          "remaining_mm": 6.367828786399771,
+          "projection_mm": 90.76533883071717,
+          "vertical": 0.8815677121938308
+        },
+        {
+          "call": 20,
+          "time_s": 45.419999999994936,
+          "achieved_base_rotvec": [
+            0.0022284011401254803,
+            -0.07612089964795381,
+            0.13701953063985484
+          ],
+          "achieved_base_m": [
+            -0.06154408339346214,
+            0.05013243451307681,
+            0.032812765050609524
+          ],
+          "attitude_error_deg": 1.5012646034420796,
+          "remaining_mm": 11.284837817907587,
+          "projection_mm": 85.51047287501463,
+          "vertical": 0.8899885560279855
+        },
+        {
+          "call": 21,
+          "time_s": 45.83999999999455,
+          "achieved_base_rotvec": [
+            0.0023133954087468933,
+            -0.06887308289151609,
+            0.14091380050160282
+          ],
+          "achieved_base_m": [
+            -0.060995170420952344,
+            0.05032103425394962,
+            0.03253605895562647
+          ],
+          "attitude_error_deg": 1.106362802900175,
+          "remaining_mm": 11.4919704837663,
+          "projection_mm": 85.12963346722827,
+          "vertical": 0.8921850030559617
+        }
+      ]
+    },
+    {
+      "tag": "h34",
+      "frame": "89c4ad28fd0965d96987c17b",
+      "archive": "1cdec0cde15d8fe23d5fdda55ddc8386e3c3f090f62f625c02d93516f52a5ba0",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": false,
+        "stopped_at_dwell": true,
+        "terminal_reason": "incomplete_postgait_convergence",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        -6.547959146856533e-06,
+        -0.0500014379687185,
+        0.13749947693785838
+      ],
+      "base_m": [
+        -0.062017479945363004,
+        0.054986001564090656,
+        0.042992694882041646
+      ],
+      "samples": [
+        {
+          "call": 19,
+          "time_s": 44.539999999995736,
+          "achieved_base_rotvec": [
+            -0.02166645089242148,
+            -0.12993446439261172,
+            0.1301617661897676
+          ],
+          "achieved_base_m": [
+            -0.06268132493684793,
+            0.05317567159796834,
+            0.033509739271078226
+          ],
+          "attitude_error_deg": 4.759587576276358,
+          "remaining_mm": 9.677005315616103,
+          "projection_mm": 88.37859025371012,
+          "vertical": 0.3148060720654711
+        },
+        {
+          "call": 20,
+          "time_s": 44.959999999995354,
+          "achieved_base_rotvec": [
+            -0.023480533976262194,
+            -0.12463744677554853,
+            0.13199521807796777
+          ],
+          "achieved_base_m": [
+            -0.058816058108184265,
+            0.05242697450398766,
+            0.0329042247565111
+          ],
+          "attitude_error_deg": 4.490187155172187,
+          "remaining_mm": 10.889212586207792,
+          "projection_mm": 85.0915182849862,
+          "vertical": 0.31849042785391324
+        },
+        {
+          "call": 21,
+          "time_s": 45.37999999999497,
+          "achieved_base_rotvec": [
+            -0.014981756138909856,
+            -0.12596258975192465,
+            0.14205215351048164
+          ],
+          "achieved_base_m": [
+            -0.060496086814190664,
+            0.053187802602584155,
+            0.033537213853346494
+          ],
+          "attitude_error_deg": 4.440326199248204,
+          "remaining_mm": 9.744448575920295,
+          "projection_mm": 86.94692709374536,
+          "vertical": 0.3111998372023028
+        },
+        {
+          "call": 22,
+          "time_s": 45.79999999999459,
+          "achieved_base_rotvec": [
+            -0.01670814804764571,
+            -0.123417554561757,
+            0.1326797520748183
+          ],
+          "achieved_base_m": [
+            -0.062136743048034807,
+            0.05144893303940132,
+            0.033575526023909175
+          ],
+          "attitude_error_deg": 4.319169445069786,
+          "remaining_mm": 10.060225978504988,
+          "projection_mm": 87.03028368343317,
+          "vertical": 0.31311389920372756
+        }
+      ]
+    },
+    {
+      "tag": "h35",
+      "frame": "abdbc92ec89a6cd034f8045e",
+      "archive": "733212248650f58057859de60acdc3b860285d18cef1bd40654916eb33d89f68",
+      "status": "obstructed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        -5.529656291590468e-05,
+        -0.05000533370346171,
+        0.13749804923523673
+      ],
+      "base_m": [
+        -0.062014941579857305,
+        0.05500039237951016,
+        0.04297794619274889
+      ],
+      "samples": [
+        {
+          "call": 21,
+          "time_s": 48.619999999992025,
+          "achieved_base_rotvec": [
+            -0.024818002680867327,
+            -0.14602735497533775,
+            0.114164674143947
+          ],
+          "achieved_base_m": [
+            -0.06520198168314602,
+            0.058159861394976024,
+            0.04014595199702253
+          ],
+          "attitude_error_deg": 5.831679379545753,
+          "remaining_mm": 5.306567648140103,
+          "projection_mm": 96.04456120756527,
+          "vertical": -0.23000038880662052
+        }
+      ]
+    },
+    {
+      "tag": "h36",
+      "frame": "7d1fab8dc0a564e135d3fb4a",
+      "archive": "fc744a9725d213079f53fc207ccecf89e7b54504136d0202f0bb18c6d92445fd",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "repeat_uncovered_measured_opening",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        -0.6000163655258958,
+        -0.040088936025432,
+        0.07983256421689464
+      ],
+      "base_m": [
+        -0.02801631972834998,
+        0.09199563277634144,
+        0.010994970621126273
+      ],
+      "samples": [
+        {
+          "call": 19,
+          "time_s": 47.839999999992735,
+          "achieved_base_rotvec": [
+            -0.57716814823583,
+            -0.08960884845464441,
+            0.13771368036120013
+          ],
+          "achieved_base_m": [
+            -0.02952480937535324,
+            0.08353616132235342,
+            0.007284579081142481
+          ],
+          "attitude_error_deg": 4.488490508029607,
+          "remaining_mm": 9.359765150682861,
+          "projection_mm": 88.76860362570847,
+          "vertical": 0.9329568098667869
+        },
+        {
+          "call": 20,
+          "time_s": 48.25999999999235,
+          "achieved_base_rotvec": [
+            -0.5821141941173271,
+            -0.08228104701283358,
+            0.11839508587720914
+          ],
+          "achieved_base_m": [
+            -0.03028560404551546,
+            0.08211124987269411,
+            0.007505561289799898
+          ],
+          "attitude_error_deg": 3.3809148960995694,
+          "remaining_mm": 10.72504798029342,
+          "projection_mm": 87.65963282002684,
+          "vertical": 0.9324722065393186
+        },
+        {
+          "call": 21,
+          "time_s": 48.67999999999197,
+          "achieved_base_rotvec": [
+            -0.5885536378949108,
+            -0.0771149839804965,
+            0.1176637635045718
+          ],
+          "achieved_base_m": [
+            -0.027492342285710358,
+            0.08294629374584844,
+            0.006284329863731162
+          ],
+          "attitude_error_deg": 3.0561321116977695,
+          "remaining_mm": 10.215440548230438,
+          "projection_mm": 87.5060696765332,
+          "vertical": 0.9323848546415869
+        },
+        {
+          "call": 22,
+          "time_s": 49.09999999999159,
+          "achieved_base_rotvec": [
+            -0.5888449619406363,
+            -0.0772739269410577,
+            0.11742559352077281
+          ],
+          "achieved_base_m": [
+            -0.02790515688389374,
+            0.0828277004650769,
+            0.0063617324575503485
+          ],
+          "attitude_error_deg": 3.0494453993129795,
+          "remaining_mm": 10.272791048314577,
+          "projection_mm": 87.5216339410006,
+          "vertical": 0.9322587674665115
+        }
+      ]
+    },
+    {
+      "tag": "h39",
+      "frame": "321b79b022ce86ebb887a2d0",
+      "archive": "fc67805b7e981afa3b8cf8e5e4d27577dad3f8994e72ce94a69cd062391524f7",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "repeat_uncovered_measured_opening",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        -0.6000017839906654,
+        -0.040190302042916404,
+        0.07989116865910112
+      ],
+      "base_m": [
+        -0.04002949539141602,
+        0.08898729850654286,
+        0.004990010342274815
+      ],
+      "samples": [
+        {
+          "call": 20,
+          "time_s": 45.619999999994754,
+          "achieved_base_rotvec": [
+            -0.5858216815517578,
+            -0.07207295229288795,
+            0.13529887511755426
+          ],
+          "achieved_base_m": [
+            -0.0410630130870548,
+            0.08093642354404895,
+            0.002783833427557597
+          ],
+          "attitude_error_deg": 3.694726372180978,
+          "remaining_mm": 8.411418612097549,
+          "projection_mm": 90.68175271363174,
+          "vertical": 0.9339619564734997
+        },
+        {
+          "call": 21,
+          "time_s": 46.03999999999437,
+          "achieved_base_rotvec": [
+            -0.5839482612904796,
+            -0.06688157022255588,
+            0.12632839444080463
+          ],
+          "achieved_base_m": [
+            -0.04233329208661341,
+            0.08278152714493232,
+            0.0033459370432867555
+          ],
+          "attitude_error_deg": 3.1558268920452233,
+          "remaining_mm": 6.820707765168752,
+          "projection_mm": 92.91139666143464,
+          "vertical": 0.9350926033013047
+        },
+        {
+          "call": 22,
+          "time_s": 46.45999999999399,
+          "achieved_base_rotvec": [
+            -0.5912224639173312,
+            -0.07240313915982531,
+            0.1197708771200347
+          ],
+          "achieved_base_m": [
+            -0.04131234193255168,
+            0.08289405707278477,
+            0.004111657876305206
+          ],
+          "attitude_error_deg": 2.9345471211484813,
+          "remaining_mm": 6.288464794577853,
+          "projection_mm": 92.63470858586959,
+          "vertical": 0.9314985629364986
+        },
+        {
+          "call": 23,
+          "time_s": 46.87999999999361,
+          "achieved_base_rotvec": [
+            -0.5902225283370011,
+            -0.06647679210477295,
+            0.12129227808068418
+          ],
+          "achieved_base_m": [
+            -0.039687337435183816,
+            0.08319573004201543,
+            0.002968300310316166
+          ],
+          "attitude_error_deg": 2.821543452054432,
+          "remaining_mm": 6.143830140852193,
+          "projection_mm": 92.18530448513806,
+          "vertical": 0.9334006640273984
+        }
+      ]
+    },
+    {
+      "tag": "h40",
+      "frame": "05089799911cf7e97098436d",
+      "archive": "66557829e02aea1975bbae42c14f90cdad8172a71ae9c8395ed10bf078dc9b73",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "repeat_uncovered_measured_opening",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right"
+      ],
+      "base_rotvec": [
+        -0.6000004094109197,
+        -0.04015187050286025,
+        0.07992081081827497
+      ],
+      "base_m": [
+        -0.04002343374241209,
+        0.08898986550366957,
+        0.004992853803742837
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 42.69999999999741,
+          "achieved_base_rotvec": [
+            -0.5846602721098582,
+            -0.08382002823896686,
+            0.12789994552550174
+          ],
+          "achieved_base_m": [
+            -0.042023660523941096,
+            0.08064178155908552,
+            0.0019086370465559593
+          ],
+          "attitude_error_deg": 3.761784220012081,
+          "remaining_mm": 9.12161201371118,
+          "projection_mm": 90.76184493009472,
+          "vertical": 0.9347687709406066
+        },
+        {
+          "call": 19,
+          "time_s": 43.11999999999703,
+          "achieved_base_rotvec": [
+            -0.581100972012028,
+            -0.07055109256519754,
+            0.11440971657256492
+          ],
+          "achieved_base_m": [
+            -0.042222210720245144,
+            0.0809893180309287,
+            0.0022220227630230247
+          ],
+          "attitude_error_deg": 2.8071312756971922,
+          "remaining_mm": 8.747621660659853,
+          "projection_mm": 91.17573510110725,
+          "vertical": 0.9380856913093565
+        },
+        {
+          "call": 20,
+          "time_s": 43.539999999996645,
+          "achieved_base_rotvec": [
+            -0.5922653874845105,
+            -0.06705029446161535,
+            0.107582763674923
+          ],
+          "achieved_base_m": [
+            -0.04033479048213667,
+            0.08092884086346432,
+            0.0016404164681271113
+          ],
+          "attitude_error_deg": 2.2203695842859634,
+          "remaining_mm": 8.735897055174028,
+          "projection_mm": 90.31776527912996,
+          "vertical": 0.9361717714205744
+        },
+        {
+          "call": 21,
+          "time_s": 43.95999999999626,
+          "achieved_base_rotvec": [
+            -0.5966686096526703,
+            -0.06197329875055293,
+            0.10023996986528615
+          ],
+          "achieved_base_m": [
+            -0.038716991795856144,
+            0.08040852288713717,
+            0.0005179650969208227
+          ],
+          "attitude_error_deg": 1.692793655195564,
+          "remaining_mm": 9.765800561166463,
+          "projection_mm": 89.12377569373587,
+          "vertical": 0.935998227650771
+        }
+      ]
+    },
+    {
+      "tag": "h42",
+      "frame": "1186f2d77d86dd4015e6c13e",
+      "archive": "a12d2eb2cf625e70ba5d8bd64fb10ae6fcd8531144233c4af9782d8c47e704dc",
+      "status": "obstructed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.44001727267272167,
+        0.23984695032171796,
+        -0.24012130303459095
+      ],
+      "base_m": [
+        -0.032016841432982376,
+        0.07898872117008567,
+        -0.038009259300461146
+      ],
+      "samples": [
+        {
+          "call": 20,
+          "time_s": 46.65999999999381,
+          "achieved_base_rotvec": [
+            -0.2804617100981022,
+            0.056907815591123824,
+            0.1781537442029656
+          ],
+          "achieved_base_m": [
+            -0.03570660396617234,
+            0.06998058174661412,
+            -0.03176107721577408
+          ],
+          "attitude_error_deg": 27.57907290274736,
+          "remaining_mm": 11.567225371170034,
+          "projection_mm": 84.4184908557722,
+          "vertical": 0.9853703324716772
+        }
+      ]
+    },
+    {
+      "tag": "h44",
+      "frame": "d45a7e88ce26eb1d007308b9",
+      "archive": "a32fdaa7d18332956a5ec043f436c304d54b404743bbe139de20b2c78b7cd99c",
+      "status": "obstructed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.6000030219669721,
+        -0.0401121625570427,
+        0.07992113641270963
+      ],
+      "base_m": [
+        -0.040017461613757695,
+        0.08899251626195548,
+        0.004993477281117029
+      ],
+      "samples": [
+        {
+          "call": 19,
+          "time_s": 42.639999999997464,
+          "achieved_base_rotvec": [
+            -0.4998330843862671,
+            -0.1602940672278423,
+            0.278159465987182
+          ],
+          "achieved_base_m": [
+            -0.040101426478406095,
+            0.0784985954557209,
+            0.0034131733113393348
+          ],
+          "attitude_error_deg": 14.262850243637835,
+          "remaining_mm": 10.612576719294598,
+          "projection_mm": 88.09895929174849,
+          "vertical": 0.9366865906683067
+        }
+      ]
+    },
+    {
+      "tag": "h46",
+      "frame": "e31fb2a5bae80e2c176d6d35",
+      "archive": "d7a254ac706afcc3994dfbf27d94a99cb757e09961eb5f3c9a49a18afb4f9073",
+      "status": "obstructed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.600008801928456,
+        -0.04012880568379218,
+        0.0798693718691464
+      ],
+      "base_m": [
+        -0.04002029543504123,
+        0.08899140801370145,
+        0.0049905163090554275
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 44.759999999995536,
+          "achieved_base_rotvec": [
+            -0.5151160168751625,
+            -0.163411965621778,
+            0.2703546901727727
+          ],
+          "achieved_base_m": [
+            -0.042406113459924184,
+            0.08422323220198084,
+            0.0038408531559442657
+          ],
+          "attitude_error_deg": 13.677607638066798,
+          "remaining_mm": 5.454296800225954,
+          "projection_mm": 94.27916567626467,
+          "vertical": 0.9325511036397718
+        }
+      ]
+    },
+    {
+      "tag": "h48",
+      "frame": "0e5598c6e6dec328690cdf6a",
+      "archive": "6e6975ba340ded547a17cbe3fc513f8c693cf34985bf4a5e54a66ad2c8ef1beb",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.5300265481362993,
+        -0.0851047540982682,
+        0.23490219049764327
+      ],
+      "base_m": [
+        -0.03802028523725277,
+        0.07699260776128798,
+        0.023991587287930008
+      ],
+      "samples": [
+        {
+          "call": 19,
+          "time_s": 45.27999999999506,
+          "achieved_base_rotvec": [
+            -0.5075441591731972,
+            -0.14303128470752985,
+            0.2731395514654083
+          ],
+          "achieved_base_m": [
+            -0.03754313268300948,
+            0.0689124882820052,
+            0.017542280177054975
+          ],
+          "attitude_error_deg": 4.12083294968615,
+          "remaining_mm": 10.349375226065073,
+          "projection_mm": 80.24055017263485,
+          "vertical": 0.9404570489541134
+        },
+        {
+          "call": 20,
+          "time_s": 45.69999999999468,
+          "achieved_base_rotvec": [
+            -0.49320611247258017,
+            -0.14553450313667748,
+            0.27987045410339906
+          ],
+          "achieved_base_m": [
+            -0.038175277247776945,
+            0.07177655857643479,
+            0.019338926788910665
+          ],
+          "attitude_error_deg": 4.735815726501583,
+          "remaining_mm": 6.991311846947538,
+          "projection_mm": 83.46688607888544,
+          "vertical": 0.9418457223157094
+        },
+        {
+          "call": 21,
+          "time_s": 46.1199999999943,
+          "achieved_base_rotvec": [
+            -0.47406318322757085,
+            -0.1860545598568591,
+            0.3103740120932549
+          ],
+          "achieved_base_m": [
+            -0.03626797991533406,
+            0.07836267930192341,
+            0.025626762942380976
+          ],
+          "attitude_error_deg": 7.789164657783792,
+          "remaining_mm": 2.7607008872010965,
+          "projection_mm": 90.03306383488493,
+          "vertical": 0.9329619657527495
+        },
+        {
+          "call": 22,
+          "time_s": 46.53999999999392,
+          "achieved_base_rotvec": [
+            -0.4702649195318061,
+            -0.1899761162440582,
+            0.30976565175841864
+          ],
+          "achieved_base_m": [
+            -0.0378637401572325,
+            0.07786102944278087,
+            0.025447441872888683
+          ],
+          "attitude_error_deg": 8.022482507335923,
+          "remaining_mm": 1.7024027583126904,
+          "projection_mm": 90.23210259656557,
+          "vertical": 0.9319115564478097
+        }
+      ]
+    },
+    {
+      "tag": "h49",
+      "frame": "1d8e3f4b92e4a6644c69c906",
+      "archive": "2d48b1c4bf85c092cbdd1d0e73688ac0c857eb6b0173ad646a75751302c6a96a",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "pregrasp_reach_blocked",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.5300136239005726,
+        -0.08509279128116808,
+        0.23493568343647203
+      ],
+      "base_m": [
+        -0.04001671162138186,
+        0.08899282963930596,
+        0.004993902662311069
+      ],
+      "samples": [
+        {
+          "call": 19,
+          "time_s": 42.67999999999743,
+          "achieved_base_rotvec": [
+            -0.5136115604913722,
+            -0.12197755509110234,
+            0.2834013534694756
+          ],
+          "achieved_base_m": [
+            -0.0389701988380948,
+            0.08094146613708478,
+            0.001068220082091625
+          ],
+          "attitude_error_deg": 3.563738811816805,
+          "remaining_mm": 9.018349459358998,
+          "projection_mm": 89.74081708153471,
+          "vertical": 0.9457010045969159
+        },
+        {
+          "call": 20,
+          "time_s": 43.099999999997046,
+          "achieved_base_rotvec": [
+            -0.5040686866716475,
+            -0.12710686070897298,
+            0.28522655411082437
+          ],
+          "achieved_base_m": [
+            -0.039933909157273385,
+            0.08230973783098829,
+            0.0018680274734058032
+          ],
+          "attitude_error_deg": 3.9807974676105595,
+          "remaining_mm": 7.378459735139762,
+          "projection_mm": 91.42268951607475,
+          "vertical": 0.9455387088545731
+        },
+        {
+          "call": 21,
+          "time_s": 43.519999999996664,
+          "achieved_base_rotvec": [
+            -0.4890059387875065,
+            -0.1557990089475013,
+            0.31715484811593203
+          ],
+          "achieved_base_m": [
+            -0.03894157536132901,
+            0.08952410008629028,
+            0.005481995261279793
+          ],
+          "attitude_error_deg": 6.548237124278066,
+          "remaining_mm": 1.2947589160486168,
+          "projection_mm": 97.7721399602701,
+          "vertical": 0.9408456360090898
+        },
+        {
+          "call": 22,
+          "time_s": 43.93999999999628,
+          "achieved_base_rotvec": [
+            -0.48751474654687393,
+            -0.15697911024499286,
+            0.3212337173056334
+          ],
+          "achieved_base_m": [
+            -0.039372246260738,
+            0.09023315260228901,
+            0.005479096130051325
+          ],
+          "attitude_error_deg": 6.782815248977734,
+          "remaining_mm": 1.4795774243717932,
+          "projection_mm": 98.59421936598666,
+          "vertical": 0.9409231198523119
+        }
+      ]
+    },
+    {
+      "tag": "h51",
+      "frame": "77b579ffb914855d4f035e1c",
+      "archive": "dd916bcb9c1e13541204bd31b185ad6d6b279ebae7da6c12f01e6d6be25d1a3a",
+      "status": "obstructed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.4700320581442855,
+        -0.0500828019312275,
+        0.14486744723147363
+      ],
+      "base_m": [
+        -0.02801956755876386,
+        0.09199508628721795,
+        0.010991266206728202
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 46.79999999999368,
+          "achieved_base_rotvec": [
+            -0.38735431991512065,
+            -0.16359773666530983,
+            0.28412464907573154
+          ],
+          "achieved_base_m": [
+            -0.030063853924771247,
+            0.08332709091677919,
+            0.008238878160819042
+          ],
+          "attitude_error_deg": 11.218379652850171,
+          "remaining_mm": 9.321421052793143,
+          "projection_mm": 88.8345434771645,
+          "vertical": 0.9574219474916243
+        }
+      ]
+    },
+    {
+      "tag": "h53",
+      "frame": "ead9b4335c02cc48bfef3f26",
+      "archive": "ba797ea26d3a18cb4d0454188697a711c5690cb6666fac744b3bcae2121d00f7",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.5300494408476344,
+        -0.08510712076435825,
+        0.2348496716035819
+      ],
+      "base_m": [
+        -0.028021813296951997,
+        0.09199433546368328,
+        0.010991825241789916
+      ],
+      "samples": [
+        {
+          "call": 21,
+          "time_s": 46.43999999999401,
+          "achieved_base_rotvec": [
+            -0.5066936286059609,
+            -0.13454770124678753,
+            0.28995091843897797
+          ],
+          "achieved_base_m": [
+            -0.027312249771944415,
+            0.08283520979739191,
+            0.005984334899798886
+          ],
+          "attitude_error_deg": 4.385069584716022,
+          "remaining_mm": 10.462696731343794,
+          "projection_mm": 87.3145337812582,
+          "vertical": 0.9423081749742396
+        },
+        {
+          "call": 22,
+          "time_s": 46.859999999993626,
+          "achieved_base_rotvec": [
+            -0.48932406972205345,
+            -0.15227932559847618,
+            0.3070990730347731
+          ],
+          "achieved_base_m": [
+            -0.02799859250687147,
+            0.08744766838208637,
+            0.008660202574129817
+          ],
+          "attitude_error_deg": 6.027908650544462,
+          "remaining_mm": 5.109714768978346,
+          "projection_mm": 92.20086227239993,
+          "vertical": 0.9400763549807037
+        },
+        {
+          "call": 23,
+          "time_s": 47.279999999993244,
+          "achieved_base_rotvec": [
+            -0.47452108419324474,
+            -0.1781026007551368,
+            0.33619442464635935
+          ],
+          "achieved_base_m": [
+            -0.026523891136321687,
+            0.09372133287089485,
+            0.012369968790987807
+          ],
+          "attitude_error_deg": 8.377770250142131,
+          "remaining_mm": 2.6693764226910006,
+          "projection_mm": 98.15781523044986,
+          "vertical": 0.9353227312977828
+        },
+        {
+          "call": 24,
+          "time_s": 47.69999999999286,
+          "achieved_base_rotvec": [
+            -0.4727889212754492,
+            -0.1691218793847,
+            0.33505749109928396
+          ],
+          "achieved_base_m": [
+            -0.027755456436190328,
+            0.09332956393402028,
+            0.010686385973512721
+          ],
+          "attitude_error_deg": 8.062683499478252,
+          "remaining_mm": 1.3953760037635032,
+          "projection_mm": 97.95082345323316,
+          "vertical": 0.9383145438868074
+        }
+      ]
+    },
+    {
+      "tag": "h54",
+      "frame": "b2a1f5b5f473329587d7bfe7",
+      "archive": "b83d9115b60dbc7a714f318e7646b475af4bd1b60339547ff022127306d2511d",
+      "status": "obstructed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.5299933350473072,
+        -0.08496340945176489,
+        0.23502826183198489
+      ],
+      "base_m": [
+        -0.011994771442783055,
+        0.08700317041560869,
+        0.040994802056699024
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 52.139999999988824,
+          "achieved_base_rotvec": [
+            -0.4589417687211217,
+            -0.2209862412499708,
+            0.32155849580550333
+          ],
+          "achieved_base_m": [
+            -0.01128838788355828,
+            0.07594532874587206,
+            0.031850804694252166
+          ],
+          "attitude_error_deg": 9.950707585854865,
+          "remaining_mm": 14.366193924980319,
+          "projection_mm": 83.04151280552901,
+          "vertical": 0.9316293889121228
+        }
+      ]
+    },
+    {
+      "tag": "h55",
+      "frame": "1a0594977bf2af3eec7099ee",
+      "archive": "34838617d7f96b26aa989a41d3f8b7d19d209f03d3d73ce0fbae7291600f0487",
+      "status": "obstructed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        0.24377343429372916,
+        0.047227347149414414,
+        -0.22939934432445822
+      ],
+      "base_m": [
+        -0.042022130500020384,
+        0.06899159554073823,
+        0.03398970863338557
+      ],
+      "samples": [
+        {
+          "call": 20,
+          "time_s": 44.959999999995354,
+          "achieved_base_rotvec": [
+            0.23362480195494037,
+            -0.16488335549014835,
+            0.09074413510571032
+          ],
+          "achieved_base_m": [
+            -0.044612238201062485,
+            0.05359978841864978,
+            0.024803101955138365
+          ],
+          "attitude_error_deg": 21.952170020900798,
+          "remaining_mm": 18.111049849398217,
+          "projection_mm": 73.20390465999526,
+          "vertical": 0.7639047220058377
+        }
+      ]
+    },
+    {
+      "tag": "h57",
+      "frame": "2b490f58224cc10715248beb",
+      "archive": "de370732e4ca80a992e3ef2f8505af94b3f1ea4e163927b34ebdc7a32dce7cbc",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.5300665976031637,
+        -0.08502874470899333,
+        0.2348393380134967
+      ],
+      "base_m": [
+        -0.02800801118101908,
+        0.09199849164729301,
+        0.010992217442665354
+      ],
+      "samples": [
+        {
+          "call": 21,
+          "time_s": 45.6799999999947,
+          "achieved_base_rotvec": [
+            -0.5048808130942906,
+            -0.13876205045126738,
+            0.2957421603330103
+          ],
+          "achieved_base_m": [
+            -0.027177290168153845,
+            0.08355022859130744,
+            0.006309739843233875
+          ],
+          "attitude_error_deg": 4.803537632104177,
+          "remaining_mm": 9.694784295358204,
+          "projection_mm": 87.99171992176004,
+          "vertical": 0.9404430361609832
+        },
+        {
+          "call": 22,
+          "time_s": 46.09999999999432,
+          "achieved_base_rotvec": [
+            -0.49182543475182877,
+            -0.15424319814915088,
+            0.30137429741083466
+          ],
+          "achieved_base_m": [
+            -0.027411185442583887,
+            0.0857724741682256,
+            0.009431517528661552
+          ],
+          "attitude_error_deg": 5.8368377471413115,
+          "remaining_mm": 6.4463384051167605,
+          "projection_mm": 90.52607606553153,
+          "vertical": 0.9372025704944754
+        },
+        {
+          "call": 23,
+          "time_s": 46.519999999993935,
+          "achieved_base_rotvec": [
+            -0.4772259642590927,
+            -0.1761737330081323,
+            0.33616219348410364
+          ],
+          "achieved_base_m": [
+            -0.025939783012424708,
+            0.09338013647953769,
+            0.01212993450964854
+          ],
+          "attitude_error_deg": 8.255838628690684,
+          "remaining_mm": 2.7351252849440937,
+          "projection_mm": 97.63753823723961,
+          "vertical": 0.9338181529936369
+        },
+        {
+          "call": 24,
+          "time_s": 46.93999999999355,
+          "achieved_base_rotvec": [
+            -0.4755328597802603,
+            -0.1744096325815423,
+            0.33423610433463286
+          ],
+          "achieved_base_m": [
+            -0.02825917377380866,
+            0.09285048774953153,
+            0.011555341691664136
+          ],
+          "attitude_error_deg": 8.153976167922462,
+          "remaining_mm": 1.0517076238465075,
+          "projection_mm": 97.74000977924322,
+          "vertical": 0.9343779648676449
+        }
+      ]
+    },
+    {
+      "tag": "h61",
+      "frame": "629dfab43242d295ec2a14ac",
+      "archive": "c05326daba8437387228e7606cf9712d403f6cbaf69b25fa751d098228abb3ee",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "host_motion_declined",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.5300680697160116,
+        0.03488535828428594,
+        0.23486347788644596
+      ],
+      "base_m": [
+        -0.03502119678177665,
+        0.08499245396223301,
+        0.011991603122591395
+      ],
+      "samples": [
+        {
+          "call": 20,
+          "time_s": 48.85999999999181,
+          "achieved_base_rotvec": [
+            -0.479290064608652,
+            -0.07424374761166863,
+            0.30898401467091074
+          ],
+          "achieved_base_m": [
+            -0.03720808983964473,
+            0.0774767807935716,
+            0.006112381400772046
+          ],
+          "attitude_error_deg": 7.98863587856713,
+          "remaining_mm": 9.78943780198849,
+          "projection_mm": 85.87898534025985,
+          "vertical": 0.9627206737695626
+        },
+        {
+          "call": 21,
+          "time_s": 49.279999999991425,
+          "achieved_base_rotvec": [
+            -0.4474146123474053,
+            -0.10917346475538654,
+            0.33673233271328695
+          ],
+          "achieved_base_m": [
+            -0.03211180565992932,
+            0.08229090991246461,
+            0.011326915622147361
+          ],
+          "attitude_error_deg": 11.014541296720163,
+          "remaining_mm": 4.025506977508504,
+          "projection_mm": 89.04193236082105,
+          "vertical": 0.958001398702932
+        },
+        {
+          "call": 22,
+          "time_s": 49.69999999999104,
+          "achieved_base_rotvec": [
+            -0.44141941232990556,
+            -0.12267233435707428,
+            0.34176243663979083
+          ],
+          "achieved_base_m": [
+            -0.0341763339783634,
+            0.08405843692335122,
+            0.012455517410849678
+          ],
+          "attitude_error_deg": 11.873378705618155,
+          "remaining_mm": 1.3421614852032664,
+          "projection_mm": 91.5883477210326,
+          "vertical": 0.9549573620548742
+        },
+        {
+          "call": 23,
+          "time_s": 50.11999999999066,
+          "achieved_base_rotvec": [
+            -0.4439890105725531,
+            -0.12587198827068602,
+            0.34505344385910697
+          ],
+          "achieved_base_m": [
+            -0.03451556488230699,
+            0.08502155255062559,
+            0.012171967256231906
+          ],
+          "attitude_error_deg": 12.043505576853399,
+          "remaining_mm": 0.5376258609029438,
+          "projection_mm": 92.56282323559815,
+          "vertical": 0.9541083339910342
+        }
+      ]
+    },
+    {
+      "tag": "h63",
+      "frame": "d31356e1cfb3c9411947d0bf",
+      "archive": "5ccd1a640d787093d89076edf2b94934a9b441cee6869c29500a6cfc69a09d4a",
+      "status": "completed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "raised_palm_not_reached",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.5300718773167848,
+        0.03489017949082974,
+        0.234854168055322
+      ],
+      "base_m": [
+        -0.03502091695220887,
+        0.08499274546637355,
+        0.011990354203055675
+      ],
+      "samples": [
+        {
+          "call": 19,
+          "time_s": 50.819999999990024,
+          "achieved_base_rotvec": [
+            -0.4764231682480591,
+            -0.07762057381560683,
+            0.31146393208314477
+          ],
+          "achieved_base_m": [
+            -0.03717852641894502,
+            0.07784014345012871,
+            0.006304699162824075
+          ],
+          "attitude_error_deg": 8.268756633967897,
+          "remaining_mm": 9.388379383591742,
+          "projection_mm": 86.22587876368307,
+          "vertical": 0.963202157945821
+        }
+      ]
+    },
+    {
+      "tag": "h70",
+      "frame": "a9ebe33a6e9e33e9012da661",
+      "archive": "d8415d02e69e1082a0215e9019fd553cb2196fad55b5484d485608a95fe71e7a",
+      "status": "obstructed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.5000130279992929,
+        -0.12012084177216899,
+        0.24991589625897084
+      ],
+      "base_m": [
+        -0.01002817465219323,
+        0.05499986968577092,
+        0.07999656272424055
+      ],
+      "samples": [
+        {
+          "call": 20,
+          "time_s": 46.079999999994335,
+          "achieved_base_rotvec": [
+            -0.4485131397540998,
+            -0.2735395896523445,
+            0.2886762318644211
+          ],
+          "achieved_base_m": [
+            -0.009204358165094927,
+            0.05054605005915714,
+            0.07236529083270861
+          ],
+          "attitude_error_deg": 9.405220511959325,
+          "remaining_mm": 8.874203826446081,
+          "projection_mm": 88.74640513022753,
+          "vertical": 0.8994969913918396
+        }
+      ]
+    },
+    {
+      "tag": "h71",
+      "frame": "4ba26f860ca59dd83c57af35",
+      "archive": "ca3f99238fb4b2cd435d464edf5ec4ba9ec1c213fd6ff05a8bcc420f6b47aa21",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.5000044953811571,
+        -0.12020009925422387,
+        0.24989485936671227
+      ],
+      "base_m": [
+        -0.02804098406602407,
+        0.09198867131914427,
+        0.010990339464612923
+      ],
+      "samples": [
+        {
+          "call": 20,
+          "time_s": 47.399999999993135,
+          "achieved_base_rotvec": [
+            -0.4838655443309336,
+            -0.15643073240419628,
+            0.30082983873142605
+          ],
+          "achieved_base_m": [
+            -0.027115731913640577,
+            0.08398505759753559,
+            0.007413543125542564
+          ],
+          "attitude_error_deg": 3.6516425364975236,
+          "remaining_mm": 8.815179873456925,
+          "projection_mm": 88.51311945044277,
+          "vertical": 0.9405100975706173
+        },
+        {
+          "call": 21,
+          "time_s": 47.81999999999275,
+          "achieved_base_rotvec": [
+            -0.4780409136353133,
+            -0.16055743736224246,
+            0.3044987817668435
+          ],
+          "achieved_base_m": [
+            -0.02796434198250612,
+            0.0850164612267483,
+            0.007982423744250443
+          ],
+          "attitude_error_deg": 4.035245386507319,
+          "remaining_mm": 7.593756946484246,
+          "projection_mm": 89.80375755721994,
+          "vertical": 0.9400643355866504
+        },
+        {
+          "call": 22,
+          "time_s": 48.23999999999237,
+          "achieved_base_rotvec": [
+            -0.4606612738180163,
+            -0.18874057041824233,
+            0.33865668460896753
+          ],
+          "achieved_base_m": [
+            -0.027147897587193902,
+            0.09271947149956108,
+            0.011700190033528669
+          ],
+          "attitude_error_deg": 6.719335555543165,
+          "remaining_mm": 1.354828473481622,
+          "projection_mm": 97.30999069923486,
+          "vertical": 0.9349214055773758
+        },
+        {
+          "call": 23,
+          "time_s": 48.65999999999199,
+          "achieved_base_rotvec": [
+            -0.4605039387322611,
+            -0.1859986792048768,
+            0.34058590716447906
+          ],
+          "achieved_base_m": [
+            -0.026934966734429806,
+            0.09303485044815953,
+            0.011033290317569782
+          ],
+          "attitude_error_deg": 6.717053803913496,
+          "remaining_mm": 1.523026553788135,
+          "projection_mm": 97.47230562879736,
+          "vertical": 0.9359864037992297
+        }
+      ]
+    },
+    {
+      "tag": "h72",
+      "frame": "5056b5a04f1fcff0038edf88",
+      "archive": "de297d19e123c96970490c5c0c1cf66c710f2fdabfa13e930750aa446a042bae",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": false,
+        "stopped_at_dwell": true,
+        "terminal_reason": "incomplete_postgait_convergence",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.49999541333688946,
+        -0.12015625691180626,
+        0.2499341124516931
+      ],
+      "base_m": [
+        -0.038028423993054124,
+        0.07698825533208817,
+        0.02399265532461272
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 47.939999999992644,
+          "achieved_base_rotvec": [
+            -0.48402336674487034,
+            -0.16014115119300062,
+            0.2854929279823292
+          ],
+          "achieved_base_m": [
+            -0.03689374753787371,
+            0.07026113240527329,
+            0.018960103135446424
+          ],
+          "attitude_error_deg": 3.157509162839376,
+          "remaining_mm": 8.477514675133374,
+          "projection_mm": 81.5099529850503,
+          "vertical": 0.938156742174212
+        },
+        {
+          "call": 19,
+          "time_s": 48.35999999999226,
+          "achieved_base_rotvec": [
+            -0.4828512730150324,
+            -0.16324322461687965,
+            0.28690033077187854
+          ],
+          "achieved_base_m": [
+            -0.037603604819719104,
+            0.07120684849348344,
+            0.019807849154887286
+          ],
+          "attitude_error_deg": 3.353134462407596,
+          "remaining_mm": 7.149667058099329,
+          "projection_mm": 82.85749991458697,
+          "vertical": 0.9373921308462079
+        },
+        {
+          "call": 20,
+          "time_s": 48.77999999999188,
+          "achieved_base_rotvec": [
+            -0.4702063820884742,
+            -0.17140055341728735,
+            0.2908905217601189
+          ],
+          "achieved_base_m": [
+            -0.03825234794557634,
+            0.07350622877142259,
+            0.021883569625957285
+          ],
+          "attitude_error_deg": 4.07207295134383,
+          "remaining_mm": 4.077118270294182,
+          "projection_mm": 85.67833884020175,
+          "vertical": 0.9362711107660877
+        },
+        {
+          "call": 21,
+          "time_s": 49.1999999999915,
+          "achieved_base_rotvec": [
+            -0.4645879419254053,
+            -0.19053478917079553,
+            0.3099654588254912
+          ],
+          "achieved_base_m": [
+            -0.03704423790367557,
+            0.07736678947163639,
+            0.024213280996828592
+          ],
+          "attitude_error_deg": 5.598876167773337,
+          "remaining_mm": 1.0773049895783735,
+          "projection_mm": 89.1236174704188,
+          "vertical": 0.9317887049122359
+        }
+      ]
+    },
+    {
+      "tag": "h74",
+      "frame": "b4869112e90b030b794f6ed7",
+      "archive": "9598d947b6b6582dbf7af36bda5d6b409a9fa86044f6adfce23fd79cda4f6922",
+      "status": "completed",
+      "dwell": {
+        "holds": 1,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "pregrasp_reach_blocked",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.5000399457818667,
+        -0.12004882555964982,
+        0.24989664284302832
+      ],
+      "base_m": [
+        -0.03801247602023141,
+        0.07699628848389932,
+        0.023992149268364293
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 43.89999999999632,
+          "achieved_base_rotvec": [
+            -0.48670995720506965,
+            -0.15660851462973044,
+            0.27875012718957304
+          ],
+          "achieved_base_m": [
+            -0.03698944496491341,
+            0.0711542013374489,
+            0.019728434587052177
+          ],
+          "attitude_error_deg": 2.73919284307296,
+          "remaining_mm": 7.3045080361720895,
+          "projection_mm": 82.52839110551682,
+          "vertical": 0.9368448780603417
+        },
+        {
+          "call": 19,
+          "time_s": 44.319999999995936,
+          "achieved_base_rotvec": [
+            -0.4889440684932004,
+            -0.1573111037270744,
+            0.28076557965744137
+          ],
+          "achieved_base_m": [
+            -0.0373334237916001,
+            0.07149006696352135,
+            0.019368281296366033
+          ],
+          "attitude_error_deg": 2.807915444068067,
+          "remaining_mm": 7.2221701989882465,
+          "projection_mm": 82.86818479639011,
+          "vertical": 0.9365244872791068
+        }
+      ]
+    },
+    {
+      "tag": "h75",
+      "frame": "98129746004d1fda57b85697",
+      "archive": "6bf8d9e01d4b14700be004c9de7c54e4233e8d4448a71d1bac5cdc1886a0b763",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": false,
+        "stopped_at_dwell": true,
+        "terminal_reason": "incomplete_postgait_convergence",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.5000454795243566,
+        -0.12005361958591758,
+        0.24988326640969177
+      ],
+      "base_m": [
+        -0.038014898270512014,
+        0.0769960416989515,
+        0.023989103196576007
+      ],
+      "samples": [
+        {
+          "call": 19,
+          "time_s": 49.959999999990806,
+          "achieved_base_rotvec": [
+            -0.4877489064270756,
+            -0.15616027124169526,
+            0.28115058608473903
+          ],
+          "achieved_base_m": [
+            -0.0370731541432017,
+            0.07075254094224319,
+            0.01942628671550363
+          ],
+          "attitude_error_deg": 2.7892920846324953,
+          "remaining_mm": 7.790216809581511,
+          "projection_mm": 82.1360459968689,
+          "vertical": 0.9371866383004206
+        },
+        {
+          "call": 20,
+          "time_s": 50.379999999990424,
+          "achieved_base_rotvec": [
+            -0.48619048030887047,
+            -0.15902129187413466,
+            0.28388078199629363
+          ],
+          "achieved_base_m": [
+            -0.03725556516025481,
+            0.07157189036841764,
+            0.019825438883282493
+          ],
+          "attitude_error_deg": 3.0276158501425967,
+          "remaining_mm": 6.87997855684587,
+          "projection_mm": 83.02880993501205,
+          "vertical": 0.9366445786158738
+        },
+        {
+          "call": 21,
+          "time_s": 50.79999999999004,
+          "achieved_base_rotvec": [
+            -0.4762819151255315,
+            -0.16289503299825758,
+            0.2844864951569231
+          ],
+          "achieved_base_m": [
+            -0.03796796695830711,
+            0.07268585043538248,
+            0.020813774018307342
+          ],
+          "attitude_error_deg": 3.3900697530827872,
+          "remaining_mm": 5.353752578049945,
+          "projection_mm": 84.56050592156652,
+          "vertical": 0.9364747262432007
+        },
+        {
+          "call": 22,
+          "time_s": 51.21999999998966,
+          "achieved_base_rotvec": [
+            -0.4672155109596032,
+            -0.18924180818631003,
+            0.30671379627010464
+          ],
+          "achieved_base_m": [
+            -0.03691537711697017,
+            0.0774390870907265,
+            0.02422342475311137
+          ],
+          "attitude_error_deg": 5.390837809416092,
+          "remaining_mm": 1.2083635951634033,
+          "projection_mm": 89.13401133909771,
+          "vertical": 0.9301904717937984
+        }
+      ]
+    },
+    {
+      "tag": "h76",
+      "frame": "9c595b15cc60bba60df25514",
+      "archive": "acd28961318c64b241ddd63fc6594efcfbcb13f9e87915f04c5d11ad1e7ccf93",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.4700336418934688,
+        -0.08508114427197147,
+        0.2349033298566331
+      ],
+      "base_m": [
+        -0.03501790894971546,
+        0.0849938613732615,
+        0.011991229363674359
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 49.839999999990916,
+          "achieved_base_rotvec": [
+            -0.4529817731811939,
+            -0.12468789729699192,
+            0.2820543326174286
+          ],
+          "achieved_base_m": [
+            -0.03414317296307317,
+            0.07717220768272735,
+            0.00763797205025853
+          ],
+          "attitude_error_deg": 3.6194471548834968,
+          "remaining_mm": 8.99412467879902,
+          "projection_mm": 84.63916930494881,
+          "vertical": 0.9494871099368735
+        },
+        {
+          "call": 19,
+          "time_s": 50.259999999990534,
+          "achieved_base_rotvec": [
+            -0.4497986615043394,
+            -0.1287715219344197,
+            0.2860045470003917
+          ],
+          "achieved_base_m": [
+            -0.034693018665680794,
+            0.07800449717568604,
+            0.008202420201433022
+          ],
+          "attitude_error_deg": 3.976809375230927,
+          "remaining_mm": 7.956873786286517,
+          "projection_mm": 85.68294896676109,
+          "vertical": 0.9487851429672083
+        },
+        {
+          "call": 20,
+          "time_s": 50.67999999999015,
+          "achieved_base_rotvec": [
+            -0.427345382314058,
+            -0.16259005398830662,
+            0.322316047714627
+          ],
+          "achieved_base_m": [
+            -0.03380383839700043,
+            0.08575551207010941,
+            0.012956130025985866
+          ],
+          "attitude_error_deg": 7.04368621988771,
+          "remaining_mm": 1.727747776473144,
+          "projection_mm": 93.06834264936705,
+          "vertical": 0.9421634583365069
+        },
+        {
+          "call": 21,
+          "time_s": 51.09999999998977,
+          "achieved_base_rotvec": [
+            -0.4260903652599021,
+            -0.1657151346448666,
+            0.3259079238093409
+          ],
+          "achieved_base_m": [
+            -0.03433095393143696,
+            0.08647128460500049,
+            0.013288042929710376
+          ],
+          "attitude_error_deg": 7.321419019612195,
+          "remaining_mm": 2.082405346678486,
+          "projection_mm": 93.96663131362047,
+          "vertical": 0.9414635240032928
+        }
+      ]
+    },
+    {
+      "tag": "h78",
+      "frame": "f35e308dd962be3eb7b76d9d",
+      "archive": "0adcaaaf719b11609037d5d93dc04b5cb35aee223fa6c53fb02f06f5dbc4c631",
+      "status": "obstructed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.4700260268244578,
+        -0.11990648078833865,
+        0.05498154210795807
+      ],
+      "base_m": [
+        -0.0349842947328378,
+        0.08500741017597195,
+        0.011993303849230905
+      ],
+      "samples": [
+        {
+          "call": 19,
+          "time_s": 47.13999999999337,
+          "achieved_base_rotvec": [
+            -0.4138417581343182,
+            -0.1983703710798083,
+            0.22085406564850424
+          ],
+          "achieved_base_m": [
+            -0.03813783417313244,
+            0.0806336849379865,
+            0.011540019763716576
+          ],
+          "attitude_error_deg": 10.887079851279887,
+          "remaining_mm": 5.411076595379639,
+          "projection_mm": 89.82464878737107,
+          "vertical": 0.9434692219089895
+        }
+      ]
+    },
+    {
+      "tag": "h79",
+      "frame": "7a3ed13d9537fe2dd4cf9457",
+      "archive": "f02167b0b4370a16cceb334f259a5b264cf3a776526b94a52634a3d907be36cc",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.4700095210763595,
+        -0.08510611804570292,
+        0.23494254354790914
+      ],
+      "base_m": [
+        -0.035021915446567756,
+        0.08499194004258866,
+        0.01199314663674427
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 42.69999999999741,
+          "achieved_base_rotvec": [
+            -0.452373013651077,
+            -0.12456309837236682,
+            0.28270828312926377
+          ],
+          "achieved_base_m": [
+            -0.033978349311057185,
+            0.07719019544691356,
+            0.007645634344166769
+          ],
+          "attitude_error_deg": 3.6488404064747555,
+          "remaining_mm": 8.992058282142233,
+          "projection_mm": 84.5944185673065,
+          "vertical": 0.9508740420064958
+        },
+        {
+          "call": 19,
+          "time_s": 43.11999999999703,
+          "achieved_base_rotvec": [
+            -0.44681190896975764,
+            -0.12930347871921735,
+            0.2870418295149107
+          ],
+          "achieved_base_m": [
+            -0.034776936146045184,
+            0.0780965862656162,
+            0.00829304539314131
+          ],
+          "attitude_error_deg": 4.086221280021564,
+          "remaining_mm": 7.829218848659515,
+          "projection_mm": 85.81085645351737,
+          "vertical": 0.9502016381233405
+        },
+        {
+          "call": 20,
+          "time_s": 43.539999999996645,
+          "achieved_base_rotvec": [
+            -0.4250377214625821,
+            -0.16439874413515082,
+            0.3246873246107838
+          ],
+          "achieved_base_m": [
+            -0.033804531519690185,
+            0.08611973379207954,
+            0.013080054628112903
+          ],
+          "attitude_error_deg": 7.243970650060577,
+          "remaining_mm": 1.983761918303599,
+          "projection_mm": 93.41851094407022,
+          "vertical": 0.9432886903244854
+        },
+        {
+          "call": 21,
+          "time_s": 43.95999999999626,
+          "achieved_base_rotvec": [
+            -0.4243824599646448,
+            -0.1663855377200925,
+            0.32690901781744364
+          ],
+          "achieved_base_m": [
+            -0.034346769139596146,
+            0.08651537439871312,
+            0.01327224604012433
+          ],
+          "attitude_error_deg": 7.415116583824065,
+          "remaining_mm": 2.100659433836206,
+          "projection_mm": 94.01095079136863,
+          "vertical": 0.9428366580378328
+        }
+      ]
+    },
+    {
+      "tag": "h82",
+      "frame": "67c67107740f25497fe56b76",
+      "archive": "d59952595b88a0c56266e096ad52da4cc1dbb464044d30ac38846fef93322309",
+      "status": "obstructed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.4799486241103009,
+        -0.19013377235782095,
+        0.014948806762172497
+      ],
+      "base_m": [
+        -0.018024414876494498,
+        0.09199457608043726,
+        -0.011005382325963027
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 50.0799999999907,
+          "achieved_base_rotvec": [
+            -0.4908452290134466,
+            -0.17373022437512828,
+            0.19884584813627887
+          ],
+          "achieved_base_m": [
+            -0.023812732425602216,
+            0.08578763242618394,
+            -0.0077906204165848125
+          ],
+          "attitude_error_deg": 10.479650221478236,
+          "remaining_mm": 9.075542061517503,
+          "projection_mm": 89.06842830392311,
+          "vertical": 0.9249063708742326
+        }
+      ]
+    },
+    {
+      "tag": "h85",
+      "frame": "5201266b287baa9e87118e4d",
+      "archive": "2f9eb70bf34cb5ecf33acbec46c1e64ca8afc234b1c1574009f9bb3008421340",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.4700326630771985,
+        -0.08493696807760295,
+        0.23495745805217544
+      ],
+      "base_m": [
+        -0.037993996607581716,
+        0.0770053467249353,
+        0.023992348729449626
+      ],
+      "samples": [
+        {
+          "call": 19,
+          "time_s": 44.81999999999548,
+          "achieved_base_rotvec": [
+            -0.4520275978072769,
+            -0.12980815400498877,
+            0.27705785438371816
+          ],
+          "achieved_base_m": [
+            -0.036904862249770666,
+            0.06954564513786307,
+            0.018998754821341408
+          ],
+          "attitude_error_deg": 3.631029049101548,
+          "remaining_mm": 9.042640186175065,
+          "projection_mm": 80.90627950553773,
+          "vertical": 0.9455114936317092
+        },
+        {
+          "call": 20,
+          "time_s": 45.2399999999951,
+          "achieved_base_rotvec": [
+            -0.4494295923112922,
+            -0.13350205327877337,
+            0.28424123172293375
+          ],
+          "achieved_base_m": [
+            -0.038567444192843234,
+            0.07064910940933725,
+            0.01924154466306147
+          ],
+          "attitude_error_deg": 4.088944030297393,
+          "remaining_mm": 7.956175854168501,
+          "projection_mm": 82.63318368384935,
+          "vertical": 0.9450704203329718
+        },
+        {
+          "call": 21,
+          "time_s": 45.65999999999472,
+          "achieved_base_rotvec": [
+            -0.43069242579796607,
+            -0.16786274921402033,
+            0.31403710279623887
+          ],
+          "achieved_base_m": [
+            -0.03659027601083621,
+            0.07709377067523665,
+            0.02450731235629027
+          ],
+          "attitude_error_deg": 6.860868473939238,
+          "remaining_mm": 1.4978110180137267,
+          "projection_mm": 88.77392393023608,
+          "vertical": 0.937404144230376
+        },
+        {
+          "call": 22,
+          "time_s": 46.079999999994335,
+          "achieved_base_rotvec": [
+            -0.4297082468229819,
+            -0.17049636024254286,
+            0.3163501227197403
+          ],
+          "achieved_base_m": [
+            -0.037012128061073526,
+            0.0775548993211062,
+            0.02494056237427443
+          ],
+          "attitude_error_deg": 7.066587918462172,
+          "remaining_mm": 1.4714560866068023,
+          "projection_mm": 89.46856134294508,
+          "vertical": 0.9367446637663911
+        }
+      ]
+    },
+    {
+      "tag": "h86",
+      "frame": "9ab992d72497f3f8645c744e",
+      "archive": "9ae9d885d916f2bee87dcb302247edfc530e53a5782169a1cd78289e5bce9452",
+      "status": "obstructed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.5999937995987336,
+        0.0047136562944014825,
+        0.22502271415884736
+      ],
+      "base_m": [
+        -0.018040448434778797,
+        0.08899089488117524,
+        0.020004070798708033
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 49.23999999999146,
+          "achieved_base_rotvec": [
+            -0.5134784095122142,
+            -0.14821268997236137,
+            0.32397240536904526
+          ],
+          "achieved_base_m": [
+            -0.019111984322586026,
+            0.07848078944069317,
+            0.014335425498820801
+          ],
+          "attitude_error_deg": 11.367612221758367,
+          "remaining_mm": 11.98933046774686,
+          "projection_mm": 81.90745131017911,
+          "vertical": 0.9420390131699264
+        }
+      ]
+    },
+    {
+      "tag": "h89",
+      "frame": "fa3b22b96ac2f72e71a0dd01",
+      "archive": "595d2211c8dc840f974b88858021ac2f785bf202d2bf2dc16c7d60ee04bd0eba",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "uncovered_measured_origin",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.4700554762054542,
+        -0.08494569416038752,
+        0.2349086595527577
+      ],
+      "base_m": [
+        -0.0379977325074078,
+        0.07700461983976448,
+        0.023988765029255534
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 46.959999999993535,
+          "achieved_base_rotvec": [
+            -0.4508319537476184,
+            -0.13992503636581993,
+            0.2728573924159193
+          ],
+          "achieved_base_m": [
+            -0.036995844456009654,
+            0.06908686632939887,
+            0.017450171454385297
+          ],
+          "attitude_error_deg": 3.9367921748833035,
+          "remaining_mm": 10.31735461519937,
+          "projection_mm": 80.13236147329263,
+          "vertical": 0.9201918490691269
+        },
+        {
+          "call": 19,
+          "time_s": 47.37999999999315,
+          "achieved_base_rotvec": [
+            -0.4468996276138393,
+            -0.13967495518563963,
+            0.27916776170873714
+          ],
+          "achieved_base_m": [
+            -0.03779007191601735,
+            0.07058309680377724,
+            0.018095222442617895
+          ],
+          "attitude_error_deg": 4.196056951013833,
+          "remaining_mm": 8.718539169117895,
+          "projection_mm": 81.93669743163069,
+          "vertical": 0.9210419593314005
+        },
+        {
+          "call": 20,
+          "time_s": 47.79999999999277,
+          "achieved_base_rotvec": [
+            -0.4246966166577397,
+            -0.1831854407607516,
+            0.30947697982204825
+          ],
+          "achieved_base_m": [
+            -0.03613524252635386,
+            0.07674464498295745,
+            0.025164126682592672
+          ],
+          "attitude_error_deg": 7.441093716158603,
+          "remaining_mm": 2.2176408347235848,
+          "projection_mm": 88.45509890934592,
+          "vertical": 0.907705167335145
+        },
+        {
+          "call": 21,
+          "time_s": 48.21999999999239,
+          "achieved_base_rotvec": [
+            -0.4237205075028609,
+            -0.18594669069219183,
+            0.31016101290821907
+          ],
+          "achieved_base_m": [
+            -0.03721451238619744,
+            0.0772245041771061,
+            0.02523056187021314
+          ],
+          "attitude_error_deg": 7.599276649499569,
+          "remaining_mm": 1.4845343627849181,
+          "projection_mm": 89.34739826318537,
+          "vertical": 0.9066752528646304
+        }
+      ]
+    },
+    {
+      "tag": "h91",
+      "frame": "c0655a7c72cb39777fd0327e",
+      "archive": "3645d6834f5dfc6f310b1b3530ffb28368b327412802173ebe7286f4a517da95",
+      "status": "obstructed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.5300168776464533,
+        0.0347800908173024,
+        0.0799840902470329
+      ],
+      "base_m": [
+        -0.007039055816594223,
+        0.09499678548438781,
+        0.008003901601351211
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 47.75999999999281,
+          "achieved_base_rotvec": [
+            -0.44176083187402465,
+            -0.12167461886696981,
+            0.2694577555901619
+          ],
+          "achieved_base_m": [
+            -0.00873898582901874,
+            0.08573846299374772,
+            0.004408220542870517
+          ],
+          "attitude_error_deg": 14.79230141199331,
+          "remaining_mm": 10.076468610686499,
+          "projection_mm": 86.21641032310174,
+          "vertical": 0.9502429011861648
+        }
+      ]
+    },
+    {
+      "tag": "h94",
+      "frame": "66ab7f3c54dda396e5b6677b",
+      "archive": "c7e81af9112950659e422412884d4df0698a34b60acb058cb9cd6357fcef2fc8",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": false,
+        "stopped_at_dwell": true,
+        "terminal_reason": "unconfirmed_settled_wrist",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.500027222659826,
+        -0.1201012247669725,
+        0.24989692356764723
+      ],
+      "base_m": [
+        -0.02902193111902594,
+        0.08299424526450375,
+        0.018991649930901924
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 59.25999999998235,
+          "achieved_base_rotvec": [
+            -0.47234129064432223,
+            -0.17488361774065964,
+            0.29655574916524585
+          ],
+          "achieved_base_m": [
+            -0.028418461355270524,
+            0.0743175990366464,
+            0.013307331884387525
+          ],
+          "attitude_error_deg": 4.358277152758083,
+          "remaining_mm": 10.390372330820831,
+          "projection_mm": 80.54942721405726,
+          "vertical": 0.9457539305279452
+        },
+        {
+          "call": 19,
+          "time_s": 59.679999999981966,
+          "achieved_base_rotvec": [
+            -0.45389446195117955,
+            -0.18593784278781975,
+            0.30957802179824645
+          ],
+          "achieved_base_m": [
+            -0.028422360240970397,
+            0.07778683935645359,
+            0.015800369883272946
+          ],
+          "attitude_error_deg": 5.658769228653971,
+          "remaining_mm": 6.136842011279318,
+          "projection_mm": 84.27802189921458,
+          "vertical": 0.9446698762639124
+        },
+        {
+          "call": 20,
+          "time_s": 60.099999999981584,
+          "achieved_base_rotvec": [
+            -0.4338753266079101,
+            -0.21538888018967545,
+            0.3414949426795907
+          ],
+          "achieved_base_m": [
+            -0.027127785978717293,
+            0.08436783217239902,
+            0.020257666355193236
+          ],
+          "attitude_error_deg": 8.35365414766119,
+          "remaining_mm": 2.6603241142145784,
+          "projection_mm": 90.87351931634576,
+          "vertical": 0.9385767381062691
+        },
+        {
+          "call": 21,
+          "time_s": 60.5199999999812,
+          "achieved_base_rotvec": [
+            -0.43290144590768376,
+            -0.214599087778173,
+            0.34087653417388974
+          ],
+          "achieved_base_m": [
+            -0.02853460808460062,
+            0.08413867739008236,
+            0.019909634753418358
+          ],
+          "attitude_error_deg": 8.328162413144721,
+          "remaining_mm": 1.545931681643282,
+          "projection_mm": 91.04250735469049,
+          "vertical": 0.9388366906360269
+        }
+      ]
+    },
+    {
+      "tag": "h96",
+      "frame": "5bdae74549c7f0a06e2e3421",
+      "archive": "711e8e2cd5743eff783f9c4a628a9bebaedbe6a8f03e556cff3124fec268a430",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.46010072055926293,
+        -0.15984024065685754,
+        0.24991683498236886
+      ],
+      "base_m": [
+        -0.03797854832297,
+        0.07701325600655123,
+        0.023991420686345688
+      ],
+      "samples": [
+        {
+          "call": 19,
+          "time_s": 47.79999999999277,
+          "achieved_base_rotvec": [
+            -0.43877432163672425,
+            -0.20247609196896124,
+            0.2894737694202614
+          ],
+          "achieved_base_m": [
+            -0.036528484338208,
+            0.06940008410876207,
+            0.018725771538164494
+          ],
+          "attitude_error_deg": 3.5069633136668656,
+          "remaining_mm": 9.369638886154139,
+          "projection_mm": 80.54633799307267,
+          "vertical": 0.9295928794961265
+        },
+        {
+          "call": 20,
+          "time_s": 48.21999999999239,
+          "achieved_base_rotvec": [
+            -0.43885253353625364,
+            -0.204036306938511,
+            0.2924654205926105
+          ],
+          "achieved_base_m": [
+            -0.037740087066361845,
+            0.07084452857067307,
+            0.019592746051592197
+          ],
+          "attitude_error_deg": 3.6759290895959236,
+          "remaining_mm": 7.580131957392492,
+          "projection_mm": 82.5434431607974,
+          "vertical": 0.9292658930405229
+        },
+        {
+          "call": 21,
+          "time_s": 48.63999999999201,
+          "achieved_base_rotvec": [
+            -0.4217393225772097,
+            -0.2279574958314137,
+            0.3096881642358962
+          ],
+          "achieved_base_m": [
+            -0.036467037796893836,
+            0.0760191197638127,
+            0.02375365623510595
+          ],
+          "attitude_error_deg": 5.569860668928259,
+          "remaining_mm": 1.824692542276277,
+          "projection_mm": 87.59059446652034,
+          "vertical": 0.9226235600142372
+        },
+        {
+          "call": 22,
+          "time_s": 49.059999999991625,
+          "achieved_base_rotvec": [
+            -0.4197149342500239,
+            -0.2301287286708158,
+            0.31523252034683275
+          ],
+          "achieved_base_m": [
+            -0.03724026328038382,
+            0.07703325661799405,
+            0.023879582854708897
+          ],
+          "attitude_error_deg": 5.892369689667914,
+          "remaining_mm": 0.7469755880547674,
+          "projection_mm": 88.829856858554,
+          "vertical": 0.9223141929793135
+        }
+      ]
+    },
+    {
+      "tag": "h97",
+      "frame": "c6394ee2c45e294e5e1826aa",
+      "archive": "71e69ca47f4b5eeaaf3a9061aa40925586626237d22b13882e4c906e9f62a4c6",
+      "status": "completed",
+      "dwell": {
+        "holds": 3,
+        "following_exposure": true,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.4800182825190687,
+        -0.15013683913781697,
+        0.24988272845706555
+      ],
+      "base_m": [
+        -0.026028833664074488,
+        0.08699258999858295,
+        0.015993408124172933
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 47.2199999999933,
+          "achieved_base_rotvec": [
+            -0.45809461918387595,
+            -0.19312326783687306,
+            0.29761327554572276
+          ],
+          "achieved_base_m": [
+            -0.02518020228628115,
+            0.0793544846527686,
+            0.01151172352237275
+          ],
+          "attitude_error_deg": 3.840093003789802,
+          "remaining_mm": 8.896422053789161,
+          "projection_mm": 83.97724807421004,
+          "vertical": 0.9393807256232942
+        },
+        {
+          "call": 19,
+          "time_s": 47.63999999999292,
+          "achieved_base_rotvec": [
+            -0.45000451756717086,
+            -0.19295274636020276,
+            0.29820471549213134
+          ],
+          "achieved_base_m": [
+            -0.025801899500737007,
+            0.08070522282580865,
+            0.01189548268163337
+          ],
+          "attitude_error_deg": 4.026468608181335,
+          "remaining_mm": 7.508360540915899,
+          "projection_mm": 85.49376181045487,
+          "vertical": 0.9399415289187195
+        },
+        {
+          "call": 20,
+          "time_s": 48.059999999992534,
+          "achieved_base_rotvec": [
+            -0.43199686906297063,
+            -0.22310115007925915,
+            0.3285437443435826
+          ],
+          "achieved_base_m": [
+            -0.024088122366535465,
+            0.08752058847256702,
+            0.016888430583386606
+          ],
+          "attitude_error_deg": 6.647978284932059,
+          "remaining_mm": 2.201410441381167,
+          "projection_mm": 92.30641942215853,
+          "vertical": 0.9328211758124476
+        },
+        {
+          "call": 21,
+          "time_s": 48.47999999999215,
+          "achieved_base_rotvec": [
+            -0.4313615692221479,
+            -0.22367131908081167,
+            0.33129344018296847
+          ],
+          "achieved_base_m": [
+            -0.025212404402737854,
+            0.08812877268874968,
+            0.016708858960044003
+          ],
+          "attitude_error_deg": 6.78737080625252,
+          "remaining_mm": 1.5714126583268393,
+          "projection_mm": 93.1664905908356,
+          "vertical": 0.9328508962003766
+        }
+      ]
+    },
+    {
+      "tag": "h98",
+      "frame": "ad1f3d9410fc2405cf1c6af2",
+      "archive": "c3cfa39aa57103aeee960d326e44fa7acf8a225dfe7899011f1d165ad3951a4e",
+      "status": "obstructed",
+      "dwell": {
+        "holds": 0,
+        "following_exposure": false,
+        "stopped_at_dwell": false,
+        "terminal_reason": "motion_obstructed",
+        "scope": "next tool after real holds, not grasp confirmation"
+      },
+      "targets": [
+        "seconds",
+        "settle_s",
+        "right",
+        "left"
+      ],
+      "base_rotvec": [
+        -0.46994537979363477,
+        -0.13013312504878785,
+        -0.06512840989655651
+      ],
+      "base_m": [
+        -0.02503524354091121,
+        0.08199268203526419,
+        0.04399359809689769
+      ],
+      "samples": [
+        {
+          "call": 18,
+          "time_s": 47.8799999999927,
+          "achieved_base_rotvec": [
+            -0.3791322515868336,
+            -0.2924532184689822,
+            0.12892614357598414
+          ],
+          "achieved_base_m": [
+            -0.026344381442683067,
+            0.07051387258239397,
+            0.04072173293712877
+          ],
+          "attitude_error_deg": 15.256177804016362,
+          "remaining_mm": 12.00758136032683,
+          "projection_mm": 85.43758557880403,
+          "vertical": 0.8917677477854694
+        }
+      ]
+    }
+  ],
+  "pressure_channels": false,
+  "authorization": false
+}

@@ -1,0 +1,51 @@
+{
+  "cell_helpers": {
+    "source": "00997723517a00bfc9397f7dc3bfcdcdc882c6e2c95d19ddeb1ebe5ac52fc540",
+    "version": "rsi-cell-helpers/1"
+  },
+  "schema_version": 2,
+  "stages": [
+    {
+      "cells": [
+        {
+          "code": "# Candidate v2 computation cell. The host registered an explicit, existing feedback window.\nctx[\"inspection\"] = {\"status\": \"blocked\", \"reason\": \"entry\"}\ninfo = robo.helper_info(\"validate_call\")\nif info.get(\"available\") is False or info.get(\"effect\") != \"read_only\":\n    ctx[\"inspection\"][\"reason\"] = \"helper_unavailable\"\nelif not ctx.get(\"inspect_args\"):\n    ctx[\"inspection\"][\"reason\"] = \"evidence_required\"\nelse:\n    args = ctx[\"inspect_args\"]\n    check = robo.validate_call(\"inspect_grip\", args)\n    if not check[\"valid\"]:\n        ctx[\"inspection\"][\"reason\"] = \"schema_mismatch\"\n    else:\n        reply = robo.call(\"inspect_grip\", **args)\n        if (reply.get(\"status\") == \"completed\" and reply.get(\"evidence_ref\") and\n                reply.get(\"motion_authorized\") is False and reply.get(\"physics_advanced\") is False):\n            ctx[\"inspection\"] = dict(status=\"reported\", grip=reply[\"grip\"],\n                                     stability=reply[\"stability\"], evidence_ref=reply[\"evidence_ref\"],\n                                     missing=reply[\"missing\"])\n        else:\n            ctx[\"inspection\"][\"reason\"] = reply.get(\"reason\", \"no_evidence\")\n",
+          "id": "read_existing_window",
+          "post": {
+            "eq": [
+              {
+                "path": "ctx.inspection.status"
+              },
+              "reported"
+            ]
+          },
+          "pre": {
+            "eq": [
+              {
+                "path": "ctx.evidence_registered"
+              },
+              true
+            ]
+          }
+        }
+      ],
+      "code": "stage.run_cell('read_existing_window')",
+      "id": "agent_hand_inspection",
+      "post": {
+        "eq": [
+          {
+            "path": "ctx.inspection.status"
+          },
+          "reported"
+        ]
+      },
+      "pre": {
+        "eq": [
+          {
+            "path": "ctx.evidence_registered"
+          },
+          true
+        ]
+      }
+    }
+  ]
+}

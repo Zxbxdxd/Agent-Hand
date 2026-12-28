@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; navigate-to 'self'">
+<title>AgentHand V2 · 微波炉仿真记录</title>
+<style>
+:root{--ink:#132e3a;--mid:#496372;--line:#d7e2e4;--blue:#145877;--ok:#116452;--warn:#994816;--bg:#f4f7f7;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px/1.6 system-ui,"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:var(--ink)}
+main{max-width:1360px;margin:auto;padding:26px 34px}h1{font-size:32px;letter-spacing:-.8px;margin:8px 0}h2{font-size:18px;margin:0}h3{font-weight:600;font-size:15px;margin:18px 0 6px}p{margin:6px 0}
+header{background:#102f3d;color:white;border-top:6px solid #1e9188}
+header main{display:flex;justify-content:space-between;align-items:center;gap:22px}
+.eyebrow{letter-spacing:.13em;font-size:12px;font-weight:650;color:#9cddd8}
+.meta{font-size:13px;color:#c1d4d9;text-align:right}.muted,small{color:var(--mid);font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px}.stats article,.box{background:white;border:1px solid var(--line);border-radius:10px;padding:20px}
+.metric{font-size:31px;letter-spacing:-.04em;font-weight:700;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns: minmax(0,1.04fr) minmax(0,1fr);gap:18px}
+.ok{color:var(--ok)}.warn{color:var(--warn)}.box{min-width:0}label{font-size:13px;color:var(--mid)}select,button{color:var(--blue);font:inherit;border:1px solid #beced5;border-radius:5px;background:#fff;padding:5px 8px}
+select{font-size:13px;max-width:100%}button{cursor:pointer}a{color:var(--blue);text-underline-offset:4px}button.active{color:white;background:var(--blue);border-color:var(--blue)}
+table{border-spacing:0;width:100%;text-align:left;font-size:13px;font-variant-numeric:tabular-nums}td,th{padding:9px 6px;border-bottom:1px solid #e5ecee;vertical-align:middle}
+th{position:sticky;top:0;background:#eff4f5;color:#456070;font-weight:550;z-index:1}tr.selected td{background:#eaf5f4}tr:hover td{background:#f1f7f8}
+td:first-child{white-space:nowrap}.list{max-height:700px;overflow:auto;border:1px solid var(--line);border-radius:6px}
+.row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}.row+.list{margin-top:12px}
+.status{padding:10px 12px;background:#fff5eb;color:#854311;border-left:3px solid #df9c56;margin:12px 0}.tag{display:inline-flex;color:#17596b;background:#e8f2f6;border-radius:20px;padding:2px 10px;font-size:12px}
+.bar{display:grid;grid-template-columns:76px 1fr 75px;align-items:center;gap:10px;font-size:13px;margin:5px 0}.track{height:9px;background:#edf1f3;border-radius:3px}.fill{display:block;height:100%;border-radius:3px;background:#17747d}.num{text-align:right;font-family:ui-monospace,monospace}.diag{max-height:235px;overflow:auto}.foot{margin:22px 0 12px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--mid)}
+code{font:12px ui-monospace,monospace;overflow-wrap:anywhere}.flag{display:inline-block;color:#884110;border:1px solid #f4d7bc;background:#fff8ef;padding:1px 5px;border-radius:3px;margin:1px}
+@media(max-width:960px){.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.list{max-height:340px}.grid>.box:last-child{grid-row:1}main{padding:18px}header main{align-items:start;flex-direction:column;gap:5px}.meta{text-align:left}}
+@media(max-width:600px){.stats article,.box{padding:12px}.metric{font-size:26px}h1{font-size:25px}td,th{font-size:12px;padding:6px 4px}.stats{gap:8px}}
+.ray{padding:10px 12px;background:#f7f9fa;border:1px solid #e0e8e9;border-radius:7px;margin-top:9px}
+.ray strong{font-size:13px}.ray small{color:var(--mid)}.ray svg{width:100%;height:auto;display:block}
+.ray .dot{fill:var(--blue)}.ray .blocked{fill:var(--warn)}
+</style>
+</head>
+<body>
+<header><main><div><div class="eyebrow">RSI 3.0　/　CAM4　/　A4</div><h1>AgentHand V2 · 微波炉仿真记录</h1><div>右手抓杯、提起并持稳　→　持杯开门　→　放杯关门</div></div><div class="meta" id="meta"></div></main></header>
+<main>
+<div class="stats" id="stats"></div>
+<div class="grid">
+<section class="box"><div class="row"><h2>已归档试次</h2><label>筛选　<select id="filters"><option value="all">全部</option><option value="oven">微波炉整程</option><option value="coverage">有仅视野未通过的路径</option><option value="terminal">仅接近路径视野未通过</option><option value="motion">执行中受阻</option></select></label></div>
+<div class="list"><table><thead><tr><th>试次</th><th>本轮变化</th><th>调用</th><th>总耗时</th><th>末次结论</th></tr></thead><tbody id="runlist"></tbody></table></div>
+<p class="muted">选择试次查看原始回执。统计只包含有关闭凭据、已核验远端归档的记录。同一登记初态的多次开发试验不能代表泛化成功率。</p></section>
+<section class="box" id="detail" aria-live="polite"></section>
+</div>
+<section class="foot">
+<p>微波炉整程保留原物理、方法和计时判据。视频 16.767 秒的绑定只适用于完整任务。2.08 秒是提杯后的持稳时间。仿真阶段没有接入真机，没有读取手部压力或足底力。</p>
+<p><a href="RESULT.zh-CN.md">联调摘要</a>　<a href="STATUS.zh-CN.md">逐轮报告</a>　<a href="checks/digit-comparison.json">手指预测</a>　<a href="checks/timing-floor.json">计时下界</a>　<a href="checks/tracking-trend.json">腕部跟随</a>　<a href="checks/overview.json">计算账本</a>　<a href="checks/terminal-coverage.json">闭指覆盖</a>　<a href="checks/unladen-actions.json">空手调位</a>　<a href="checks/paired-kinematics.json">配对复核</a>　<a href="checks/reference-comparison.json">腕部轨迹重建</a>　<a href="checks/arm-comparison.json">弯腕对照</a>　<a href="checks/distance-comparison.json">距离诊断</a>　<a href="checks/h27-phase-comparison.json">离线分段证据</a></p>
+</section>
+</main>
+<script>
+const db=DASHBOARD_STATE
+const by=id=>document.getElementById(id)
+const enc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const num=(x,n=2)=>x==null?'—':x.toFixed(n)
+const row=a=>'<tr>'+a.map(x=>'<td>'+x+'</td>').join('')+'</tr>'
+const table=(names,rows)=>'<div class="diag"><table><thead><tr>'+names.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row).join('')+'</tbody></table></div>'
+const S=db.summary
+function depthLine(d){
+ const dx=360*d.behind/Math.max(40,d.behind+6)
+ const extra=num(d.behind,2)
+ return '<div class="ray"><strong>第 '+d.call+' 次调用 · 左目像素 ('+d.pixel.join(', ')+')</strong>'+
+   '<svg viewBox="0 0 490 66" role="img" aria-label="手部凸包内的点比实际深度返回远 '+extra+' 毫米">'+
+   '<path d="M14 27 H94" stroke="#226681" stroke-width="4"/><path d="M94 27 H474" stroke="#d3dbdf" stroke-width="3" stroke-dasharray="5 5"/>'+
+   '<rect x="94" y="21" width="'+dx+'" height="12" fill="#f8d5ab"/>'+
+   '<circle class="dot" cx="94" cy="27" r="5"/><circle class="blocked" cx="'+(94+dx)+'" cy="27" r="5"/>'+
+   '<text x="14" y="13" font-size="12" fill="#145877">实测返回 '+num(d.distance)+' mm</text>'+
+   '<text x="'+Math.min(325,94+dx)+'" y="54" font-size="12" fill="#994816">凸包内部点 '+num(d.point)+' mm</text></svg>'+
+   '<small>沿相机深度轴，内部点比前景返回远 '+extra+' 毫米。该像素尚未确认属于手部，无法证明这段空间可通行。</small></div>'
+}
+by('meta').innerHTML='授权内 '+S.authorization_window.total+' 轮 · 累计 '+S.simulations+' 轮<br>台北时间 '+db.timestamp+' 更新<br>授权截至 '+db.until
+const counts=[
+ ['执行前复核',S.rechecked_and_allowed+' / '+S.rechecked,'包括不接触杯子的预备动作','ok'],
+ ['动作执行完成',S.execution_complete+' / '+S.rechecked_and_allowed,'另有 '+S.execution_obstructed+' 次执行受阻',''],
+ ['右手抓杯确认',String(S.grasp_completed.length)+' 轮','按原候选、实测跟踪和执行回执核对','warn'],
+ ['微波炉整程',S.whole_oven_accepted+' / '+S.whole_oven_attempts,'计时通过 '+S.timed_oven+' 轮','warn']]
+by('stats').innerHTML=counts.map(([label,value,caption,tone])=>'<article><div>'+label+'</div><div class="metric '+tone+'">'+value+'</div><small>'+caption+'</small></article>').join('')
+const reasons={body_clearance:'本体净空',planted_ankles:'踝部约束',observed_surface:'已测桌面',wrist_position:'腕位',wrist_rotation:'腕角',bent_wrist:'弯腕',needs_shoulder_shift:'臂展',environment_clearance:'环境净空',view_coverage_insufficient:'视野不足',large_forearm_turn:'前臂转角'}
+let current=db.runs[0]?.slot
+function draw(){
+ const f=by('filters').value
+ const list=db.runs.filter(r=> f==='all'||(f==='oven'&&r.scope==='complete-oven')||(f==='coverage'&&r.preflights.some(a=>a.issues.length===1&&a.issues[0]==='view_coverage_insufficient'))||(f==='terminal'&&r.terminal.some(a=>a.only))||(f==='motion'&&r.pairs.some(a=>a.execution==='obstructed')))
+ if(!list.some(a=>a.slot===current))current=list[0]?.slot
+ by('runlist').innerHTML=list.map(r=>'<tr class="'+(r.slot===current?'selected':'')+'"><td><button data-slot="'+r.slot+'" class="'+(r.slot===current?'active':'')+'">'+r.slot+'</button></td><td>'+enc(r.summary)+'</td><td>'+r.calls+'</td><td>'+num(r.elapsed,1)+' s</td><td>'+enc(r.status)+'</td></tr>').join('')
+ by('runlist').querySelectorAll('button').forEach(b=>b.onclick=()=>{current=b.dataset.slot;draw()})
+ const r=list.find(v=>v.slot===current)
+ if(!r){by('detail').textContent='没有符合条件的记录';return}
+ let body='<div class="row"><h2>'+r.slot+' · '+enc(r.summary)+'</h2><span class="tag">'+(r.scope==='complete-oven'?'整程目标':'阶段目标')+'</span></div>'
+ body+='<div class="status">'+enc(r.status)+'　·　'+(r.accepted?'整程已接受':'整程未通过')+'　·　'+(r.timed?'计时通过':'计时未通过')+'</div>'
+ body+='<div class="row muted"><span>'+r.images+' 次曝光　'+r.calls+' 次工具调用</span><b>'+num(r.elapsed)+' 秒</b></div>'
+ body+='<h3>工具调用用时</h3>'
+ const max=Math.max(.001,...Object.values(r.payments))
+ body+=Object.entries(r.payments).map(([name,ms])=>'<div class="bar"><span>'+enc(name)+'</span><div class="track"><span class="fill" style="width:'+100*ms/max+'%"></span></div><span class="num">'+num(ms)+' s</span></div>').join('')
+ body+='<p class="muted">条形表示各类工具调用墙钟用时之和。任务总时长另计仿真推进和调用间隔，不能直接将条形相加。</p>'
+ body+='<h3>执行与复核</h3>'+(r.pairs.length?table(['调用','请求绑定','原复核','右掌变化 mm','执行'],r.pairs.map(x=>[x.call,x.bound?'匹配':'不匹配',x.feasible?'通过':'拒绝',num(x.drift,3),x.execution==='completed'?'完成':x.execution==='obstructed'?'受阻':'未确认'])):'没有进入双臂执行')
+ body+='<h3>当前帧的杯子与右手</h3>'+(r.views.length?table(['调用','观测 ID','肩杯距离 mm','曝光后右掌位移 mm'],r.views.map(x=>[x.sequence,'<code>'+x.frame+'</code>',num(x.range,1),num(x.drift,2)])):'<p class="muted">未获得可用杯子注册。</p>')
+ body+='<h3>抓杯预演</h3>'+(r.preflights.length?table(['调用','腕位误差 mm','桌面净空 mm','结果'],r.preflights.map(x=>[x.call,num(x.wrist,3),num(x.margin,2),x.feasible?'通过':x.issues.map(z=>'<span class="flag">'+enc(reasons[z]||z)+'</span>').join('')||'未确认'])):'<p class="muted">尚未提交带候选的抓杯预演。</p>')
+ if(r.terminal.length){
+  body+='<h3>右手整段可见性 · 直接请求</h3>'+table(['调用','接近视野','闭指视野','闭指环境冲突','整段预演','闭指提交'],r.terminal.map(x=>[x.call,x.approach?'完整':'未证实',x.closing?(x.proof?x.proof+' 区间':'完整'):'未证实',x.hits+' 条',x.approved?'通过':'未通过',x.sent?'已提交':'无']))
+  body+='<p class="muted">区间按各手部连杆分别计算。仅闭指可见无法证明接近已覆盖。提交后还需实际接触、提起和持稳验证。</p>'
+ }
+ if(r.origin.length){
+  body+='<h3>起点遮挡的单帧证据</h3>'+table(['调用','右手部位','左目像素','深度 mm','包内半径 mm'],r.origin.map(x=>[x.call,enc(x.link),x.pixel.join(', '),num(x.distance),num(x.interior)]))
+  body+=r.origin.map(depthLine).join('')
+  body+='<p class="muted">半径量化视线穿过手部凸包而没有充分观测的区域。这里只能判断视野受阻，不能推断已发生接触。</p>'
+ }
+ if(r.obstructions.length){
+  body+='<h3>执行中止时的腕部反馈</h3>'+table(['调用','手侧','控制周期','位置差 mm','姿态差 °'],r.obstructions.map(x=>[x.call,x.side==='right'?'右手':'左手',x.tick,num(x.mm),num(x.deg)]))
+  body+='<p class="muted">误差按最后提交的参考和编码器反馈计算。<a href="checks/'+r.slot+'-tracking.json">查看限位区间与末端误差</a></p>'
+ }
+ const base='experiments/'+r.run+'/'
+ body+='<p class="foot"><a href="'+base+'offline-audit.json">原审计</a>　<a href="'+base+'binding.json">版本绑定</a>　<a href="'+base+'vault.json">远端归档索引</a><br><code>'+enc(r.program)+'</code></p>'
+ by('detail').innerHTML=body
+}
+by('filters').onchange=draw
+draw()
+</script>
+</body>
+</html>

@@ -1,0 +1,641 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "0da4e5e56fc95bb28bdba300",
+      "depth_points": 15339,
+      "shutter_ns": 33420000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 270659,
+        "native_points": 348160,
+        "additional_measurements": 77501,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "original_id": "agent_hand-406d09c10878e0473bc7be42be33923748c3e78aefea78440ec64627a62a0f58",
+    "evaluated_id": "agent_hand-406d09c10878e0473bc7be42be33923748c3e78aefea78440ec64627a62a0f58",
+    "matched_id": true,
+    "current_approval": false,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "original_sequence": 19,
+    "expected_samples": [
+      90,
+      74
+    ],
+    "expected_trajectory": [
+      "fa62d97ddba9ce395bd34cac48bf2368426d084c0d2ae0b68e52194b40bc2d1c",
+      "b1ea0e9094a6d51f6e53ab83a41fd04c0eb49184607b20a37a4a59e489748af7"
+    ],
+    "observed_samples": [
+      145,
+      69
+    ],
+    "observed_trajectory": [
+      "5c2c1006e4be57a9adf0e9f3a1dac9cb9894e42b93cb1c619f48ace9a6ce7eb8",
+      "6b697daa64f6821c61dec78b5fab0072f9c14b87f119d6ba2c4b3538e1e3a6de"
+    ],
+    "same_trajectory": false,
+    "base": {
+      "feasible": false,
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "separation": null,
+      "visibility_evidence": [
+        {
+          "side": "right",
+          "segment": 1,
+          "section": "measured_static",
+          "first_gap": {
+            "part": "right_hand_base_link",
+            "reason": "foreground_depth",
+            "raw_interval": null,
+            "lens": "depth"
+          }
+        },
+        {
+          "side": "right",
+          "segment": 1,
+          "section": "encoder_to_plan",
+          "first_gap": {
+            "part": "right_hand_base_link",
+            "reason": "foreground_depth",
+            "raw_interval": 0,
+            "lens": "depth"
+          }
+        },
+        {
+          "side": "right",
+          "segment": 1,
+          "section": "planned_sweep",
+          "first_gap": {
+            "part": "right_hand_base_link",
+            "reason": "foreground_depth",
+            "raw_interval": 1,
+            "lens": "depth"
+          }
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "section": "planned_sweep",
+          "first_gap": {
+            "part": "right_hand_base_link",
+            "reason": "foreground_depth",
+            "raw_interval": 0,
+            "lens": "depth"
+          }
+        }
+      ],
+      "motion_type": "target",
+      "trajectory_digest": "38242ee9cb957e68ea6a639987cdb3ccee9bb038df0b26312e244fac227edb36",
+      "clearance_mm": 3.468,
+      "tilt_margin_deg": 5.808,
+      "wrist_mm": 0.175,
+      "arm_issues": [],
+      "contact_checks": 4,
+      "hits": [
+        {
+          "segment": 2,
+          "tick": 22,
+          "side": "right",
+          "link": "hand",
+          "obstacle": "cup"
+        }
+      ],
+      "visibility": "unverified",
+      "visibility_required": true,
+      "gaps": [
+        {
+          "reason": "foreground_depth",
+          "lens": "depth",
+          "first_tick": 1,
+          "last_tick": 1,
+          "box": 0,
+          "roi": [
+            340,
+            446,
+            400,
+            551
+          ],
+          "missing": 0,
+          "samples": 6466,
+          "self_returns": 4487,
+          "near_return_m": 0.33701956038810965,
+          "required_m": 0.45639,
+          "segment": 1,
+          "side": "right",
+          "link": "hand"
+        },
+        {
+          "reason": "foreground_depth",
+          "lens": "depth",
+          "first_tick": 1,
+          "last_tick": 1,
+          "box": 0,
+          "roi": [
+            257,
+            403,
+            334,
+            491
+          ],
+          "missing": 0,
+          "samples": 6942,
+          "self_returns": 0,
+          "near_return_m": 0.51288472038642,
+          "required_m": 0.5292,
+          "segment": 2,
+          "side": "right",
+          "link": "hand"
+        }
+      ],
+      "stale": false,
+      "depth_points": 15339,
+      "side": "right",
+      "elapsed_ms": 1006.456401,
+      "motion_authorized": false
+    },
+    "certified": {
+      "feasible": false,
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "separation": null,
+      "visibility_evidence": [
+        {
+          "side": "right",
+          "segment": 1,
+          "section": "measured_static",
+          "first_gap": {
+            "part": "right_hand_base_link",
+            "reason": "foreground_depth",
+            "raw_interval": null,
+            "lens": "depth"
+          }
+        },
+        {
+          "side": "right",
+          "segment": 1,
+          "section": "encoder_to_plan",
+          "first_gap": {
+            "part": "right_hand_base_link",
+            "reason": "foreground_depth",
+            "raw_interval": 0,
+            "lens": "depth"
+          }
+        },
+        {
+          "side": "right",
+          "segment": 1,
+          "section": "planned_sweep",
+          "first_gap": {
+            "part": "right_hand_base_link",
+            "reason": "foreground_depth",
+            "raw_interval": 1,
+            "lens": "depth"
+          }
+        },
+        {
+          "side": "right",
+          "segment": 2,
+          "section": "planned_sweep",
+          "first_gap": {
+            "part": "right_hand_base_link",
+            "reason": "foreground_depth",
+            "raw_interval": 0,
+            "lens": "depth"
+          }
+        }
+      ],
+      "motion_type": "target",
+      "trajectory_digest": "38242ee9cb957e68ea6a639987cdb3ccee9bb038df0b26312e244fac227edb36",
+      "clearance_mm": 3.468,
+      "tilt_margin_deg": 5.808,
+      "wrist_mm": 0.175,
+      "arm_issues": [],
+      "contact_checks": 6,
+      "hits": [
+        {
+          "segment": 2,
+          "tick": 22,
+          "side": "right",
+          "link": "hand",
+          "obstacle": "cup"
+        }
+      ],
+      "visibility": "unverified",
+      "visibility_required": true,
+      "gaps": [
+        {
+          "reason": "foreground_depth",
+          "lens": "depth",
+          "first_tick": 1,
+          "last_tick": 1,
+          "box": 0,
+          "roi": [
+            340,
+            446,
+            400,
+            551
+          ],
+          "missing": 0,
+          "samples": 6466,
+          "self_returns": 4487,
+          "near_return_m": 0.33701956038810965,
+          "required_m": 0.45639,
+          "segment": 1,
+          "side": "right",
+          "link": "hand"
+        },
+        {
+          "reason": "foreground_depth",
+          "lens": "depth",
+          "first_tick": 1,
+          "last_tick": 1,
+          "box": 0,
+          "roi": [
+            257,
+            403,
+            334,
+            491
+          ],
+          "missing": 0,
+          "samples": 6942,
+          "self_returns": 0,
+          "near_return_m": 0.51288472038642,
+          "required_m": 0.5292,
+          "segment": 2,
+          "side": "right",
+          "link": "hand"
+        }
+      ],
+      "stale": false,
+      "depth_points": 15339,
+      "side": "right",
+      "elapsed_ms": 909.203527,
+      "motion_authorized": false
+    },
+    "trace": {
+      "arrays": {
+        "arm_1": {
+          "sha256": "79003741f6cd954b5993dcb71dbe29d9ee851ee9b487fc3f562009ae63ffe410",
+          "shape": [
+            145,
+            58
+          ]
+        },
+        "arm_2": {
+          "sha256": "5a489a5ba6c5673ed2839adeaf8895751ee2ba4b8c67c9839deed93f7e977cf1",
+          "shape": [
+            69,
+            58
+          ]
+        },
+        "left_elbow_1_boxes": {
+          "sha256": "3b5ce9c7fe9c46c22dec586ee0dd2c476ce8726ddfcffa1a3a0d328e2a411ad9",
+          "shape": [
+            146,
+            1,
+            8,
+            3
+          ]
+        },
+        "left_elbow_1_pivot": {
+          "sha256": "2235c24b25bb2d1d81108ae3ff048b773d22cc3e5d0fddd99287f181565a589c",
+          "shape": [
+            145,
+            1
+          ]
+        },
+        "left_elbow_2_boxes": {
+          "sha256": "c0dc414318552577a662a54b584adc66809a949e5bd66fb64b2594023b1ea826",
+          "shape": [
+            69,
+            1,
+            8,
+            3
+          ]
+        },
+        "left_elbow_2_pivot": {
+          "sha256": "cac952d582f9f01ccd0327dac5f45222a8e0fcea27bddd04bb190b274f4c81ec",
+          "shape": [
+            68,
+            1
+          ]
+        },
+        "left_forearm_1_boxes": {
+          "sha256": "6c0e9a522157804a7ce4fd41575a404fd83ad15d8370db51ee1eee02f2b1f4aa",
+          "shape": [
+            146,
+            6,
+            8,
+            3
+          ]
+        },
+        "left_forearm_1_pivot": {
+          "sha256": "8e92476feec2d9622743d61c17161f2c2d5d1208576b4017213b6f321c4031c0",
+          "shape": [
+            145,
+            6
+          ]
+        },
+        "left_forearm_2_boxes": {
+          "sha256": "49ce92618365217318056a007d87c19d6dd27ef55f44d817f6a54dc3b9eac90b",
+          "shape": [
+            69,
+            6,
+            8,
+            3
+          ]
+        },
+        "left_forearm_2_pivot": {
+          "sha256": "534455814eb9a00b3031db80f3e5e16b8881fc71556a9affa47e332a926f5ec2",
+          "shape": [
+            68,
+            6
+          ]
+        },
+        "left_hand_1_boxes": {
+          "sha256": "37c05eee9a07726172dff3bcf0895397f0e636fea12841608530f0723ec77121",
+          "shape": [
+            146,
+            17,
+            8,
+            3
+          ]
+        },
+        "left_hand_1_fingers": {
+          "sha256": "33abe50ed742cb4d5f4a1f603656d7d16d1ed1f7932fbfa25fb06ec6a176bff8",
+          "shape": [
+            145,
+            17
+          ]
+        },
+        "left_hand_1_pivot": {
+          "sha256": "2573054e90bcf226bec15b397cde585ea4246e066d2e292433e91319f817217b",
+          "shape": [
+            145,
+            17
+          ]
+        },
+        "left_hand_2_boxes": {
+          "sha256": "74a1620b18a6114d8aca423a159f25b2e4792180a7c86025976d47edb3f8ee93",
+          "shape": [
+            69,
+            17,
+            8,
+            3
+          ]
+        },
+        "left_hand_2_fingers": {
+          "sha256": "01c3739f13134d41df557aa973e4b025501b4e730bc895bf2e6d06fe31ffc5ad",
+          "shape": [
+            68,
+            17
+          ]
+        },
+        "left_hand_2_pivot": {
+          "sha256": "01c3739f13134d41df557aa973e4b025501b4e730bc895bf2e6d06fe31ffc5ad",
+          "shape": [
+            68,
+            17
+          ]
+        },
+        "right_elbow_1_boxes": {
+          "sha256": "1ea20fe4bcf74a2ff595f8b9f605ca595c52a3f28c2eaf4052e844df6663b2f6",
+          "shape": [
+            146,
+            1,
+            8,
+            3
+          ]
+        },
+        "right_elbow_1_pivot": {
+          "sha256": "92ab7ff947a4bedbe66b3aa182d9c1fa30129c9d38f9bae24a32e870198213c1",
+          "shape": [
+            145,
+            1
+          ]
+        },
+        "right_elbow_2_boxes": {
+          "sha256": "cb4761baa1449781c56828a6d64c9b776b801ffd892f4174b79048d14aef7a8d",
+          "shape": [
+            69,
+            1,
+            8,
+            3
+          ]
+        },
+        "right_elbow_2_pivot": {
+          "sha256": "fc1c34a55e5af3598d4c12169d6a3b42f0021b2ab6cbc9fb6bc555c6b8d3e16b",
+          "shape": [
+            68,
+            1
+          ]
+        },
+        "right_forearm_1_boxes": {
+          "sha256": "f8a81d7c7adee08513ed2fa743b5fb1a0783bd1c153a3f5bce29c8a9a51afc2b",
+          "shape": [
+            146,
+            6,
+            8,
+            3
+          ]
+        },
+        "right_forearm_1_pivot": {
+          "sha256": "fb6cd7f0eb221aea0bb0581205265e6426f20b65c743e8cebc390da947bd636c",
+          "shape": [
+            145,
+            6
+          ]
+        },
+        "right_forearm_2_boxes": {
+          "sha256": "da38e0a547a5715a39b798ea352e9952d5ca906d507f743782f65b6c828ac4b1",
+          "shape": [
+            69,
+            6,
+            8,
+            3
+          ]
+        },
+        "right_forearm_2_pivot": {
+          "sha256": "721e560793d88dd1b44de2dfa020e0ac33f8e0b6cad7314b553e12b8e9764bb0",
+          "shape": [
+            68,
+            6
+          ]
+        },
+        "right_hand_1_boxes": {
+          "sha256": "7824b408f4fc566e1953e32d536a1783f176fd04f28a84d59a0c948b436977b3",
+          "shape": [
+            146,
+            17,
+            8,
+            3
+          ]
+        },
+        "right_hand_1_fingers": {
+          "sha256": "df160ecc7a8b6fc1696068b20c1d71a8a47e82df7bab30e3da5dce0d4922d274",
+          "shape": [
+            145,
+            17
+          ]
+        },
+        "right_hand_1_pivot": {
+          "sha256": "26b8a4409e9a462fe829deff7ad538ddcf7e6c418b76cc24362cf1ac0c6f0202",
+          "shape": [
+            145,
+            17
+          ]
+        },
+        "right_hand_2_boxes": {
+          "sha256": "85dabaea1439b763ec440fb9a4bdae00789386dab84b62b692a2bc456ed22a73",
+          "shape": [
+            69,
+            17,
+            8,
+            3
+          ]
+        },
+        "right_hand_2_fingers": {
+          "sha256": "762a17f71097367ac6fd0e2c03da21bbbeca21e377d64412e5b0a053323a1061",
+          "shape": [
+            68,
+            17
+          ]
+        },
+        "right_hand_2_pivot": {
+          "sha256": "fddb9c204b66cb04d7a635e2d0ea21934cfe96bb0e7c9440005a665402cb8bbc",
+          "shape": [
+            68,
+            17
+          ]
+        },
+        "robot_indices": {
+          "sha256": "78fbeb1f84e9cbaf1d65c3f7b60f3040ca4ef590538dd99d334134e58ca9e881",
+          "shape": [
+            58
+          ]
+        }
+      },
+      "call": 1,
+      "controller_written": false,
+      "feasible": false,
+      "file": "robot-sweep-0001.npz",
+      "frame": "0da4e5e56fc95bb28bdba300",
+      "has_live_scene": false,
+      "index": 1,
+      "issues": [
+        "environment_clearance",
+        "view_coverage_insufficient"
+      ],
+      "motion_authorized": false,
+      "optical": [
+        {
+          "broad": {
+            "box": 0,
+            "first_tick": 1,
+            "last_tick": 1,
+            "lens": "depth",
+            "missing": 0,
+            "near_return_m": 0.33701956038810965,
+            "reason": "foreground_depth",
+            "required_m": 0.45639,
+            "roi": [
+              340,
+              446,
+              400,
+              551
+            ],
+            "samples": 6466,
+            "self_returns": 4487
+          },
+          "certificate": {
+            "candidate_exemption": false,
+            "certified": false,
+            "checked": 1,
+            "elapsed_ms": 78.34598701447248,
+            "intervals": 145,
+            "link": "right_hand_base_link",
+            "motion_authorized": false,
+            "reason": "foreground_depth",
+            "reserve_m": 1e-05,
+            "self_exemption": false,
+            "side": "right",
+            "tick": 1,
+            "total": 2465,
+            "unknown_is_obstacle": true,
+            "version": "strict-native-hull/1"
+          },
+          "frame_id": "0da4e5e56fc95bb28bdba300",
+          "motion_authorized": false,
+          "segment": 1,
+          "side": "right",
+          "stage": "optical_bound"
+        },
+        {
+          "broad": {
+            "box": 0,
+            "first_tick": 1,
+            "last_tick": 1,
+            "lens": "depth",
+            "missing": 0,
+            "near_return_m": 0.51288472038642,
+            "reason": "foreground_depth",
+            "required_m": 0.5292,
+            "roi": [
+              257,
+              403,
+              334,
+              491
+            ],
+            "samples": 6942,
+            "self_returns": 0
+          },
+          "certificate": {
+            "candidate_exemption": false,
+            "certified": false,
+            "checked": 22,
+            "elapsed_ms": 79.06799193006009,
+            "intervals": 68,
+            "link": "right_thumb_touch_link",
+            "motion_authorized": false,
+            "reason": "foreground_depth",
+            "reserve_m": 1e-05,
+            "self_exemption": false,
+            "side": "right",
+            "tick": 68,
+            "total": 1156,
+            "unknown_is_obstacle": true,
+            "version": "strict-native-hull/1"
+          },
+          "frame_id": "0da4e5e56fc95bb28bdba300",
+          "motion_authorized": false,
+          "segment": 2,
+          "side": "right",
+          "stage": "optical_bound"
+        }
+      ],
+      "phase": "planned_reference_only",
+      "segments": 2
+    },
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38778147803136,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6434343,
+  "source_sha256": "de7f38b4d0bb3be65ebbdae4b9d7c599b27dba12e6182c73265033c02c4999d9",
+  "scratch_removed": true
+}

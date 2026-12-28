@@ -1,0 +1,721 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "c133d45372a1806854648802",
+      "depth_points": 15591,
+      "shutter_ns": 30800000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 272887,
+        "native_points": 348160,
+        "additional_measurements": 75273,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "results": [
+      {
+        "request": 10,
+        "raw": [
+          "agent_hand-8edef8a68f65f52865d4092e1a2d044c86a2da75c07f0093e60147f2ede566a0",
+          "agent_hand-12baece4dfb1617a40de2fb5a31aa6aa6822126ea1553848fc6bd888a361e74f",
+          "agent_hand-8484c6005391dad8e354f811c68bcd2902f5307f287b40f4d75e89e5ea8471eb",
+          "agent_hand-431a285f5c9bf1a7277a97ec8876dea47d6344897ae11b6e418f09958acf4597"
+        ],
+        "ordered": [
+          "agent_hand-f9f666e4fb7f550b84aa68c9f9350968076afd6f4a232636d7e11a933fc4397b",
+          "agent_hand-8484c6005391dad8e354f811c68bcd2902f5307f287b40f4d75e89e5ea8471eb",
+          "agent_hand-431a285f5c9bf1a7277a97ec8876dea47d6344897ae11b6e418f09958acf4597",
+          "agent_hand-8edef8a68f65f52865d4092e1a2d044c86a2da75c07f0093e60147f2ede566a0",
+          "agent_hand-3a7fd9cc9c84c3fdedcde7ea696ddd6889f8cbf6b54339b9adf708aa9873ed83"
+        ],
+        "verification": [
+          "verified",
+          "verified",
+          "verified",
+          "verified",
+          "verified"
+        ],
+        "deadline": {
+          "elapsed_ms": 2046.038502,
+          "budget_ms": 10000.0,
+          "budget_remaining_ms": 7953.961498,
+          "deadline_exceeded": false
+        }
+      },
+      {
+        "request": 0,
+        "raw": [
+          "agent_hand-f444a7afb026edd0825fdce15b95d9087756526146b016ed5d9097a216fc6f8d",
+          "agent_hand-b9edac7b2ca91a44ee727b7b5317f14927ff92a37eccc7bb18f1180f7f51b61e",
+          "agent_hand-9f437830d67b86656556c06adaa94b50feb86a8838a42ad73f569c762ce7b994"
+        ],
+        "ordered": [
+          "agent_hand-f444a7afb026edd0825fdce15b95d9087756526146b016ed5d9097a216fc6f8d",
+          "agent_hand-d6cb4b440a3cd45691bce84693f437ad502ca2cdaaa52da6969f002138a37b59",
+          "agent_hand-9f437830d67b86656556c06adaa94b50feb86a8838a42ad73f569c762ce7b994",
+          "agent_hand-b9edac7b2ca91a44ee727b7b5317f14927ff92a37eccc7bb18f1180f7f51b61e"
+        ],
+        "verification": [
+          "verified",
+          "verified",
+          "verified",
+          "verified"
+        ],
+        "deadline": {
+          "elapsed_ms": 1515.668894,
+          "budget_ms": 10000.0,
+          "budget_remaining_ms": 8484.331106,
+          "deadline_exceeded": false
+        }
+      },
+      {
+        "request": 13,
+        "raw": [
+          "agent_hand-f7f65036764c1e814d8369124ed86a4aa7142049e3be3b8b4817a5bf887ab244"
+        ],
+        "ordered": [
+          "agent_hand-136f72525385a990a9f1646f231a5a2efc590784234d3fb1505ca73bd2907845",
+          "agent_hand-f7f65036764c1e814d8369124ed86a4aa7142049e3be3b8b4817a5bf887ab244"
+        ],
+        "verification": [
+          "verified",
+          "verified"
+        ],
+        "deadline": {
+          "elapsed_ms": 793.264654,
+          "budget_ms": 10000.0,
+          "budget_remaining_ms": 9206.735346,
+          "deadline_exceeded": false
+        }
+      },
+      {
+        "request": 23,
+        "raw": [
+          "agent_hand-4e527a05142af819900387e02b7e0108ce877ff43486fbb9100fac7e277fc5d0",
+          "agent_hand-3b81cb5db426afd7edf24eea7b32783fb8529e28b7e16fd835997aa67a26cbe9",
+          "agent_hand-f778334012cc5168df69043a9cd03a5178027a6d2bab9f5c6f4ded7b2a7334ef"
+        ],
+        "ordered": [
+          "agent_hand-0f8de96e9ea34b4b02c37c35050d7e4bdf4a1f5a09e33c3de788dea3a2196281",
+          "agent_hand-886ca54d8a174fb31590d138d04299173f45637763af1e8ff3f5e1cdd1f03f8a",
+          "agent_hand-8187d23c6803e05ee7a93854fdc66ca9173b54f06c28eef2accf1fce7eff16b7",
+          "agent_hand-f778334012cc5168df69043a9cd03a5178027a6d2bab9f5c6f4ded7b2a7334ef",
+          "agent_hand-4e527a05142af819900387e02b7e0108ce877ff43486fbb9100fac7e277fc5d0"
+        ],
+        "verification": [
+          "verified",
+          "verified",
+          "verified",
+          "verified",
+          "verified"
+        ],
+        "deadline": {
+          "elapsed_ms": 1204.024686,
+          "budget_ms": 10000.0,
+          "budget_remaining_ms": 8795.975314,
+          "deadline_exceeded": false
+        }
+      }
+    ],
+    "checks": [
+      {
+        "check": "nominal_endpoint_only",
+        "computed_ms": 1375.3442850429565,
+        "frame": "c133d45372a1806854648802",
+        "object": "cup",
+        "offered": [
+          "agent_hand-f9f666e4fb7f550b84aa68c9f9350968076afd6f4a232636d7e11a933fc4397b",
+          "agent_hand-8484c6005391dad8e354f811c68bcd2902f5307f287b40f4d75e89e5ea8471eb",
+          "agent_hand-431a285f5c9bf1a7277a97ec8876dea47d6344897ae11b6e418f09958acf4597",
+          "agent_hand-8edef8a68f65f52865d4092e1a2d044c86a2da75c07f0093e60147f2ede566a0",
+          "agent_hand-3a7fd9cc9c84c3fdedcde7ea696ddd6889f8cbf6b54339b9adf708aa9873ed83"
+        ],
+        "original_preview": true,
+        "permission": false,
+        "rank": [
+          {
+            "angle": 0.0,
+            "cost": [
+              0,
+              489.4102800234404,
+              -0.0025040926057167123,
+              36.467288940978726
+            ],
+            "flags": [],
+            "id": "agent_hand-8edef8a68f65f52865d4092e1a2d044c86a2da75c07f0093e60147f2ede566a0",
+            "lens": {
+              "behind": 46,
+              "missing": 0,
+              "other": 45,
+              "outside": 0,
+              "self_shadow": 0,
+              "target_shadow": 109,
+              "visible_contact": 63
+            },
+            "margins_m": [
+              0.0025040926057167123,
+              0.02018344103679731
+            ],
+            "minimum_m": 0.0025040926057167123,
+            "parent": null,
+            "wrist_turn_deg": 36.467288940978726
+          },
+          {
+            "angle": 0.0,
+            "cost": [
+              2,
+              0,
+              -0.0024213060497987327,
+              168.71684096363654
+            ],
+            "flags": [],
+            "id": "agent_hand-12baece4dfb1617a40de2fb5a31aa6aa6822126ea1553848fc6bd888a361e74f",
+            "margins_m": [
+              0.0024213060497987327,
+              0.01931457213741966
+            ],
+            "minimum_m": 0.0024213060497987327,
+            "parent": null,
+            "wrist_turn_deg": 168.71684096363654
+          },
+          {
+            "angle": 0.0,
+            "cost": [
+              0,
+              320.85132002979464,
+              -0.0023230559857434496,
+              26.336266732876968
+            ],
+            "flags": [],
+            "id": "agent_hand-8484c6005391dad8e354f811c68bcd2902f5307f287b40f4d75e89e5ea8471eb",
+            "lens": {
+              "behind": 38,
+              "missing": 0,
+              "other": 18,
+              "outside": 0,
+              "self_shadow": 0,
+              "target_shadow": 85,
+              "visible_contact": 47
+            },
+            "margins_m": [
+              0.0023230559857434496,
+              0.024556734291557247
+            ],
+            "minimum_m": 0.0023230559857434496,
+            "parent": null,
+            "wrist_turn_deg": 26.336266732876968
+          },
+          {
+            "angle": 0.0,
+            "cost": [
+              0,
+              445.4902526835957,
+              -0.00184711823930106,
+              27.756117074657165
+            ],
+            "flags": [],
+            "id": "agent_hand-431a285f5c9bf1a7277a97ec8876dea47d6344897ae11b6e418f09958acf4597",
+            "lens": {
+              "behind": 49,
+              "missing": 0,
+              "other": 34,
+              "outside": 0,
+              "self_shadow": 0,
+              "target_shadow": 101,
+              "visible_contact": 52
+            },
+            "margins_m": [
+              0.00184711823930106,
+              0.02194732759304152
+            ],
+            "minimum_m": 0.00184711823930106,
+            "parent": null,
+            "wrist_turn_deg": 27.756117074657165
+          },
+          {
+            "angle": -28.0,
+            "cost": [
+              0,
+              68.06129713311572,
+              -0.005335192371845432,
+              37.91399362914602
+            ],
+            "flags": [],
+            "id": "agent_hand-f9f666e4fb7f550b84aa68c9f9350968076afd6f4a232636d7e11a933fc4397b",
+            "lens": {
+              "behind": 5,
+              "missing": 0,
+              "other": 0,
+              "outside": 0,
+              "self_shadow": 0,
+              "target_shadow": 31,
+              "visible_contact": 26
+            },
+            "margins_m": [
+              0.005335192371845432,
+              0.0255099358170352
+            ],
+            "minimum_m": 0.005335192371845432,
+            "parent": "agent_hand-431a285f5c9bf1a7277a97ec8876dea47d6344897ae11b6e418f09958acf4597",
+            "wrist_turn_deg": 37.91399362914602
+          },
+          {
+            "angle": -21.0,
+            "cost": [
+              1,
+              0,
+              0,
+              33.564839576634334
+            ],
+            "flags": [],
+            "id": "agent_hand-f59abd0c64b06cff6b794bdba3ad2cf9c085b3689645d4b3ed581c2f69e6270f",
+            "margins_m": [
+              0.009343660724799918,
+              0.02976424677013928
+            ],
+            "minimum_m": 0.009343660724799918,
+            "parent": "agent_hand-431a285f5c9bf1a7277a97ec8876dea47d6344897ae11b6e418f09958acf4597",
+            "wrist_turn_deg": 33.564839576634334
+          },
+          {
+            "angle": -13.0,
+            "cost": [
+              1,
+              0,
+              0,
+              42.37445479156042
+            ],
+            "flags": [],
+            "id": "agent_hand-2cedcbff5bdd4fdd884a4b377656bad2bf8c44ec96c40ed08e309c90f5aa5b6d",
+            "margins_m": [
+              0.0016678075514754975,
+              0.019259990416819472
+            ],
+            "minimum_m": 0.0016678075514754975,
+            "parent": "agent_hand-8edef8a68f65f52865d4092e1a2d044c86a2da75c07f0093e60147f2ede566a0",
+            "wrist_turn_deg": 42.37445479156042
+          },
+          {
+            "angle": -13.0,
+            "cost": [
+              1,
+              0,
+              0,
+              29.815166896432256
+            ],
+            "flags": [],
+            "id": "agent_hand-3a7fd9cc9c84c3fdedcde7ea696ddd6889f8cbf6b54339b9adf708aa9873ed83",
+            "margins_m": [
+              0.009935352157462107,
+              0.030421243587311853
+            ],
+            "minimum_m": 0.009935352157462107,
+            "parent": "agent_hand-431a285f5c9bf1a7277a97ec8876dea47d6344897ae11b6e418f09958acf4597",
+            "wrist_turn_deg": 29.815166896432256
+          }
+        ],
+        "reasons": {
+          "finished_before_deadline": 0,
+          "new": 4,
+          "out_of_range": 12
+        }
+      },
+      {
+        "check": "nominal_endpoint_only",
+        "computed_ms": 493.8212858978659,
+        "frame": "c133d45372a1806854648802",
+        "object": "cup",
+        "offered": [
+          "agent_hand-f444a7afb026edd0825fdce15b95d9087756526146b016ed5d9097a216fc6f8d",
+          "agent_hand-d6cb4b440a3cd45691bce84693f437ad502ca2cdaaa52da6969f002138a37b59",
+          "agent_hand-9f437830d67b86656556c06adaa94b50feb86a8838a42ad73f569c762ce7b994",
+          "agent_hand-b9edac7b2ca91a44ee727b7b5317f14927ff92a37eccc7bb18f1180f7f51b61e"
+        ],
+        "original_preview": true,
+        "permission": false,
+        "rank": [
+          {
+            "angle": 0.0,
+            "cost": [
+              0,
+              226.77824316595297,
+              -0.0024134573800587145,
+              28.39609592433991
+            ],
+            "flags": [],
+            "id": "agent_hand-f444a7afb026edd0825fdce15b95d9087756526146b016ed5d9097a216fc6f8d",
+            "lens": {
+              "behind": 31,
+              "missing": 0,
+              "other": 6,
+              "outside": 0,
+              "self_shadow": 0,
+              "target_shadow": 66,
+              "visible_contact": 35
+            },
+            "margins_m": [
+              0.0024134573800587145,
+              0.026772316374059024
+            ],
+            "minimum_m": 0.0024134573800587145,
+            "parent": null,
+            "wrist_turn_deg": 28.39609592433991
+          },
+          {
+            "angle": 0.0,
+            "cost": [
+              2,
+              0,
+              -0.002401457231586579,
+              167.64738565394293
+            ],
+            "flags": [],
+            "id": "agent_hand-b9edac7b2ca91a44ee727b7b5317f14927ff92a37eccc7bb18f1180f7f51b61e",
+            "margins_m": [
+              0.002401457231586579,
+              0.019447760330397135
+            ],
+            "minimum_m": 0.002401457231586579,
+            "parent": null,
+            "wrist_turn_deg": 167.64738565394293
+          },
+          {
+            "angle": 0.0,
+            "cost": [
+              0,
+              457.0580095033745,
+              -0.0023369168784066474,
+              26.79557667416553
+            ],
+            "flags": [],
+            "id": "agent_hand-9f437830d67b86656556c06adaa94b50feb86a8838a42ad73f569c762ce7b994",
+            "lens": {
+              "behind": 75,
+              "missing": 0,
+              "other": 5,
+              "outside": 0,
+              "self_shadow": 0,
+              "target_shadow": 125,
+              "visible_contact": 50
+            },
+            "margins_m": [
+              0.0023369168784066474,
+              0.02444394145833828
+            ],
+            "minimum_m": 0.0023369168784066474,
+            "parent": null,
+            "wrist_turn_deg": 26.79557667416553
+          },
+          {
+            "angle": -8.0,
+            "cost": [
+              0,
+              294.90692977425243,
+              -0.002138310233439189,
+              30.904288387227634
+            ],
+            "flags": [],
+            "id": "agent_hand-d6cb4b440a3cd45691bce84693f437ad502ca2cdaaa52da6969f002138a37b59",
+            "lens": {
+              "behind": 44,
+              "missing": 0,
+              "other": 5,
+              "outside": 0,
+              "self_shadow": 0,
+              "target_shadow": 85,
+              "visible_contact": 41
+            },
+            "margins_m": [
+              0.002138310233439189,
+              0.024202431676747016
+            ],
+            "minimum_m": 0.002138310233439189,
+            "parent": "agent_hand-9f437830d67b86656556c06adaa94b50feb86a8838a42ad73f569c762ce7b994",
+            "wrist_turn_deg": 30.904288387227634
+          }
+        ],
+        "reasons": {
+          "finished_before_deadline": 1,
+          "new": 1,
+          "out_of_range": 23
+        }
+      },
+      {
+        "check": "nominal_endpoint_only",
+        "computed_ms": 251.6311309300363,
+        "frame": "c133d45372a1806854648802",
+        "object": "cup",
+        "offered": [
+          "agent_hand-136f72525385a990a9f1646f231a5a2efc590784234d3fb1505ca73bd2907845",
+          "agent_hand-f7f65036764c1e814d8369124ed86a4aa7142049e3be3b8b4817a5bf887ab244"
+        ],
+        "original_preview": true,
+        "permission": false,
+        "rank": [
+          {
+            "angle": 0.0,
+            "cost": [
+              0,
+              304.72631620586475,
+              -0.002058213560794886,
+              28.280702679699385
+            ],
+            "flags": [],
+            "id": "agent_hand-f7f65036764c1e814d8369124ed86a4aa7142049e3be3b8b4817a5bf887ab244",
+            "lens": {
+              "behind": 44,
+              "missing": 0,
+              "other": 4,
+              "outside": 0,
+              "self_shadow": 0,
+              "target_shadow": 100,
+              "visible_contact": 56
+            },
+            "margins_m": [
+              0.002058213560794886,
+              0.02687846399150612
+            ],
+            "minimum_m": 0.002058213560794886,
+            "parent": null,
+            "wrist_turn_deg": 28.280702679699385
+          },
+          {
+            "angle": -8.0,
+            "cost": [
+              0,
+              183.54215728113576,
+              -0.002023683059330539,
+              32.315905069190556
+            ],
+            "flags": [],
+            "id": "agent_hand-136f72525385a990a9f1646f231a5a2efc590784234d3fb1505ca73bd2907845",
+            "lens": {
+              "behind": 20,
+              "missing": 0,
+              "other": 5,
+              "outside": 0,
+              "self_shadow": 0,
+              "target_shadow": 69,
+              "visible_contact": 49
+            },
+            "margins_m": [
+              0.002023683059330539,
+              0.026809325906698322
+            ],
+            "minimum_m": 0.002023683059330539,
+            "parent": "agent_hand-f7f65036764c1e814d8369124ed86a4aa7142049e3be3b8b4817a5bf887ab244",
+            "wrist_turn_deg": 32.315905069190556
+          }
+        ],
+        "reasons": {
+          "finished_before_deadline": 1,
+          "new": 1,
+          "out_of_range": 7
+        }
+      },
+      {
+        "check": "nominal_endpoint_only",
+        "computed_ms": 731.9157699821517,
+        "frame": "c133d45372a1806854648802",
+        "object": "cup",
+        "offered": [
+          "agent_hand-0f8de96e9ea34b4b02c37c35050d7e4bdf4a1f5a09e33c3de788dea3a2196281",
+          "agent_hand-886ca54d8a174fb31590d138d04299173f45637763af1e8ff3f5e1cdd1f03f8a",
+          "agent_hand-8187d23c6803e05ee7a93854fdc66ca9173b54f06c28eef2accf1fce7eff16b7",
+          "agent_hand-f778334012cc5168df69043a9cd03a5178027a6d2bab9f5c6f4ded7b2a7334ef",
+          "agent_hand-4e527a05142af819900387e02b7e0108ce877ff43486fbb9100fac7e277fc5d0"
+        ],
+        "original_preview": true,
+        "permission": false,
+        "rank": [
+          {
+            "angle": 0.0,
+            "cost": [
+              0,
+              269.4161870759484,
+              -0.002256735018280276,
+              38.70263794655209
+            ],
+            "flags": [],
+            "id": "agent_hand-4e527a05142af819900387e02b7e0108ce877ff43486fbb9100fac7e277fc5d0",
+            "lens": {
+              "behind": 22,
+              "missing": 0,
+              "other": 17,
+              "outside": 0,
+              "self_shadow": 0,
+              "target_shadow": 96,
+              "visible_contact": 74
+            },
+            "margins_m": [
+              0.002256735018280276,
+              0.022054280604053178
+            ],
+            "minimum_m": 0.002256735018280276,
+            "parent": null,
+            "wrist_turn_deg": 38.70263794655209
+          },
+          {
+            "angle": 0.0,
+            "cost": [
+              0,
+              325.01779149375625,
+              -0.0021378272531248355,
+              37.817314430569375
+            ],
+            "flags": [],
+            "id": "agent_hand-3b81cb5db426afd7edf24eea7b32783fb8529e28b7e16fd835997aa67a26cbe9",
+            "lens": {
+              "behind": 24,
+              "missing": 0,
+              "other": 27,
+              "outside": 0,
+              "self_shadow": 0,
+              "target_shadow": 104,
+              "visible_contact": 80
+            },
+            "margins_m": [
+              0.0021378272531248355,
+              0.02164693527645395
+            ],
+            "minimum_m": 0.0021378272531248355,
+            "parent": null,
+            "wrist_turn_deg": 37.817314430569375
+          },
+          {
+            "angle": 0.0,
+            "cost": [
+              0,
+              170.1047935444023,
+              -0.0019249126253647053,
+              29.12176343200513
+            ],
+            "flags": [],
+            "id": "agent_hand-f778334012cc5168df69043a9cd03a5178027a6d2bab9f5c6f4ded7b2a7334ef",
+            "lens": {
+              "behind": 14,
+              "missing": 0,
+              "other": 6,
+              "outside": 0,
+              "self_shadow": 0,
+              "target_shadow": 77,
+              "visible_contact": 63
+            },
+            "margins_m": [
+              0.0019249126253647053,
+              0.026290251812227494
+            ],
+            "minimum_m": 0.0019249126253647053,
+            "parent": null,
+            "wrist_turn_deg": 29.12176343200513
+          },
+          {
+            "angle": -13.0,
+            "cost": [
+              0,
+              119.2708080293286,
+              -0.0036081308889083785,
+              42.824017842952465
+            ],
+            "flags": [],
+            "id": "agent_hand-0f8de96e9ea34b4b02c37c35050d7e4bdf4a1f5a09e33c3de788dea3a2196281",
+            "lens": {
+              "behind": 7,
+              "missing": 0,
+              "other": 3,
+              "outside": 0,
+              "self_shadow": 0,
+              "target_shadow": 60,
+              "visible_contact": 53
+            },
+            "margins_m": [
+              0.0036081308889083785,
+              0.023143313626581286
+            ],
+            "minimum_m": 0.0036081308889083785,
+            "parent": "agent_hand-3b81cb5db426afd7edf24eea7b32783fb8529e28b7e16fd835997aa67a26cbe9",
+            "wrist_turn_deg": 42.824017842952465
+          },
+          {
+            "angle": -8.0,
+            "cost": [
+              0,
+              151.2235674138848,
+              -0.0043082149728219665,
+              40.496816475299575
+            ],
+            "flags": [],
+            "id": "agent_hand-8187d23c6803e05ee7a93854fdc66ca9173b54f06c28eef2accf1fce7eff16b7",
+            "lens": {
+              "behind": 11,
+              "missing": 0,
+              "other": 3,
+              "outside": 0,
+              "self_shadow": 0,
+              "target_shadow": 77,
+              "visible_contact": 66
+            },
+            "margins_m": [
+              0.0043082149728219665,
+              0.023898925336483245
+            ],
+            "minimum_m": 0.0043082149728219665,
+            "parent": "agent_hand-3b81cb5db426afd7edf24eea7b32783fb8529e28b7e16fd835997aa67a26cbe9",
+            "wrist_turn_deg": 40.496816475299575
+          },
+          {
+            "angle": -8.0,
+            "cost": [
+              0,
+              120.91013476239826,
+              -0.002301386485928203,
+              33.133632805329455
+            ],
+            "flags": [],
+            "id": "agent_hand-886ca54d8a174fb31590d138d04299173f45637763af1e8ff3f5e1cdd1f03f8a",
+            "lens": {
+              "behind": 7,
+              "missing": 0,
+              "other": 5,
+              "outside": 0,
+              "self_shadow": 0,
+              "target_shadow": 58,
+              "visible_contact": 51
+            },
+            "margins_m": [
+              0.002301386485928203,
+              0.026658935660622773
+            ],
+            "minimum_m": 0.002301386485928203,
+            "parent": "agent_hand-f778334012cc5168df69043a9cd03a5178027a6d2bab9f5c6f4ded7b2a7334ef",
+            "wrist_turn_deg": 33.133632805329455
+          }
+        ],
+        "reasons": {
+          "finished_before_deadline": 1,
+          "new": 3,
+          "out_of_range": 20,
+          "same_palm": 1
+        }
+      }
+    ],
+    "elapsed_s": 5.579024759936146,
+    "physics_steps": 0,
+    "motion_authorized": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38892454400000,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6359858,
+  "source_sha256": "d995d764667a8404c78c4c130e4835ab796c0d85dddc39dce448c05b68018792",
+  "scratch_removed": true
+}

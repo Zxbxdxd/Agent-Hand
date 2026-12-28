@@ -1,0 +1,1432 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "c695d8f701d77d797a817880",
+      "depth_points": 15133,
+      "shutter_ns": 29600000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271604,
+        "native_points": 348160,
+        "additional_measurements": 76556,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "screen": "hypothesis_only",
+    "evaluation": [
+      {
+        "offset_m": [
+          0,
+          0,
+          0
+        ],
+        "shoulder_distance_m": 0.5801130385727594,
+        "queries": 13,
+        "distinct": 4,
+        "rejected": {
+          "outside_requested_patch": 143,
+          "object_penetration": 4
+        },
+        "admissible_reach": 4,
+        "under_70_deg": 0,
+        "suggestions": [
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "body",
+              "grasp_type": "tripod",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "index",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "middle",
+                    "surface": "pad"
+                  }
+                ]
+              }
+            },
+            "angle": 167.39262691387134,
+            "wrist": {
+              "wrist_reach_fraction": 0.997,
+              "straight_wrist_error_m": 0.0543,
+              "axial_roll_deg": -91.0,
+              "wrist_relative_z_m": -0.1298,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.94,
+              "straight_wrist_error_m": 0.0188,
+              "axial_roll_deg": -91.0,
+              "wrist_relative_z_m": -0.1279,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.95,
+              "straight_wrist_error_m": 0.0325,
+              "axial_roll_deg": -91.0,
+              "wrist_relative_z_m": -0.0368,
+              "flags": []
+            }
+          },
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "upper",
+              "grasp_type": "tripod",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "index",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "middle",
+                    "surface": "pad"
+                  }
+                ]
+              },
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "grip_reference": {
+                "frame": "world",
+                "palm_normal": [
+                  0.96116148086085,
+                  -0.27518831317731923,
+                  0.0
+                ],
+                "wrist_to_knuckles": [
+                  0.27518831317731923,
+                  0.96116148086085,
+                  -0.055
+                ]
+              }
+            },
+            "angle": 167.45191934770304,
+            "wrist": {
+              "wrist_reach_fraction": 0.996,
+              "straight_wrist_error_m": 0.06,
+              "axial_roll_deg": -91.3,
+              "wrist_relative_z_m": -0.1132,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.934,
+              "straight_wrist_error_m": 0.0226,
+              "axial_roll_deg": -91.3,
+              "wrist_relative_z_m": -0.1121,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.958,
+              "straight_wrist_error_m": 0.0427,
+              "axial_roll_deg": -91.3,
+              "wrist_relative_z_m": -0.0202,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "offset_m": [
+          0.034,
+          0,
+          0
+        ],
+        "shoulder_distance_m": 0.5479742988880476,
+        "queries": 13,
+        "distinct": 24,
+        "rejected": {
+          "outside_requested_patch": 105,
+          "object_penetration": 9,
+          "finger_side_instead_of_pad": 1,
+          "support_or_obstacle": 3
+        },
+        "admissible_reach": 16,
+        "under_70_deg": 14,
+        "suggestions": [
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "upper",
+              "grasp_type": "tripod",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "index",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "middle",
+                    "surface": "pad"
+                  }
+                ]
+              },
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "grip_reference": {
+                "frame": "world",
+                "palm_normal": [
+                  0.96116148086085,
+                  -0.27518831317731923,
+                  0.0
+                ],
+                "wrist_to_knuckles": [
+                  0.27518831317731923,
+                  0.96116148086085,
+                  -0.055
+                ]
+              }
+            },
+            "angle": 36.68441750614679,
+            "wrist": {
+              "wrist_reach_fraction": 0.993,
+              "straight_wrist_error_m": 0.0325,
+              "axial_roll_deg": 90.0,
+              "wrist_relative_z_m": -0.1731,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.975,
+              "straight_wrist_error_m": 0.0211,
+              "axial_roll_deg": 90.0,
+              "wrist_relative_z_m": -0.1729,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.92,
+              "straight_wrist_error_m": -0.017,
+              "axial_roll_deg": 90.0,
+              "wrist_relative_z_m": -0.0801,
+              "flags": []
+            }
+          },
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "upper",
+              "grasp_type": "tip_pinch",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "index",
+                    "surface": "pad"
+                  }
+                ]
+              },
+              "grip_reference": {
+                "frame": "pelvis",
+                "palm_normal": [
+                  0.0799146939691727,
+                  0.9968017063026194,
+                  -0.53
+                ],
+                "wrist_to_knuckles": [
+                  0.9968017063026194,
+                  -0.0799146939691727,
+                  -0.24
+                ]
+              }
+            },
+            "angle": 36.68462873119038,
+            "wrist": {
+              "wrist_reach_fraction": 0.993,
+              "straight_wrist_error_m": 0.0324,
+              "axial_roll_deg": 89.1,
+              "wrist_relative_z_m": -0.1722,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.975,
+              "straight_wrist_error_m": 0.0206,
+              "axial_roll_deg": 89.1,
+              "wrist_relative_z_m": -0.1713,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.92,
+              "straight_wrist_error_m": -0.0168,
+              "axial_roll_deg": 89.1,
+              "wrist_relative_z_m": -0.0792,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "offset_m": [
+          0.07,
+          0,
+          0
+        ],
+        "shoulder_distance_m": 0.514206050086041,
+        "queries": 13,
+        "distinct": 28,
+        "rejected": {
+          "outside_requested_patch": 95,
+          "object_penetration": 9,
+          "finger_side_instead_of_pad": 2,
+          "support_or_obstacle": 3
+        },
+        "admissible_reach": 17,
+        "under_70_deg": 15,
+        "suggestions": [
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "body",
+              "grasp_type": "tripod",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "index",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "middle",
+                    "surface": "pad"
+                  }
+                ]
+              }
+            },
+            "angle": 30.978731893315867,
+            "wrist": {
+              "wrist_reach_fraction": 0.952,
+              "straight_wrist_error_m": 0.0299,
+              "axial_roll_deg": 83.5,
+              "wrist_relative_z_m": -0.1919,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.947,
+              "straight_wrist_error_m": 0.0268,
+              "axial_roll_deg": 83.5,
+              "wrist_relative_z_m": -0.1873,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.864,
+              "straight_wrist_error_m": -0.0349,
+              "axial_roll_deg": 83.5,
+              "wrist_relative_z_m": -0.0989,
+              "flags": []
+            }
+          },
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "body",
+              "grasp_type": "tip_pinch",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "index",
+                    "surface": "pad"
+                  }
+                ]
+              },
+              "grip_reference": {
+                "frame": "pelvis",
+                "palm_normal": [
+                  0.0799146939691727,
+                  0.9968017063026194,
+                  -0.53
+                ],
+                "wrist_to_knuckles": [
+                  0.9968017063026194,
+                  -0.0799146939691727,
+                  -0.24
+                ]
+              }
+            },
+            "angle": 33.28475508198699,
+            "wrist": {
+              "wrist_reach_fraction": 0.948,
+              "straight_wrist_error_m": 0.0355,
+              "axial_roll_deg": 82.3,
+              "wrist_relative_z_m": -0.1938,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.928,
+              "straight_wrist_error_m": 0.0235,
+              "axial_roll_deg": 82.3,
+              "wrist_relative_z_m": -0.1886,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.858,
+              "straight_wrist_error_m": -0.0293,
+              "axial_roll_deg": 82.3,
+              "wrist_relative_z_m": -0.1008,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "offset_m": [
+          0.105,
+          0,
+          0
+        ],
+        "shoulder_distance_m": 0.4816858147761592,
+        "queries": 13,
+        "distinct": 26,
+        "rejected": {
+          "outside_requested_patch": 101,
+          "finger_side_instead_of_pad": 6,
+          "object_penetration": 5,
+          "support_or_obstacle": 3
+        },
+        "admissible_reach": 23,
+        "under_70_deg": 20,
+        "suggestions": [
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "body",
+              "grasp_type": "tip_pinch",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "index",
+                    "surface": "pad"
+                  }
+                ]
+              },
+              "grip_reference": {
+                "frame": "pelvis",
+                "palm_normal": [
+                  0.0799146939691727,
+                  0.9968017063026194,
+                  -0.53
+                ],
+                "wrist_to_knuckles": [
+                  0.9968017063026194,
+                  -0.0799146939691727,
+                  -0.24
+                ]
+              }
+            },
+            "angle": 28.178061771414193,
+            "wrist": {
+              "wrist_reach_fraction": 0.945,
+              "straight_wrist_error_m": 0.0493,
+              "axial_roll_deg": 83.8,
+              "wrist_relative_z_m": -0.1935,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.983,
+              "straight_wrist_error_m": 0.0711,
+              "axial_roll_deg": 83.8,
+              "wrist_relative_z_m": -0.1882,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.854,
+              "straight_wrist_error_m": -0.0112,
+              "axial_roll_deg": 83.8,
+              "wrist_relative_z_m": -0.1005,
+              "flags": []
+            }
+          },
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "body",
+              "grasp_type": "tripod",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "middle",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "ring",
+                    "surface": "pad"
+                  }
+                ]
+              },
+              "grip_reference": {
+                "frame": "pelvis",
+                "palm_normal": [
+                  0.0799146939691727,
+                  0.9968017063026194,
+                  -0.53
+                ],
+                "wrist_to_knuckles": [
+                  0.9968017063026194,
+                  -0.0799146939691727,
+                  -0.24
+                ]
+              }
+            },
+            "angle": 28.70851911906702,
+            "wrist": {
+              "wrist_reach_fraction": 0.932,
+              "straight_wrist_error_m": 0.0411,
+              "axial_roll_deg": 84.4,
+              "wrist_relative_z_m": -0.1916,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.969,
+              "straight_wrist_error_m": 0.0626,
+              "axial_roll_deg": 84.4,
+              "wrist_relative_z_m": -0.1869,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.842,
+              "straight_wrist_error_m": -0.0199,
+              "axial_roll_deg": 84.4,
+              "wrist_relative_z_m": -0.0986,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "offset_m": [
+          0.135,
+          0,
+          0
+        ],
+        "shoulder_distance_m": 0.45410488756373557,
+        "queries": 13,
+        "distinct": 26,
+        "rejected": {
+          "outside_requested_patch": 100,
+          "finger_side_instead_of_pad": 6,
+          "object_penetration": 6,
+          "support_or_obstacle": 3
+        },
+        "admissible_reach": 20,
+        "under_70_deg": 17,
+        "suggestions": [
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "body",
+              "grasp_type": "tip_pinch",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "index",
+                    "surface": "pad"
+                  }
+                ]
+              },
+              "grip_reference": {
+                "frame": "pelvis",
+                "palm_normal": [
+                  0.0799146939691727,
+                  0.9968017063026194,
+                  -0.53
+                ],
+                "wrist_to_knuckles": [
+                  0.9968017063026194,
+                  -0.0799146939691727,
+                  -0.24
+                ]
+              }
+            },
+            "angle": 28.11949699021451,
+            "wrist": {
+              "wrist_reach_fraction": 0.884,
+              "straight_wrist_error_m": 0.035,
+              "axial_roll_deg": 83.8,
+              "wrist_relative_z_m": -0.1935,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.924,
+              "straight_wrist_error_m": 0.0571,
+              "axial_roll_deg": 83.8,
+              "wrist_relative_z_m": -0.1882,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.787,
+              "straight_wrist_error_m": -0.0299,
+              "axial_roll_deg": 83.8,
+              "wrist_relative_z_m": -0.1005,
+              "flags": []
+            }
+          },
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "body",
+              "grasp_type": "tripod",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "middle",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "ring",
+                    "surface": "pad"
+                  }
+                ]
+              },
+              "grip_reference": {
+                "frame": "pelvis",
+                "palm_normal": [
+                  0.0799146939691727,
+                  0.9968017063026194,
+                  -0.53
+                ],
+                "wrist_to_knuckles": [
+                  0.9968017063026194,
+                  -0.0799146939691727,
+                  -0.24
+                ]
+              }
+            },
+            "angle": 28.63947498371053,
+            "wrist": {
+              "wrist_reach_fraction": 0.871,
+              "straight_wrist_error_m": 0.0268,
+              "axial_roll_deg": 84.3,
+              "wrist_relative_z_m": -0.1917,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.91,
+              "straight_wrist_error_m": 0.0486,
+              "axial_roll_deg": 84.3,
+              "wrist_relative_z_m": -0.1869,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.774,
+              "straight_wrist_error_m": -0.0389,
+              "axial_roll_deg": 84.3,
+              "wrist_relative_z_m": -0.0987,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "offset_m": [
+          0.157,
+          0,
+          0
+        ],
+        "shoulder_distance_m": 0.43408286504758525,
+        "queries": 13,
+        "distinct": 27,
+        "rejected": {
+          "outside_requested_patch": 101,
+          "finger_side_instead_of_pad": 6,
+          "object_penetration": 4,
+          "support_or_obstacle": 3
+        },
+        "admissible_reach": 18,
+        "under_70_deg": 15,
+        "suggestions": [
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "body",
+              "grasp_type": "tip_pinch",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "index",
+                    "surface": "pad"
+                  }
+                ]
+              },
+              "grip_reference": {
+                "frame": "pelvis",
+                "palm_normal": [
+                  0.0799146939691727,
+                  0.9968017063026194,
+                  -0.53
+                ],
+                "wrist_to_knuckles": [
+                  0.9968017063026194,
+                  -0.0799146939691727,
+                  -0.24
+                ]
+              }
+            },
+            "angle": 28.073336554971675,
+            "wrist": {
+              "wrist_reach_fraction": 0.841,
+              "straight_wrist_error_m": 0.0262,
+              "axial_roll_deg": 83.8,
+              "wrist_relative_z_m": -0.1935,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.882,
+              "straight_wrist_error_m": 0.0485,
+              "axial_roll_deg": 83.8,
+              "wrist_relative_z_m": -0.1882,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.739,
+              "straight_wrist_error_m": -0.0417,
+              "axial_roll_deg": 83.8,
+              "wrist_relative_z_m": -0.1005,
+              "flags": []
+            }
+          },
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "body",
+              "grasp_type": "tripod",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "middle",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "ring",
+                    "surface": "pad"
+                  }
+                ]
+              },
+              "grip_reference": {
+                "frame": "pelvis",
+                "palm_normal": [
+                  0.0799146939691727,
+                  0.9968017063026194,
+                  -0.53
+                ],
+                "wrist_to_knuckles": [
+                  0.9968017063026194,
+                  -0.0799146939691727,
+                  -0.24
+                ]
+              }
+            },
+            "angle": 28.601842705407503,
+            "wrist": {
+              "wrist_reach_fraction": 0.829,
+              "straight_wrist_error_m": 0.0182,
+              "axial_roll_deg": 84.3,
+              "wrist_relative_z_m": -0.1917,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.868,
+              "straight_wrist_error_m": 0.0402,
+              "axial_roll_deg": 84.3,
+              "wrist_relative_z_m": -0.1869,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.725,
+              "straight_wrist_error_m": -0.0507,
+              "axial_roll_deg": 84.3,
+              "wrist_relative_z_m": -0.0987,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "offset_m": [
+          0.102,
+          0.05,
+          0
+        ],
+        "shoulder_distance_m": 0.4904348987125938,
+        "queries": 13,
+        "distinct": 28,
+        "rejected": {
+          "outside_requested_patch": 102,
+          "object_penetration": 3,
+          "finger_side_instead_of_pad": 1,
+          "support_or_obstacle": 3
+        },
+        "admissible_reach": 21,
+        "under_70_deg": 19,
+        "suggestions": [
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "body",
+              "grasp_type": "tripod",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "middle",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "ring",
+                    "surface": "pad"
+                  }
+                ]
+              },
+              "grip_reference": {
+                "frame": "pelvis",
+                "palm_normal": [
+                  0.0799146939691727,
+                  0.9968017063026194,
+                  -0.53
+                ],
+                "wrist_to_knuckles": [
+                  0.9968017063026194,
+                  -0.0799146939691727,
+                  -0.24
+                ]
+              }
+            },
+            "angle": 28.342005009173864,
+            "wrist": {
+              "wrist_reach_fraction": 0.951,
+              "straight_wrist_error_m": 0.046,
+              "axial_roll_deg": 84.0,
+              "wrist_relative_z_m": -0.1917,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.988,
+              "straight_wrist_error_m": 0.0673,
+              "axial_roll_deg": 84.0,
+              "wrist_relative_z_m": -0.187,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.863,
+              "straight_wrist_error_m": -0.0137,
+              "axial_roll_deg": 84.0,
+              "wrist_relative_z_m": -0.0987,
+              "flags": []
+            }
+          },
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "body",
+              "grasp_type": "tripod",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "index",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "middle",
+                    "surface": "pad"
+                  }
+                ]
+              }
+            },
+            "angle": 28.44812882450154,
+            "wrist": {
+              "wrist_reach_fraction": 0.954,
+              "straight_wrist_error_m": 0.0468,
+              "axial_roll_deg": 84.2,
+              "wrist_relative_z_m": -0.1914,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.991,
+              "straight_wrist_error_m": 0.0684,
+              "axial_roll_deg": 84.2,
+              "wrist_relative_z_m": -0.1868,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.866,
+              "straight_wrist_error_m": -0.0124,
+              "axial_roll_deg": 84.2,
+              "wrist_relative_z_m": -0.0984,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "offset_m": [
+          0.102,
+          -0.05,
+          0
+        ],
+        "shoulder_distance_m": 0.48360733398840455,
+        "queries": 13,
+        "distinct": 26,
+        "rejected": {
+          "outside_requested_patch": 98,
+          "finger_side_instead_of_pad": 6,
+          "object_penetration": 8,
+          "support_or_obstacle": 3
+        },
+        "admissible_reach": 23,
+        "under_70_deg": 20,
+        "suggestions": [
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "body",
+              "grasp_type": "tripod",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "index",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "middle",
+                    "surface": "pad"
+                  }
+                ]
+              }
+            },
+            "angle": 29.046835220728063,
+            "wrist": {
+              "wrist_reach_fraction": 0.884,
+              "straight_wrist_error_m": 0.0111,
+              "axial_roll_deg": 83.8,
+              "wrist_relative_z_m": -0.1918,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.88,
+              "straight_wrist_error_m": 0.0089,
+              "axial_roll_deg": 83.8,
+              "wrist_relative_z_m": -0.1871,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.787,
+              "straight_wrist_error_m": -0.0608,
+              "axial_roll_deg": 83.8,
+              "wrist_relative_z_m": -0.0988,
+              "flags": []
+            }
+          },
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "body",
+              "grasp_type": "tip_pinch",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "index",
+                    "surface": "pad"
+                  }
+                ]
+              },
+              "grip_reference": {
+                "frame": "pelvis",
+                "palm_normal": [
+                  0.0799146939691727,
+                  0.9968017063026194,
+                  -0.53
+                ],
+                "wrist_to_knuckles": [
+                  0.9968017063026194,
+                  -0.0799146939691727,
+                  -0.24
+                ]
+              }
+            },
+            "angle": 30.05227064159245,
+            "wrist": {
+              "wrist_reach_fraction": 0.948,
+              "straight_wrist_error_m": 0.05,
+              "axial_roll_deg": 84.2,
+              "wrist_relative_z_m": -0.1934,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.987,
+              "straight_wrist_error_m": 0.0717,
+              "axial_roll_deg": 84.2,
+              "wrist_relative_z_m": -0.188,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.859,
+              "straight_wrist_error_m": -0.0102,
+              "axial_roll_deg": 84.2,
+              "wrist_relative_z_m": -0.1004,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "offset_m": [
+          0.102,
+          0,
+          -0.025
+        ],
+        "shoulder_distance_m": 0.4756876806837778,
+        "queries": 13,
+        "distinct": 26,
+        "rejected": {
+          "outside_requested_patch": 102,
+          "finger_side_instead_of_pad": 6,
+          "object_penetration": 4,
+          "support_or_obstacle": 3
+        },
+        "admissible_reach": 23,
+        "under_70_deg": 20,
+        "suggestions": [
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "body",
+              "grasp_type": "tip_pinch",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "index",
+                    "surface": "pad"
+                  }
+                ]
+              },
+              "grip_reference": {
+                "frame": "pelvis",
+                "palm_normal": [
+                  0.0799146939691727,
+                  0.9968017063026194,
+                  -0.53
+                ],
+                "wrist_to_knuckles": [
+                  0.9968017063026194,
+                  -0.0799146939691727,
+                  -0.24
+                ]
+              }
+            },
+            "angle": 28.18365077873772,
+            "wrist": {
+              "wrist_reach_fraction": 0.922,
+              "straight_wrist_error_m": 0.0328,
+              "axial_roll_deg": 83.8,
+              "wrist_relative_z_m": -0.1685,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.962,
+              "straight_wrist_error_m": 0.0565,
+              "axial_roll_deg": 83.8,
+              "wrist_relative_z_m": -0.1632,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.846,
+              "straight_wrist_error_m": -0.0211,
+              "axial_roll_deg": 83.8,
+              "wrist_relative_z_m": -0.0755,
+              "flags": []
+            }
+          },
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "body",
+              "grasp_type": "tripod",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "middle",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "ring",
+                    "surface": "pad"
+                  }
+                ]
+              },
+              "grip_reference": {
+                "frame": "pelvis",
+                "palm_normal": [
+                  0.0799146939691727,
+                  0.9968017063026194,
+                  -0.53
+                ],
+                "wrist_to_knuckles": [
+                  0.9968017063026194,
+                  -0.0799146939691727,
+                  -0.24
+                ]
+              }
+            },
+            "angle": 28.713180222586068,
+            "wrist": {
+              "wrist_reach_fraction": 0.909,
+              "straight_wrist_error_m": 0.0245,
+              "axial_roll_deg": 84.4,
+              "wrist_relative_z_m": -0.1666,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.948,
+              "straight_wrist_error_m": 0.0478,
+              "axial_roll_deg": 84.4,
+              "wrist_relative_z_m": -0.1619,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.833,
+              "straight_wrist_error_m": -0.0297,
+              "axial_roll_deg": 84.4,
+              "wrist_relative_z_m": -0.0736,
+              "flags": []
+            }
+          }
+        ]
+      },
+      {
+        "offset_m": [
+          0.12,
+          -0.03,
+          -0.03
+        ],
+        "shoulder_distance_m": 0.45589383968658326,
+        "queries": 13,
+        "distinct": 26,
+        "rejected": {
+          "outside_requested_patch": 104,
+          "object_penetration": 7,
+          "finger_side_instead_of_pad": 1,
+          "support_or_obstacle": 3
+        },
+        "admissible_reach": 22,
+        "under_70_deg": 19,
+        "suggestions": [
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "body",
+              "grasp_type": "tip_pinch",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "index",
+                    "surface": "pad"
+                  }
+                ]
+              },
+              "grip_reference": {
+                "frame": "pelvis",
+                "palm_normal": [
+                  0.0799146939691727,
+                  0.9968017063026194,
+                  -0.53
+                ],
+                "wrist_to_knuckles": [
+                  0.9968017063026194,
+                  -0.0799146939691727,
+                  -0.24
+                ]
+              }
+            },
+            "angle": 29.144058533155384,
+            "wrist": {
+              "wrist_reach_fraction": 0.876,
+              "straight_wrist_error_m": 0.0185,
+              "axial_roll_deg": 84.1,
+              "wrist_relative_z_m": -0.1634,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.917,
+              "straight_wrist_error_m": 0.0429,
+              "axial_roll_deg": 84.1,
+              "wrist_relative_z_m": -0.1581,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.799,
+              "straight_wrist_error_m": -0.037,
+              "axial_roll_deg": 84.1,
+              "wrist_relative_z_m": -0.0704,
+              "flags": []
+            }
+          },
+          {
+            "proposal": {
+              "side": "right",
+              "object_region": "body",
+              "grasp_type": "tripod",
+              "object_id": "cup",
+              "observation_id": "c695d8f701d77d797a817880",
+              "contact_intent": {
+                "role": "lift",
+                "loads": [
+                  "gravity"
+                ],
+                "required": [
+                  {
+                    "digit": "thumb",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "middle",
+                    "surface": "pad"
+                  },
+                  {
+                    "digit": "ring",
+                    "surface": "pad"
+                  }
+                ]
+              },
+              "grip_reference": {
+                "frame": "pelvis",
+                "palm_normal": [
+                  0.0799146939691727,
+                  0.9968017063026194,
+                  -0.53
+                ],
+                "wrist_to_knuckles": [
+                  0.9968017063026194,
+                  -0.0799146939691727,
+                  -0.24
+                ]
+              }
+            },
+            "angle": 29.572800918725708,
+            "wrist": {
+              "wrist_reach_fraction": 0.863,
+              "straight_wrist_error_m": 0.0105,
+              "axial_roll_deg": 84.5,
+              "wrist_relative_z_m": -0.1616,
+              "flags": []
+            },
+            "approach": {
+              "wrist_reach_fraction": 0.904,
+              "straight_wrist_error_m": 0.0346,
+              "axial_roll_deg": 84.5,
+              "wrist_relative_z_m": -0.1568,
+              "flags": []
+            },
+            "lift": {
+              "wrist_reach_fraction": 0.786,
+              "straight_wrist_error_m": -0.0454,
+              "axial_roll_deg": 84.5,
+              "wrist_relative_z_m": -0.0686,
+              "flags": []
+            }
+          }
+        ]
+      }
+    ],
+    "elapsed_s": 70.02065603795927,
+    "motion_authorized": false,
+    "robot_output": false,
+    "physics_steps": 0,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 39007377252352,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6320810,
+  "source_sha256": "702e0bd2c7837b04907b446ff2c78bb75f39842c66e68c9ec341792d39795e2c",
+  "scratch_removed": true
+}

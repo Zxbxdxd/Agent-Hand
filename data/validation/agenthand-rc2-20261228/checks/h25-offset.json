@@ -1,0 +1,662 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "9b32be684be79849c872272f",
+      "depth_points": 15259,
+      "shutter_ns": 30700000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 270881,
+        "native_points": 348160,
+        "additional_measurements": 77279,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "original_id": "agent_hand-ad6ce675e8200f03fcf4410e185979b416df6cb9f90645a6119bfc602202c0d2",
+    "evaluated_id": "agent_hand-ad6ce675e8200f03fcf4410e185979b416df6cb9f90645a6119bfc602202c0d2",
+    "matched_id": true,
+    "current_approval": false,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "original_sequence": 17,
+    "expected_samples": [
+      119,
+      73
+    ],
+    "expected_trajectory": [
+      "d4e1e582f4e1e2519c868d8f9f7b4b7d772efce9b2614fa45cd357bc96c8ea88",
+      "7b92bf5618f49a9a1cd2254d020cc0a675a04d1435fb6cd338930e5038dbfd2f"
+    ],
+    "observed_samples": [
+      124,
+      74
+    ],
+    "observed_trajectory": [
+      "9f0a22f79e6b507813c1847dfed833553360ba5b3b40681dfc1abe553297770a",
+      "900dd55280108e5b26fad67e2254eb7c558b11fa67e2ebc9f32cb7503f60baed"
+    ],
+    "same_trajectory": false,
+    "proposal": {
+      "frame_id": "9b32be684be79849c872272f",
+      "observation_id": "9b32be684be79849c872272f",
+      "instance_id": "cup",
+      "object_id": "cup",
+      "delta_m": [
+        -0.0047411771448570466,
+        -0.0019489956303578358,
+        0.004338437905131509
+      ],
+      "offset_m": 0.006715607889502664,
+      "residual_m": 0.004367045193769112,
+      "reference": "support_clearance",
+      "motion_authorized": false,
+      "pose_changed": false,
+      "original_preview_required": true
+    },
+    "hypotheses": [
+      {
+        "portion": 0.0,
+        "delta": [
+          -0.0,
+          -0.0,
+          0.0
+        ],
+        "risk": {
+          "self_shadow": 0,
+          "target_shadow": 25,
+          "other": 3,
+          "behind": 1,
+          "visible_contact": 24,
+          "missing": 0,
+          "outside": 0,
+          "parts": [
+            [
+              "right_thumb_distal_link",
+              1,
+              0,
+              0
+            ],
+            [
+              "right_thumb_touch_link",
+              23,
+              1,
+              0
+            ],
+            [
+              "right_index_touch_link",
+              4,
+              0,
+              3
+            ]
+          ]
+        },
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "feasible": false,
+        "visibility": "unverified",
+        "tilt": 4.49,
+        "sampled_terminal": [
+          {
+            "i": 0,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "i": 12,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "i": 24,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "i": 36,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "i": 48,
+            "self_shadow": 0,
+            "target_shadow": 15,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 15,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_thumb_touch_link",
+                15,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "i": 60,
+            "self_shadow": 0,
+            "target_shadow": 25,
+            "other": 3,
+            "behind": 1,
+            "visible_contact": 24,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_thumb_distal_link",
+                1,
+                0,
+                0
+              ],
+              [
+                "right_thumb_touch_link",
+                23,
+                1,
+                0
+              ],
+              [
+                "right_index_touch_link",
+                4,
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "i": 72,
+            "self_shadow": 0,
+            "target_shadow": 25,
+            "other": 3,
+            "behind": 1,
+            "visible_contact": 24,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_thumb_distal_link",
+                1,
+                0,
+                0
+              ],
+              [
+                "right_thumb_touch_link",
+                23,
+                1,
+                0
+              ],
+              [
+                "right_index_touch_link",
+                4,
+                0,
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "portion": 0.5,
+        "delta": [
+          -0.0023705885724285233,
+          -0.0009744978151789179,
+          0.0021692189525657547
+        ],
+        "risk": {
+          "self_shadow": 0,
+          "target_shadow": 15,
+          "other": 2,
+          "behind": 1,
+          "visible_contact": 14,
+          "missing": 0,
+          "outside": 0,
+          "parts": [
+            [
+              "right_thumb_touch_link",
+              15,
+              1,
+              0
+            ],
+            [
+              "right_index_touch_link",
+              2,
+              0,
+              2
+            ]
+          ]
+        },
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "feasible": false,
+        "visibility": "unverified",
+        "tilt": 4.489,
+        "sampled_terminal": [
+          {
+            "i": 0,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "i": 12,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "i": 24,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "i": 37,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "i": 49,
+            "self_shadow": 0,
+            "target_shadow": 3,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 3,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_thumb_touch_link",
+                3,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "i": 61,
+            "self_shadow": 0,
+            "target_shadow": 15,
+            "other": 3,
+            "behind": 1,
+            "visible_contact": 14,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_thumb_touch_link",
+                15,
+                1,
+                0
+              ],
+              [
+                "right_index_touch_link",
+                3,
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "i": 74,
+            "self_shadow": 0,
+            "target_shadow": 15,
+            "other": 3,
+            "behind": 1,
+            "visible_contact": 14,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_thumb_touch_link",
+                15,
+                1,
+                0
+              ],
+              [
+                "right_index_touch_link",
+                3,
+                0,
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "portion": 0.75,
+        "delta": [
+          -0.003555882858642785,
+          -0.001461746722768377,
+          0.0032538284288486322
+        ],
+        "risk": {
+          "self_shadow": 0,
+          "target_shadow": 11,
+          "other": 0,
+          "behind": 0,
+          "visible_contact": 11,
+          "missing": 0,
+          "outside": 0,
+          "parts": [
+            [
+              "right_thumb_touch_link",
+              11,
+              0,
+              0
+            ]
+          ]
+        },
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "feasible": false,
+        "visibility": "unverified",
+        "tilt": 4.489,
+        "sampled_terminal": [
+          {
+            "i": 0,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "i": 10,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "i": 21,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "i": 31,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "i": 42,
+            "self_shadow": 0,
+            "target_shadow": 4,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 4,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_thumb_touch_link",
+                4,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "i": 52,
+            "self_shadow": 0,
+            "target_shadow": 10,
+            "other": 2,
+            "behind": 0,
+            "visible_contact": 10,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_thumb_touch_link",
+                10,
+                0,
+                0
+              ],
+              [
+                "right_index_touch_link",
+                2,
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "i": 63,
+            "self_shadow": 0,
+            "target_shadow": 10,
+            "other": 2,
+            "behind": 0,
+            "visible_contact": 10,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_thumb_touch_link",
+                10,
+                0,
+                0
+              ],
+              [
+                "right_index_touch_link",
+                2,
+                0,
+                2
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "portion": 1.0,
+        "delta": [
+          -0.0047411771448570466,
+          -0.0019489956303578358,
+          0.004338437905131509
+        ],
+        "risk": {
+          "self_shadow": 0,
+          "target_shadow": 4,
+          "other": 0,
+          "behind": 0,
+          "visible_contact": 4,
+          "missing": 0,
+          "outside": 0,
+          "parts": [
+            [
+              "right_thumb_touch_link",
+              4,
+              0,
+              0
+            ]
+          ]
+        },
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "feasible": false,
+        "visibility": "unverified",
+        "tilt": 4.49,
+        "sampled_terminal": [
+          {
+            "i": 0,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "i": 12,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "i": 24,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "i": 36,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "i": 48,
+            "self_shadow": 0,
+            "target_shadow": 0,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 0,
+            "missing": 0,
+            "outside": 0,
+            "parts": []
+          },
+          {
+            "i": 60,
+            "self_shadow": 0,
+            "target_shadow": 4,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 4,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_thumb_touch_link",
+                4,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "i": 73,
+            "self_shadow": 0,
+            "target_shadow": 4,
+            "other": 0,
+            "behind": 0,
+            "visible_contact": 4,
+            "missing": 0,
+            "outside": 0,
+            "parts": [
+              [
+                "right_thumb_touch_link",
+                4,
+                0,
+                0
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "scope": "wrist_offset_preview_only_not_the_signed_grasp",
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38824167124992,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6400135,
+  "source_sha256": "0d768e7d6a146a56a4b6b7c60b2e756a9e846498c305e7de148c3f9f4614af30",
+  "scratch_removed": true
+}

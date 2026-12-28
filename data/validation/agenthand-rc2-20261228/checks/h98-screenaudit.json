@@ -1,0 +1,78 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "ad1f3d9410fc2405cf1c6af2",
+      "depth_points": 15225,
+      "shutter_ns": 30260000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271237,
+        "native_points": 348160,
+        "additional_measurements": 76923,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "nominal_hypothesis": [
+      -0.026,
+      0.087,
+      0.016,
+      -0.45,
+      -0.17,
+      0.245
+    ],
+    "source": "robot-sweep-0001.npz",
+    "measured_finger_error_rad": [
+      0.005505194710120134,
+      6.10038957240621e-08,
+      0.0017463298001527466,
+      0.0019634223924506924,
+      0.0018004524991947623,
+      0.0013877673240388277
+    ],
+    "observed_samples": 99,
+    "estimated_samples": 37,
+    "start_difference_mm": 0.00029042541449531,
+    "end_corner_mm": 0.5207786569887185,
+    "estimated_hit": [
+      12,
+      15
+    ],
+    "preview_issues": [],
+    "nominal_feasible": true,
+    "hits": [],
+    "physics_steps": 0,
+    "motion_authorized": false,
+    "exposure_calls": 0,
+    "robot_output": false,
+    "point": [
+      1.0502165123758889,
+      -0.4020772218078701,
+      0.9791806167663928
+    ],
+    "body": "robot_1/revo2_right/right_pinky_distal_link",
+    "estimate": {
+      "minimum_mm": -0.023340718360967305,
+      "at": 12
+    },
+    "replanned": {
+      "minimum_mm": 0.10977413924025388,
+      "at": 33
+    },
+    "elapsed_s": 1.1543191958917305,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38439636455424,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6632519,
+  "source_sha256": "71dcaa3a2b6e9f37e8b721e9407c45354ae091b5d76e624aaa67b2ab5a5a4bc1",
+  "scratch_removed": true
+}

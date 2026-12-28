@@ -1,0 +1,196 @@
+{
+  "result": {
+    "physics_steps": 0,
+    "new_exposures": 0,
+    "robot_output": false,
+    "request": "855649f48ec2fdb5f4e7d3b4384aab2611a0cfa6967780c28fe0c8e8e87106e2",
+    "probes": [
+      {
+        "native": false,
+        "mount": "cad",
+        "results": [
+          {
+            "status": [],
+            "clearance": null,
+            "first": null,
+            "wrist": 0.027,
+            "tilt": 10.066,
+            "q_hash": "454e8bbe8c9f7905804119aee747273cb50f7ffbcf03ad72471153996055a043",
+            "samples": 90,
+            "peak": 0.005
+          },
+          {
+            "status": [],
+            "clearance": null,
+            "first": null,
+            "wrist": 0.027,
+            "tilt": 10.064,
+            "q_hash": "e9b7858cd77b8694d31fd1cf48c90326612565b0ac6ee2b4b9f92f41cb02b5cf",
+            "samples": 90,
+            "peak": 0.005
+          }
+        ],
+        "max_change": 7.589644037708787e-05
+      },
+      {
+        "native": false,
+        "mount": "frame",
+        "results": [
+          {
+            "status": [],
+            "clearance": null,
+            "first": null,
+            "wrist": 0.027,
+            "tilt": 10.066,
+            "q_hash": "454e8bbe8c9f7905804119aee747273cb50f7ffbcf03ad72471153996055a043",
+            "samples": 90,
+            "peak": 0.005
+          },
+          {
+            "status": [],
+            "clearance": null,
+            "first": null,
+            "wrist": 0.027,
+            "tilt": 10.064,
+            "q_hash": "ff673c7db73c7ffabf57d42762eef67219d1a9b930d0c023f79aeb9052527647",
+            "samples": 90,
+            "peak": 0.005
+          }
+        ],
+        "max_change": 7.731956177037258e-05
+      },
+      {
+        "native": false,
+        "mount": "measured",
+        "results": [
+          {
+            "status": [
+              "body_clearance"
+            ],
+            "clearance": 0.0,
+            "first": {
+              "names": [
+                "torso_link",
+                "right_elbow_link"
+              ],
+              "segment": 1,
+              "sample": 69,
+              "gap_mm": 0.0
+            },
+            "wrist": 0.027,
+            "tilt": 10.066,
+            "q_hash": "454e8bbe8c9f7905804119aee747273cb50f7ffbcf03ad72471153996055a043",
+            "samples": 90,
+            "peak": 0.005
+          },
+          {
+            "status": [],
+            "clearance": null,
+            "first": null,
+            "wrist": 0.027,
+            "tilt": 10.065,
+            "q_hash": "1c383d18e196ad306726b1f46a93430a4bf0b5f9aee0a09b1630831a812f0839",
+            "samples": 90,
+            "peak": 0.005
+          }
+        ],
+        "max_change": 5.749209197519756e-05
+      },
+      {
+        "native": true,
+        "mount": "cad",
+        "results": [
+          {
+            "status": [],
+            "clearance": null,
+            "first": null,
+            "wrist": 0.027,
+            "tilt": 10.066,
+            "q_hash": "2e779f212c31667eef07bf22099e92c5a753ec7ed477ffe153a6127eeb6a29da",
+            "samples": 90,
+            "peak": 0.005
+          },
+          {
+            "status": [],
+            "clearance": null,
+            "first": null,
+            "wrist": 0.027,
+            "tilt": 10.065,
+            "q_hash": "19a7939a0faa3393c1ef5e5ead1578e808a61f4d97be1430506b41dd9a2ceaba",
+            "samples": 90,
+            "peak": 0.005
+          }
+        ],
+        "max_change": 5.658300465893884e-05
+      },
+      {
+        "native": true,
+        "mount": "frame",
+        "results": [
+          {
+            "status": [],
+            "clearance": null,
+            "first": null,
+            "wrist": 0.027,
+            "tilt": 10.066,
+            "q_hash": "af5c783665840c7d228f0c0e69eebb13d0ff015a9024eca4af46c2807b0d00d5",
+            "samples": 90,
+            "peak": 0.005
+          },
+          {
+            "status": [],
+            "clearance": null,
+            "first": null,
+            "wrist": 0.027,
+            "tilt": 10.063,
+            "q_hash": "60741b01479b63d051105fd5c58892f3f299dbfb0f257828a388ab93134c0274",
+            "samples": 90,
+            "peak": 0.005
+          }
+        ],
+        "max_change": 8.203394288641697e-05
+      },
+      {
+        "native": true,
+        "mount": "measured",
+        "results": [
+          {
+            "status": [],
+            "clearance": null,
+            "first": null,
+            "wrist": 0.027,
+            "tilt": 10.066,
+            "q_hash": "af5c783665840c7d228f0c0e69eebb13d0ff015a9024eca4af46c2807b0d00d5",
+            "samples": 90,
+            "peak": 0.005
+          },
+          {
+            "status": [],
+            "clearance": null,
+            "first": null,
+            "wrist": 0.027,
+            "tilt": 10.065,
+            "q_hash": "9b3e373c32749f3dd5559c23dfd174fbd09ced26757477dc4b51a86c81738180",
+            "samples": 90,
+            "peak": 0.005
+          }
+        ],
+        "max_change": 5.7813310845311605e-05
+      }
+    ],
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 39043244244992,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6225981,
+  "source_sha256": "1654d5dfe276a08976a46b7d15776b4335cf0f063c384da66026ee1fa89c14a6",
+  "scratch_removed": true
+}

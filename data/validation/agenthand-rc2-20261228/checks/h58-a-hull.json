@@ -1,0 +1,78 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "77e2c5bf440d8a8fa38a6694",
+      "depth_points": 15361,
+      "shutter_ns": 30100000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 272091,
+        "native_points": 348160,
+        "additional_measurements": 76069,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "intervals": "first unresolved only for each forearm body",
+    "probe": [
+      {
+        "side": "left",
+        "interval": 0,
+        "box": 4,
+        "sample": [
+          0.8940913665625525,
+          -0.05234141348222071,
+          0.9616034940518425
+        ],
+        "needed_mm": 3.0101,
+        "prior_mm": 1.3001804674337345,
+        "recalculation": {
+          "lower_mm": 1.3001804674336315,
+          "upper_mm": 1.300180467433748,
+          "collision": false,
+          "geom": 601,
+          "link": "robot_1/left_wrist_yaw_link",
+          "vertices": 3188
+        }
+      },
+      {
+        "side": "left",
+        "interval": 0,
+        "box": 5,
+        "sample": [
+          0.8940913665625525,
+          -0.05234141348222071,
+          0.9616034940518425
+        ],
+        "needed_mm": 3.0101,
+        "prior_mm": 1.3001804674337345,
+        "recalculation": {
+          "lower_mm": 1.3001804674336315,
+          "upper_mm": 1.300180467433748,
+          "collision": true,
+          "geom": 602,
+          "link": "robot_1/left_wrist_yaw_link",
+          "vertices": 3188
+        }
+      }
+    ],
+    "elapsed_s": 0.072774330037646,
+    "physics_steps": 0,
+    "robot_output": false,
+    "motion_authorized": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38636423462912,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6523317,
+  "source_sha256": "04042b794c606ceb15eef275e25e0040e370267118ff4993ca3547f0cc078314",
+  "scratch_removed": true
+}

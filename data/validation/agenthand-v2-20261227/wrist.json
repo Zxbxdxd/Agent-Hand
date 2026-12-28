@@ -1,0 +1,1852 @@
+{
+  "result": {
+    "input_source": "68ea12d7b29df64de976754ff6d64db7f04b25ff8dc4776ec2e567aeccffa86c",
+    "state_sha256": "25de8af3c555a43a4425be9d06682f368fb6bad36721079f342162e63445fcd9",
+    "scope": "fixed_fingers_single_frame_noncontact_retraction_study",
+    "hypotheses": [
+      {
+        "direction": [
+          -0.3,
+          0.25,
+          0.85
+        ],
+        "public_request": [
+          {
+            "right": {
+              "delta_m": [
+                -0.03869843470475718,
+                0.011373621398682924,
+                0.07482026388406464
+              ],
+              "express": "world",
+              "rotvec": [
+                -0.04249589471333107,
+                0.21533660463933846,
+                -0.01497483338520857
+              ],
+              "use_measured": true
+            },
+            "seconds": 1.4,
+            "settle_s": 0.38
+          }
+        ],
+        "axis": "x",
+        "angle_rad": 0.22,
+        "feasible": false,
+        "issues": [
+          "bent_wrist",
+          "environment_clearance"
+        ],
+        "visibility_evidence": [
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "measured_static",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": null,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "encoder_to_plan",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 0,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "planned_sweep",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 1,
+              "lens": "depth"
+            }
+          }
+        ],
+        "motion_type": "inward",
+        "trajectory_digest": "2b6c9681fb0df58054e82e1a02b347555f262176e814aca31b18e55e3e29d3b7",
+        "clearance_mm": null,
+        "tilt_margin_deg": 9.633,
+        "wrist_mm": 0.034,
+        "arm_issues": [
+          {
+            "segment": 1,
+            "side": "right",
+            "source": "target",
+            "reason": "bent_wrist",
+            "arm_fit": {
+              "wrist_reach_fraction": 0.364,
+              "straight_wrist_error_m": -0.1337,
+              "axial_roll_deg": 85.2,
+              "wrist_relative_z_m": -0.025,
+              "flags": [
+                "bent_wrist"
+              ]
+            }
+          },
+          {
+            "segment": 1,
+            "side": "right",
+            "source": "sample",
+            "reason": "bent_wrist",
+            "arm_fit": {
+              "wrist_reach_fraction": 0.392,
+              "straight_wrist_error_m": -0.1118,
+              "axial_roll_deg": 85.1,
+              "wrist_relative_z_m": -0.042,
+              "flags": [
+                "bent_wrist"
+              ]
+            },
+            "tick": 47
+          }
+        ],
+        "contact_checks": 1,
+        "hits": [
+          {
+            "segment": 1,
+            "tick": 8,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 12
+          }
+        ],
+        "visibility": "unverified",
+        "visibility_required": false,
+        "gaps": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              329,
+              421,
+              386,
+              533
+            ],
+            "missing": 0,
+            "samples": 6554,
+            "self_returns": 3973,
+            "near_return_m": 0.2509721517562866,
+            "required_m": 0.39033,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "stale": false,
+        "depth_points": 15167,
+        "side": "right",
+        "elapsed_ms": 530.123929,
+        "motion_authorized": false
+      },
+      {
+        "direction": [
+          -0.3,
+          0.25,
+          0.85
+        ],
+        "public_request": [
+          {
+            "right": {
+              "delta_m": [
+                -0.03869843470475718,
+                0.011373621398682924,
+                0.07482026388406464
+              ],
+              "express": "world",
+              "rotvec": [
+                0.18276073900472084,
+                0.04401476424631402,
+                0.11428566317255079
+              ],
+              "use_measured": true
+            },
+            "seconds": 1.4,
+            "settle_s": 0.38
+          }
+        ],
+        "axis": "z",
+        "angle_rad": 0.22,
+        "feasible": false,
+        "issues": [
+          "body_clearance",
+          "environment_clearance"
+        ],
+        "visibility_evidence": [
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "measured_static",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": null,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "encoder_to_plan",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 0,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "planned_sweep",
+            "first_gap": {
+              "part": "right_thumb_distal_link",
+              "reason": "outside_fov",
+              "raw_interval": 48,
+              "lens": "rgb"
+            }
+          }
+        ],
+        "motion_type": "inward",
+        "trajectory_digest": "fa6697cfb68b938e92184acfa7ea0aa3f065695de15840d127f4bf970d90c149",
+        "clearance_mm": 0.0,
+        "tilt_margin_deg": 10.535,
+        "wrist_mm": 0.025,
+        "arm_issues": [],
+        "contact_checks": 1,
+        "hits": [
+          {
+            "segment": 1,
+            "tick": 7,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 10
+          }
+        ],
+        "visibility": "unverified",
+        "visibility_required": false,
+        "gaps": [
+          {
+            "reason": "outside_fov",
+            "lens": "rgb",
+            "box": 3,
+            "first_tick": 48,
+            "last_tick": 89,
+            "full_loss_ticks": null,
+            "depth_checked": false,
+            "edges": [
+              "right"
+            ],
+            "size": [
+              1088,
+              1920
+            ],
+            "min_uv": [
+              734.6,
+              960.63
+            ],
+            "max_uv": [
+              1125.27,
+              1486.75
+            ],
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "stale": false,
+        "depth_points": 15167,
+        "side": "right",
+        "elapsed_ms": 289.920911,
+        "motion_authorized": false
+      },
+      {
+        "direction": [
+          -0.3,
+          0.25,
+          0.85
+        ],
+        "public_request": [
+          {
+            "right": {
+              "delta_m": [
+                -0.03869843470475718,
+                0.011373621398682924,
+                0.07482026388406464
+              ],
+              "express": "world",
+              "rotvec": [
+                -0.1148590928527725,
+                -0.009635726788502955,
+                0.18738874448134693
+              ],
+              "use_measured": true
+            },
+            "seconds": 1.4,
+            "settle_s": 0.38
+          }
+        ],
+        "axis": "y",
+        "angle_rad": 0.22,
+        "feasible": false,
+        "issues": [
+          "environment_clearance"
+        ],
+        "visibility_evidence": [
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "measured_static",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": null,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "encoder_to_plan",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 0,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "planned_sweep",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 1,
+              "lens": "depth"
+            }
+          }
+        ],
+        "motion_type": "inward",
+        "trajectory_digest": "ece8dde504bdfe0a5392eb4a1c60773e5e13f0e24431d266e0ff9d525a53187d",
+        "clearance_mm": null,
+        "tilt_margin_deg": 10.463,
+        "wrist_mm": 0.026,
+        "arm_issues": [],
+        "contact_checks": 1,
+        "hits": [
+          {
+            "segment": 1,
+            "tick": 7,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 12
+          }
+        ],
+        "visibility": "unverified",
+        "visibility_required": false,
+        "gaps": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              329,
+              421,
+              386,
+              533
+            ],
+            "missing": 0,
+            "samples": 6554,
+            "self_returns": 3973,
+            "near_return_m": 0.2509721517562866,
+            "required_m": 0.39033,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "stale": false,
+        "depth_points": 15167,
+        "side": "right",
+        "elapsed_ms": 387.493421,
+        "motion_authorized": false
+      },
+      {
+        "direction": [
+          -0.3,
+          0.25,
+          0.85
+        ],
+        "public_request": [
+          {
+            "right": {
+              "delta_m": [
+                -0.03869843470475718,
+                0.011373621398682924,
+                0.07482026388406464
+              ],
+              "express": "world",
+              "rotvec": [
+                0.04249589471333107,
+                -0.21533660463933846,
+                0.01497483338520857
+              ],
+              "use_measured": true
+            },
+            "seconds": 1.4,
+            "settle_s": 0.38
+          }
+        ],
+        "axis": "x",
+        "angle_rad": -0.22,
+        "feasible": false,
+        "issues": [
+          "environment_clearance"
+        ],
+        "visibility_evidence": [
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "measured_static",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": null,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "encoder_to_plan",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 0,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "planned_sweep",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 1,
+              "lens": "depth"
+            }
+          }
+        ],
+        "motion_type": "inward",
+        "trajectory_digest": "cc49b5f34f9980e2ac5cb8e4fed95d635ffe4928b15f24bae4e7eb60f429ae1e",
+        "clearance_mm": null,
+        "tilt_margin_deg": 10.452,
+        "wrist_mm": 0.022,
+        "arm_issues": [],
+        "contact_checks": 1,
+        "hits": [
+          {
+            "segment": 1,
+            "tick": 6,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 9
+          }
+        ],
+        "visibility": "unverified",
+        "visibility_required": false,
+        "gaps": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              329,
+              421,
+              386,
+              533
+            ],
+            "missing": 0,
+            "samples": 6554,
+            "self_returns": 3973,
+            "near_return_m": 0.2509721517562866,
+            "required_m": 0.39033,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "stale": false,
+        "depth_points": 15167,
+        "side": "right",
+        "elapsed_ms": 385.848553,
+        "motion_authorized": false
+      },
+      {
+        "direction": [
+          -0.3,
+          0.25,
+          0.85
+        ],
+        "public_request": [
+          {
+            "right": {
+              "delta_m": [
+                -0.03869843470475718,
+                0.011373621398682924,
+                0.07482026388406464
+              ],
+              "express": "world",
+              "rotvec": [
+                -0.18276073900472084,
+                -0.04401476424631402,
+                -0.11428566317255079
+              ],
+              "use_measured": true
+            },
+            "seconds": 1.4,
+            "settle_s": 0.38
+          }
+        ],
+        "axis": "z",
+        "angle_rad": -0.22,
+        "feasible": false,
+        "issues": [
+          "environment_clearance"
+        ],
+        "visibility_evidence": [
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "measured_static",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": null,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "encoder_to_plan",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 0,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "planned_sweep",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 1,
+              "lens": "depth"
+            }
+          }
+        ],
+        "motion_type": "inward",
+        "trajectory_digest": "28daa059f3afbb6bbf0f3fdedd372e83b959137387d596ff8474e3cb24f82d90",
+        "clearance_mm": null,
+        "tilt_margin_deg": 9.59,
+        "wrist_mm": 0.028,
+        "arm_issues": [],
+        "contact_checks": 1,
+        "hits": [
+          {
+            "segment": 1,
+            "tick": 7,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 11
+          }
+        ],
+        "visibility": "unverified",
+        "visibility_required": false,
+        "gaps": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              329,
+              421,
+              386,
+              533
+            ],
+            "missing": 0,
+            "samples": 6554,
+            "self_returns": 3973,
+            "near_return_m": 0.2509721517562866,
+            "required_m": 0.39033,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "stale": false,
+        "depth_points": 15167,
+        "side": "right",
+        "elapsed_ms": 391.556113,
+        "motion_authorized": false
+      },
+      {
+        "direction": [
+          -0.3,
+          0.25,
+          0.85
+        ],
+        "public_request": [
+          {
+            "right": {
+              "delta_m": [
+                -0.03869843470475718,
+                0.011373621398682924,
+                0.07482026388406464
+              ],
+              "express": "world",
+              "rotvec": [
+                0.1148590928527725,
+                0.009635726788502955,
+                -0.18738874448134693
+              ],
+              "use_measured": true
+            },
+            "seconds": 1.4,
+            "settle_s": 0.38
+          }
+        ],
+        "axis": "y",
+        "angle_rad": -0.22,
+        "feasible": false,
+        "issues": [
+          "body_clearance",
+          "environment_clearance"
+        ],
+        "visibility_evidence": [
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "measured_static",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": null,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "encoder_to_plan",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 0,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "planned_sweep",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 1,
+              "lens": "depth"
+            }
+          }
+        ],
+        "motion_type": "inward",
+        "trajectory_digest": "0ab1c9885e4d4812084cf6d4c3ff257f204aaf296c3f993862f26c182d4d3194",
+        "clearance_mm": 0.0,
+        "tilt_margin_deg": 9.367,
+        "wrist_mm": 0.043,
+        "arm_issues": [],
+        "contact_checks": 1,
+        "hits": [
+          {
+            "segment": 1,
+            "tick": 11,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 16
+          }
+        ],
+        "visibility": "unverified",
+        "visibility_required": false,
+        "gaps": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              329,
+              421,
+              386,
+              533
+            ],
+            "missing": 0,
+            "samples": 6554,
+            "self_returns": 3973,
+            "near_return_m": 0.2509721517562866,
+            "required_m": 0.39033,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "stale": false,
+        "depth_points": 15167,
+        "side": "right",
+        "elapsed_ms": 455.472631,
+        "motion_authorized": false
+      },
+      {
+        "direction": [
+          -0.3,
+          0.25,
+          0.85
+        ],
+        "public_request": [
+          {
+            "right": {
+              "delta_m": [
+                -0.03869843470475718,
+                0.011373621398682924,
+                0.07482026388406464
+              ],
+              "express": "world",
+              "rotvec": [
+                -0.0772652631151474,
+                0.3915210993442517,
+                -0.02722696979128831
+              ],
+              "use_measured": true
+            },
+            "seconds": 1.4,
+            "settle_s": 0.38
+          }
+        ],
+        "axis": "x",
+        "angle_rad": 0.4,
+        "feasible": false,
+        "issues": [
+          "bent_wrist",
+          "environment_clearance"
+        ],
+        "visibility_evidence": [
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "measured_static",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": null,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "encoder_to_plan",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 0,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "planned_sweep",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 1,
+              "lens": "depth"
+            }
+          }
+        ],
+        "motion_type": "inward",
+        "trajectory_digest": "524a429b83ebe47e2475f7c530a66f0aaeb2be83ad12920f5e416aef65d7f011",
+        "clearance_mm": null,
+        "tilt_margin_deg": 9.096,
+        "wrist_mm": 0.044,
+        "arm_issues": [
+          {
+            "segment": 1,
+            "side": "right",
+            "source": "target",
+            "reason": "bent_wrist",
+            "arm_fit": {
+              "wrist_reach_fraction": 0.358,
+              "straight_wrist_error_m": -0.1635,
+              "axial_roll_deg": 85.6,
+              "wrist_relative_z_m": -0.0176,
+              "flags": [
+                "bent_wrist"
+              ]
+            }
+          },
+          {
+            "segment": 1,
+            "side": "right",
+            "source": "sample",
+            "reason": "bent_wrist",
+            "arm_fit": {
+              "wrist_reach_fraction": 0.416,
+              "straight_wrist_error_m": -0.1115,
+              "axial_roll_deg": 85.2,
+              "wrist_relative_z_m": -0.0536,
+              "flags": [
+                "bent_wrist"
+              ]
+            },
+            "tick": 39
+          }
+        ],
+        "contact_checks": 1,
+        "hits": [
+          {
+            "segment": 1,
+            "tick": 9,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 14
+          }
+        ],
+        "visibility": "unverified",
+        "visibility_required": false,
+        "gaps": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              329,
+              421,
+              386,
+              533
+            ],
+            "missing": 0,
+            "samples": 6554,
+            "self_returns": 3973,
+            "near_return_m": 0.2509721517562866,
+            "required_m": 0.39033,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "stale": false,
+        "depth_points": 15167,
+        "side": "right",
+        "elapsed_ms": 397.699133,
+        "motion_authorized": false
+      },
+      {
+        "direction": [
+          -0.3,
+          0.25,
+          0.85
+        ],
+        "public_request": [
+          {
+            "right": {
+              "delta_m": [
+                -0.03869843470475718,
+                0.011373621398682924,
+                0.07482026388406464
+              ],
+              "express": "world",
+              "rotvec": [
+                0.33229225273585605,
+                0.08002684408420732,
+                0.20779211485918325
+              ],
+              "use_measured": true
+            },
+            "seconds": 1.4,
+            "settle_s": 0.38
+          }
+        ],
+        "axis": "z",
+        "angle_rad": 0.4,
+        "feasible": false,
+        "issues": [
+          "environment_clearance"
+        ],
+        "visibility_evidence": [
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "measured_static",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": null,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "encoder_to_plan",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 0,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "planned_sweep",
+            "first_gap": {
+              "part": "right_thumb_distal_link",
+              "reason": "outside_fov",
+              "raw_interval": 45,
+              "lens": "rgb"
+            }
+          }
+        ],
+        "motion_type": "inward",
+        "trajectory_digest": "e2c1d46597cad094626f7e42387d9dbbbedd72eb6b4065f2615666293c4e4aef",
+        "clearance_mm": null,
+        "tilt_margin_deg": 10.784,
+        "wrist_mm": 0.025,
+        "arm_issues": [],
+        "contact_checks": 1,
+        "hits": [
+          {
+            "segment": 1,
+            "tick": 8,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 12
+          }
+        ],
+        "visibility": "unverified",
+        "visibility_required": false,
+        "gaps": [
+          {
+            "reason": "outside_fov",
+            "lens": "rgb",
+            "box": 3,
+            "first_tick": 45,
+            "last_tick": 102,
+            "full_loss_ticks": null,
+            "depth_checked": false,
+            "edges": [
+              "right"
+            ],
+            "size": [
+              1088,
+              1920
+            ],
+            "min_uv": [
+              724.31,
+              958.79
+            ],
+            "max_uv": [
+              1201.71,
+              1486.75
+            ],
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "stale": false,
+        "depth_points": 15167,
+        "side": "right",
+        "elapsed_ms": 295.715891,
+        "motion_authorized": false
+      },
+      {
+        "direction": [
+          -0.3,
+          0.25,
+          0.85
+        ],
+        "public_request": [
+          {
+            "right": {
+              "delta_m": [
+                -0.03869843470475718,
+                0.011373621398682924,
+                0.07482026388406464
+              ],
+              "express": "world",
+              "rotvec": [
+                -0.2088347142777682,
+                -0.017519503251823554,
+                0.3407068081479035
+              ],
+              "use_measured": true
+            },
+            "seconds": 1.4,
+            "settle_s": 0.38
+          }
+        ],
+        "axis": "y",
+        "angle_rad": 0.4,
+        "feasible": true,
+        "issues": [],
+        "visibility_evidence": [
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "measured_static",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": null,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "encoder_to_plan",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 0,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "planned_sweep",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 1,
+              "lens": "depth"
+            }
+          }
+        ],
+        "motion_type": "inward",
+        "trajectory_digest": "24ee303fad9c7f5108f92798af4c7b4d042973483f9607c817f8ee676a3b0cda",
+        "clearance_mm": null,
+        "tilt_margin_deg": 10.748,
+        "wrist_mm": 0.028,
+        "arm_issues": [],
+        "contact_checks": 1,
+        "hits": [],
+        "visibility": "unverified",
+        "visibility_required": false,
+        "gaps": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              329,
+              421,
+              386,
+              533
+            ],
+            "missing": 0,
+            "samples": 6554,
+            "self_returns": 3973,
+            "near_return_m": 0.2509721517562866,
+            "required_m": 0.39033,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "stale": false,
+        "depth_points": 15167,
+        "side": "right",
+        "elapsed_ms": 391.123171,
+        "motion_authorized": false
+      },
+      {
+        "direction": [
+          -0.3,
+          0.25,
+          0.85
+        ],
+        "public_request": [
+          {
+            "right": {
+              "delta_m": [
+                -0.03869843470475718,
+                0.011373621398682924,
+                0.07482026388406464
+              ],
+              "express": "world",
+              "rotvec": [
+                0.0772652631151474,
+                -0.3915210993442517,
+                0.02722696979128831
+              ],
+              "use_measured": true
+            },
+            "seconds": 1.4,
+            "settle_s": 0.38
+          }
+        ],
+        "axis": "x",
+        "angle_rad": -0.4,
+        "feasible": false,
+        "issues": [
+          "environment_clearance"
+        ],
+        "visibility_evidence": [
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "measured_static",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": null,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "encoder_to_plan",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 0,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "planned_sweep",
+            "first_gap": {
+              "part": "right_thumb_distal_link",
+              "reason": "outside_fov",
+              "raw_interval": 54,
+              "lens": "rgb"
+            }
+          }
+        ],
+        "motion_type": "inward",
+        "trajectory_digest": "e0eb3d4ba4720be2d98b44fd8f5579c53a3f40431307d3e4a1c320ebb0813ad9",
+        "clearance_mm": null,
+        "tilt_margin_deg": 10.634,
+        "wrist_mm": 0.021,
+        "arm_issues": [],
+        "contact_checks": 1,
+        "hits": [
+          {
+            "segment": 1,
+            "tick": 6,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 9
+          }
+        ],
+        "visibility": "unverified",
+        "visibility_required": false,
+        "gaps": [
+          {
+            "reason": "outside_fov",
+            "lens": "rgb",
+            "box": 3,
+            "first_tick": 54,
+            "last_tick": 89,
+            "full_loss_ticks": null,
+            "depth_checked": false,
+            "edges": [
+              "right"
+            ],
+            "size": [
+              1088,
+              1920
+            ],
+            "min_uv": [
+              759.52,
+              915.12
+            ],
+            "max_uv": [
+              1105.25,
+              1513.32
+            ],
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "stale": false,
+        "depth_points": 15167,
+        "side": "right",
+        "elapsed_ms": 269.904278,
+        "motion_authorized": false
+      },
+      {
+        "direction": [
+          -0.3,
+          0.25,
+          0.85
+        ],
+        "public_request": [
+          {
+            "right": {
+              "delta_m": [
+                -0.03869843470475718,
+                0.011373621398682924,
+                0.07482026388406464
+              ],
+              "express": "world",
+              "rotvec": [
+                -0.33229225273585605,
+                -0.08002684408420732,
+                -0.20779211485918325
+              ],
+              "use_measured": true
+            },
+            "seconds": 1.4,
+            "settle_s": 0.38
+          }
+        ],
+        "axis": "z",
+        "angle_rad": -0.4,
+        "feasible": false,
+        "issues": [
+          "environment_clearance"
+        ],
+        "visibility_evidence": [
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "measured_static",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": null,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "encoder_to_plan",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 0,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "planned_sweep",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 1,
+              "lens": "depth"
+            }
+          }
+        ],
+        "motion_type": "inward",
+        "trajectory_digest": "fcff47c99f8fe6452768576cbff722f52d77b77ee1a12af18c219cfeb609c9df",
+        "clearance_mm": null,
+        "tilt_margin_deg": 9.107,
+        "wrist_mm": 0.029,
+        "arm_issues": [],
+        "contact_checks": 1,
+        "hits": [
+          {
+            "segment": 1,
+            "tick": 7,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 11
+          }
+        ],
+        "visibility": "unverified",
+        "visibility_required": false,
+        "gaps": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              329,
+              421,
+              386,
+              533
+            ],
+            "missing": 0,
+            "samples": 6554,
+            "self_returns": 3973,
+            "near_return_m": 0.2509721517562866,
+            "required_m": 0.39033,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "stale": false,
+        "depth_points": 15167,
+        "side": "right",
+        "elapsed_ms": 392.985722,
+        "motion_authorized": false
+      },
+      {
+        "direction": [
+          -0.3,
+          0.25,
+          0.85
+        ],
+        "public_request": [
+          {
+            "right": {
+              "delta_m": [
+                -0.03869843470475718,
+                0.011373621398682924,
+                0.07482026388406464
+              ],
+              "express": "world",
+              "rotvec": [
+                0.2088347142777682,
+                0.017519503251823554,
+                -0.3407068081479035
+              ],
+              "use_measured": true
+            },
+            "seconds": 1.4,
+            "settle_s": 0.38
+          }
+        ],
+        "axis": "y",
+        "angle_rad": -0.4,
+        "feasible": false,
+        "issues": [
+          "body_clearance",
+          "environment_clearance"
+        ],
+        "visibility_evidence": [
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "measured_static",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": null,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "encoder_to_plan",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 0,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "planned_sweep",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 1,
+              "lens": "depth"
+            }
+          }
+        ],
+        "motion_type": "inward",
+        "trajectory_digest": "1a4621e7989a4e28acffb495af446e5c8473f6ce52a915d693a9d19573228b4e",
+        "clearance_mm": 0.0,
+        "tilt_margin_deg": 8.608,
+        "wrist_mm": 0.066,
+        "arm_issues": [],
+        "contact_checks": 1,
+        "hits": [
+          {
+            "segment": 1,
+            "tick": 21,
+            "side": "right",
+            "link": "hand",
+            "obstacle": "depth",
+            "unresolved_tick": 29
+          }
+        ],
+        "visibility": "unverified",
+        "visibility_required": false,
+        "gaps": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              329,
+              421,
+              386,
+              533
+            ],
+            "missing": 0,
+            "samples": 6554,
+            "self_returns": 3973,
+            "near_return_m": 0.2509721517562866,
+            "required_m": 0.39033,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "stale": false,
+        "depth_points": 15167,
+        "side": "right",
+        "elapsed_ms": 583.515327,
+        "motion_authorized": false
+      },
+      {
+        "direction": [
+          -0.3,
+          0.5,
+          0.45
+        ],
+        "public_request": [
+          {
+            "right": {
+              "delta_m": [
+                -0.05255697265428261,
+                0.044539162774124334,
+                0.04978983435197438
+              ],
+              "express": "world",
+              "rotvec": [
+                -0.04249589471333107,
+                0.21533660463933846,
+                -0.01497483338520857
+              ],
+              "use_measured": true
+            },
+            "seconds": 1.4,
+            "settle_s": 0.38
+          }
+        ],
+        "axis": "x",
+        "angle_rad": 0.22,
+        "feasible": false,
+        "issues": [
+          "body_clearance",
+          "bent_wrist"
+        ],
+        "visibility_evidence": [
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "measured_static",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": null,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "encoder_to_plan",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 0,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "planned_sweep",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 1,
+              "lens": "depth"
+            }
+          }
+        ],
+        "motion_type": "inward",
+        "trajectory_digest": "f3c04b0b2625b41349de62181330ebe7cd25b2dff12ae7e33ee00740110e9109",
+        "clearance_mm": 0.0,
+        "tilt_margin_deg": 7.808,
+        "wrist_mm": 0.077,
+        "arm_issues": [
+          {
+            "segment": 1,
+            "side": "right",
+            "source": "target",
+            "reason": "bent_wrist",
+            "arm_fit": {
+              "wrist_reach_fraction": 0.361,
+              "straight_wrist_error_m": -0.1103,
+              "axial_roll_deg": 85.2,
+              "wrist_relative_z_m": -0.05,
+              "flags": [
+                "bent_wrist"
+              ]
+            }
+          },
+          {
+            "segment": 1,
+            "side": "right",
+            "source": "sample",
+            "reason": "bent_wrist",
+            "arm_fit": {
+              "wrist_reach_fraction": 0.362,
+              "straight_wrist_error_m": -0.11,
+              "axial_roll_deg": 85.2,
+              "wrist_relative_z_m": -0.0502,
+              "flags": [
+                "bent_wrist"
+              ]
+            },
+            "tick": 127
+          }
+        ],
+        "contact_checks": 1,
+        "hits": [],
+        "visibility": "unverified",
+        "visibility_required": false,
+        "gaps": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              329,
+              421,
+              386,
+              533
+            ],
+            "missing": 0,
+            "samples": 6554,
+            "self_returns": 3973,
+            "near_return_m": 0.2509721517562866,
+            "required_m": 0.39033,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "stale": false,
+        "depth_points": 15167,
+        "side": "right",
+        "elapsed_ms": 499.835063,
+        "motion_authorized": false
+      },
+      {
+        "direction": [
+          -0.3,
+          0.5,
+          0.45
+        ],
+        "public_request": [
+          {
+            "right": {
+              "delta_m": [
+                -0.05255697265428261,
+                0.044539162774124334,
+                0.04978983435197438
+              ],
+              "express": "world",
+              "rotvec": [
+                0.18276073900472084,
+                0.04401476424631402,
+                0.11428566317255079
+              ],
+              "use_measured": true
+            },
+            "seconds": 1.4,
+            "settle_s": 0.38
+          }
+        ],
+        "axis": "z",
+        "angle_rad": 0.22,
+        "feasible": false,
+        "issues": [
+          "body_clearance"
+        ],
+        "visibility_evidence": [
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "measured_static",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": null,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "encoder_to_plan",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 0,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "planned_sweep",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 1,
+              "lens": "depth"
+            }
+          }
+        ],
+        "motion_type": "inward",
+        "trajectory_digest": "9af5c4fbb5624badfbdff7452d162a1c83c8f97b3b2fa208c5b9fd8b75f17d4e",
+        "clearance_mm": 0.0,
+        "tilt_margin_deg": 8.488,
+        "wrist_mm": 0.088,
+        "arm_issues": [],
+        "contact_checks": 1,
+        "hits": [],
+        "visibility": "unverified",
+        "visibility_required": false,
+        "gaps": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              329,
+              421,
+              386,
+              533
+            ],
+            "missing": 0,
+            "samples": 6554,
+            "self_returns": 3973,
+            "near_return_m": 0.2509721517562866,
+            "required_m": 0.39033,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "stale": false,
+        "depth_points": 15167,
+        "side": "right",
+        "elapsed_ms": 568.211653,
+        "motion_authorized": false
+      },
+      {
+        "direction": [
+          -0.3,
+          0.5,
+          0.45
+        ],
+        "public_request": [
+          {
+            "right": {
+              "delta_m": [
+                -0.05255697265428261,
+                0.044539162774124334,
+                0.04978983435197438
+              ],
+              "express": "world",
+              "rotvec": [
+                -0.1148590928527725,
+                -0.009635726788502955,
+                0.18738874448134693
+              ],
+              "use_measured": true
+            },
+            "seconds": 1.4,
+            "settle_s": 0.38
+          }
+        ],
+        "axis": "y",
+        "angle_rad": 0.22,
+        "feasible": true,
+        "issues": [],
+        "visibility_evidence": [
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "measured_static",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": null,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "encoder_to_plan",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 0,
+              "lens": "depth"
+            }
+          },
+          {
+            "side": "right",
+            "segment": 1,
+            "section": "planned_sweep",
+            "first_gap": {
+              "part": "right_hand_base_link",
+              "reason": "foreground_depth",
+              "raw_interval": 1,
+              "lens": "depth"
+            }
+          }
+        ],
+        "motion_type": "inward",
+        "trajectory_digest": "d92decd4ffa8403b71aac249f8887e86c4958db9c93210eca71ecc92b63534ff",
+        "clearance_mm": null,
+        "tilt_margin_deg": 10.613,
+        "wrist_mm": 0.029,
+        "arm_issues": [],
+        "contact_checks": 1,
+        "hits": [],
+        "visibility": "unverified",
+        "visibility_required": false,
+        "gaps": [
+          {
+            "reason": "foreground_depth",
+            "lens": "depth",
+            "first_tick": 1,
+            "last_tick": 1,
+            "box": 0,
+            "roi": [
+              329,
+              421,
+              386,
+              533
+            ],
+            "missing": 0,
+            "samples": 6554,
+            "self_returns": 3973,
+            "near_return_m": 0.2509721517562866,
+            "required_m": 0.39033,
+            "segment": 1,
+            "side": "right",
+            "link": "hand"
+          }
+        ],
+        "stale": false,
+        "depth_points": 15167,
+        "side": "right",
+        "elapsed_ms": 385.450456,
+        "motion_authorized": false
+      }
+    ],
+    "checked": 15,
+    "untested": 9,
+    "kinematically_admissible": 2,
+    "contact_permitted": false,
+    "motion_authorized": false,
+    "fresh_exposures": 0,
+    "exposure": {
+      "frame_id": "643c0a531e5410cd0ea6dd06",
+      "depth_points": 15167,
+      "shutter_ns": 30380000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271757,
+        "native_points": 348160,
+        "additional_measurements": 76403,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "physics_steps": 0,
+    "model_called": false,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 39076156383232,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    },
+    "server": "A4",
+    "gpu": false
+  },
+  "input_bytes": 6218247,
+  "source_sha256": "c802ac787cd805acbba951719d7400abf87259b48414fe1285024ae0743da3ce",
+  "scratch_removed": true
+}

@@ -1,0 +1,532 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "1f74ca51a7d725f13ca9b9df",
+      "depth_points": 16508,
+      "shutter_ns": 20300000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 273052,
+        "native_points": 348160,
+        "additional_measurements": 75108,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "logged": {
+      "xy_m": [
+        0.7105809857941026,
+        0.45542360789476183
+      ],
+      "yaw_rad": 0.2171034349427434,
+      "held": []
+    },
+    "assumptions": "no navigation error or tracking error; full live preflight mandatory",
+    "proposals": [
+      [
+        0.135,
+        0.208,
+        0.098,
+        0.035,
+        2.45
+      ],
+      [
+        0.12,
+        0.21,
+        0.092,
+        -0.025,
+        2.45
+      ],
+      [
+        0.095,
+        0.199,
+        0.11,
+        0.08,
+        2.4
+      ],
+      [
+        0.105,
+        0.159,
+        0.103,
+        0.05,
+        2.3
+      ],
+      [
+        0.084,
+        0.204,
+        0.12,
+        0.1,
+        2.18
+      ],
+      [
+        0.15,
+        0.171,
+        0.109,
+        0.02,
+        2.18
+      ]
+    ],
+    "trials": [
+      {
+        "limit": 0.636,
+        "margin": 0.164,
+        "aim": 0.19,
+        "delta": [
+          0.6364984488600145,
+          0.5542614226146321
+        ],
+        "yaw": 0.13810094684254154,
+        "n": 248,
+        "order": {
+          "index": 0,
+          "angle": 1.2736746500501885,
+          "time_ms": 4.539034911431372,
+          "report": [
+            {
+              "index": 0,
+              "sample_hits": 0,
+              "broad": 0,
+              "first": null,
+              "role": "risk_estimate",
+              "approval": false
+            }
+          ],
+          "full": true
+        }
+      },
+      {
+        "limit": 0.636,
+        "margin": 0.164,
+        "aim": 0.19,
+        "delta": [
+          0.6694984488600145,
+          0.529261422614632
+        ],
+        "yaw": 0.17810094684254155,
+        "n": 272,
+        "order": {
+          "index": 0,
+          "angle": 1.2736746500501885,
+          "time_ms": 4.252786049619317,
+          "report": [
+            {
+              "index": 0,
+              "sample_hits": 0,
+              "broad": 0,
+              "first": null,
+              "role": "risk_estimate",
+              "approval": false
+            }
+          ],
+          "full": true
+        }
+      },
+      {
+        "limit": 0.636,
+        "margin": 0.164,
+        "aim": 0.19,
+        "delta": [
+          0.6034984488600145,
+          0.5792614226146321
+        ],
+        "yaw": 0.09810094684254153,
+        "n": 248,
+        "order": {
+          "index": 0,
+          "angle": 1.2736746500501885,
+          "time_ms": 3.8023919332772493,
+          "report": [
+            {
+              "index": 0,
+              "sample_hits": 0,
+              "broad": 0,
+              "first": null,
+              "role": "risk_estimate",
+              "approval": false
+            }
+          ],
+          "full": true
+        }
+      },
+      {
+        "limit": 0.66,
+        "margin": 0.135,
+        "aim": 0.23,
+        "delta": [
+          0.6604725739269584,
+          0.5254635849326752
+        ],
+        "yaw": 0.17810094684254155,
+        "n": 272,
+        "order": {
+          "index": 0,
+          "angle": 1.2736746500501885,
+          "time_ms": 4.164624027907848,
+          "report": [
+            {
+              "index": 0,
+              "sample_hits": 0,
+              "broad": 0,
+              "first": null,
+              "role": "risk_estimate",
+              "approval": false
+            }
+          ],
+          "full": true
+        }
+      },
+      {
+        "limit": 0.66,
+        "margin": 0.135,
+        "aim": 0.23,
+        "delta": [
+          0.6934725739269584,
+          0.5004635849326752
+        ],
+        "yaw": 0.21810094684254155,
+        "n": 272,
+        "order": {
+          "index": 0,
+          "angle": 1.2736746500501885,
+          "time_ms": 4.253605962730944,
+          "report": [
+            {
+              "index": 0,
+              "sample_hits": 0,
+              "broad": 0,
+              "first": null,
+              "role": "risk_estimate",
+              "approval": false
+            }
+          ],
+          "full": true
+        }
+      },
+      {
+        "limit": 0.66,
+        "margin": 0.135,
+        "aim": 0.23,
+        "delta": [
+          0.6274725739269583,
+          0.5504635849326752
+        ],
+        "yaw": 0.13810094684254154,
+        "n": 248,
+        "order": {
+          "index": 0,
+          "angle": 1.2736746500501885,
+          "time_ms": 3.858975018374622,
+          "report": [
+            {
+              "index": 0,
+              "sample_hits": 0,
+              "broad": 0,
+              "first": null,
+              "role": "risk_estimate",
+              "approval": false
+            }
+          ],
+          "full": true
+        }
+      },
+      {
+        "limit": 0.67,
+        "margin": 0.125,
+        "aim": 0.26,
+        "delta": [
+          0.6704610675686191,
+          0.5126577385300526
+        ],
+        "yaw": 0.20810094684254155,
+        "n": 272,
+        "order": {
+          "index": 0,
+          "angle": 1.2736746500501883,
+          "time_ms": 4.1793640702962875,
+          "report": [
+            {
+              "index": 0,
+              "sample_hits": 0,
+              "broad": 0,
+              "first": null,
+              "role": "risk_estimate",
+              "approval": false
+            }
+          ],
+          "full": true
+        }
+      },
+      {
+        "limit": 0.67,
+        "margin": 0.125,
+        "aim": 0.26,
+        "delta": [
+          0.7034610675686191,
+          0.48765773853005256
+        ],
+        "yaw": 0.24810094684254155,
+        "n": 272,
+        "order": {
+          "index": 0,
+          "angle": 1.2736746500501885,
+          "time_ms": 4.287597956135869,
+          "report": [
+            {
+              "index": 0,
+              "sample_hits": 0,
+              "broad": 0,
+              "first": null,
+              "role": "risk_estimate",
+              "approval": false
+            }
+          ],
+          "full": true
+        }
+      },
+      {
+        "limit": 0.67,
+        "margin": 0.125,
+        "aim": 0.26,
+        "delta": [
+          0.6374610675686191,
+          0.5376577385300526
+        ],
+        "yaw": 0.16810094684254154,
+        "n": 248,
+        "order": {
+          "index": 0,
+          "angle": 1.2736746500501885,
+          "time_ms": 3.958728048019111,
+          "report": [
+            {
+              "index": 0,
+              "sample_hits": 0,
+              "broad": 0,
+              "first": null,
+              "role": "risk_estimate",
+              "approval": false
+            }
+          ],
+          "full": true
+        }
+      },
+      {
+        "limit": 0.686,
+        "margin": 0.116,
+        "aim": 0.269,
+        "delta": [
+          0.6864416555805067,
+          0.49105381933540976
+        ],
+        "yaw": 0.21710094684254155,
+        "n": 272,
+        "order": {
+          "index": 0,
+          "angle": 1.2736746500501885,
+          "time_ms": 4.216986009851098,
+          "report": [
+            {
+              "index": 0,
+              "sample_hits": 0,
+              "broad": 0,
+              "first": null,
+              "role": "risk_estimate",
+              "approval": false
+            }
+          ],
+          "full": true
+        }
+      },
+      {
+        "limit": 0.686,
+        "margin": 0.116,
+        "aim": 0.269,
+        "delta": [
+          0.7194416555805068,
+          0.46605381933540974
+        ],
+        "yaw": 0.25710094684254153,
+        "n": 272,
+        "order": {
+          "index": 1,
+          "angle": 1.2401063369986567,
+          "time_ms": 19.651063019409776,
+          "report": [
+            {
+              "index": 0,
+              "sample_hits": 9,
+              "broad": 18,
+              "first": {
+                "side": "right",
+                "link": "hand",
+                "tick": 240
+              },
+              "role": "risk_estimate",
+              "approval": false
+            },
+            {
+              "index": 1,
+              "sample_hits": 0,
+              "broad": 0,
+              "first": null,
+              "role": "risk_estimate",
+              "approval": false
+            }
+          ],
+          "full": true
+        }
+      },
+      {
+        "limit": 0.686,
+        "margin": 0.116,
+        "aim": 0.269,
+        "delta": [
+          0.6534416555805067,
+          0.5160538193354097
+        ],
+        "yaw": 0.17710094684254155,
+        "n": 272,
+        "order": {
+          "index": 0,
+          "angle": 1.2736746500501888,
+          "time_ms": 17.092116991989315,
+          "report": [
+            {
+              "index": 0,
+              "sample_hits": 0,
+              "broad": 0,
+              "first": null,
+              "role": "risk_estimate",
+              "approval": false
+            }
+          ],
+          "full": true
+        }
+      },
+      {
+        "limit": 0.702,
+        "margin": 0.101,
+        "aim": 0.269,
+        "delta": [
+          0.7024208605900535,
+          0.4679112465072078
+        ],
+        "yaw": 0.21710094684254155,
+        "n": 272,
+        "order": {
+          "index": 0,
+          "angle": 1.2736746500501885,
+          "time_ms": 4.361759987659752,
+          "report": [
+            {
+              "index": 0,
+              "sample_hits": 0,
+              "broad": 0,
+              "first": null,
+              "role": "risk_estimate",
+              "approval": false
+            }
+          ],
+          "full": true
+        }
+      },
+      {
+        "limit": 0.702,
+        "margin": 0.101,
+        "aim": 0.269,
+        "delta": [
+          0.7354208605900535,
+          0.44291124650720776
+        ],
+        "yaw": 0.25710094684254153,
+        "n": 272,
+        "order": {
+          "index": 2,
+          "angle": 1.2998457054139594,
+          "time_ms": 37.31405804865062,
+          "report": [
+            {
+              "index": 0,
+              "sample_hits": 60,
+              "broad": 80,
+              "first": {
+                "side": "right",
+                "link": "hand",
+                "tick": 168
+              },
+              "role": "risk_estimate",
+              "approval": false
+            },
+            {
+              "index": 1,
+              "sample_hits": 51,
+              "broad": 77,
+              "first": {
+                "side": "right",
+                "link": "hand",
+                "tick": 224
+              },
+              "role": "risk_estimate",
+              "approval": false
+            },
+            {
+              "index": 2,
+              "sample_hits": 0,
+              "broad": 0,
+              "first": null,
+              "role": "risk_estimate",
+              "approval": false
+            }
+          ],
+          "full": true
+        }
+      },
+      {
+        "limit": 0.702,
+        "margin": 0.101,
+        "aim": 0.269,
+        "delta": [
+          0.6694208605900535,
+          0.4929112465072078
+        ],
+        "yaw": 0.17710094684254155,
+        "n": 272,
+        "order": {
+          "index": 0,
+          "angle": 1.2736746500501888,
+          "time_ms": 4.24367596860975,
+          "report": [
+            {
+              "index": 0,
+              "sample_hits": 0,
+              "broad": 0,
+              "first": null,
+              "role": "risk_estimate",
+              "approval": false
+            }
+          ],
+          "full": true
+        }
+      }
+    ],
+    "elapsed_s": 0.9815750929992646,
+    "physics_steps": 0,
+    "new_exposures": 0,
+    "motion_authorized": false,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38838815830016,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6385629,
+  "source_sha256": "707459ad1f530685318cc524becb583e021cb40e6ef03321124ca12540dbd10c",
+  "scratch_removed": true
+}

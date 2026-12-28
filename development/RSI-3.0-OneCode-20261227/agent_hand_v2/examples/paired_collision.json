@@ -1,0 +1,136 @@
+{
+  "input": {
+    "continuation": [
+      {
+        "phase": "approach"
+      },
+      {
+        "phase": "pregrasp"
+      },
+      {
+        "phase": "grasp"
+      },
+      {
+        "phase": "squeeze"
+      },
+      {
+        "phase": "hold"
+      }
+    ],
+    "left_request": {
+      "candidate_ids": [
+        "left-pick"
+      ],
+      "object_ref": {
+        "object_id": "back",
+        "observation_id": "O0",
+        "region": "top"
+      },
+      "role": "hold",
+      "side": "left"
+    },
+    "operation": "generate_bimanual_grasps",
+    "relation": "symmetric",
+    "request_id": "r-generate_bimanual_grasps",
+    "right_request": {
+      "candidate_ids": [
+        "right-pick"
+      ],
+      "object_ref": {
+        "object_id": "back",
+        "observation_id": "O0",
+        "region": "top"
+      },
+      "role": "hold",
+      "side": "right"
+    },
+    "schema": "agent-hand/2"
+  },
+  "output": {
+    "budget_ms": 1000.0,
+    "budget_remaining_ms": 999.235986,
+    "deadline_exceeded": false,
+    "elapsed_ms": 0.764014,
+    "failures": [
+      {
+        "conflicts": [
+          {
+            "direction": "minimum",
+            "domain": "joint_pair",
+            "evidence_refs": [],
+            "limit": 0.003,
+            "margin": -0.013000000000000001,
+            "measured": -0.01,
+            "reason": "pair_collision",
+            "segment_index": 2,
+            "side": "left",
+            "source": "synthetic_dual",
+            "status": "fail",
+            "unit": "m"
+          }
+        ],
+        "issued_plan": false,
+        "left": "left-pick",
+        "left_T_right": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.3
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "left_source": "candidate",
+        "pair_id": "pair-023f5bca84619f8eb0c2939acff232986859ba9e12fde79ca0ca6abf872d928d",
+        "palm_separation_m": 0.3,
+        "reason": "pair_collision",
+        "right": "right-pick",
+        "right_source": "candidate",
+        "score": 1.4,
+        "segment_index": 2,
+        "terms": {
+          "left": 0.7,
+          "right": 0.7
+        }
+      }
+    ],
+    "full_previews": 1,
+    "missing": [],
+    "motion_authorized": false,
+    "operation": "generate_bimanual_grasps",
+    "pairs": [],
+    "physics_advanced": false,
+    "preserved_grips": [],
+    "preview_required": true,
+    "rank": [],
+    "relation": "symmetric",
+    "request_id": "r-generate_bimanual_grasps",
+    "schema": "agent-hand/2",
+    "search_complete": true,
+    "searched": 1,
+    "simultaneous": null,
+    "source_release_allowed": false,
+    "status": "completed",
+    "stop_reason": "complete",
+    "unchecked": [],
+    "unsearched": 0
+  },
+  "scope": "synthetic_counterexample"
+}

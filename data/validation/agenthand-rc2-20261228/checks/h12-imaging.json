@@ -1,0 +1,553 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "c133d45372a1806854648802",
+      "depth_points": 15591,
+      "shutter_ns": 30800000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 272887,
+        "native_points": 348160,
+        "additional_measurements": 75273,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "receipts": [
+      {
+        "test": "original",
+        "shell": {
+          "comparable": 20681,
+          "within": 20330,
+          "wrong_facing": 0,
+          "median_mm": 0.2806477844866011,
+          "p90_mm": 0.5276195318248138
+        },
+        "supported_extra": 0,
+        "pairs": 1345068,
+        "by_hand": {
+          "left": {
+            "still": {
+              "reason": "foreground_depth",
+              "lens": "depth",
+              "first_tick": 1,
+              "last_tick": 1,
+              "box": 0,
+              "roi": [
+                25,
+                446,
+                119,
+                552
+              ],
+              "missing": 0,
+              "samples": 10165,
+              "self_returns": 5085,
+              "near_return_m": 0.3123265641571649,
+              "required_m": 0.43567
+            },
+            "unconfirmed": 310,
+            "examples": [
+              {
+                "uv": [
+                  74,
+                  487
+                ],
+                "z": 0.3267882168292999,
+                "low": 0.3517238632593406,
+                "high": 0.3901039254855334,
+                "ordinary_winner": false
+              },
+              {
+                "uv": [
+                  74,
+                  487
+                ],
+                "z": 0.3267882168292999,
+                "low": 0.31963136049784757,
+                "high": 0.3297924808457308,
+                "ordinary_winner": false
+              },
+              {
+                "uv": [
+                  52,
+                  461
+                ],
+                "z": 0.2900384398925356,
+                "low": 0.2976043554680699,
+                "high": 0.3000169444219793,
+                "ordinary_winner": true
+              }
+            ]
+          },
+          "right": {
+            "still": {
+              "reason": "foreground_depth",
+              "lens": "depth",
+              "first_tick": 1,
+              "last_tick": 1,
+              "box": 0,
+              "roi": [
+                367,
+                461,
+                418,
+                574
+              ],
+              "missing": 0,
+              "samples": 5928,
+              "self_returns": 3850,
+              "near_return_m": 0.29531409913120427,
+              "required_m": 0.43502
+            },
+            "unconfirmed": 82,
+            "examples": [
+              {
+                "uv": [
+                  391,
+                  474
+                ],
+                "z": 0.29531409913120427,
+                "low": 0.3695510117683204,
+                "high": 0.39856174537936756,
+                "ordinary_winner": true
+              },
+              {
+                "uv": [
+                  391,
+                  474
+                ],
+                "z": 0.29531409913120427,
+                "low": 0.30128041158258445,
+                "high": 0.3056198906293029,
+                "ordinary_winner": true
+              },
+              {
+                "uv": [
+                  391,
+                  474
+                ],
+                "z": 0.29531409913120427,
+                "low": 0.369357440761564,
+                "high": 0.38285169935952784,
+                "ordinary_winner": true
+              }
+            ]
+          }
+        }
+      },
+      {
+        "test": "native",
+        "shell": {
+          "comparable": 20681,
+          "within": 20330,
+          "wrong_facing": 0,
+          "median_mm": 0.2806477844866011,
+          "p90_mm": 0.5276195318248138
+        },
+        "supported_extra": 406,
+        "pairs": 1345068,
+        "by_hand": {
+          "left": {
+            "still": {
+              "reason": "foreground_depth",
+              "lens": "depth",
+              "first_tick": 1,
+              "last_tick": 1,
+              "box": 0,
+              "roi": [
+                25,
+                446,
+                119,
+                552
+              ],
+              "missing": 0,
+              "samples": 10165,
+              "self_returns": 5273,
+              "near_return_m": 0.3123265641571649,
+              "required_m": 0.43567
+            },
+            "unconfirmed": 32,
+            "examples": [
+              {
+                "uv": [
+                  83,
+                  495
+                ],
+                "z": 0.35340455174446106,
+                "low": 0.35536212114109295,
+                "high": 0.40366935175477686,
+                "ordinary_winner": false
+              },
+              {
+                "uv": [
+                  52,
+                  461
+                ],
+                "z": 0.2900384398925356,
+                "low": 0.2976043554680699,
+                "high": 0.3000169444219793,
+                "ordinary_winner": true
+              },
+              {
+                "uv": [
+                  52,
+                  461
+                ],
+                "z": 0.2900384398925356,
+                "low": 0.29769108734679006,
+                "high": 0.30450535940114576,
+                "ordinary_winner": true
+              }
+            ]
+          },
+          "right": {
+            "still": {
+              "reason": "foreground_depth",
+              "lens": "depth",
+              "first_tick": 1,
+              "last_tick": 1,
+              "box": 0,
+              "roi": [
+                367,
+                461,
+                418,
+                574
+              ],
+              "missing": 0,
+              "samples": 5928,
+              "self_returns": 3922,
+              "near_return_m": 0.29531409913120427,
+              "required_m": 0.43502
+            },
+            "unconfirmed": 12,
+            "examples": [
+              {
+                "uv": [
+                  391,
+                  474
+                ],
+                "z": 0.29531409913120427,
+                "low": 0.3695510117683204,
+                "high": 0.39856174537936756,
+                "ordinary_winner": true
+              },
+              {
+                "uv": [
+                  391,
+                  474
+                ],
+                "z": 0.29531409913120427,
+                "low": 0.30128041158258445,
+                "high": 0.3056198906293029,
+                "ordinary_winner": true
+              },
+              {
+                "uv": [
+                  391,
+                  474
+                ],
+                "z": 0.29531409913120427,
+                "low": 0.369357440761564,
+                "high": 0.38285169935952784,
+                "ordinary_winner": true
+              }
+            ]
+          }
+        }
+      },
+      {
+        "test": "train_even",
+        "fit": {
+          "translation_mm": [
+            -0.18409725035208538,
+            0.1785593804714985,
+            0.23563050994293286
+          ],
+          "rotation_deg": [
+            0.014233229876464595,
+            0.0203623586376494,
+            0.008429800328121916
+          ],
+          "condition": 31.76589269856231,
+          "train": 7040,
+          "test": 7012,
+          "rms_before_mm": 0.26209549147172717,
+          "rms_after_mm": 0.10542367701616515
+        },
+        "shell": {
+          "comparable": 20685,
+          "within": 20344,
+          "wrong_facing": 0,
+          "median_mm": 0.013762439993125625,
+          "p90_mm": 0.08829623074354946
+        },
+        "supported_extra": 394,
+        "pairs": 1352553,
+        "by_hand": {
+          "left": {
+            "still": {
+              "reason": "foreground_depth",
+              "lens": "depth",
+              "first_tick": 1,
+              "last_tick": 1,
+              "box": 0,
+              "roi": [
+                25,
+                446,
+                119,
+                552
+              ],
+              "missing": 0,
+              "samples": 10165,
+              "self_returns": 5278,
+              "near_return_m": 0.3123265641571649,
+              "required_m": 0.43567
+            },
+            "unconfirmed": 27,
+            "examples": [
+              {
+                "uv": [
+                  82,
+                  506
+                ],
+                "z": 0.34373968839645386,
+                "low": 0.3511697163383895,
+                "high": 0.3945500127282414,
+                "ordinary_winner": false
+              },
+              {
+                "uv": [
+                  52,
+                  461
+                ],
+                "z": 0.2900384398925356,
+                "low": 0.2976043554680699,
+                "high": 0.3000169444219793,
+                "ordinary_winner": true
+              },
+              {
+                "uv": [
+                  52,
+                  461
+                ],
+                "z": 0.2900384398925356,
+                "low": 0.29769108734679006,
+                "high": 0.30450535940114576,
+                "ordinary_winner": true
+              }
+            ]
+          },
+          "right": {
+            "still": {
+              "reason": "foreground_depth",
+              "lens": "depth",
+              "first_tick": 1,
+              "last_tick": 1,
+              "box": 0,
+              "roi": [
+                367,
+                461,
+                418,
+                574
+              ],
+              "missing": 0,
+              "samples": 5928,
+              "self_returns": 3918,
+              "near_return_m": 0.29531409913120427,
+              "required_m": 0.43502
+            },
+            "unconfirmed": 17,
+            "examples": [
+              {
+                "uv": [
+                  391,
+                  474
+                ],
+                "z": 0.29531409913120427,
+                "low": 0.3695510117683204,
+                "high": 0.39856174537936756,
+                "ordinary_winner": true
+              },
+              {
+                "uv": [
+                  391,
+                  474
+                ],
+                "z": 0.29531409913120427,
+                "low": 0.30128041158258445,
+                "high": 0.3056198906293029,
+                "ordinary_winner": true
+              },
+              {
+                "uv": [
+                  391,
+                  474
+                ],
+                "z": 0.29531409913120427,
+                "low": 0.369357440761564,
+                "high": 0.38285169935952784,
+                "ordinary_winner": true
+              }
+            ]
+          }
+        }
+      },
+      {
+        "test": "train_odd",
+        "fit": {
+          "translation_mm": [
+            -0.1833777427043683,
+            0.1696630453104027,
+            0.24304759684213084
+          ],
+          "rotation_deg": [
+            0.013052982442475622,
+            0.020608972506009314,
+            0.009098681556537964
+          ],
+          "condition": 30.256904534679393,
+          "train": 7012,
+          "test": 7040,
+          "rms_before_mm": 0.25676989433545394,
+          "rms_after_mm": 0.09469064598673023
+        },
+        "shell": {
+          "comparable": 20687,
+          "within": 20346,
+          "wrong_facing": 0,
+          "median_mm": 0.014143729732592494,
+          "p90_mm": 0.09365546014128175
+        },
+        "supported_extra": 394,
+        "pairs": 1352622,
+        "by_hand": {
+          "left": {
+            "still": {
+              "reason": "foreground_depth",
+              "lens": "depth",
+              "first_tick": 1,
+              "last_tick": 1,
+              "box": 0,
+              "roi": [
+                25,
+                446,
+                119,
+                552
+              ],
+              "missing": 0,
+              "samples": 10165,
+              "self_returns": 5278,
+              "near_return_m": 0.3123265641571649,
+              "required_m": 0.43567
+            },
+            "unconfirmed": 27,
+            "examples": [
+              {
+                "uv": [
+                  82,
+                  506
+                ],
+                "z": 0.34373968839645386,
+                "low": 0.3511697163383895,
+                "high": 0.3945500127282414,
+                "ordinary_winner": false
+              },
+              {
+                "uv": [
+                  52,
+                  461
+                ],
+                "z": 0.2900384398925356,
+                "low": 0.2976043554680699,
+                "high": 0.3000169444219793,
+                "ordinary_winner": true
+              },
+              {
+                "uv": [
+                  52,
+                  461
+                ],
+                "z": 0.2900384398925356,
+                "low": 0.29769108734679006,
+                "high": 0.30450535940114576,
+                "ordinary_winner": true
+              }
+            ]
+          },
+          "right": {
+            "still": {
+              "reason": "foreground_depth",
+              "lens": "depth",
+              "first_tick": 1,
+              "last_tick": 1,
+              "box": 0,
+              "roi": [
+                367,
+                461,
+                418,
+                574
+              ],
+              "missing": 0,
+              "samples": 5928,
+              "self_returns": 3918,
+              "near_return_m": 0.29531409913120427,
+              "required_m": 0.43502
+            },
+            "unconfirmed": 17,
+            "examples": [
+              {
+                "uv": [
+                  391,
+                  474
+                ],
+                "z": 0.29531409913120427,
+                "low": 0.3695510117683204,
+                "high": 0.39856174537936756,
+                "ordinary_winner": true
+              },
+              {
+                "uv": [
+                  391,
+                  474
+                ],
+                "z": 0.29531409913120427,
+                "low": 0.30128041158258445,
+                "high": 0.3056198906293029,
+                "ordinary_winner": true
+              },
+              {
+                "uv": [
+                  391,
+                  474
+                ],
+                "z": 0.29531409913120427,
+                "low": 0.369357440761564,
+                "high": 0.38285169935952784,
+                "ordinary_winner": true
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "elapsed_s": 3.2581152899656445,
+    "arms": 53,
+    "visibility_rules_changed": false,
+    "scope": "diagnostic_only_no_reclassification",
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38901945540608,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6347156,
+  "source_sha256": "ad2936d064cfbf7014dd7139e3bee8889b680e624e00e08c1c9d0f0b9a7dae32",
+  "scratch_removed": true
+}

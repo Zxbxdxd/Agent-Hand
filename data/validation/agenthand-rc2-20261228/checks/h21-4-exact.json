@@ -1,0 +1,1147 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "00d811d53d93e8a92bc86113",
+      "depth_points": 15587,
+      "shutter_ns": 49860000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 269937,
+        "native_points": 348160,
+        "additional_measurements": 78223,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "recorded_geometry": true,
+    "call": 27,
+    "file": "robot-sweep-0002.npz",
+    "measured_candidate": "agent_hand-fdee6678c1e7063fea032b5d365493c68f61ed570ec979fce3074c3736e93402",
+    "issues": [
+      "environment_clearance",
+      "view_coverage_insufficient"
+    ],
+    "certificates": [],
+    "reports": [
+      {
+        "segment": 1,
+        "intervals": 225,
+        "reported": {
+          "reason": "foreground_depth",
+          "lens": "depth",
+          "first_tick": 1,
+          "last_tick": 1,
+          "box": 0,
+          "roi": [
+            305,
+            481,
+            366,
+            605
+          ],
+          "missing": 0,
+          "samples": 7750,
+          "self_returns": 4345,
+          "near_return_m": 0.2603749930858612,
+          "required_m": 0.38896
+        },
+        "examples": [
+          {
+            "index": 0,
+            "summary": {
+              "shadow": 9023,
+              "initial": 9023,
+              "unknown": 11,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": {}
+          },
+          {
+            "index": 1,
+            "summary": {
+              "shadow": 9022,
+              "initial": 9022,
+              "unknown": 11,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": {}
+          },
+          {
+            "index": 2,
+            "summary": {
+              "shadow": 9022,
+              "initial": 9022,
+              "unknown": 11,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 3,
+            "summary": {
+              "shadow": 9021,
+              "initial": 9021,
+              "unknown": 11,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 4,
+            "summary": {
+              "shadow": 9022,
+              "initial": 9022,
+              "unknown": 11,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 11,
+            "summary": {
+              "shadow": 9002,
+              "initial": 9002,
+              "unknown": 11,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 0,
+              "self_new": 0,
+              "target_new": 0,
+              "self_behind": 0,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 22,
+            "summary": {
+              "shadow": 8834,
+              "initial": 8539,
+              "unknown": 13,
+              "missing": 0,
+              "unidentified_new": 0,
+              "first_surface_new": 48,
+              "self_new": 295,
+              "target_new": 0,
+              "self_behind": 247,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 34,
+            "summary": {
+              "shadow": 8365,
+              "initial": 5095,
+              "unknown": 15,
+              "missing": 0,
+              "unidentified_new": 9,
+              "first_surface_new": 28,
+              "self_new": 3261,
+              "target_new": 0,
+              "self_behind": 3233,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 45,
+            "summary": {
+              "shadow": 7431,
+              "initial": 3551,
+              "unknown": 12,
+              "missing": 0,
+              "unidentified_new": 11,
+              "first_surface_new": 10,
+              "self_new": 3869,
+              "target_new": 0,
+              "self_behind": 3859,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 56,
+            "summary": {
+              "shadow": 6286,
+              "initial": 2598,
+              "unknown": 4,
+              "missing": 0,
+              "unidentified_new": 4,
+              "first_surface_new": 9,
+              "self_new": 3684,
+              "target_new": 0,
+              "self_behind": 3675,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 68,
+            "summary": {
+              "shadow": 5031,
+              "initial": 1938,
+              "unknown": 3,
+              "missing": 0,
+              "unidentified_new": 3,
+              "first_surface_new": 12,
+              "self_new": 3090,
+              "target_new": 0,
+              "self_behind": 3078,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 79,
+            "summary": {
+              "shadow": 4034,
+              "initial": 1187,
+              "unknown": 1,
+              "missing": 0,
+              "unidentified_new": 1,
+              "first_surface_new": 16,
+              "self_new": 2846,
+              "target_new": 0,
+              "self_behind": 2830,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 90,
+            "summary": {
+              "shadow": 3083,
+              "initial": 550,
+              "unknown": 1,
+              "missing": 0,
+              "unidentified_new": 1,
+              "first_surface_new": 36,
+              "self_new": 2532,
+              "target_new": 0,
+              "self_behind": 2496,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 101,
+            "summary": {
+              "shadow": 2308,
+              "initial": 217,
+              "unknown": 1,
+              "missing": 0,
+              "unidentified_new": 1,
+              "first_surface_new": 74,
+              "self_new": 2090,
+              "target_new": 0,
+              "self_behind": 2016,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 112,
+            "summary": {
+              "shadow": 1863,
+              "initial": 174,
+              "unknown": 5,
+              "missing": 0,
+              "unidentified_new": 5,
+              "first_surface_new": 121,
+              "self_new": 1684,
+              "target_new": 0,
+              "self_behind": 1563,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 124,
+            "summary": {
+              "shadow": 1700,
+              "initial": 259,
+              "unknown": 5,
+              "missing": 0,
+              "unidentified_new": 5,
+              "first_surface_new": 119,
+              "self_new": 1436,
+              "target_new": 0,
+              "self_behind": 1317,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 135,
+            "summary": {
+              "shadow": 1521,
+              "initial": 34,
+              "unknown": 5,
+              "missing": 0,
+              "unidentified_new": 5,
+              "first_surface_new": 25,
+              "self_new": 1482,
+              "target_new": 0,
+              "self_behind": 1457,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 146,
+            "summary": {
+              "shadow": 1366,
+              "initial": 0,
+              "unknown": 5,
+              "missing": 0,
+              "unidentified_new": 5,
+              "first_surface_new": 0,
+              "self_new": 1361,
+              "target_new": 0,
+              "self_behind": 1361,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 158,
+            "summary": {
+              "shadow": 1183,
+              "initial": 0,
+              "unknown": 7,
+              "missing": 0,
+              "unidentified_new": 7,
+              "first_surface_new": 0,
+              "self_new": 1176,
+              "target_new": 0,
+              "self_behind": 1176,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 169,
+            "summary": {
+              "shadow": 1052,
+              "initial": 0,
+              "unknown": 6,
+              "missing": 0,
+              "unidentified_new": 6,
+              "first_surface_new": 0,
+              "self_new": 1046,
+              "target_new": 0,
+              "self_behind": 1046,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 180,
+            "summary": {
+              "shadow": 946,
+              "initial": 0,
+              "unknown": 8,
+              "missing": 0,
+              "unidentified_new": 8,
+              "first_surface_new": 0,
+              "self_new": 938,
+              "target_new": 0,
+              "self_behind": 938,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 191,
+            "summary": {
+              "shadow": 867,
+              "initial": 0,
+              "unknown": 10,
+              "missing": 0,
+              "unidentified_new": 10,
+              "first_surface_new": 0,
+              "self_new": 857,
+              "target_new": 0,
+              "self_behind": 857,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 202,
+            "summary": {
+              "shadow": 826,
+              "initial": 0,
+              "unknown": 10,
+              "missing": 0,
+              "unidentified_new": 10,
+              "first_surface_new": 0,
+              "self_new": 816,
+              "target_new": 0,
+              "self_behind": 816,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 214,
+            "summary": {
+              "shadow": 806,
+              "initial": 0,
+              "unknown": 10,
+              "missing": 0,
+              "unidentified_new": 10,
+              "first_surface_new": 0,
+              "self_new": 796,
+              "target_new": 0,
+              "self_behind": 796,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 225,
+            "summary": {
+              "shadow": 802,
+              "initial": 0,
+              "unknown": 10,
+              "missing": 0,
+              "unidentified_new": 10,
+              "first_surface_new": 0,
+              "self_new": 792,
+              "target_new": 0,
+              "self_behind": 792,
+              "object_behind": 0
+            },
+            "example": {
+              "right_hand_base_link": {
+                "pixel": [
+                  316,
+                  456
+                ],
+                "lo": 0.4550931480706049,
+                "hi": 0.5364854884395137,
+                "z": 0.3533192393064073,
+                "self_hit": true,
+                "target": false,
+                "unmatched": false
+              },
+              "right_thumb_metacarpal_link": {
+                "pixel": [
+                  303,
+                  443
+                ],
+                "lo": 0.46789643447371837,
+                "hi": 0.4859101399426785,
+                "z": 0.3641089709015052,
+                "self_hit": false,
+                "target": false,
+                "unmatched": true
+              },
+              "right_thumb_proximal_link": {
+                "pixel": [
+                  298,
+                  443
+                ],
+                "lo": 0.47412115424504253,
+                "hi": 0.484717494996002,
+                "z": 0.364954267745281,
+                "self_hit": false,
+                "target": false,
+                "unmatched": true
+              },
+              "right_pinky_proximal_link": {
+                "pixel": [
+                  316,
+                  456
+                ],
+                "lo": 0.5331036318295818,
+                "hi": 0.5374567245338944,
+                "z": 0.3533192393064073,
+                "self_hit": true,
+                "target": false,
+                "unmatched": false
+              }
+            }
+          }
+        ]
+      },
+      {
+        "segment": 2,
+        "intervals": 62,
+        "reported": {
+          "reason": "foreground_depth",
+          "lens": "depth",
+          "first_tick": 1,
+          "last_tick": 1,
+          "box": 0,
+          "roi": [
+            287,
+            413,
+            340,
+            498
+          ],
+          "missing": 0,
+          "samples": 4644,
+          "self_returns": 1169,
+          "near_return_m": 0.35893031348759,
+          "required_m": 0.56355
+        },
+        "examples": [
+          {
+            "index": 0,
+            "summary": {
+              "shadow": 802,
+              "initial": 0,
+              "unknown": 10,
+              "missing": 0,
+              "unidentified_new": 10,
+              "first_surface_new": 0,
+              "self_new": 792,
+              "target_new": 0,
+              "self_behind": 792,
+              "object_behind": 0
+            },
+            "example": {
+              "right_hand_base_link": {
+                "pixel": [
+                  316,
+                  456
+                ],
+                "lo": 0.4550931480706049,
+                "hi": 0.5364854884395137,
+                "z": 0.3533192393064073,
+                "self_hit": true,
+                "target": false,
+                "unmatched": false
+              },
+              "right_thumb_metacarpal_link": {
+                "pixel": [
+                  303,
+                  443
+                ],
+                "lo": 0.46789643447371837,
+                "hi": 0.4859101399426785,
+                "z": 0.3641089709015052,
+                "self_hit": false,
+                "target": false,
+                "unmatched": true
+              },
+              "right_thumb_proximal_link": {
+                "pixel": [
+                  298,
+                  443
+                ],
+                "lo": 0.47412115424504253,
+                "hi": 0.484717494996002,
+                "z": 0.364954267745281,
+                "self_hit": false,
+                "target": false,
+                "unmatched": true
+              },
+              "right_pinky_proximal_link": {
+                "pixel": [
+                  316,
+                  456
+                ],
+                "lo": 0.5331036318295818,
+                "hi": 0.5374567245338944,
+                "z": 0.3533192393064073,
+                "self_hit": true,
+                "target": false,
+                "unmatched": false
+              }
+            }
+          },
+          {
+            "index": 1,
+            "summary": {
+              "shadow": 802,
+              "initial": 0,
+              "unknown": 10,
+              "missing": 0,
+              "unidentified_new": 10,
+              "first_surface_new": 0,
+              "self_new": 792,
+              "target_new": 0,
+              "self_behind": 792,
+              "object_behind": 0
+            },
+            "example": {
+              "right_hand_base_link": {
+                "pixel": [
+                  316,
+                  456
+                ],
+                "lo": 0.4550963482576583,
+                "hi": 0.5364897435221028,
+                "z": 0.3533192393064073,
+                "self_hit": true,
+                "target": false,
+                "unmatched": false
+              },
+              "right_thumb_metacarpal_link": {
+                "pixel": [
+                  303,
+                  443
+                ],
+                "lo": 0.4678976704483628,
+                "hi": 0.4859162796980528,
+                "z": 0.3641089709015052,
+                "self_hit": false,
+                "target": false,
+                "unmatched": true
+              },
+              "right_thumb_proximal_link": {
+                "pixel": [
+                  298,
+                  443
+                ],
+                "lo": 0.4741273936808875,
+                "hi": 0.48472240881618844,
+                "z": 0.364954267745281,
+                "self_hit": false,
+                "target": false,
+                "unmatched": true
+              },
+              "right_pinky_proximal_link": {
+                "pixel": [
+                  316,
+                  456
+                ],
+                "lo": 0.5331066730274286,
+                "hi": 0.5374609772045683,
+                "z": 0.3533192393064073,
+                "self_hit": true,
+                "target": false,
+                "unmatched": false
+              }
+            }
+          },
+          {
+            "index": 2,
+            "summary": {
+              "shadow": 802,
+              "initial": 0,
+              "unknown": 10,
+              "missing": 0,
+              "unidentified_new": 10,
+              "first_surface_new": 0,
+              "self_new": 792,
+              "target_new": 0,
+              "self_behind": 792,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 3,
+            "summary": {
+              "shadow": 802,
+              "initial": 0,
+              "unknown": 10,
+              "missing": 0,
+              "unidentified_new": 10,
+              "first_surface_new": 0,
+              "self_new": 792,
+              "target_new": 0,
+              "self_behind": 792,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 4,
+            "summary": {
+              "shadow": 801,
+              "initial": 0,
+              "unknown": 10,
+              "missing": 0,
+              "unidentified_new": 10,
+              "first_surface_new": 0,
+              "self_new": 791,
+              "target_new": 0,
+              "self_behind": 791,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 6,
+            "summary": {
+              "shadow": 795,
+              "initial": 0,
+              "unknown": 10,
+              "missing": 0,
+              "unidentified_new": 10,
+              "first_surface_new": 0,
+              "self_new": 785,
+              "target_new": 0,
+              "self_behind": 785,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 9,
+            "summary": {
+              "shadow": 788,
+              "initial": 0,
+              "unknown": 9,
+              "missing": 0,
+              "unidentified_new": 9,
+              "first_surface_new": 0,
+              "self_new": 779,
+              "target_new": 0,
+              "self_behind": 779,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 12,
+            "summary": {
+              "shadow": 751,
+              "initial": 0,
+              "unknown": 10,
+              "missing": 0,
+              "unidentified_new": 10,
+              "first_surface_new": 0,
+              "self_new": 741,
+              "target_new": 0,
+              "self_behind": 741,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 16,
+            "summary": {
+              "shadow": 661,
+              "initial": 0,
+              "unknown": 7,
+              "missing": 0,
+              "unidentified_new": 7,
+              "first_surface_new": 0,
+              "self_new": 654,
+              "target_new": 0,
+              "self_behind": 654,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 19,
+            "summary": {
+              "shadow": 580,
+              "initial": 0,
+              "unknown": 8,
+              "missing": 0,
+              "unidentified_new": 8,
+              "first_surface_new": 0,
+              "self_new": 572,
+              "target_new": 0,
+              "self_behind": 572,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 22,
+            "summary": {
+              "shadow": 490,
+              "initial": 0,
+              "unknown": 7,
+              "missing": 0,
+              "unidentified_new": 7,
+              "first_surface_new": 0,
+              "self_new": 483,
+              "target_new": 0,
+              "self_behind": 483,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 25,
+            "summary": {
+              "shadow": 409,
+              "initial": 0,
+              "unknown": 7,
+              "missing": 0,
+              "unidentified_new": 7,
+              "first_surface_new": 0,
+              "self_new": 402,
+              "target_new": 0,
+              "self_behind": 402,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 28,
+            "summary": {
+              "shadow": 338,
+              "initial": 0,
+              "unknown": 5,
+              "missing": 0,
+              "unidentified_new": 5,
+              "first_surface_new": 0,
+              "self_new": 333,
+              "target_new": 0,
+              "self_behind": 333,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 31,
+            "summary": {
+              "shadow": 301,
+              "initial": 0,
+              "unknown": 9,
+              "missing": 0,
+              "unidentified_new": 9,
+              "first_surface_new": 0,
+              "self_new": 292,
+              "target_new": 0,
+              "self_behind": 292,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 34,
+            "summary": {
+              "shadow": 299,
+              "initial": 0,
+              "unknown": 20,
+              "missing": 0,
+              "unidentified_new": 20,
+              "first_surface_new": 14,
+              "self_new": 265,
+              "target_new": 14,
+              "self_behind": 265,
+              "object_behind": 0
+            },
+            "example": null
+          },
+          {
+            "index": 37,
+            "summary": {
+              "shadow": 310,
+              "initial": 0,
+              "unknown": 32,
+              "missing": 0,
+              "unidentified_new": 32,
+              "first_surface_new": 26,
+              "self_new": 242,
+              "target_new": 36,
+              "self_behind": 242,
+              "object_behind": 10
+            },
+            "example": null
+          },
+          {
+            "index": 40,
+            "summary": {
+              "shadow": 330,
+              "initial": 0,
+              "unknown": 44,
+              "missing": 0,
+              "unidentified_new": 44,
+              "first_surface_new": 43,
+              "self_new": 225,
+              "target_new": 61,
+              "self_behind": 225,
+              "object_behind": 18
+            },
+            "example": null
+          },
+          {
+            "index": 43,
+            "summary": {
+              "shadow": 356,
+              "initial": 0,
+              "unknown": 57,
+              "missing": 0,
+              "unidentified_new": 57,
+              "first_surface_new": 53,
+              "self_new": 219,
+              "target_new": 80,
+              "self_behind": 219,
+              "object_behind": 27
+            },
+            "example": null
+          },
+          {
+            "index": 46,
+            "summary": {
+              "shadow": 354,
+              "initial": 0,
+              "unknown": 54,
+              "missing": 0,
+              "unidentified_new": 54,
+              "first_surface_new": 53,
+              "self_new": 217,
+              "target_new": 83,
+              "self_behind": 217,
+              "object_behind": 30
+            },
+            "example": null
+          },
+          {
+            "index": 50,
+            "summary": {
+              "shadow": 353,
+              "initial": 0,
+              "unknown": 54,
+              "missing": 0,
+              "unidentified_new": 54,
+              "first_surface_new": 52,
+              "self_new": 217,
+              "target_new": 82,
+              "self_behind": 217,
+              "object_behind": 30
+            },
+            "example": null
+          },
+          {
+            "index": 53,
+            "summary": {
+              "shadow": 353,
+              "initial": 0,
+              "unknown": 54,
+              "missing": 0,
+              "unidentified_new": 54,
+              "first_surface_new": 52,
+              "self_new": 217,
+              "target_new": 82,
+              "self_behind": 217,
+              "object_behind": 30
+            },
+            "example": null
+          },
+          {
+            "index": 56,
+            "summary": {
+              "shadow": 353,
+              "initial": 0,
+              "unknown": 54,
+              "missing": 0,
+              "unidentified_new": 54,
+              "first_surface_new": 52,
+              "self_new": 217,
+              "target_new": 82,
+              "self_behind": 217,
+              "object_behind": 30
+            },
+            "example": null
+          },
+          {
+            "index": 59,
+            "summary": {
+              "shadow": 353,
+              "initial": 0,
+              "unknown": 54,
+              "missing": 0,
+              "unidentified_new": 54,
+              "first_surface_new": 52,
+              "self_new": 217,
+              "target_new": 82,
+              "self_behind": 217,
+              "object_behind": 30
+            },
+            "example": null
+          },
+          {
+            "index": 62,
+            "summary": {
+              "shadow": 353,
+              "initial": 0,
+              "unknown": 54,
+              "missing": 0,
+              "unidentified_new": 54,
+              "first_surface_new": 52,
+              "self_new": 217,
+              "target_new": 82,
+              "self_behind": 217,
+              "object_behind": 30
+            },
+            "example": {
+              "right_hand_base_link": {
+                "pixel": [
+                  303,
+                  443
+                ],
+                "lo": 0.5350440290346139,
+                "hi": 0.5988816999250248,
+                "z": 0.3641089709015052,
+                "self_hit": false,
+                "target": false,
+                "unmatched": true
+              },
+              "right_thumb_distal_link": {
+                "pixel": [
+                  264,
+                  412
+                ],
+                "lo": 0.5778804162827254,
+                "hi": 0.5869097995040482,
+                "z": 0.583939862488932,
+                "self_hit": false,
+                "target": true,
+                "unmatched": false
+              },
+              "right_thumb_touch_link": {
+                "pixel": [
+                  263,
+                  410
+                ],
+                "lo": 0.5834971731908328,
+                "hi": 0.5942627952713996,
+                "z": 0.5842365830484691,
+                "self_hit": false,
+                "target": true,
+                "unmatched": false
+              },
+              "right_index_distal_link": {
+                "pixel": [
+                  291,
+                  402
+                ],
+                "lo": 0.6296647819670175,
+                "hi": 0.6322940807091088,
+                "z": 0.5846970351078559,
+                "self_hit": false,
+                "target": true,
+                "unmatched": false
+              },
+              "right_index_touch_link": {
+                "pixel": [
+                  290,
+                  401
+                ],
+                "lo": 0.6241558997014739,
+                "hi": 0.6317050945872322,
+                "z": 0.5832365822824761,
+                "self_hit": false,
+                "target": true,
+                "unmatched": false
+              },
+              "right_middle_distal_link": {
+                "pixel": [
+                  306,
+                  402
+                ],
+                "lo": 0.6436845148725099,
+                "hi": 0.6542311231280497,
+                "z": 0.6422732397098708,
+                "self_hit": false,
+                "target": false,
+                "unmatched": true
+              },
+              "right_middle_touch_link": {
+                "pixel": [
+                  305,
+                  402
+                ],
+                "lo": 0.6452292431350948,
+                "hi": 0.6529344279427151,
+                "z": 0.643108321243768,
+                "self_hit": false,
+                "target": false,
+                "unmatched": true
+              },
+              "right_ring_distal_link": {
+                "pixel": [
+                  306,
+                  412
+                ],
+                "lo": 0.6483604039667861,
+                "hi": 0.6576650372319792,
+                "z": 0.6528245328524698,
+                "self_hit": false,
+                "target": false,
+                "unmatched": true
+              },
+              "right_ring_touch_link": {
+                "pixel": [
+                  305,
+                  412
+                ],
+                "lo": 0.649351282955496,
+                "hi": 0.657131818677965,
+                "z": 0.6536843088934423,
+                "self_hit": false,
+                "target": false,
+                "unmatched": true
+              },
+              "right_pinky_proximal_link": {
+                "pixel": [
+                  303,
+                  443
+                ],
+                "lo": 0.5838390488869851,
+                "hi": 0.605220901053149,
+                "z": 0.3641089709015052,
+                "self_hit": false,
+                "target": false,
+                "unmatched": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "elapsed_s": 6.471295373979956,
+    "samples_not_continuous": true,
+    "physics_steps": 0,
+    "new_frames": 0,
+    "motion_authorized": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38845807591424,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6392083,
+  "source_sha256": "36a258a59a9d4d54322896a90b91d3bc144386aa1c20a67aa47156d915c5b149",
+  "scratch_removed": true
+}

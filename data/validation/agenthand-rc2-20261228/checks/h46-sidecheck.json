@@ -1,0 +1,160 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "e31fb2a5bae80e2c176d6d35",
+      "depth_points": 15371,
+      "shutter_ns": 30380000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271871,
+        "native_points": 348160,
+        "additional_measurements": 76289,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "candidate": "agent_hand-58b7c472b9760f076fb0fe88bf2372b3a815f029da5ce5a31bf2d6801caa9d3e",
+    "original": [
+      {
+        "seconds": 1.36,
+        "right": {
+          "candidate": "agent_hand-58b7c472b9760f076fb0fe88bf2372b3a815f029da5ce5a31bf2d6801caa9d3e",
+          "stage": "pregrasp",
+          "xyz": [
+            1.0481591945220818,
+            -0.24582483570557603,
+            0.95336242450657
+          ],
+          "xyzw": [
+            0.5630645860654335,
+            0.550611625125475,
+            0.22213462173279716,
+            0.57484025609144
+          ],
+          "express": "world",
+          "delta_m": [
+            -0.00585041053929448,
+            -0.001510888563521897,
+            0.005348512144040788
+          ]
+        }
+      },
+      {
+        "seconds": 0.88,
+        "settle_s": 0.28,
+        "right": {
+          "candidate": "agent_hand-58b7c472b9760f076fb0fe88bf2372b3a815f029da5ce5a31bf2d6801caa9d3e",
+          "stage": "squeeze",
+          "express": "world",
+          "delta_m": [
+            -0.00585041053929448,
+            -0.001510888563521897,
+            0.005348512144040788
+          ]
+        }
+      }
+    ],
+    "source": {
+      "frame_id": "e31fb2a5bae80e2c176d6d35",
+      "observation_id": "e31fb2a5bae80e2c176d6d35",
+      "instance_id": "cup",
+      "object_id": "cup",
+      "delta_m": [
+        -0.005850410539294478,
+        -0.0015108885635218968,
+        0.005348512144040788
+      ],
+      "offset_m": 0.008069490093299122,
+      "residual_m": 0.004660762990995604,
+      "reference": "support_clearance",
+      "spread_reserve_m": 0.0007276589677413615,
+      "spread_fraction": 0.6,
+      "support_p90_m": 0.0012127649462356025,
+      "motion_authorized": false,
+      "pose_changed": false,
+      "original_preview_required": true
+    },
+    "results": [
+      {
+        "suggest": null,
+        "guard": null,
+        "elapsed_ms": 0.0004600733518600464,
+        "issues": [
+          "view_coverage_insufficient"
+        ],
+        "full_authorization": false,
+        "original_preview": false,
+        "relative_input": [
+          1.734723475976807e-18,
+          2.168404344971009e-19,
+          0.0
+        ],
+        "geometry": [
+          {
+            "version": "full_native_rays/2",
+            "certified": false,
+            "checked": 0,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 2295,
+            "reason": "foreground_depth",
+            "tick": 1,
+            "link": "right_hand_base_link",
+            "early_conflict": true
+          },
+          {
+            "version": "full_native_rays/2",
+            "certified": true,
+            "checked": 1853,
+            "unknown_is_obstacle": true,
+            "candidate_exemption": false,
+            "self_exemption": false,
+            "reserve_m": 1e-05,
+            "motion_authorized": false,
+            "total": 1853
+          }
+        ]
+      },
+      {
+        "suggest": null,
+        "guard": 5e-05,
+        "elapsed_ms": 66.17299397476017,
+        "duplicate": true
+      },
+      {
+        "suggest": null,
+        "guard": 0.0,
+        "elapsed_ms": 65.63208706211299,
+        "duplicate": true
+      },
+      {
+        "suggest": null,
+        "guard": 0.00015,
+        "elapsed_ms": 65.85452007129788,
+        "duplicate": true
+      }
+    ],
+    "elapsed_s": 2.325111279031262,
+    "scope": "new_kinematic_previews_only",
+    "physics_steps": 0,
+    "motion_authorized": false,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38698687619072,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6495175,
+  "source_sha256": "26daf096ec4238def96133983c48f8d46c9e8b0b3d5b8560ec6f08affc4f38d8",
+  "scratch_removed": true
+}

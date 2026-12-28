@@ -1,0 +1,82 @@
+{
+  "counts_as_physical_validation": false,
+  "invalid": {
+    "input": {
+      "grip_ref": "grip-6e1fb6a694e60311beaa4c7e501f522a255046ac7a7ebfa737e7c0c66e9e7f3f",
+      "motion_authorized": true,
+      "operation": "evaluate_release",
+      "release_mode": "place",
+      "request_id": "r-evaluate_release",
+      "schema": "agent-hand/2",
+      "support_ref": "surface",
+      "target_ref": "dest",
+      "withdrawal": "return"
+    },
+    "output": {
+      "budget_ms": 1000.0,
+      "budget_remaining_ms": 999.950714,
+      "deadline_exceeded": false,
+      "details": {
+        "path": [],
+        "rule": "additionalProperties"
+      },
+      "elapsed_ms": 0.049286,
+      "missing": [],
+      "motion_authorized": false,
+      "operation": "evaluate_release",
+      "physics_advanced": false,
+      "reason": "schema_mismatch",
+      "request_id": "r-evaluate_release",
+      "schema": "agent-hand/2",
+      "status": "invalid_request",
+      "unchecked": []
+    }
+  },
+  "scope": "synthetic_contract_example",
+  "valid": {
+    "input": {
+      "grip_ref": "grip-6e1fb6a694e60311beaa4c7e501f522a255046ac7a7ebfa737e7c0c66e9e7f3f",
+      "operation": "evaluate_release",
+      "release_mode": "place",
+      "request_id": "r-evaluate_release",
+      "schema": "agent-hand/2",
+      "support_ref": "surface",
+      "target_ref": "dest",
+      "withdrawal": "return"
+    },
+    "output": {
+      "budget_ms": 1000.0,
+      "budget_remaining_ms": 999.849169,
+      "deadline_exceeded": false,
+      "elapsed_ms": 0.150831,
+      "eligible_for_host_review": true,
+      "evidence_refs": [
+        "grip-6e1fb6a694e60311beaa4c7e501f522a255046ac7a7ebfa737e7c0c66e9e7f3f",
+        "dest",
+        "surface",
+        "return",
+        "fixture-reviewed"
+      ],
+      "missing": [],
+      "motion_authorized": false,
+      "opening_clearance_m": 0.01,
+      "operation": "evaluate_release",
+      "pending": [
+        "approved_execution",
+        "measured_opening",
+        "separation",
+        "object_still_supported",
+        "withdrawal_clear",
+        "recheck_other_hand"
+      ],
+      "physically_released": null,
+      "physics_advanced": false,
+      "release_mode": "place",
+      "request_id": "r-evaluate_release",
+      "schema": "agent-hand/2",
+      "status": "completed",
+      "unchecked": [],
+      "withdrawal_clearance_m": 0.02
+    }
+  }
+}

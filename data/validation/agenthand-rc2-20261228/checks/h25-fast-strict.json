@@ -1,0 +1,444 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "9b32be684be79849c872272f",
+      "depth_points": 15259,
+      "shutter_ns": 30700000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 270881,
+        "native_points": 348160,
+        "additional_measurements": 77279,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "source_file": "robot-sweep-0001.npz",
+    "sequence": 17,
+    "sensor_offset": {
+      "frame_id": "9b32be684be79849c872272f",
+      "observation_id": "9b32be684be79849c872272f",
+      "instance_id": "cup",
+      "object_id": "cup",
+      "delta_m": [
+        -0.0047411771448570466,
+        -0.0019489956303578358,
+        0.004338437905131509
+      ],
+      "offset_m": 0.006715607889502664,
+      "residual_m": 0.004367045193769112,
+      "reference": "support_clearance",
+      "spread_reserve_m": 0.0,
+      "spread_fraction": 0.0,
+      "support_p90_m": 0.0010271502592495924,
+      "motion_authorized": false,
+      "pose_changed": false,
+      "original_preview_required": true
+    },
+    "scale_m": 0.0015795436224390876,
+    "unchanged_offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "tests": [
+      {
+        "shift_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "extra_p90": null,
+        "certificate": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 216,
+          "groups": [
+            {
+              "link": "right_hand_base_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_metacarpal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_proximal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_distal_link",
+              "reason": "foreground_depth",
+              "tick": 72,
+              "checked": 0,
+              "checks": 8,
+              "exact": 1
+            }
+          ],
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1224,
+          "link": "right_thumb_distal_link",
+          "reason": "foreground_depth",
+          "elapsed_ms": 133.04958504159003
+        }
+      },
+      {
+        "shift_m": [
+          -0.0047411771448570466,
+          -0.0019489956303578358,
+          0.004338437905131509
+        ],
+        "extra_p90": 0.0,
+        "certificate": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 288,
+          "groups": [
+            {
+              "link": "right_hand_base_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_metacarpal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_proximal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_distal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_touch_link",
+              "reason": "foreground_depth",
+              "tick": 72,
+              "checked": 0,
+              "checks": 8,
+              "exact": 1
+            }
+          ],
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1224,
+          "link": "right_thumb_touch_link",
+          "reason": "foreground_depth",
+          "elapsed_ms": 164.53946300316602
+        }
+      },
+      {
+        "shift_m": [
+          -0.005075721518735053,
+          -0.002086519604452816,
+          0.004644564410899223
+        ],
+        "extra_p90": 0.3,
+        "certificate": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 288,
+          "groups": [
+            {
+              "link": "right_hand_base_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_metacarpal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_proximal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_distal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_touch_link",
+              "reason": "foreground_depth",
+              "tick": 72,
+              "checked": 0,
+              "checks": 8,
+              "exact": 1
+            }
+          ],
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1224,
+          "link": "right_thumb_touch_link",
+          "reason": "foreground_depth",
+          "elapsed_ms": 166.13748599775136
+        }
+      },
+      {
+        "shift_m": [
+          -0.00541026589261306,
+          -0.0022240435785477967,
+          0.004950690916666937
+        ],
+        "extra_p90": 0.6,
+        "certificate": {
+          "version": "full_native_rays/2",
+          "certified": false,
+          "checked": 288,
+          "groups": [
+            {
+              "link": "right_hand_base_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_metacarpal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_proximal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_distal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_touch_link",
+              "reason": "foreground_depth",
+              "tick": 72,
+              "checked": 0,
+              "checks": 8,
+              "exact": 1
+            }
+          ],
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1224,
+          "link": "right_thumb_touch_link",
+          "reason": "foreground_depth",
+          "elapsed_ms": 165.0565059389919
+        }
+      },
+      {
+        "shift_m": [
+          -0.005856325057783736,
+          -0.0024074088773411036,
+          0.005358859591023888
+        ],
+        "extra_p90": 1.0,
+        "certificate": {
+          "version": "full_native_rays/2",
+          "certified": true,
+          "checked": 1224,
+          "groups": [
+            {
+              "link": "right_hand_base_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_metacarpal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_proximal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_distal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_thumb_touch_link",
+              "checked": 72,
+              "checks": 39,
+              "exact": 17,
+              "subdivisions": 19
+            },
+            {
+              "link": "right_index_proximal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_index_distal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_index_touch_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_middle_proximal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_middle_distal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_middle_touch_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_ring_proximal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_ring_distal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_ring_touch_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_pinky_proximal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_pinky_distal_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            },
+            {
+              "link": "right_pinky_touch_link",
+              "checked": 72,
+              "checks": 1,
+              "exact": 0,
+              "subdivisions": 0
+            }
+          ],
+          "unknown_is_obstacle": true,
+          "candidate_exemption": false,
+          "self_exemption": false,
+          "reserve_m": 1e-05,
+          "motion_authorized": false,
+          "total": 1224,
+          "elapsed_ms": 539.2338660312817
+        }
+      }
+    ],
+    "negative_controls": [
+      "rgb_boundary",
+      "rgb_boundary",
+      "near"
+    ],
+    "elapsed_s": 1.268794032977894,
+    "physics_steps": 0,
+    "approved": false,
+    "scope": "recorded_closing_sweep_at_hypothetical_wrist_offsets",
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38767614435328,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6434129,
+  "source_sha256": "f5188d8b1670131234b568a3f18957cf3e617d2275944ae875e7e66367497f18",
+  "scratch_removed": true
+}

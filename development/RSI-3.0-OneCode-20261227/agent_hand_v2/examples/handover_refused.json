@@ -1,0 +1,31 @@
+{
+  "input": {
+    "grip_ref": "grip-6e1fb6a694e60311beaa4c7e501f522a255046ac7a7ebfa737e7c0c66e9e7f3f",
+    "operation": "evaluate_release",
+    "release_mode": "handover",
+    "request_id": "r-evaluate_release",
+    "schema": "agent-hand/2",
+    "support_ref": null,
+    "target_ref": "dest",
+    "withdrawal": "return"
+  },
+  "output": {
+    "budget_ms": 1000.0,
+    "budget_remaining_ms": 999.865739,
+    "deadline_exceeded": false,
+    "details": {},
+    "elapsed_ms": 0.134261,
+    "missing": [
+      "receiver_unverified"
+    ],
+    "motion_authorized": false,
+    "operation": "evaluate_release",
+    "physics_advanced": false,
+    "reason": "receiver_unverified",
+    "request_id": "r-evaluate_release",
+    "schema": "agent-hand/2",
+    "status": "insufficient_evidence",
+    "unchecked": []
+  },
+  "scope": "synthetic_counterexample"
+}

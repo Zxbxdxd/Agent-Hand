@@ -1,0 +1,108 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "867dd8ff4e4c13e70fbb4bfc",
+      "depth_points": 15169,
+      "shutter_ns": 48220000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271652,
+        "native_points": 348160,
+        "additional_measurements": 76508,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "original_issues": [
+      "view_coverage_insufficient"
+    ],
+    "hint": null,
+    "results": [
+      {
+        "delta": [
+          -0.027,
+          0.055,
+          0.063
+        ],
+        "rotation_world": [
+          -0.3229644346310346,
+          -0.04119889870951053,
+          -0.009829786802353042
+        ],
+        "scale": 0.2156252853607091,
+        "goal_gap": 1.4472672097261505,
+        "predicted_reduction_rad": 0.31206740509039843,
+        "rotation_option": 12,
+        "task_rotation": [
+          -0.32,
+          -0.06,
+          0.01
+        ],
+        "image_margin": 12.858930827663471,
+        "contact_overlap": 269,
+        "entry_overlap": 197,
+        "cost": 899.0090515895542,
+        "arm_reserve_m": 0.02934282420824906,
+        "early_depth": {
+          "sampled_inside": 22,
+          "sampled_3mm": 30,
+          "arm_risk": 0,
+          "arm_near": 0,
+          "index": 0,
+          "soft_cost": 1658.0966455293199,
+          "samples": 30,
+          "approval": false
+        },
+        "preview": {
+          "feasible": false,
+          "motion_type": "inward",
+          "issues": [
+            "environment_clearance"
+          ],
+          "hits": [
+            {
+              "segment": 1,
+              "tick": 33,
+              "side": "right",
+              "link": "hand",
+              "obstacle": "depth"
+            }
+          ],
+          "wrist_mm": 0.095
+        },
+        "separation_checks": [],
+        "elbow": {
+          "minimum_rad": 0.02499999999999969,
+          "index": 92,
+          "samples": 142,
+          "start_rad": 0.3921672372997611,
+          "end_rad": 0.02499999999999991,
+          "estimated_only": true
+        }
+      }
+    ],
+    "options": 1,
+    "total": 13,
+    "current_turn_rad": 1.4472672097261505,
+    "rank_s": 0.019489248981699347,
+    "elapsed_s": 0.929915537009947,
+    "scope": "unloaded_orientation_change",
+    "physics_steps": 0,
+    "motion_authorized": false,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38454297133056,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6607959,
+  "source_sha256": "e6f7e707fd1a157986cf78af5f2acf74f9bc25c8a47c61004d3cd51947dcfe19",
+  "scratch_removed": true
+}

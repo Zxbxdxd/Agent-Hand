@@ -1,0 +1,74 @@
+{
+  "input": "published kinematic states",
+  "trajectory_checks": 36,
+  "tests_not_live_executions": true,
+  "measured_start_controls": {
+    "installed_CAD": {
+      "original": {
+        "rejected": 7,
+        "matched": 4
+      },
+      "certified": {
+        "rejected": 3,
+        "matched": 4
+      }
+    },
+    "reconstructed_CAD": {
+      "original": {
+        "rejected": 8,
+        "matched": 3
+      },
+      "certified": {
+        "rejected": 0,
+        "matched": 4
+      }
+    }
+  },
+  "near_or_overlap_exclusions": 16,
+  "diagnosis": {
+    "original_source_preflight": "m8203",
+    "historical_pair_identified": false,
+    "reproducible_numeric_instability": true,
+    "first_evidence": {
+      "tick": 69,
+      "raw_mm": 0.0,
+      "ids": [
+        100,
+        36
+      ],
+      "certificate": {
+        "normal": [
+          -0.608782953600586,
+          0.7930520130224424,
+          -0.021256059051447822
+        ],
+        "bound_m": 0.005905928190745535,
+        "vertices": [
+          889,
+          22296
+        ],
+        "rounds": 30
+      },
+      "signed_queries": {
+        "ab0.006": 0.0,
+        "ba0.006": 0.0,
+        "ab0.008": 0.0,
+        "ba0.008": 0.0,
+        "ab0.02": 0.0,
+        "ba0.02": 0.0,
+        "ab0.1": 0.0,
+        "ba0.1": 0.0,
+        "ab0.3": 0.0,
+        "ba0.3": 0.0
+      },
+      "links": [
+        "robot_1/right_elbow_link",
+        "robot_1/torso_link"
+      ]
+    }
+  },
+  "historical_rejection_kept": true,
+  "geometry_threshold_m": 0.0005,
+  "body_control_unchanged": true,
+  "motion_authorized": false
+}

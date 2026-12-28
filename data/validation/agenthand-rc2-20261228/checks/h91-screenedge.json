@@ -1,0 +1,94 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "c0655a7c72cb39777fd0327e",
+      "depth_points": 15285,
+      "shutter_ns": 29960000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271353,
+        "native_points": 348160,
+        "additional_measurements": 76807,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "nominal_hypothesis": [
+      -0.026,
+      0.087,
+      0.016,
+      -0.48,
+      -0.15,
+      0.25
+    ],
+    "source": "robot-sweep-0001.npz",
+    "measured_finger_error_rad": [
+      0.005513596992895893,
+      4.4470993467232895e-07,
+      0.0017476059435302096,
+      0.001965886112843162,
+      0.001803731551251788,
+      0.0013911614128320148
+    ],
+    "observed_samples": 99,
+    "estimated_samples": 37,
+    "start_difference_mm": 0.00026721735812973435,
+    "end_corner_mm": 0.5209407247552627,
+    "estimated_hit": [
+      13,
+      11
+    ],
+    "preview_issues": [],
+    "nominal_feasible": true,
+    "hits": [],
+    "physics_steps": 0,
+    "motion_authorized": false,
+    "exposure_calls": 0,
+    "robot_output": false,
+    "point": [
+      1.0149240156146355,
+      -0.3885309693455701,
+      1.0005461510729905
+    ],
+    "body": "robot_1/revo2_right/right_ring_proximal_link",
+    "estimate": {
+      "minimum_mm": -0.029486494686676794,
+      "at": 13
+    },
+    "replanned": {
+      "minimum_mm": 0.09942185554295047,
+      "at": 35
+    },
+    "encoder_rad": {
+      "blocked": true,
+      "comparison": {
+        "minimum_mm": -0.029487004322291892,
+        "at": 14
+      },
+      "predicted_final_delta_mm": 0.5209767629375448
+    },
+    "command_rad": {
+      "blocked": true,
+      "comparison": {
+        "minimum_mm": -0.04420057007906576,
+        "at": 14
+      },
+      "predicted_final_delta_mm": 0.023160903946570305
+    },
+    "elapsed_s": 1.2260730689158663,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38438654455808,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6635002,
+  "source_sha256": "4a95018e576fcfe95ff055bc59508be028fff4af4d5bafd21d04a85607bb4b8a",
+  "scratch_removed": true
+}

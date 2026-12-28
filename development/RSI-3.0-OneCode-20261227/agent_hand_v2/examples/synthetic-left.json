@@ -1,0 +1,570 @@
+{
+  "profile": {
+    "calibration_version": "fixture-1",
+    "coupling": {
+      "left_index_distal_joint": {
+        "joint": "left_index_proximal_joint",
+        "multiplier": 1.155,
+        "offset": 0.0
+      },
+      "left_middle_distal_joint": {
+        "joint": "left_middle_proximal_joint",
+        "multiplier": 1.155,
+        "offset": 0.0
+      },
+      "left_pinky_distal_joint": {
+        "joint": "left_pinky_proximal_joint",
+        "multiplier": 1.155,
+        "offset": 0.0
+      },
+      "left_ring_distal_joint": {
+        "joint": "left_ring_proximal_joint",
+        "multiplier": 1.155,
+        "offset": 0.0
+      },
+      "left_thumb_distal_joint": {
+        "joint": "left_thumb_proximal_joint",
+        "multiplier": 1.0,
+        "offset": 0.0
+      }
+    },
+    "device_id": "fixture-left",
+    "device_order": [
+      "left_thumb_proximal_joint",
+      "left_thumb_metacarpal_joint",
+      "left_index_proximal_joint",
+      "left_middle_proximal_joint",
+      "left_ring_proximal_joint",
+      "left_pinky_proximal_joint"
+    ],
+    "digits": {
+      "index": [
+        "left_index_proximal_joint"
+      ],
+      "middle": [
+        "left_middle_proximal_joint"
+      ],
+      "pinky": [
+        "left_pinky_proximal_joint"
+      ],
+      "ring": [
+        "left_ring_proximal_joint"
+      ],
+      "thumb": [
+        "left_thumb_metacarpal_joint",
+        "left_thumb_proximal_joint"
+      ]
+    },
+    "directions": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "domain": "fixture",
+    "drive_names": [
+      "left_thumb_metacarpal_joint",
+      "left_thumb_proximal_joint",
+      "left_index_proximal_joint",
+      "left_middle_proximal_joint",
+      "left_ring_proximal_joint",
+      "left_pinky_proximal_joint"
+    ],
+    "dynamic": {
+      "closing": {
+        "baseline_rad": [
+          0.0020000000000000018,
+          0.0020000000000000018,
+          0.0020000000000000018,
+          0.0020000000000000018,
+          0.0020000000000000018,
+          0.0020000000000000018
+        ],
+        "delay_ns": [
+          10000000,
+          10000000,
+          10000000,
+          10000000,
+          10000000,
+          10000000
+        ],
+        "noise_rad": [
+          1.734723475976807e-18,
+          1.734723475976807e-18,
+          1.734723475976807e-18,
+          1.734723475976807e-18,
+          1.734723475976807e-18,
+          1.734723475976807e-18
+        ],
+        "speed_max": [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        "speed_min": [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ]
+      },
+      "opening": {
+        "baseline_rad": [
+          -0.0020000000000000018,
+          -0.0020000000000000018,
+          -0.0020000000000000018,
+          -0.0020000000000000018,
+          -0.0020000000000000018,
+          -0.0020000000000000018
+        ],
+        "delay_ns": [
+          10000000,
+          10000000,
+          10000000,
+          10000000,
+          10000000,
+          10000000
+        ],
+        "noise_rad": [
+          1.734723475976807e-18,
+          1.734723475976807e-18,
+          1.734723475976807e-18,
+          1.734723475976807e-18,
+          1.734723475976807e-18,
+          1.734723475976807e-18
+        ],
+        "speed_max": [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        "speed_min": [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ]
+      }
+    },
+    "firmware": "mock-1",
+    "generated_ns": 10,
+    "geometry": {
+      "contact_regions_m": {
+        "index": [
+          0.04,
+          0.01,
+          0.0
+        ],
+        "middle": [
+          0.04,
+          0.02,
+          0.0
+        ],
+        "pinky": [
+          0.04,
+          0.04,
+          0.0
+        ],
+        "ring": [
+          0.04,
+          0.03,
+          0.0
+        ],
+        "thumb": [
+          0.04,
+          0.0,
+          0.0
+        ]
+      },
+      "housing_m": [
+        0.02,
+        0,
+        0
+      ],
+      "order": "xyzw",
+      "palm_T_marker": [
+        [
+          1.0,
+          -0.0,
+          0.0,
+          0.01
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "side": "left",
+      "source_ref": "synthetic-geometry",
+      "wrist_T_palm": [
+        [
+          1.0,
+          -0.0,
+          0.0,
+          0.03
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "hardware": "mock-1",
+    "hysteresis_rad": [
+      0.0040000000000000036,
+      0.0040000000000000036,
+      0.0040000000000000036,
+      0.0040000000000000036,
+      0.0040000000000000036,
+      0.0040000000000000036
+    ],
+    "joint_limits": {
+      "left_index_distal_joint": [
+        0.0,
+        1.63
+      ],
+      "left_index_proximal_joint": [
+        0.0,
+        1.41
+      ],
+      "left_middle_distal_joint": [
+        0.0,
+        1.63
+      ],
+      "left_middle_proximal_joint": [
+        0.0,
+        1.41
+      ],
+      "left_pinky_distal_joint": [
+        0.0,
+        1.63
+      ],
+      "left_pinky_proximal_joint": [
+        0.0,
+        1.41
+      ],
+      "left_ring_distal_joint": [
+        0.0,
+        1.63
+      ],
+      "left_ring_proximal_joint": [
+        0.0,
+        1.41
+      ],
+      "left_thumb_distal_joint": [
+        0.0,
+        1.03
+      ],
+      "left_thumb_metacarpal_joint": [
+        0.0,
+        1.57
+      ],
+      "left_thumb_proximal_joint": [
+        0.0,
+        1.03
+      ]
+    },
+    "lower_rad": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "maintenance_epoch": 1,
+    "max_speed_rad_s": [
+      2.6175,
+      2.5303,
+      2.2685,
+      2.2685,
+      2.2685,
+      2.2685
+    ],
+    "missing": [],
+    "model_sha256": "982e3de2565cd87ace92f72fedaa57b89feff6716042285d3802f7ed23956275",
+    "previous": null,
+    "profile_sha256": "2d5a38ecbcc37692aebc74d6d18fa74c80374555271b37d915d36e3b01bb1582",
+    "qualified": true,
+    "schema": "revo2-evidence-profile/2",
+    "side": "left",
+    "source": "math_fixture",
+    "span_rad": [
+      1.57,
+      1.03,
+      1.41,
+      1.41,
+      1.41,
+      1.41
+    ],
+    "upper_rad": [
+      1.57,
+      1.03,
+      1.41,
+      1.41,
+      1.41,
+      1.41
+    ],
+    "valid_high": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "valid_low": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valid_until_ns": 1000000000000,
+    "validation": {
+      "config": {
+        "calibration_version": "fixture-1",
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "domain": "fixture",
+        "generated_ns": 10,
+        "limits": {
+          "geometry_m": 0.001,
+          "geometry_rad": 0.01,
+          "latency_ns": 500000,
+          "mapping_rad": 0.001,
+          "residual_rad": 0.002
+        },
+        "minimum_travel": 0.9,
+        "source": "math_fixture",
+        "valid_until_ns": 1000000000000
+      },
+      "errors": {
+        "closing": {
+          "latency_ns": {
+            "maximum": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "p50": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "p95": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "mapping_rad": {
+            "maximum": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "p50": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "p95": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "residual_rad": {
+            "maximum": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "p50": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "p95": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "opening": {
+          "latency_ns": {
+            "maximum": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "p50": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "p95": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "mapping_rad": {
+            "maximum": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "p50": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "p95": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "residual_rad": {
+            "maximum": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "p50": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "p95": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "independent_geometry": "3c681b09dfb840c29315becf4f84b40dec27612f9f7df50c52ead639495f33de",
+      "passed": true,
+      "train_digest": "a64a92685b8feb66d7181455f2fce21aeffa2088f2e3e47fd1e5941a39c2eb3b",
+      "train_n": 8,
+      "validation_digest": "9898c26df375eabe6b3581406c34ed32402fe4d3a6a08b2c8a079bf6f0a586bb",
+      "validation_n": 6,
+      "worst_angle_rad": 0.0,
+      "worst_distance_m": 0.0
+    },
+    "zero_rad": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "sha256": "69e0c6db00d207c40b86bfbc1a8e17b3ac2d7c170b56cb6ebd2821ea0b171797"
+}

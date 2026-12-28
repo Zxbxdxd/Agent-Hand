@@ -1,0 +1,529 @@
+{
+  "result": {
+    "scope": "fixed rotation geometry only; no policy change or approval",
+    "frame": {
+      "frame_id": "f222cf4827273e8447fc2484",
+      "depth_points": 15216,
+      "shutter_ns": 44320000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271081,
+        "native_points": 348160,
+        "additional_measurements": 77079,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "table": [
+      {
+        "axis": "stationary",
+        "body_delta": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "inside": true,
+        "front": {
+          "counts": {
+            "occupied": 11277,
+            "unassigned_initial": 2
+          },
+          "blocked": 2,
+          "outside_opening": 0,
+          "details": {
+            "right_hand_base_link": {
+              "occupied": 6961,
+              "unassigned_initial": 2
+            }
+          },
+          "example": {
+            "unassigned_initial": {
+              "link": "right_hand_base_link",
+              "uv": [
+                311,
+                495
+              ],
+              "optical_z_m": 0.3140781848498389,
+              "begin": 0.3154828019226535,
+              "end": 0.33366982499371145,
+              "span": 0.01818702307105796,
+              "anchors": [
+                [
+                  0.3092691743190173,
+                  0.3470167134699407
+                ],
+                [
+                  0.31432198531793315,
+                  0.3190198983472138
+                ],
+                [
+                  0.3293630809565482,
+                  0.33125952677761933
+                ]
+              ]
+            }
+          }
+        },
+        "end_uncovered": 11279,
+        "end_counts": {
+          "self_new": 11277,
+          "external_new": 2
+        }
+      },
+      {
+        "axis": "normal",
+        "body_delta": [
+          -0.026162754568624054,
+          0.0014888771818260878,
+          0.07133928453607716
+        ],
+        "inside": true,
+        "front": {
+          "counts": {
+            "occupied": 11514,
+            "unassigned_initial": 3
+          },
+          "blocked": 3,
+          "outside_opening": 0,
+          "details": {
+            "right_hand_base_link": {
+              "occupied": 6998,
+              "unassigned_initial": 2
+            },
+            "right_middle_proximal_link": {
+              "occupied": 321,
+              "unassigned_initial": 1
+            }
+          },
+          "example": {
+            "unassigned_initial": {
+              "link": "right_hand_base_link",
+              "uv": [
+                311,
+                495
+              ],
+              "optical_z_m": 0.3140781848498389,
+              "begin": 0.24584660459158328,
+              "end": 0.33366982499371145,
+              "span": 0.019591640143872546,
+              "anchors": [
+                [
+                  0.3092691743190173,
+                  0.3470167134699407
+                ],
+                [
+                  0.31432198531793315,
+                  0.3190198983472138
+                ],
+                [
+                  0.3293630809565482,
+                  0.33125952677761933
+                ]
+              ]
+            }
+          }
+        },
+        "end_uncovered": 0,
+        "end_counts": {}
+      },
+      {
+        "axis": "optical",
+        "body_delta": [
+          -0.031411484728983446,
+          0.017571497135062394,
+          0.0669369936250003
+        ],
+        "inside": true,
+        "front": {
+          "counts": {
+            "occupied": 11372,
+            "unassigned_initial": 2
+          },
+          "blocked": 2,
+          "outside_opening": 0,
+          "details": {
+            "right_hand_base_link": {
+              "occupied": 6985,
+              "unassigned_initial": 2
+            }
+          },
+          "example": {
+            "unassigned_initial": {
+              "link": "right_hand_base_link",
+              "uv": [
+                311,
+                495
+              ],
+              "optical_z_m": 0.3140781848498389,
+              "begin": 0.2463413940733418,
+              "end": 0.33366982499371145,
+              "span": 0.019591640143872546,
+              "anchors": [
+                [
+                  0.3092691743190173,
+                  0.3470167134699407
+                ],
+                [
+                  0.31432198531793315,
+                  0.3190198983472138
+                ],
+                [
+                  0.3293630809565482,
+                  0.33125952677761933
+                ]
+              ]
+            }
+          }
+        },
+        "end_uncovered": 0,
+        "end_counts": {}
+      },
+      {
+        "axis": "middle",
+        "body_delta": [
+          -0.04580716598169608,
+          0.0062441231743445335,
+          0.060321757853273435
+        ],
+        "inside": false,
+        "front": {
+          "counts": {
+            "outside": 4,
+            "occupied": 2455,
+            "unassigned_initial": 1
+          },
+          "blocked": 5,
+          "outside_opening": 4,
+          "details": {
+            "right_thumb_metacarpal_link": {
+              "occupied": 954,
+              "unassigned_initial": 1
+            }
+          },
+          "example": {
+            "unassigned_initial": {
+              "link": "right_thumb_metacarpal_link",
+              "uv": [
+                333,
+                596
+              ],
+              "optical_z_m": 0.27762237191200256,
+              "begin": 0.21874306702286148,
+              "end": 0.27811763979434423,
+              "span": 0.0004952678823416656,
+              "anchors": [
+                [
+                  0.25558804401113544,
+                  0.2867835865965284
+                ],
+                [
+                  0.2640034033556394,
+                  0.28123218813728873
+                ]
+              ]
+            }
+          }
+        },
+        "end_uncovered": 4,
+        "end_counts": {
+          "outside": 4
+        }
+      },
+      {
+        "axis": "back",
+        "body_delta": [
+          -0.037705343588681904,
+          -0.004777883741937209,
+          0.06581397185862568
+        ],
+        "inside": true,
+        "front": {
+          "counts": {
+            "occupied": 11838,
+            "unassigned_initial": 4,
+            "self_new": 205,
+            "self_back": 86,
+            "self_ahead": 2
+          },
+          "blocked": 297,
+          "outside_opening": 293,
+          "details": {
+            "right_hand_base_link": {
+              "occupied": 7235,
+              "unassigned_initial": 2,
+              "self_new": 205,
+              "self_back": 86,
+              "self_ahead": 2
+            },
+            "right_thumb_metacarpal_link": {
+              "occupied": 1071,
+              "unassigned_initial": 1
+            },
+            "right_middle_proximal_link": {
+              "occupied": 321,
+              "unassigned_initial": 1
+            }
+          },
+          "example": {
+            "unassigned_initial": {
+              "link": "right_hand_base_link",
+              "uv": [
+                311,
+                495
+              ],
+              "optical_z_m": 0.3140781848498389,
+              "begin": 0.24824004655124893,
+              "end": 0.33366982499371145,
+              "span": 0.019591640143872546,
+              "anchors": [
+                [
+                  0.3092691743190173,
+                  0.3470167134699407
+                ],
+                [
+                  0.31432198531793315,
+                  0.3190198983472138
+                ],
+                [
+                  0.3293630809565482,
+                  0.33125952677761933
+                ]
+              ]
+            },
+            "self_new": {
+              "link": "right_hand_base_link",
+              "uv": [
+                368,
+                594
+              ],
+              "optical_z_m": 0.2583571038297873,
+              "begin": 0.20276726219230207,
+              "end": 0.2685292044545031,
+              "span": 0.010172100624715796,
+              "anchors": []
+            },
+            "self_back": {
+              "link": "right_hand_base_link",
+              "uv": [
+                367,
+                590
+              ],
+              "optical_z_m": 0.2639791661164311,
+              "begin": 0.2039974938259524,
+              "end": 0.2782371939701619,
+              "span": 0.014258027853730815,
+              "anchors": [
+                [
+                  0.2595782979480513,
+                  0.27694355606459314
+                ]
+              ]
+            },
+            "self_ahead": {
+              "link": "right_hand_base_link",
+              "uv": [
+                362,
+                599
+              ],
+              "optical_z_m": 0.25522408674549557,
+              "begin": 0.20217410353852733,
+              "end": 0.26498471242272803,
+              "span": 0.00976062567723246,
+              "anchors": [
+                [
+                  0.25530909084798825,
+                  0.2556051264774568
+                ]
+              ]
+            }
+          }
+        },
+        "end_uncovered": 0,
+        "end_counts": {}
+      },
+      {
+        "axis": "tip",
+        "body_delta": [
+          -0.013700516035476808,
+          0.007703302439949715,
+          0.07435694313162897
+        ],
+        "inside": true,
+        "front": {
+          "counts": {
+            "occupied": 11536,
+            "unassigned_initial": 3
+          },
+          "blocked": 3,
+          "outside_opening": 0,
+          "details": {
+            "right_hand_base_link": {
+              "occupied": 6978,
+              "unassigned_initial": 2
+            },
+            "right_middle_proximal_link": {
+              "occupied": 320,
+              "unassigned_initial": 1
+            }
+          },
+          "example": {
+            "unassigned_initial": {
+              "link": "right_hand_base_link",
+              "uv": [
+                311,
+                495
+              ],
+              "optical_z_m": 0.3140781848498389,
+              "begin": 0.24598455738843839,
+              "end": 0.33366982499371145,
+              "span": 0.019591640143872546,
+              "anchors": [
+                [
+                  0.3092691743190173,
+                  0.3470167134699407
+                ],
+                [
+                  0.31432198531793315,
+                  0.3190198983472138
+                ],
+                [
+                  0.3293630809565482,
+                  0.33125952677761933
+                ]
+              ]
+            }
+          }
+        },
+        "end_uncovered": 0,
+        "end_counts": {}
+      },
+      {
+        "axis": "inside",
+        "body_delta": [
+          -0.030199035048066793,
+          0.010935147219984896,
+          0.06887990154931181
+        ],
+        "inside": true,
+        "front": {
+          "counts": {
+            "occupied": 11353,
+            "unassigned_initial": 2
+          },
+          "blocked": 2,
+          "outside_opening": 0,
+          "details": {
+            "right_hand_base_link": {
+              "occupied": 6969,
+              "unassigned_initial": 2
+            }
+          },
+          "example": {
+            "unassigned_initial": {
+              "link": "right_hand_base_link",
+              "uv": [
+                311,
+                495
+              ],
+              "optical_z_m": 0.3140781848498389,
+              "begin": 0.24527482472965326,
+              "end": 0.33366982499371145,
+              "span": 0.019591640143872546,
+              "anchors": [
+                [
+                  0.3092691743190173,
+                  0.3470167134699407
+                ],
+                [
+                  0.31432198531793315,
+                  0.3190198983472138
+                ],
+                [
+                  0.3293630809565482,
+                  0.33125952677761933
+                ]
+              ]
+            }
+          }
+        },
+        "end_uncovered": 0,
+        "end_counts": {}
+      },
+      {
+        "axis": "edge",
+        "body_delta": [
+          -0.021621101066539132,
+          -0.00798615276231849,
+          0.07242064175859955
+        ],
+        "inside": true,
+        "front": {
+          "counts": {
+            "occupied": 11780,
+            "unassigned_initial": 3
+          },
+          "blocked": 3,
+          "outside_opening": 0,
+          "details": {
+            "right_hand_base_link": {
+              "occupied": 7042,
+              "unassigned_initial": 2
+            },
+            "right_middle_proximal_link": {
+              "occupied": 330,
+              "unassigned_initial": 1
+            }
+          },
+          "example": {
+            "unassigned_initial": {
+              "link": "right_hand_base_link",
+              "uv": [
+                311,
+                495
+              ],
+              "optical_z_m": 0.3140781848498389,
+              "begin": 0.2479633810710801,
+              "end": 0.33366982499371145,
+              "span": 0.019591640143872546,
+              "anchors": [
+                [
+                  0.3092691743190173,
+                  0.3470167134699407
+                ],
+                [
+                  0.31432198531793315,
+                  0.3190198983472138
+                ],
+                [
+                  0.3293630809565482,
+                  0.33125952677761933
+                ]
+              ]
+            }
+          }
+        },
+        "end_uncovered": 0,
+        "end_counts": {}
+      }
+    ],
+    "elapsed_s": 3.886405516997911,
+    "physics_steps": 0,
+    "robot_output": false,
+    "motion_authorized": false,
+    "additional_exposures": 0,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38488716210176,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6610390,
+  "source_sha256": "26ca19795c56b90ca454fe2295af6ac3bf539b5c83905ae78dde105e9c007cd9",
+  "scratch_removed": true
+}

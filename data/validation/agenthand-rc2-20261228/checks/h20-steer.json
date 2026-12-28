@@ -1,0 +1,813 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "2b9f12c73a6047d91f923237",
+      "depth_points": 15487,
+      "shutter_ns": 31000000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 270969,
+        "native_points": 348160,
+        "additional_measurements": 77191,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "local_palm": [
+      0.17964809702121287,
+      -0.19177045506408086,
+      0.14000490821881728
+    ],
+    "forecasts": [
+      {
+        "delta": [
+          -0.066,
+          -0.025,
+          0.069
+        ],
+        "rotvec": [
+          0.0,
+          -0.05,
+          -0.0625
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.543,
+        "wrist_mm": 0.028,
+        "clearance_mm": null,
+        "edges_px": [
+          5.63,
+          -272.36
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.066,
+          -0.025,
+          0.069
+        ],
+        "rotvec": [
+          0.33,
+          -0.05,
+          -0.0625
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 9.689,
+        "wrist_mm": 0.079,
+        "clearance_mm": null,
+        "edges_px": [
+          -32.19,
+          -415.4
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.066,
+          -0.025,
+          0.069
+        ],
+        "rotvec": [
+          0.57,
+          -0.05,
+          -0.0625
+        ],
+        "choice": "outward_roll",
+        "feasible": false,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [
+          "large_forearm_turn"
+        ],
+        "tilt_margin_deg": 7.285,
+        "wrist_mm": 0.089,
+        "clearance_mm": null,
+        "edges_px": [
+          -65.83,
+          -494.5
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.07,
+          0.005,
+          0.058
+        ],
+        "rotvec": [
+          0.0,
+          -0.05,
+          0.012499999999999999
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.557,
+        "wrist_mm": 0.024,
+        "clearance_mm": null,
+        "edges_px": [
+          -5.92,
+          -161.28
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.07,
+          0.005,
+          0.058
+        ],
+        "rotvec": [
+          0.33,
+          -0.05,
+          0.012499999999999999
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.571,
+        "wrist_mm": 0.021,
+        "clearance_mm": null,
+        "edges_px": [
+          -8.84,
+          -286.93
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.07,
+          0.005,
+          0.058
+        ],
+        "rotvec": [
+          0.57,
+          -0.05,
+          0.012499999999999999
+        ],
+        "choice": "outward_roll",
+        "feasible": false,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [
+          "large_forearm_turn"
+        ],
+        "tilt_margin_deg": 10.328,
+        "wrist_mm": 0.077,
+        "clearance_mm": null,
+        "edges_px": [
+          -14.26,
+          -364.7
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.093,
+          -0.002,
+          0.02
+        ],
+        "rotvec": [
+          0.0,
+          -0.05,
+          -0.005
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.646,
+        "wrist_mm": 0.026,
+        "clearance_mm": null,
+        "edges_px": [
+          -73.47,
+          -187.61
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.093,
+          -0.002,
+          0.02
+        ],
+        "rotvec": [
+          0.33,
+          -0.05,
+          -0.005
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.652,
+        "wrist_mm": 0.04,
+        "clearance_mm": null,
+        "edges_px": [
+          -75.53,
+          -318.41
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.093,
+          -0.002,
+          0.02
+        ],
+        "rotvec": [
+          0.57,
+          -0.05,
+          -0.005
+        ],
+        "choice": "outward_roll",
+        "feasible": false,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [
+          "large_forearm_turn"
+        ],
+        "tilt_margin_deg": 7.874,
+        "wrist_mm": 0.098,
+        "clearance_mm": null,
+        "edges_px": [
+          -77.43,
+          -397.03
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.077,
+          0.035,
+          0.047
+        ],
+        "rotvec": [
+          0.0,
+          -0.05,
+          0.08750000000000001
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.565,
+        "wrist_mm": 0.022,
+        "clearance_mm": null,
+        "edges_px": [
+          -23.22,
+          -58.9
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.077,
+          0.035,
+          0.047
+        ],
+        "rotvec": [
+          0.33,
+          -0.05,
+          0.08750000000000001
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.581,
+        "wrist_mm": 0.026,
+        "clearance_mm": null,
+        "edges_px": [
+          -25.37,
+          -169.66
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.077,
+          0.035,
+          0.047
+        ],
+        "rotvec": [
+          0.57,
+          -0.05,
+          0.08750000000000001
+        ],
+        "choice": "outward_roll",
+        "feasible": false,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [
+          "large_forearm_turn"
+        ],
+        "tilt_margin_deg": 10.588,
+        "wrist_mm": 0.053,
+        "clearance_mm": null,
+        "edges_px": [
+          -27.55,
+          -247.89
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.071,
+          0.026,
+          0.078
+        ],
+        "rotvec": [
+          0.0,
+          -0.05,
+          0.06499999999999999
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.471,
+        "wrist_mm": 0.026,
+        "clearance_mm": null,
+        "edges_px": [
+          5.18,
+          -124.23
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.071,
+          0.026,
+          0.078
+        ],
+        "rotvec": [
+          0.33,
+          -0.05,
+          0.06499999999999999
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.495,
+        "wrist_mm": 0.027,
+        "clearance_mm": null,
+        "edges_px": [
+          2.29,
+          -249.72
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.071,
+          0.026,
+          0.078
+        ],
+        "rotvec": [
+          0.57,
+          -0.05,
+          0.06499999999999999
+        ],
+        "choice": "outward_roll",
+        "feasible": false,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [
+          "large_forearm_turn"
+        ],
+        "tilt_margin_deg": 10.506,
+        "wrist_mm": 0.058,
+        "clearance_mm": null,
+        "edges_px": [
+          -0.51,
+          -330.39
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.04,
+          -0.014,
+          0.078
+        ],
+        "rotvec": [
+          0.0,
+          -0.05,
+          -0.034999999999999996
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.275,
+        "wrist_mm": 0.024,
+        "clearance_mm": null,
+        "edges_px": [
+          52.07,
+          -172.49
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.04,
+          -0.014,
+          0.078
+        ],
+        "rotvec": [
+          0.33,
+          -0.05,
+          -0.034999999999999996
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.103,
+        "wrist_mm": 0.046,
+        "clearance_mm": null,
+        "edges_px": [
+          10.28,
+          -291.8
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.04,
+          -0.014,
+          0.078
+        ],
+        "rotvec": [
+          0.57,
+          -0.05,
+          -0.034999999999999996
+        ],
+        "choice": "outward_roll",
+        "feasible": false,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [
+          "large_forearm_turn"
+        ],
+        "tilt_margin_deg": 8.827,
+        "wrist_mm": 0.067,
+        "clearance_mm": null,
+        "edges_px": [
+          -20.93,
+          -365.44
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.062,
+          0.055,
+          0.043
+        ],
+        "rotvec": [
+          0.0,
+          -0.05,
+          0.13749999999999998
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.568,
+        "wrist_mm": 0.022,
+        "clearance_mm": null,
+        "edges_px": [
+          5.66,
+          46.68
+        ],
+        "nominal_both_fov": true
+      },
+      {
+        "delta": [
+          -0.062,
+          0.055,
+          0.043
+        ],
+        "rotvec": [
+          0.33,
+          -0.05,
+          0.13749999999999998
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.587,
+        "wrist_mm": 0.03,
+        "clearance_mm": null,
+        "edges_px": [
+          3.51,
+          -42.25
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.062,
+          0.055,
+          0.043
+        ],
+        "rotvec": [
+          0.57,
+          -0.05,
+          0.13749999999999998
+        ],
+        "choice": "outward_roll",
+        "feasible": false,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [
+          "large_forearm_turn"
+        ],
+        "tilt_margin_deg": 10.394,
+        "wrist_mm": 0.112,
+        "clearance_mm": null,
+        "edges_px": [
+          1.32,
+          -117.1
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.062,
+          -0.05,
+          0.048
+        ],
+        "rotvec": [
+          0.0,
+          -0.05,
+          -0.125
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.63,
+        "wrist_mm": 0.023,
+        "clearance_mm": null,
+        "edges_px": [
+          0.01,
+          -301.55
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.062,
+          -0.05,
+          0.048
+        ],
+        "rotvec": [
+          0.33,
+          -0.05,
+          -0.125
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 8.445,
+        "wrist_mm": 0.072,
+        "clearance_mm": null,
+        "edges_px": [
+          -48.35,
+          -441.97
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.062,
+          -0.05,
+          0.048
+        ],
+        "rotvec": [
+          0.57,
+          -0.05,
+          -0.125
+        ],
+        "choice": "outward_roll",
+        "feasible": false,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [
+          "large_forearm_turn"
+        ],
+        "tilt_margin_deg": 5.775,
+        "wrist_mm": 0.11,
+        "clearance_mm": 4.864,
+        "edges_px": [
+          -80.47,
+          -518.47
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.091,
+          0.038,
+          0.015
+        ],
+        "rotvec": [
+          0.0,
+          -0.05,
+          0.09499999999999999
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.635,
+        "wrist_mm": 0.027,
+        "clearance_mm": null,
+        "edges_px": [
+          -67.33,
+          -36.14
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.091,
+          0.038,
+          0.015
+        ],
+        "rotvec": [
+          0.33,
+          -0.05,
+          0.09499999999999999
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.644,
+        "wrist_mm": 0.03,
+        "clearance_mm": null,
+        "edges_px": [
+          -68.67,
+          -142.29
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.091,
+          0.038,
+          0.015
+        ],
+        "rotvec": [
+          0.57,
+          -0.05,
+          0.09499999999999999
+        ],
+        "choice": "outward_roll",
+        "feasible": false,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [
+          "large_forearm_turn"
+        ],
+        "tilt_margin_deg": 10.648,
+        "wrist_mm": 0.057,
+        "clearance_mm": null,
+        "edges_px": [
+          -70.16,
+          -219.87
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.05,
+          0.065,
+          -0.031
+        ],
+        "rotvec": [
+          0.0,
+          -0.05,
+          0.1625
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.739,
+        "wrist_mm": 0.027,
+        "clearance_mm": null,
+        "edges_px": [
+          -7.85,
+          143.86
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.05,
+          0.065,
+          -0.031
+        ],
+        "rotvec": [
+          0.33,
+          -0.05,
+          0.1625
+        ],
+        "choice": "outward_roll",
+        "feasible": true,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [],
+        "tilt_margin_deg": 10.743,
+        "wrist_mm": 0.043,
+        "clearance_mm": null,
+        "edges_px": [
+          -9.34,
+          104.28
+        ],
+        "nominal_both_fov": false
+      },
+      {
+        "delta": [
+          -0.05,
+          0.065,
+          -0.031
+        ],
+        "rotvec": [
+          0.57,
+          -0.05,
+          0.1625
+        ],
+        "choice": "outward_roll",
+        "feasible": false,
+        "motion_type": "inward",
+        "hits": [],
+        "issues": [
+          "large_forearm_turn"
+        ],
+        "tilt_margin_deg": 10.745,
+        "wrist_mm": 0.048,
+        "clearance_mm": null,
+        "edges_px": [
+          -11.0,
+          39.55
+        ],
+        "nominal_both_fov": false
+      }
+    ],
+    "elapsed_s": 9.92073957901448,
+    "stroke": "unchanged opening",
+    "motion_authorized": false,
+    "robot_output": false,
+    "physics_steps": 0,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38842206281728,
+      "reserved": 2147483648,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 47244640256,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6389046,
+  "source_sha256": "1073fb72e0d031a7b8c94a9dfd3281601f50433296922b73a85e3a102b0ec356",
+  "scratch_removed": true
+}

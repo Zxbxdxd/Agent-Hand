@@ -1,0 +1,161 @@
+{
+  "source": "h16",
+  "exposure": "efb7c930dbe24bc49b9dda12",
+  "query_pairs": 100,
+  "independent_physical_trials": 0,
+  "scope": "single observed pose; supporting arc and wrist heuristic",
+  "rule_order": [
+    "half_span_deg",
+    "height_ratio",
+    "pad_offset_ratio",
+    "orientation_sign",
+    "azimuth_offset_deg"
+  ],
+  "under_test": "soft elbow geometry; same hard endpoint limits",
+  "baseline": {
+    "any_solution": 90,
+    "offers_with_nominal_solution": 37,
+    "candidates": 268,
+    "nominal": 57,
+    "median_query_ms": 566.4627055,
+    "study_s": 68.16027768398635,
+    "timeouts": 0
+  },
+  "proposed": {
+    "any_solution": 46,
+    "offers_with_nominal_solution": 46,
+    "candidates": 128,
+    "nominal": 128,
+    "median_query_ms": 512.522137,
+    "study_s": 68.85250685201026,
+    "timeouts": 0
+  },
+  "both": 33,
+  "neither": 50,
+  "lost": [
+    [
+      58,
+      0.73,
+      0.1,
+      1.0,
+      -11.0
+    ],
+    [
+      58,
+      0.35,
+      0.08,
+      1.0,
+      -11.0
+    ],
+    [
+      74,
+      0.55,
+      0.05,
+      1.0,
+      -11.0
+    ],
+    [
+      74,
+      0.73,
+      0.1,
+      1.0,
+      -11.0
+    ]
+  ],
+  "added": [
+    [
+      58,
+      0.55,
+      0.05,
+      1.0,
+      -18.0
+    ],
+    [
+      58,
+      0.73,
+      0.1,
+      1.0,
+      -18.0
+    ],
+    [
+      58,
+      0.49,
+      -0.1,
+      1.0,
+      -18.0
+    ],
+    [
+      67,
+      0.55,
+      0.05,
+      1.0,
+      -11.0
+    ],
+    [
+      67,
+      0.49,
+      -0.1,
+      1.0,
+      -11.0
+    ],
+    [
+      67,
+      0.49,
+      -0.1,
+      1.0,
+      -18.0
+    ],
+    [
+      74,
+      0.73,
+      0.1,
+      1.0,
+      -18.0
+    ],
+    [
+      74,
+      0.49,
+      -0.1,
+      1.0,
+      -18.0
+    ],
+    [
+      81,
+      0.49,
+      -0.1,
+      1.0,
+      -18.0
+    ],
+    [
+      81,
+      0.35,
+      0.08,
+      1.0,
+      -11.0
+    ],
+    [
+      86,
+      0.55,
+      0.05,
+      1.0,
+      -18.0
+    ],
+    [
+      86,
+      0.73,
+      0.1,
+      1.0,
+      -18.0
+    ],
+    [
+      86,
+      0.49,
+      -0.1,
+      1.0,
+      -18.0
+    ]
+  ],
+  "arm_preview": false,
+  "visibility_passed": null,
+  "motion_authorized": false
+}

@@ -1,0 +1,196 @@
+{
+  "result": {
+    "scope": "synthetic_interface_microbenchmark_only",
+    "fixture_setup_ms": 690.288339,
+    "cases": {
+      "inspect_grip": {
+        "input_sha256": "2740dafc6135c2dcad0b14238384dcc94e83b0f5c5c071b85864c526b906151b",
+        "first_in_session_ms": 1.447523,
+        "service_constructor_ms": 0.00462,
+        "warm_wall_ms": {
+          "n": 96,
+          "p50": 1.4214215000000001,
+          "p95": 1.4871545
+        },
+        "measured_ms": {
+          "n": 96,
+          "p50": 1.410316,
+          "p95": 1.4758935
+        },
+        "maximum_ms": 1.52066,
+        "statuses": {
+          "completed": 97
+        }
+      },
+      "inspect_slip": {
+        "input_sha256": "7a8b75c6f0c3075c91cf9063c9fe30d268e0ac86547b2dabaca44ebfd45a924e",
+        "first_in_session_ms": 0.629943,
+        "service_constructor_ms": 0.0064,
+        "warm_wall_ms": {
+          "n": 96,
+          "p50": 0.503128,
+          "p95": 0.54778875
+        },
+        "measured_ms": {
+          "n": 96,
+          "p50": 0.4976875,
+          "p95": 0.54127375
+        },
+        "maximum_ms": 0.613233,
+        "statuses": {
+          "completed": 97
+        }
+      },
+      "plan_regrasp": {
+        "input_sha256": "77e93fbe22830db31f952e432826ce9109ff3d4ac9446233ebf816ad0de19aa9",
+        "first_in_session_ms": 0.23299,
+        "service_constructor_ms": 0.006761,
+        "warm_wall_ms": {
+          "n": 96,
+          "p50": 0.157863,
+          "p95": 0.16934475
+        },
+        "measured_ms": {
+          "n": 96,
+          "p50": 0.1543035,
+          "p95": 0.1655765
+        },
+        "maximum_ms": 0.197967,
+        "statuses": {
+          "completed": 97
+        }
+      },
+      "refine_grasp": {
+        "input_sha256": "54be6e35ad10403759ebebe30627f7101384ad126d437615633532cd40b868aa",
+        "first_in_session_ms": 0.571268,
+        "service_constructor_ms": 0.0049,
+        "warm_wall_ms": {
+          "n": 96,
+          "p50": 0.431087,
+          "p95": 0.44832075000000005
+        },
+        "measured_ms": {
+          "n": 96,
+          "p50": 0.424691,
+          "p95": 0.44160025
+        },
+        "maximum_ms": 0.510873,
+        "statuses": {
+          "completed": 97
+        }
+      },
+      "evaluate_grasp": {
+        "input_sha256": "5a6f05f4b5f9d7a3e145981bac31444731759fc20aec6eda5c947e35386ac3c8",
+        "first_in_session_ms": 1.155519,
+        "service_constructor_ms": 0.005421,
+        "warm_wall_ms": {
+          "n": 96,
+          "p50": 0.9569815,
+          "p95": 0.98358575
+        },
+        "measured_ms": {
+          "n": 96,
+          "p50": 0.946141,
+          "p95": 0.9673872499999999
+        },
+        "maximum_ms": 1.047109,
+        "statuses": {
+          "completed": 97
+        }
+      },
+      "generate_bimanual_grasps": {
+        "input_sha256": "63141e95ace3eeab354235f0013489f0feb43da8c7ad80ec4a32f5faa155de31",
+        "first_in_session_ms": 1.275039,
+        "service_constructor_ms": 0.007831,
+        "warm_wall_ms": {
+          "n": 96,
+          "p50": 1.183056,
+          "p95": 1.21158375
+        },
+        "measured_ms": {
+          "n": 96,
+          "p50": 1.17615,
+          "p95": 1.204583
+        },
+        "maximum_ms": 1.266458,
+        "statuses": {
+          "completed": 97
+        }
+      },
+      "evaluate_release": {
+        "input_sha256": "b402259caa97222f04d79724fd1b68521d2f71625f9516ac65925faf8af2bd0d",
+        "first_in_session_ms": 0.260873,
+        "service_constructor_ms": 0.007531,
+        "warm_wall_ms": {
+          "n": 96,
+          "p50": 0.160549,
+          "p95": 0.1711375
+        },
+        "measured_ms": {
+          "n": 96,
+          "p50": 0.1573685,
+          "p95": 0.16811974999999998
+        },
+        "maximum_ms": 0.206557,
+        "statuses": {
+          "completed": 97
+        }
+      },
+      "explain_grasp_failure": {
+        "input_sha256": "1a505bae3474a1a097af47cb362a5bb109c6088f9cc05ab1d0fec48fb802336c",
+        "first_in_session_ms": 0.218389,
+        "service_constructor_ms": 0.00778,
+        "warm_wall_ms": {
+          "n": 96,
+          "p50": 0.11590500000000001,
+          "p95": 0.127726
+        },
+        "measured_ms": {
+          "n": 96,
+          "p50": 0.11272,
+          "p95": 0.12420525
+        },
+        "maximum_ms": 0.147052,
+        "statuses": {
+          "completed": 97
+        }
+      }
+    },
+    "warm_calls_per_input": 96,
+    "python": "3.10.12",
+    "wall": "perf_counter_ns",
+    "includes": "full request validation, reference checks and evidence logic",
+    "excludes": [
+      "scene perception",
+      "network",
+      "B74 solve",
+      "full body preview",
+      "execution",
+      "hold"
+    ],
+    "independent_labels": 0,
+    "accuracy": null,
+    "physical_acceptance": null,
+    "timed_accepted": null,
+    "native_controller": false,
+    "model_called": false,
+    "physics_steps": 0,
+    "robot_output": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38865281871872,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    },
+    "server": "A4",
+    "gpu": false
+  },
+  "input_bytes": 269796,
+  "source_sha256": "f88b1e3675a7b5ea0d0db5c215df28627a0efec3e923f4e1b148e77b1fe35ebd",
+  "scratch_removed": true
+}

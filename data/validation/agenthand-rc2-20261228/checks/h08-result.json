@@ -1,0 +1,288 @@
+{
+  "run": "r3-m8608-17203",
+  "program": "683eb99899511351f8be3179ca3c694052ad37bf71041eb984dbbddab0fe394e",
+  "stage": {
+    "gates": {
+      "native_and_protection": true,
+      "independent_lift": false,
+      "complete_grasp": false,
+      "bound_lift": false,
+      "opposition": false,
+      "stable_fk": false,
+      "held_2s": false,
+      "fresh_raised_cup": false,
+      "co_motion": false,
+      "door_not_started": false
+    },
+    "stage_accepted": false,
+    "independent_lift": false,
+    "full_accepted": false,
+    "timed_accepted": false,
+    "full_outcome": {
+      "phase": "alternate_right_grasp",
+      "reason": "pregrasp_path_blocked",
+      "status": "blocked"
+    },
+    "public_calls": 43,
+    "scope": "right_lift_hold_only",
+    "grasp_call": null
+  },
+  "profile": {
+    "provider": "agent_hand_v2",
+    "scope": "complete-oven",
+    "seed": 17203,
+    "slot": "m8608",
+    "geometry": {
+      "side": "right",
+      "object_id": "cup",
+      "translation_world_m": [
+        0,
+        0,
+        0.093
+      ],
+      "scale_m": 0.002,
+      "reserve_m": 0.003
+    },
+    "empty_hand_routes": [
+      [
+        0.08,
+        0.21,
+        0.063,
+        0.42,
+        2.45
+      ],
+      [
+        0.145,
+        0.21,
+        0.063,
+        0.72,
+        1.89
+      ],
+      [
+        0.115,
+        0.148,
+        0.119,
+        0.42,
+        2.45
+      ],
+      [
+        0.145,
+        0.148,
+        0.119,
+        0.42,
+        2.45
+      ],
+      [
+        0.14,
+        0.16,
+        0.116,
+        0.56,
+        1.46
+      ],
+      [
+        0.115,
+        0.265,
+        0.063,
+        0.72,
+        1.89
+      ],
+      [
+        0.08,
+        0.265,
+        0.063,
+        0.42,
+        2.45
+      ]
+    ]
+  },
+  "activation": false,
+  "goal": "complete_oven",
+  "independent_success": false,
+  "method_success": {
+    "pick_carry_release": false
+  },
+  "calls": 43,
+  "counts": {
+    "preview": 31,
+    "recheck": 1
+  },
+  "dispatches": [
+    {
+      "call": 3,
+      "stamp": true,
+      "recheck_feasible": true,
+      "measured_change": {
+        "left": {
+          "mm": 0.00333381707111811,
+          "deg": 0.0011865315985332373
+        },
+        "right": {
+          "mm": 0.007260084390568111,
+          "deg": 0.0011480293930581614
+        }
+      },
+      "frame": "c93485c8e83efc48c5db97c8",
+      "action": 0,
+      "request_sha256": "f8ebd76be492ecaee34a56f62f3a438397696027b1657a12886b440db81b71ba",
+      "previous_reference": "154ddaef7e686d0b1b67daf83e858c7303e56974f682dba9dafb372311866f6a",
+      "current_reference": "29539db75e754ec03b360ba885bcd84d28e801f13d3fe3566787eaa759c79868",
+      "preflight_reason": [],
+      "recheck_hit": null,
+      "separation": null,
+      "status": "completed",
+      "reason": null,
+      "execution": "completed",
+      "changed": true,
+      "dt_s": 0.5199999999998965,
+      "peak_dq_rad": 1.2147994753103353e-05
+    }
+  ],
+  "public_previews": 23,
+  "accepted_rechecks": 1,
+  "unmatched_rechecks": 0,
+  "actual_s": 211.3861869780012,
+  "simulated_s": 114.26,
+  "candidates": 5,
+  "viable": 5,
+  "witness_counts": {
+    "near_disjoint": 61,
+    "outside": 42,
+    "original_retained": 1
+  },
+  "examples": [
+    {
+      "call": 15,
+      "kind": "near_disjoint",
+      "names": [
+        "robot_1/right_wrist_roll_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 3.5524225378006435,
+      "upper_mm": 3.5624225378006433
+    },
+    {
+      "call": 15,
+      "kind": "near_disjoint",
+      "names": [
+        "robot_1/right_wrist_pitch_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 4.284625335317839,
+      "upper_mm": 4.294625335317842
+    },
+    {
+      "call": 16,
+      "kind": "near_disjoint",
+      "names": [
+        "robot_1/right_wrist_pitch_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 3.1996993691020923,
+      "upper_mm": 3.2096993691021027
+    },
+    {
+      "call": 16,
+      "kind": "outside",
+      "names": [
+        "robot_1/right_elbow_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 5.755057644202175,
+      "upper_mm": 5.765057644202212
+    },
+    {
+      "call": 16,
+      "kind": "near_disjoint",
+      "names": [
+        "robot_1/right_wrist_pitch_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 4.981117129302142,
+      "upper_mm": 4.991117129302151
+    },
+    {
+      "call": 16,
+      "kind": "outside",
+      "names": [
+        "robot_1/right_wrist_pitch_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 5.257314963876169,
+      "upper_mm": 5.267368025631605
+    },
+    {
+      "call": 16,
+      "kind": "outside",
+      "names": [
+        "robot_1/right_wrist_pitch_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 5.92060785613523,
+      "upper_mm": 5.930607856135598
+    },
+    {
+      "call": 17,
+      "kind": "outside",
+      "names": [
+        "robot_1/right_wrist_roll_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 5.427350260491869,
+      "upper_mm": 5.437350260491881
+    },
+    {
+      "call": 17,
+      "kind": "near_disjoint",
+      "names": [
+        "robot_1/right_elbow_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 2.4914178327634335,
+      "upper_mm": 2.5014178327634284
+    },
+    {
+      "call": 17,
+      "kind": "near_disjoint",
+      "names": [
+        "robot_1/right_elbow_link",
+        "robot_1/torso_link"
+      ],
+      "lower_mm": 2.47611308371853,
+      "upper_mm": 2.4861130837185335
+    }
+  ],
+  "controller": {
+    "actor_hz": 50,
+    "arm_servo": false,
+    "auxiliary_torque": false,
+    "body_dofs": 29,
+    "feedback": "five_point_only",
+    "fingers": "Revo2",
+    "gait": "FK11",
+    "graph": "8022fb53f9d73d35ec6f15d92d7d9f8046c30ff7e98a0df35ff38eb42e5b9344",
+    "history": "submitted",
+    "history_samples": 8,
+    "ik": "preview_only",
+    "owner": "Metatron",
+    "pd": "graph_native",
+    "planted": "R1-direct-pose",
+    "schema": "single-metatron-onecode/2",
+    "simulation_only": true
+  },
+  "model": "41bc8fbab37291f22610e2fbedb8091b4ee0d473a0d09620e0b03673949f8470",
+  "frames": 4,
+  "gpu_idle_on_close": true,
+  "archive": {
+    "binding": "f0bc7716d107ea4e14420264a64a8b2a57e8d60067c9790f2b8a249dac5f45bf",
+    "bytes_unpacked": 47296447,
+    "closed": "855ed7ea736d8442ca9f205f0aafae22564c2dd7c91cac9ba8a39d63884e155b",
+    "count": 373,
+    "file_digest": "4f454d6750b2013231f8df9bc4a5d9b1ad84f855f8b2bee1af3a22668c63ef79",
+    "path": "/shared/zxb-1/runtime/rsi-code/checks/rsi3-oven-evidence-20261227/r3-m8608-17203.tar.gz",
+    "run": "r3-m8608-17203",
+    "schema": "rsi3-cam4-archive/1",
+    "sha256": "97a862912fd176af61c6c709b19d3f337e69011f9f5953a2a1431a11a45f3511",
+    "size": 34507537,
+    "verified": true
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "accepted": false,
+  "attempts": 1,
+  "candidate": "b1b518374a58822447991a36c45e75ba361021624526a4e0db540684218adb6e",
+  "classification": "development_only",
+  "elapsed_s": 30.743638756997825,
+  "episode": "85d2622bbeb842059544262d3d154e87",
+  "failure_kind": "cell_exception",
+  "gpu_idle_on_close": true,
+  "independent_metrics": {
+    "accepted": false,
+    "failure": null,
+    "method_evidence": {
+      "lifted": false,
+      "released_at_shelf": false,
+      "transported": false
+    },
+    "method_success": {
+      "pick_carry_release": false
+    },
+    "stable_hold_s": 0.0,
+    "success": false
+  },
+  "method_verified": null,
+  "native": {
+    "body_references_equal": true,
+    "complete_trace": true,
+    "fault": null,
+    "first_substep_unclipped_max_error": 0.0,
+    "first_substeps_checked": 1149,
+    "gains": "native_fp32",
+    "graph": "8022fb53f9d73d35ec6f15d92d7d9f8046c30ff7e98a0df35ff38eb42e5b9344",
+    "inferences": 1149,
+    "joint_feedback": {
+      "hold": {
+        "packets": 30,
+        "peak_abs_dq_rad_s": 0.41165823327790896,
+        "peak_measured_step_rad": 0.008241390658253633,
+        "peak_target_step_rad": 0.006038665771484375,
+        "rms_dq_rad_s": 0.0999484578934362,
+        "seconds": 0.6
+      },
+      "stance_settle": {
+        "packets": 30,
+        "peak_abs_dq_rad_s": 0.4388737309541126,
+        "peak_measured_step_rad": 0.008554625741997945,
+        "peak_target_step_rad": 0.023834645748138428,
+        "rms_dq_rad_s": 0.08826218016582135,
+        "seconds": 0.6
+      }
+    },
+    "limited_packets": 8,
+    "motor_steps": 9192,
+    "motor_steps_per_packet": 8,
+    "packets_committed": 1149,
+    "submitted_history_equal": true,
+    "terminal": null,
+    "unmatched_first_substep_axes": 0
+  },
+  "outcome": {
+    "phase": "stance",
+    "reason": "host_motion_declined",
+    "status": "locked"
+  },
+  "program_status": "failed",
+  "receipt_files": 49,
+  "run": "r3-m8604-17203",
+  "runner_motion_decline": {
+    "physical_state_changed": false,
+    "reason": "ValueError: stance sweep right forearm vs depth, preview retract first",
+    "status": "declined",
+    "tool": "change_stance"
+  },
+  "seed": 17203,
+  "simulation_s": 22.98,
+  "skill_counts": {
+    "change_stance": 2,
+    "hold": 2,
+    "move_bimanual": 1,
+    "observe": 3,
+    "preview_bimanual": 1,
+    "register_support_surface": 1
+  },
+  "stopped": null,
+  "task": "putin_oven2",
+  "task_success": false,
+  "tilt": {
+    "hardware_limit_deg": 29.79,
+    "limit_deg": 20.0,
+    "peak_at": {
+      "pelvis": {
+        "phase": "initialize",
+        "time_s": 0.01
+      },
+      "torso": {
+        "phase": "initialize",
+        "time_s": 0.5975
+      }
+    },
+    "peak_deg": {
+      "pelvis": 6.239607464281,
+      "torso": 12.33494240003493
+    },
+    "samples": 9192,
+    "stop": null,
+    "within_limit": true
+  },
+  "timed_accepted": false
+}

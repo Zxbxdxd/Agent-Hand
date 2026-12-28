@@ -1,0 +1,18 @@
+    # Independently selected empty-hand hypotheses in the current measured frames.
+    # New explicit preflight per option. No candidate replay or stance change.
+    methods=robo.helper_info("validate_call")
+    if methods.get("effect")!="read_only":
+        stop("hand_contract_unavailable",True)
+    for direction,angle in (([-.30,.50,.45],.22),([-.30,.25,.85],.40)):
+        d=np.asarray(direction)
+        shift=base[:3,:3]@(d*(.085/np.linalg.norm(d)))
+        target=local+base[:3,:3].T@shift
+        if target[0]<.075 or target[1]<-.306 or target[2]>.287:
+            continue
+        turn=angle*start[:3,1]
+        right=dict(use_measured=True,express='world',delta_m=shift.tolist(),rotvec=turn.tolist())
+        segments=[dict(seconds=1.4,settle_s=.38,right=right)]
+        valid=robo.validate_call("preview_bimanual",dict(segments=segments,clearance_mode="direct"))
+        if not valid.get("valid"):
+            stop("hand_preview_schema",True)
+        plan=preview(segments)

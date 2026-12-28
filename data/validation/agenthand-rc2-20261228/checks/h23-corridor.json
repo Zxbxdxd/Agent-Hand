@@ -1,0 +1,428 @@
+{
+  "result": {
+    "frame": {
+      "frame_id": "f3836c7dc4fe1addfdb925a3",
+      "depth_points": 15504,
+      "shutter_ns": 30200000000,
+      "gyro_samples": 7,
+      "left": {
+        "original_points": 271926,
+        "native_points": 348160,
+        "additional_measurements": 76234,
+        "unknown": 0
+      },
+      "fresh_exposures": 0
+    },
+    "original_id": "agent_hand-a4a18c64b27fc96275299da506f254fc7e3dc35f237d8e5b5f34cda043a66cf3",
+    "evaluated_id": "agent_hand-a4a18c64b27fc96275299da506f254fc7e3dc35f237d8e5b5f34cda043a66cf3",
+    "matched_id": true,
+    "current_approval": false,
+    "motion_authorized": false,
+    "physics_steps": 0,
+    "original_sequence": 16,
+    "expected_samples": [
+      115,
+      59
+    ],
+    "expected_trajectory": [
+      "f1ba63dc6c1f5829598f87bcba3d16b7eaf0d2131cb21417432d27775686cc67",
+      "6a9da1b9f6746be78b2cb6ee4bd3bc66abf711aa2ae9d810c1bde409e259c8c6"
+    ],
+    "observed_samples": [
+      84,
+      125,
+      78
+    ],
+    "observed_trajectory": [
+      "1bf87bb3408be649c70ea3b5f56d08d2792110fc085dc80509895abe07974b84",
+      "af3bfc7820bf8e5452b365be958299f322611adb856046d879cb666403f181e9",
+      "db12e6140676f0eb71147469362bf122dfb1b33127c08bb64839b67f9156e8e0"
+    ],
+    "same_trajectory": false,
+    "probes": [
+      {
+        "delta": [
+          -0.025,
+          0.057,
+          0.023
+        ],
+        "whole_allowed": false,
+        "records": [],
+        "isolated": {
+          "status": true,
+          "issues": [],
+          "policy": "inward"
+        },
+        "joint_issues": [
+          "body_clearance",
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "gaps": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "reason": "foreground_depth"
+          },
+          {
+            "segment": 2,
+            "tick": 75,
+            "reason": "foreground_depth"
+          },
+          {
+            "segment": 3,
+            "tick": 1,
+            "reason": "foreground_depth"
+          }
+        ]
+      },
+      {
+        "delta": [
+          -0.021,
+          0.038,
+          0.067
+        ],
+        "whole_allowed": false,
+        "records": [
+          {
+            "segment": 1,
+            "evaluated": 24,
+            "size": 70,
+            "entirely_evaluated": false,
+            "zero_shadow": 6,
+            "only_pad": false,
+            "max_observed_overshoot_mm": 0,
+            "affected": [
+              "right_hand_base_link",
+              "right_index_proximal_link",
+              "right_middle_distal_link",
+              "right_middle_proximal_link",
+              "right_pinky_distal_link",
+              "right_pinky_proximal_link",
+              "right_ring_distal_link",
+              "right_ring_proximal_link",
+              "right_thumb_metacarpal_link",
+              "right_thumb_proximal_link",
+              "right_thumb_touch_link"
+            ],
+            "count_by_reason": {
+              "other": 10,
+              "other_new": 3,
+              "target": 0,
+              "target_behind": 0,
+              "new_self": 12,
+              "missing": 0,
+              "outside": 0,
+              "unverified": 0
+            }
+          },
+          {
+            "segment": 2,
+            "evaluated": 94,
+            "size": 94,
+            "entirely_evaluated": true,
+            "zero_shadow": 94,
+            "only_pad": false,
+            "max_observed_overshoot_mm": null,
+            "affected": [],
+            "count_by_reason": {
+              "other": 0,
+              "other_new": 0,
+              "target": 0,
+              "target_behind": 0,
+              "new_self": 0,
+              "missing": 0,
+              "outside": 0,
+              "unverified": 0
+            }
+          },
+          {
+            "segment": 3,
+            "evaluated": 78,
+            "size": 78,
+            "entirely_evaluated": true,
+            "zero_shadow": 45,
+            "only_pad": false,
+            "max_observed_overshoot_mm": 9.52935,
+            "affected": [
+              "right_index_touch_link",
+              "right_thumb_distal_link",
+              "right_thumb_touch_link"
+            ],
+            "count_by_reason": {
+              "other": 25,
+              "other_new": 25,
+              "target": 33,
+              "target_behind": 26,
+              "new_self": 0,
+              "missing": 0,
+              "outside": 0,
+              "unverified": 0
+            }
+          }
+        ],
+        "isolated": {
+          "status": true,
+          "issues": [],
+          "policy": "inward"
+        },
+        "joint_issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "gaps": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "reason": "foreground_depth"
+          },
+          {
+            "segment": 2,
+            "tick": 42,
+            "reason": "foreground_depth"
+          },
+          {
+            "segment": 3,
+            "tick": 1,
+            "reason": "foreground_depth"
+          }
+        ]
+      },
+      {
+        "delta": [
+          -0.036,
+          0.051,
+          0.045
+        ],
+        "whole_allowed": false,
+        "records": [
+          {
+            "segment": 1,
+            "evaluated": 24,
+            "size": 65,
+            "entirely_evaluated": false,
+            "zero_shadow": 6,
+            "only_pad": false,
+            "max_observed_overshoot_mm": 0,
+            "affected": [
+              "right_hand_base_link",
+              "right_index_proximal_link",
+              "right_middle_distal_link",
+              "right_middle_proximal_link",
+              "right_ring_distal_link",
+              "right_ring_proximal_link",
+              "right_thumb_metacarpal_link",
+              "right_thumb_proximal_link"
+            ],
+            "count_by_reason": {
+              "other": 9,
+              "other_new": 2,
+              "target": 0,
+              "target_behind": 0,
+              "new_self": 12,
+              "missing": 0,
+              "outside": 0,
+              "unverified": 0
+            }
+          },
+          {
+            "segment": 2,
+            "evaluated": 158,
+            "size": 158,
+            "entirely_evaluated": true,
+            "zero_shadow": 158,
+            "only_pad": false,
+            "max_observed_overshoot_mm": null,
+            "affected": [],
+            "count_by_reason": {
+              "other": 0,
+              "other_new": 0,
+              "target": 0,
+              "target_behind": 0,
+              "new_self": 0,
+              "missing": 0,
+              "outside": 0,
+              "unverified": 0
+            }
+          },
+          {
+            "segment": 3,
+            "evaluated": 91,
+            "size": 91,
+            "entirely_evaluated": true,
+            "zero_shadow": 55,
+            "only_pad": false,
+            "max_observed_overshoot_mm": 9.52933,
+            "affected": [
+              "right_index_touch_link",
+              "right_thumb_distal_link",
+              "right_thumb_touch_link"
+            ],
+            "count_by_reason": {
+              "other": 27,
+              "other_new": 27,
+              "target": 36,
+              "target_behind": 30,
+              "new_self": 0,
+              "missing": 0,
+              "outside": 0,
+              "unverified": 0
+            }
+          }
+        ],
+        "isolated": {
+          "status": true,
+          "issues": [],
+          "policy": "inward"
+        },
+        "joint_issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "gaps": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "reason": "foreground_depth"
+          },
+          {
+            "segment": 2,
+            "tick": 62,
+            "reason": "foreground_depth"
+          },
+          {
+            "segment": 3,
+            "tick": 1,
+            "reason": "foreground_depth"
+          }
+        ]
+      },
+      {
+        "delta": [
+          -0.022,
+          0.057,
+          0.049
+        ],
+        "whole_allowed": false,
+        "records": [
+          {
+            "segment": 1,
+            "evaluated": 24,
+            "size": 84,
+            "entirely_evaluated": false,
+            "zero_shadow": 7,
+            "only_pad": false,
+            "max_observed_overshoot_mm": 0,
+            "affected": [
+              "right_hand_base_link",
+              "right_index_proximal_link",
+              "right_middle_distal_link",
+              "right_middle_proximal_link",
+              "right_ring_distal_link",
+              "right_ring_proximal_link",
+              "right_thumb_metacarpal_link",
+              "right_thumb_proximal_link"
+            ],
+            "count_by_reason": {
+              "other": 9,
+              "other_new": 1,
+              "target": 0,
+              "target_behind": 0,
+              "new_self": 11,
+              "missing": 0,
+              "outside": 0,
+              "unverified": 0
+            }
+          },
+          {
+            "segment": 2,
+            "evaluated": 124,
+            "size": 124,
+            "entirely_evaluated": true,
+            "zero_shadow": 124,
+            "only_pad": false,
+            "max_observed_overshoot_mm": null,
+            "affected": [],
+            "count_by_reason": {
+              "other": 0,
+              "other_new": 0,
+              "target": 0,
+              "target_behind": 0,
+              "new_self": 0,
+              "missing": 0,
+              "outside": 0,
+              "unverified": 0
+            }
+          },
+          {
+            "segment": 3,
+            "evaluated": 77,
+            "size": 77,
+            "entirely_evaluated": true,
+            "zero_shadow": 45,
+            "only_pad": false,
+            "max_observed_overshoot_mm": 9.52935,
+            "affected": [
+              "right_index_touch_link",
+              "right_thumb_distal_link",
+              "right_thumb_touch_link"
+            ],
+            "count_by_reason": {
+              "other": 25,
+              "other_new": 25,
+              "target": 32,
+              "target_behind": 25,
+              "new_self": 0,
+              "missing": 0,
+              "outside": 0,
+              "unverified": 0
+            }
+          }
+        ],
+        "isolated": {
+          "status": true,
+          "issues": [],
+          "policy": "inward"
+        },
+        "joint_issues": [
+          "view_coverage_insufficient"
+        ],
+        "hits": [],
+        "gaps": [
+          {
+            "segment": 1,
+            "tick": 1,
+            "reason": "foreground_depth"
+          },
+          {
+            "segment": 2,
+            "tick": 44,
+            "reason": "foreground_depth"
+          },
+          {
+            "segment": 3,
+            "tick": 1,
+            "reason": "foreground_depth"
+          }
+        ]
+      }
+    ],
+    "elapsed_s": 31.0936476290226,
+    "scope": "isolated phase diagnostics do not grant composite approval",
+    "authority": false,
+    "admission": {
+      "policy": "rsi-disk/1",
+      "device": 2081,
+      "free": 38801188466688,
+      "reserved": 0,
+      "floor": 42949672960,
+      "request": 2147483648,
+      "slots": 1,
+      "required": 45097156608,
+      "allowed": true
+    }
+  },
+  "input_bytes": 6418415,
+  "source_sha256": "f6a2721fb887fa17f839eada98f0b5b38ad00356787b7239685eeaec59d55e91",
+  "scratch_removed": true
+}
